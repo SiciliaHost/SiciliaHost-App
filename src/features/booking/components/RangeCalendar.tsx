@@ -10,7 +10,7 @@ import { monthIndex } from '@/site/dateRange';
 import { colors, radius, spacing, touch } from '@/theme';
 import { AppText, selectionHaptic } from '@/ui';
 
-import { useLongDay, useT } from '../format';
+import { announce, useLongDay, useT } from '../format';
 import { canEndOn, canStartOn, lastCheckInDate, pickStayDay, MAX_NIGHTS, type DateRange } from '../logic/stay';
 import { RoundButton } from './RoundButton';
 
@@ -38,6 +38,14 @@ export function RangeCalendar({ range, blocked, today, onChange }: RangeCalendar
   const cells = monthGrid(year, shown % 12);
   const weeks = Array.from({ length: cells.length / 7 }, (_, week) => cells.slice(week * 7, week * 7 + 7));
   const monthName = format.dateTime(new Date(Date.UTC(year, shown % 12, 1)), { month: 'long', year: 'numeric', timeZone: 'UTC' });
+
+  // Il cambio di mese si annuncia a voce (su iOS la live region non c'è).
+  const monthLabel = (index: number) =>
+    format.dateTime(new Date(Date.UTC(Math.floor(index / 12), index % 12, 1)), { month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const goTo = (index: number) => {
+    setMonth(index);
+    announce(monthLabel(index));
+  };
 
   const day = (cell: MonthCell) => {
     const { date } = cell;
@@ -86,11 +94,11 @@ export function RangeCalendar({ range, blocked, today, onChange }: RangeCalendar
   return (
     <View style={styles.box}>
       <View style={styles.monthRow}>
-        <RoundButton shape="previous" label={t('previousMonth')} disabled={shown <= first} onPress={() => setMonth(shown - 1)} />
+        <RoundButton shape="previous" label={t('previousMonth')} disabled={shown <= first} onPress={() => goTo(shown - 1)} />
         <AppText variant="cardTitle" align="center" style={styles.monthName} accessibilityRole="header" accessibilityLiveRegion="polite">
           {monthName}
         </AppText>
-        <RoundButton shape="next" label={t('nextMonth')} disabled={shown >= last} onPress={() => setMonth(shown + 1)} />
+        <RoundButton shape="next" label={t('nextMonth')} disabled={shown >= last} onPress={() => goTo(shown + 1)} />
       </View>
 
       <View style={styles.week} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
@@ -138,7 +146,7 @@ const styles = StyleSheet.create({
   band: { backgroundColor: colors.soleVelo },
   bandStart: { borderTopLeftRadius: radius.pill, borderBottomLeftRadius: radius.pill },
   bandEnd: { borderTopRightRadius: radius.pill, borderBottomRightRadius: radius.pill },
-  day: { minHeight: touch.min, alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill },
+  day: { minHeight: touch.button, alignItems: 'center', justifyContent: 'center', borderRadius: radius.pill },
   dayPressed: { backgroundColor: colors.ombra12 },
   daySelected: { backgroundColor: colors.corallo },
   dayOff: { opacity: 0.35 },

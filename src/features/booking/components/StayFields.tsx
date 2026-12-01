@@ -7,7 +7,7 @@ import { nightsBetween } from '@/site/availability';
 import { colors, radius, spacing, touch } from '@/theme';
 import { AppText, Button } from '@/ui';
 
-import { useStayDay, useT } from '../format';
+import { announce, useStayDay, useT } from '../format';
 import { EMPTY_RANGE, isCompleteRange, type DateRange } from '../logic/stay';
 import { RangeCalendar } from './RangeCalendar';
 import { RoundButton } from './RoundButton';
@@ -62,7 +62,7 @@ export function StayFields({ range, onRangeChange, calendarOpen, onCalendarOpenC
 
       {calendarOpen ? (
         <View style={styles.calendar}>
-          <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite">
+          <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite" style={styles.calendarText}>
             {!range.checkIn || complete ? s('pickCheckIn') : s('pickCheckOut')}
           </AppText>
           <RangeCalendar
@@ -75,7 +75,7 @@ export function StayFields({ range, onRangeChange, calendarOpen, onCalendarOpenC
               if (isCompleteRange(next)) onCalendarOpenChange(false);
             }}
           />
-          <View style={styles.calendarActions}>
+          <View style={[styles.calendarActions, styles.calendarText]}>
             {range.checkIn ? <Button variant="link" label={s('clearDates')} onPress={() => onRangeChange(EMPTY_RANGE)} /> : null}
             {complete ? <Button variant="link" label={a('done')} onPress={() => onCalendarOpenChange(false)} /> : null}
           </View>
@@ -92,8 +92,14 @@ export function StayFields({ range, onRangeChange, calendarOpen, onCalendarOpenC
             <AppText variant="caption">{t('guestsLabel')}</AppText>
             <AppText accessibilityLiveRegion="polite">{s('guestsCount', { count: guests })}</AppText>
           </View>
-          <RoundButton shape="minus" label={s('guestsFewer')} disabled={guests <= 1} onPress={() => onGuestsChange(guests - 1)} />
-          <RoundButton shape="plus" label={s('guestsMore')} disabled={guests >= maxGuests} onPress={() => onGuestsChange(guests + 1)} />
+          <RoundButton shape="minus" label={s('guestsFewer')} disabled={guests <= 1} onPress={() => {
+              onGuestsChange(guests - 1);
+              announce(s('guestsCount', { count: guests - 1 }));
+            }} />
+          <RoundButton shape="plus" label={s('guestsMore')} disabled={guests >= maxGuests} onPress={() => {
+              onGuestsChange(guests + 1);
+              announce(s('guestsCount', { count: guests + 1 }));
+            }} />
         </View>
       ) : guests > 1 ? (
         <View style={styles.guests}>
@@ -110,7 +116,9 @@ const styles = StyleSheet.create({
   dateCell: { flex: 1, minHeight: touch.button, paddingHorizontal: spacing.md, paddingVertical: spacing.sm, gap: 2, borderTopLeftRadius: radius.window },
   dateCellSecond: { borderLeftWidth: 1, borderLeftColor: colors.ombra25, borderTopLeftRadius: 0, borderTopRightRadius: radius.window },
   pressed: { backgroundColor: colors.ombra12 },
-  calendar: { borderTopWidth: 1, borderTopColor: colors.ombra25, padding: spacing.sm, gap: spacing.sm },
+  // Niente margine laterale: a 360 dp ogni giorno è largo più di 45 pt.
+  calendar: { borderTopWidth: 1, borderTopColor: colors.ombra25, paddingVertical: spacing.sm, gap: spacing.sm },
+  calendarText: { paddingHorizontal: spacing.md },
   calendarActions: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' },
   nights: { paddingHorizontal: spacing.md, paddingBottom: spacing.sm },
   guests: {

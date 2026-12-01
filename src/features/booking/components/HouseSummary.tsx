@@ -35,7 +35,7 @@ export function HouseSummary({ property, guests, onDate }: { property: PropertyD
           {t.rich('fromPerNightRich', {
             price: from.price,
             b: (chunks) => (
-              <AppText variant="price" color={from.original !== undefined ? 'corallo' : 'ombra'} style={styles.price}>
+              <AppText variant="price" color={from.original !== undefined ? 'coralloFondo' : 'ombra'} style={styles.price}>
                 {chunks}
               </AppText>
             ),

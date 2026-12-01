@@ -1,5 +1,6 @@
 // Testi e numeri dell'area B: traduttore tipizzato, prezzi in euro e date.
 import type { ReactNode } from 'react';
+import { AccessibilityInfo } from 'react-native';
 import { useFormatter, useTranslations } from 'use-intl';
 
 import { useLanguage } from '@/i18n';
@@ -13,6 +14,11 @@ export type Translate = ((key: string, values?: Values) => string) & {
 
 /** I tipi di use-intl non conoscono le chiavi dei cataloghi: si tipizza qui, una volta. */
 export const useT = (namespace?: string) => useTranslations(namespace as never) as unknown as Translate;
+
+/** Su iOS le live region non esistono: un cambiamento importante si annuncia a voce. */
+export function announce(text: string): void {
+  if (text) AccessibilityInfo.announceForAccessibility(text);
+}
 
 export function useMoney(): (amount: number) => string {
   const format = useFormatter();

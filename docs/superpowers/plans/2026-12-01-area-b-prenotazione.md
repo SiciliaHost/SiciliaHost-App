@@ -217,6 +217,15 @@ le due rotte; test `__tests__/booking-deposit-screen.test.tsx`.
     spunterebbe per sbaglio).
 14. `prenotazione-inviata` non ripete il titolo nell'intestazione (c'è già nella testata).
 
+## Revisione del finish (solo codice, nessuna schermata)
+
+Fatta con `impeccable-finish-reviewer` su codice, test e token. Corretto: errori del server su
+date/promo portano al campo e si annunciano a voce (iOS non ha le live region), calendario con
+giorni da 48 pt senza margine laterale, interruttore della navetta tutto toccabile, prezzo in
+promozione in `coralloFondo` (contrasto), piede fisso più leggero con la tastiera aperta.
+Non fatto: le icone di `RoundButton`/`CheckRow` restano disegnate nella feature (aggiungerle a
+`src/ui/Icon.tsx` avrebbe toccato un file condiviso: ne resta la scelta all'orchestratore).
+
 ## Non verificato
 
 - Nessuna schermata è stata vista su un dispositivo, un emulatore o un simulatore (vietati

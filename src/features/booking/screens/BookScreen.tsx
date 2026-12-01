@@ -11,7 +11,7 @@ import type { BlockedNights, PropertyDetail } from '@/site/api';
 import { FREE_CANCELLATION_DAYS } from '@/site/bookingPolicy';
 import { todayInRome } from '@/site/stay';
 import { colors, spacing } from '@/theme';
-import { AppText, Button, EmptyState, ErrorState, Header, Input, LoadingState, Screen } from '@/ui';
+import { AppText, Button, EmptyState, ErrorState, Header, Input, LoadingState, Screen, useKeyboardVisible } from '@/ui';
 
 import { ConsentField } from '../components/ConsentField';
 import { HouseSummary } from '../components/HouseSummary';
@@ -19,7 +19,7 @@ import { Notice } from '../components/Notice';
 import { PriceQuote } from '../components/PriceQuote';
 import { ShuttleFields } from '../components/ShuttleFields';
 import { StayFields } from '../components/StayFields';
-import { useT } from '../format';
+import { announce, useT } from '../format';
 import { useBookingProperty } from '../hooks/useBookingProperty';
 import { useSubmitBooking } from '../hooks/useSubmitBooking';
 import { buildBookingInput, hasErrors, validateDetails, type BookingValues } from '../logic/form';
@@ -101,7 +101,7 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
   const [typedName, setName] = useState<string | null>(null);
   const [typedEmail, setEmail] = useState<string | null>(null);
   const [promo, setPromo] = useState('');
-  const [promoOpen, setPromoOpen] = useState(false);
+  const [promoToggled, setPromoToggled] = useState(false);
   const [shuttle, setShuttle] = useState<ShuttleFormState>(initialShuttleState);
   const [consent, setConsent] = useState(false);
   const [attempted, setAttempted] = useState(false);
@@ -151,7 +151,25 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
   const quote = datesProblem ? null : quoteStay(property, range, guests);
   const errors = attempted ? validateDetails(values) : { times: [] };
   const localErrors = attempted && hasErrors(errors);
+
+  // Con l'invio fisso in basso l'ospite non vede il campo da correggere: lo si porta lì e si
+  // annuncia a voce (su iOS le live region non esistono).
+  const target = problem?.target;
+  useEffect(() => {
+    if (target === 'dates') scrollTo('stay');
+    else if (target === 'promo') scrollTo('details');
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- solo all'arrivo di un nuovo errore
+  }, [problem]);
+  const fieldMessages = [errors.name && a(`fields.${errors.name}`), errors.email && a(`fields.${errors.email}`), errors.times.length > 0 && a('fields.timeInvalid')]
+    .filter(Boolean)
+    .join(' ');
+  useEffect(() => {
+    announce(fieldMessages);
+  }, [fieldMessages]);
   const unbookable = problem?.target === 'unbookable';
+  const keyboard = useKeyboardVisible();
+  // Il campo del codice si apre da sé se è lui a essere rifiutato.
+  const promoOpen = promoToggled || promo !== '' || problem?.target === 'promo';
   const calendarOpen = calendarChoice ?? !ready;
 
   /** Ogni correzione toglie l'errore del server (tranne «non si prenota online»). */
@@ -272,7 +290,7 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
                   error={problem?.target === 'promo' ? root(problem.messageKey) : null}
                 />
               ) : (
-                <Button variant="link" label={t('promoToggle')} onPress={() => setPromoOpen(true)} style={styles.promoToggle} />
+                <Button variant="link" label={t('promoToggle')} onPress={() => setPromoToggled(true)} style={styles.promoToggle} />
               )}
             </View>
 
@@ -280,7 +298,7 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
               <ShuttleFields state={shuttle} onChange={edit(setShuttle)} range={range} invalid={errors.times} />
             </View>
 
-            <ConsentField checked={consent} onChange={setConsent} />
+            <ConsentField checked={consent} onChange={edit(setConsent)} />
           </>
         ) : null}
 
@@ -291,7 +309,7 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
 
       <View style={styles.footer}>
         {footerMessage ? <Notice text={footerMessage} /> : null}
-        {problem?.maybeSent ? (
+        {problem?.maybeSent && !keyboard ? (
           <AppText variant="small" color="ombra70">
             {a('submit.maybeSent')}
           </AppText>
@@ -309,7 +327,7 @@ function BookForm({ header, property, blocked, availabilityFailed, onReloadAvail
           />
         ) : ready ? (
           <>
-            {!consent && !datesProblem ? (
+            {!consent && !datesProblem && !keyboard ? (
               <AppText variant="small" color="ombra70" align="center">
                 {a('submit.consentHint')}
               </AppText>
