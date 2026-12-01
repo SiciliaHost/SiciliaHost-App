@@ -50,5 +50,8 @@
   "events": {
     "title": "Featured events",
     "all": "All events"
+  },
+  "discover": {
+    "title": "Discover Palermo"
   }
 }

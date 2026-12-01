@@ -50,5 +50,8 @@
   "events": {
     "title": "À la une",
     "all": "Tous les événements"
+  },
+  "discover": {
+    "title": "Découvrir Palerme"
   }
 }

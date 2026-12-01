@@ -50,5 +50,8 @@
   "events": {
     "title": "In primo piano",
     "all": "Tutti gli eventi"
+  },
+  "discover": {
+    "title": "Scopri Palermo"
   }
 }
