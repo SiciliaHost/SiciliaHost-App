@@ -1,1 +1,30 @@
-{}
+{
+  "search": {
+    "noResultsTitle": "Nie znaleziono domów",
+    "viewLabel": "Sposób wyświetlania wyników",
+    "activeFilters": "{count, plural, one {# aktywny filtr} few {# aktywne filtry} many {# aktywnych filtrów} other {# aktywnego filtra}}",
+    "zoneSuggestions": "Okolice z domami"
+  },
+  "zones": {
+    "browseTitle": "Domy wakacyjne według okolicy",
+    "browseIntro": "Wybierz, gdzie chcesz mieszkać: w mieście, nad morzem lub na wzgórzach wokół Palermo.",
+    "housesHeading": "Domy w tej okolicy",
+    "otherZones": "Inne okolice",
+    "fallbackTitle": "Domy wakacyjne · {place}",
+    "fallbackIntro": "Domy wakacyjne wybrane przez SiciliaHost w tej okolicy: {place}. Rezerwujesz bezpośrednio u właściciela, bez prowizji.",
+    "notFoundTitle": "Nie znaleziono okolicy",
+    "notFoundBody": "W tej okolicy nie ma teraz domów."
+  },
+  "house": {
+    "notFoundTitle": "Nie znaleziono domu",
+    "notFoundBody": "Ten dom nie jest już dostępny.",
+    "priceNote": "Cena orientacyjna: ostateczną kwotę potwierdza gospodarz. Aplikacja niczego nie pobiera.",
+    "datesDropped": "Wyszukiwane terminy nie są wolne dla tego domu: wybierz inne.",
+    "services": "Udogodnienia",
+    "servicesCount": "{count, plural, one {# udogodnienie} few {# udogodnienia} many {# udogodnień} other {# udogodnienia}}",
+    "cancellationShort": "Bezpłatne anulowanie do {days} dni przed przyjazdem",
+    "areaPreview": "Przybliżona okolica na mapie",
+    "photoCount": "Zdjęcie {current} z {total}",
+    "availabilityMissing": "Nie wczytano zajętych terminów"
+  }
+}

@@ -1,1 +1,30 @@
-{}
+{
+  "search": {
+    "noResultsTitle": "No homes found",
+    "viewLabel": "How to view the results",
+    "activeFilters": "{count, plural, one {# active filter} other {# active filters}}",
+    "zoneSuggestions": "Areas with homes"
+  },
+  "zones": {
+    "browseTitle": "Holiday rentals by area",
+    "browseIntro": "Choose where to stay: in the city, by the sea or on the hills around Palermo.",
+    "housesHeading": "Homes in this area",
+    "otherZones": "Other areas",
+    "fallbackTitle": "Holiday rentals · {place}",
+    "fallbackIntro": "Holiday homes hand-picked by SiciliaHost in this area: {place}. Book directly with the owner, no fees.",
+    "notFoundTitle": "Area not found",
+    "notFoundBody": "There are no homes in this area right now."
+  },
+  "house": {
+    "notFoundTitle": "Home not found",
+    "notFoundBody": "This home is no longer available.",
+    "priceNote": "Estimated price: the host confirms the final amount. Nothing is charged in the app.",
+    "datesDropped": "The dates you searched are not free for this home: choose other ones.",
+    "services": "Amenities",
+    "servicesCount": "{count, plural, one {# amenity} other {# amenities}}",
+    "cancellationShort": "Free cancellation up to {days} days before",
+    "areaPreview": "Approximate area on the map",
+    "photoCount": "Photo {current} of {total}",
+    "availabilityMissing": "Booked dates not loaded"
+  }
+}
