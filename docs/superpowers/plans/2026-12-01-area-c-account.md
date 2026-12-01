@@ -181,3 +181,16 @@ Si parte quando in `git log main` c'è il commit del guscio.
 
 - [ ] Verifica completa, revisione del diff, nota per l'area A sui parametri di `messaggi/nuovo`.
 - [ ] Commit; resoconto finale.
+
+## Stato a fine lavoro (2026-12-01)
+
+Eseguito tutto. Scostamenti dal piano:
+- `profileMenu.ts` ha anche `profileSectionVisible`; «Diventa host» non è una sezione ma apre `/diventa-host`
+  (`Hub` controllato con `open` + `onOpenChange`).
+- La sezione «Messaggi» del Profilo mostra l'elenco delle conversazioni (stesso componente della rotta
+  `/messaggi`, `MessagesInbox`); la chat si apre con `push` su `/messaggi/<id>`.
+- Registrazione: la lingua preferita è quella dell'app (niente selettore, si cambia dal Profilo).
+- Solo i soggiorni con Guest Hub aperto portano a `/hub/<id>` (il server rifiuta gli altri).
+- Errori della callable di eliminazione: sempre `app.core.errors.<chiave>`; `owns-properties` rimanda già all'app host.
+- Test di schermata e di chiavi dei testi: `account-screens`, `account-i18n`, `account-providers`.
+- Non fatti (non nella specifica): modifica del nome, cambio password.
