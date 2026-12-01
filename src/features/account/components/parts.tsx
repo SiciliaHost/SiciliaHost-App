@@ -1,6 +1,6 @@
 // Pezzi piccoli condivisi dalle schermate dell'account.
-import { Image } from 'react-native';
-import { Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
+import { Children, Fragment, type ReactNode } from 'react';
+import { Image, Pressable, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { colors, radius, spacing, touch } from '@/theme';
 import { AppText, Icon, type IconName } from '@/ui';
@@ -55,10 +55,15 @@ export function ListRow({ title, detail, icon, selected, onPress }: ListRowProps
 }
 
 /** Elenco con filetti: un solo contenitore, non una scheda per voce. */
-export function ListGroup({ children, label, radios }: { children: React.ReactNode; label?: string; radios?: boolean }) {
+export function ListGroup({ children, label, radios }: { children: ReactNode; label?: string; radios?: boolean }) {
   return (
     <View accessibilityRole={radios ? 'radiogroup' : undefined} accessibilityLabel={label} style={styles.group}>
-      {children}
+      {Children.toArray(children).map((child, index) => (
+        <Fragment key={index}>
+          {index > 0 ? <View style={styles.separator} /> : null}
+          {child}
+        </Fragment>
+      ))}
     </View>
   );
 }
@@ -87,9 +92,8 @@ const styles = StyleSheet.create({
     minHeight: touch.button + 4,
     paddingHorizontal: spacing.lg,
     paddingVertical: spacing.md,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: colors.ombra12,
   },
+  separator: { height: StyleSheet.hairlineWidth, backgroundColor: colors.ombra12 },
   pressed: { backgroundColor: colors.ombra12 },
   rowText: { flex: 1 },
   checkSpace: { width: 24, height: 24 },

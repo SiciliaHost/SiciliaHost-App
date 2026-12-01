@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Linking, Pressable, StyleSheet, View } from 'react-native';
 
-import { colors, spacing, touch } from '@/theme';
+import { colors, fonts, spacing, touch } from '@/theme';
 import { AppText, Button, Icon } from '@/ui';
 import { nights, stayDetails, type ConversationView } from '@/site/messaging';
 
@@ -76,7 +76,7 @@ const styles = StyleSheet.create({
   bar: { backgroundColor: colors.calcePuro, borderBottomWidth: 1, borderBottomColor: colors.ombra12 },
   summary: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, minHeight: touch.button, paddingHorizontal: spacing.gutter, paddingVertical: spacing.sm },
   summaryText: { flex: 1, gap: 2 },
-  status: { fontFamily: 'Karla_700Bold' },
+  status: { fontFamily: fonts.bodyBold },
   turned: { transform: [{ rotate: '90deg' }] },
   details: { gap: spacing.sm, paddingHorizontal: spacing.gutter, paddingBottom: spacing.md },
   contacts: { gap: spacing.sm, marginTop: spacing.xs },

@@ -7,6 +7,7 @@ import { getPropertyDetail } from '@/api';
 import { useAuth } from '@/auth';
 import { useLanguage } from '@/i18n';
 import { localizedText } from '@/site/localizedText';
+import { MAX_TEXT } from '@/site/messaging';
 import { spacing } from '@/theme';
 import { AppText, Button, Card, EmptyState, Header, Input, Screen } from '@/ui';
 
@@ -88,7 +89,7 @@ export function NewConversationView({ testID }: { testID: string }) {
           value={form.text}
           onChangeText={form.setText}
           multiline
-          maxLength={2000}
+          maxLength={MAX_TEXT}
           hint={t('app.account.messages.firstHint')}
         />
         <Notice text={form.error ? t(`messages.errors.${form.error}`) : null} />

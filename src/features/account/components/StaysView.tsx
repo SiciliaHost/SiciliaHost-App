@@ -1,6 +1,6 @@
 // (tabs)/soggiorni — scheda principale: niente intestazione, il titolo è la prima riga.
 import { useRouter } from 'expo-router';
-import { useState } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import { RefreshControl, StyleSheet, View } from 'react-native';
 
 import { listMyBookings } from '@/api';
@@ -18,11 +18,18 @@ import { StayRow } from './StayRow';
 import type { User } from 'firebase/auth';
 import type { MyBooking } from '@/site/firebaseTypes';
 
-function Stays({ user }: { user: User }) {
+function Stays({ user, reloadRef }: { user: User; reloadRef: RefObject<(() => Promise<void>) | null> }) {
   const router = useRouter();
   const t = useText();
   const stays = useRemote(() => withVerifiedToken(listMyBookings), user.uid);
   const today = romeToday();
+  // La schermata tira-per-aggiornare chiama questa funzione: i dati restano a video mentre si rilegge.
+  useEffect(() => {
+    reloadRef.current = stays.reload;
+    return () => {
+      reloadRef.current = null;
+    };
+  });
 
   if (stays.error && !stays.data) return <ErrorState error={stays.error} onRetry={() => void stays.reload()} />;
   if (!stays.data) return <LoadingState rows={2} />;
@@ -61,12 +68,14 @@ function Stays({ user }: { user: User }) {
 export function StaysView({ testID }: { testID: string }) {
   const t = useText();
   const [refreshing, setRefreshing] = useState(false);
-  // Il tiro verso il basso rilegge: la chiave cambia e `Stays` si rimonta.
-  const [round, setRound] = useState(0);
-  const refresh = () => {
+  const reloadRef = useRef<(() => Promise<void>) | null>(null);
+  const refresh = async () => {
     setRefreshing(true);
-    setRound((value) => value + 1);
-    setTimeout(() => setRefreshing(false), 600);
+    try {
+      await reloadRef.current?.();
+    } finally {
+      setRefreshing(false);
+    }
   };
 
   return (
@@ -74,14 +83,14 @@ export function StaysView({ testID }: { testID: string }) {
       testID={testID}
       scroll
       scrollProps={{
-        refreshControl: <RefreshControl refreshing={refreshing} onRefresh={refresh} tintColor={colors.ombra} colors={[colors.ombra]} />,
+        refreshControl: <RefreshControl refreshing={refreshing} onRefresh={() => void refresh()} tintColor={colors.ombra} colors={[colors.ombra]} />,
       }}
     >
       <AppText variant="title" accessibilityRole="header">
         {t('app.account.stays.title')}
       </AppText>
       <AccountGate invite={{ title: t('app.account.invite.staysTitle'), body: t('app.account.invite.staysBody') }}>
-        {(user) => <Stays key={`${user.uid}:${round}`} user={user} />}
+        {(user) => <Stays key={user.uid} user={user} reloadRef={reloadRef} />}
       </AccountGate>
     </Screen>
   );

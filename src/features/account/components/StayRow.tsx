@@ -6,7 +6,7 @@ import { StyleSheet, View } from 'react-native';
 import { useLanguage } from '@/i18n';
 import { localizedText } from '@/site/localizedText';
 import type { MyBooking } from '@/site/firebaseTypes';
-import { colors, spacing } from '@/theme';
+import { colors, fonts, spacing } from '@/theme';
 import { AppText, Button, Card, Icon, PressableScale } from '@/ui';
 
 import { hubHref, writeHostHref } from '../stays';
@@ -76,6 +76,6 @@ export function StayRow({ booking, hubOpen }: { booking: MyBooking; hubOpen: boo
 const styles = StyleSheet.create({
   summary: { flexDirection: 'row', alignItems: 'center', gap: spacing.md },
   text: { flex: 1, gap: 2 },
-  status: { fontFamily: 'Karla_700Bold' },
+  status: { fontFamily: fonts.bodyBold },
   link: { alignSelf: 'flex-start' },
 });

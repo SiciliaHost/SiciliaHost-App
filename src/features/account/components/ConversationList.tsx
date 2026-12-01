@@ -73,8 +73,6 @@ const styles = StyleSheet.create({
     gap: spacing.md,
     minHeight: touch.button + 16,
     padding: spacing.md,
-    borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: colors.ombra12,
   },
   pressed: { backgroundColor: colors.ombra12 },
   text: { flex: 1, gap: 2 },
