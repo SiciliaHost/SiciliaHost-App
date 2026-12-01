@@ -1,19 +1,35 @@
 // Ogni riga della tabella §6 della specifica deve avere la sua rotta. Il test monta le rotte
-// VERE di src/app. Le aree sostituiscono i segnaposto: quando una schermata cambia, deve
-// conservare testID="route:<file>" sul contenitore (o l'area aggiorna la sua riga qui).
+// VERE di src/app. Le aree sostituiscono i segnaposto: la schermata nuova deve conservare
+// testID="route:<file>" sul contenitore, in ogni suo stato (anche mentre carica). Le aree NON
+// modificano questo file: qui tutto il backend è già finto e non risponde mai, quindi ogni
+// schermata resta in caricamento.
 import { renderRouter, screen } from 'expo-router/testing-library';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
-jest.mock('@/api/firebase', () => ({
-  accountAuth: () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' }),
-  guestHubAuth: () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' }),
-}));
+// La rete: promesse che non si risolvono mai (niente timer né aggiornamenti dopo il test).
+jest.mock('@/api/http', () => {
+  const never = () => new Promise(() => undefined);
+  return { ...jest.requireActual('@/api/http'), request: never, getJson: never, getJsonOrNull: never };
+});
+jest.mock('firebase/functions', () => ({ getFunctions: () => ({}), httpsCallable: () => () => new Promise(() => undefined) }));
+jest.mock('@/api/firebase', () => {
+  const auth = () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' });
+  return {
+    DEFAULT_APP_NAME: '[DEFAULT]',
+    GUEST_HUB_APP_NAME: 'guest-hub',
+    firebaseApp: () => ({}),
+    functionsClient: () => ({}),
+    accountAuth: auth,
+    guestHubAuth: auth,
+  };
+});
 jest.mock('firebase/auth', () => ({
   onAuthStateChanged: (_auth: unknown, next: (user: null) => void) => {
     next(null);
     return () => undefined;
   },
   signOut: async () => undefined,
+  signInWithCustomToken: () => new Promise(() => undefined),
 }));
 
 const ROUTES: [path: string, file: string][] = [

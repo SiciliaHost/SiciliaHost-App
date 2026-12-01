@@ -69,9 +69,12 @@ __tests__/          test (mai dentro src/app: lì ogni file è una rotta)
 - `src/ui`, `src/api`, `src/theme`, i layout: solo modifiche piccole, additive e citate nel
   resoconto finale. `core.*.json` è delle fondamenta.
 - Ogni segnaposto ha il commento «Area X — sostituire». La schermata nuova conserva
-  `testID="route:<file>"` sul contenitore (di norma `<Screen testID=…>`): lo controlla
-  `__tests__/routes.test.tsx`. Se una schermata chiama la rete, in quel test va finto `@/api/…`
-  (o `fetch`). Quando non resta nessun segnaposto si cancella `src/ui/Placeholder.tsx`.
+  `testID="route:<file>"` sul contenitore (di norma `<Screen testID=…>`) **in ogni suo stato,
+  anche mentre carica**: lo controlla `__tests__/routes.test.tsx`. Le aree **non modificano quel
+  test** (il backend vi è già finto e non risponde mai): scrivono i propri in file nuovi.
+  Quando non resta nessun segnaposto si cancella `src/ui/Placeholder.tsx`.
+- Metro non esclude `.claude/` (jest ed ESLint sì): prima di una build Android nel checkout
+  principale conviene che i worktree delle aree, con i loro `node_modules`, siano stati rimossi.
 - Domande: alla sessione orchestratrice, mai al titolare.
 
 ## Come si scrive una schermata
