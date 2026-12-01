@@ -1,0 +1,66 @@
+{
+  "title": "Palermo guide",
+  "intro": "Everything you need on arrival, from the airport to useful numbers.",
+  "tiles": {
+    "aeroporto": {
+      "title": "Airport transfers",
+      "subtitle": "Bus, train, taxi and shuttle"
+    },
+    "spiagge": {
+      "title": "Beaches",
+      "subtitle": "Palermo's sea, beach by beach"
+    },
+    "cibo": {
+      "title": "Street food & markets",
+      "subtitle": "Arancine, panelle, Ballarò"
+    },
+    "musei": {
+      "title": "Museums & landmarks",
+      "subtitle": "Palaces, churches, chapels"
+    },
+    "gite": {
+      "title": "Day trips",
+      "subtitle": "Cefalù, Monreale, Segesta"
+    },
+    "numeri": {
+      "title": "Useful numbers",
+      "subtitle": "112, medical help, pharmacies"
+    }
+  },
+  "common": {
+    "openNow": "Open now",
+    "openUntil": "Open until {time}",
+    "openAlways": "Open 24 hours",
+    "closedNow": "Closed now",
+    "reopensToday": "Closed · opens today at {time}",
+    "reopensTomorrow": "Closed · opens tomorrow at {time}",
+    "reopensOn": "Closed · opens {day} at {time}",
+    "map": "Open in Maps",
+    "call": "Call",
+    "website": "Official website",
+    "fromCenter": "{distance} from the centre",
+    "fromHome": "{distance} from home",
+    "source": "Source",
+    "verifiedOn": "checked on {date}",
+    "callTitle": "Call {name}?",
+    "callBody": "Your phone will open with the number {number}.",
+    "callAction": "Call",
+    "cancel": "Cancel",
+    "openFailed": "I can't open the link on this phone.",
+    "officialHours": "Hours on the official website",
+    "comingTitle": "Coming soon",
+    "comingBody": "We're preparing this section: it will be back soon with verified information.",
+    "backToGuide": "Back to the guide",
+    "sources": "Sources and checks",
+    "sourcesNote": "Every item shows its official source and the date it was last checked. Hours and prices can change: when in doubt, the official website prevails.",
+    "weekday": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  }
+}
