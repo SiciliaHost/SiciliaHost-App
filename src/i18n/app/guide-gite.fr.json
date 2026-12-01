@@ -64,11 +64,13 @@
       "regionalOnly": "Trains régionaux : horaires et avis sur le site de Trenitalia. En novembre 2026, RFI a publié un avis sur la ligne Palerme Centrale–Cefalù.",
       "check389": "Le service a été suspendu puis rétabli plusieurs fois : vérifiez avant de partir.",
       "cableCarSeasonal": "Horaires saisonniers, avec des périodes de fermeture : vérifiez les dates.",
-      "busOperators": "Compagnies citées par les sources : {operators}."
+      "busOperators": "Compagnies citées par les sources : {operators}.",
+      "regionBusTables": "Tableaux d’horaires du bassin Palerme–Trapani publiés par la Région : la liste est en cours de mise à jour, consultez aussi le site de la compagnie."
     }
   },
   "links": {
     "site": "Site officiel",
+    "portal": "Fiche sur italia.it",
     "timetable": "Horaires et avis",
     "tickets": "Billets et tarifs",
     "howToGet": "Comment y aller",
@@ -165,7 +167,7 @@
     "zingaro": {
       "summary": "Une réserve que l’on parcourt à pied par ses sentiers, avec des criques de galets. Ouverte tous les jours de 8 h à 16 h, avec deux entrées : Scopello au sud, San Vito Lo Capo au nord.",
       "see": {
-        "sentieri": "Quatre sentiers, de 7 à 13 km",
+        "sentieri": "Sentiers de 7 à 13 km",
         "cale": "Les criques de galets le long de la côte"
       },
       "car": "Depuis Palerme, c’est une journée entière : l’entrée sud est à environ 1 km de Scopello, l’entrée nord à environ 12 km de San Vito Lo Capo."

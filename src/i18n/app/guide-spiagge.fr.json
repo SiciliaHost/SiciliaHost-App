@@ -49,11 +49,13 @@
       "regionalOnly": "Trains régionaux : horaires et avis sur le site de Trenitalia.",
       "check389": "Le service a été suspendu puis rétabli plusieurs fois : vérifiez avant de partir.",
       "cableCarSeasonal": "Horaires saisonniers, avec des périodes de fermeture : vérifiez les dates.",
-      "busOperators": "Compagnies citées par les sources : {operators}."
+      "busOperators": "Compagnies citées par les sources : {operators}.",
+      "regionBusTables": "Tableaux d’horaires du bassin Palerme–Trapani publiés par la Région : la liste est en cours de mise à jour, consultez aussi le site de la compagnie."
     }
   },
   "links": {
     "site": "Site officiel",
+    "portal": "Fiche sur italia.it",
     "timetable": "Horaires et avis",
     "tickets": "Billets et tarifs",
     "howToGet": "Comment y aller",

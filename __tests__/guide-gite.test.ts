@@ -59,6 +59,11 @@ describe('Gite — dati', () => {
     }
   });
 
+  it('«Sito ufficiale» è solo del gestore: mai un portale o un ente che non gestisce il luogo', () => {
+    const hosts = TRIPS.flatMap((t) => t.links.filter((l) => l.label === 'site').map((l) => l.url));
+    for (const url of hosts) expect(url).not.toMatch(/italia.it|turismo.comune|wikipedia|rome2rio|omio/);
+  });
+
   it('il tempo «che serve» è dichiarato consiglio, mai un dato di fonte', () => {
     for (const trip of TRIPS) expect(trip.commitment.basis).toBe('consiglio');
   });

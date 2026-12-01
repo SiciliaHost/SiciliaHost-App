@@ -64,11 +64,13 @@
       "regionalOnly": "Pociągi regionalne: rozkłady i komunikaty na stronie Trenitalia. W listopadzie 2026 RFI opublikowała komunikat o linii Palermo Centrale–Cefalù.",
       "check389": "Kurs był kilka razy zawieszany i przywracany: sprawdź przed wyjazdem.",
       "cableCarSeasonal": "Godziny sezonowe, z okresami zamknięcia: sprawdź daty.",
-      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}."
+      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}.",
+      "regionBusTables": "Tabele rozkładów regionu dla basenu Palermo–Trapani: lista jest aktualizowana, sprawdź też stronę przewoźnika."
     }
   },
   "links": {
     "site": "Strona oficjalna",
+    "portal": "Strona na italia.it",
     "timetable": "Rozkład i komunikaty",
     "tickets": "Bilety i ceny",
     "howToGet": "Jak dojechać",
@@ -165,7 +167,7 @@
     "zingaro": {
       "summary": "Rezerwat do zwiedzania pieszo szlakami, z żwirowymi zatoczkami. Otwarty codziennie od 8:00 do 16:00, z dwoma wejściami: Scopello na południu, San Vito Lo Capo na północy.",
       "see": {
-        "sentieri": "Cztery szlaki, od 7 do 13 km",
+        "sentieri": "Szlaki od 7 do 13 km",
         "cale": "Żwirowe zatoczki wzdłuż wybrzeża"
       },
       "car": "Z Palermo to cały dzień: wejście południowe jest około 1 km od Scopello, północne około 12 km od San Vito Lo Capo."

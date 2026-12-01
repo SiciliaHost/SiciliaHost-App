@@ -29,10 +29,13 @@ export interface Coord {
   lng: number;
 }
 
-/** Un link dove l'ospite controlla orari e prezzi aggiornati. Etichetta: chiave `links.<kind>`. */
+/**
+ * Un link dove l'ospite controlla orari e prezzi aggiornati. Etichetta: chiave `links.<label>`.
+ * `site` solo per il sito del gestore del luogo; la scheda di un portale (italia.it) è `portal`.
+ */
 export interface OfficialLink {
   url: string;
-  label: 'site' | 'timetable' | 'tickets' | 'howToGet' | 'serviceNotice';
+  label: 'site' | 'portal' | 'timetable' | 'tickets' | 'howToGet' | 'serviceNotice';
 }
 
 export type TransitMode = 'train' | 'bus' | 'cableCar';
@@ -50,7 +53,7 @@ export interface TransitOption {
   /** Dove si controllano orari e avvisi. */
   check: OfficialLink;
   /** Chiave testi `transit.<note>` con un avvertimento (es. servizio sospeso più volte). */
-  note?: 'check389' | 'cableCarSeasonal' | 'regionalOnly' | 'coastLine' | 'busOperators';
+  note?: 'check389' | 'cableCarSeasonal' | 'regionalOnly' | 'coastLine' | 'busOperators' | 'regionBusTables';
   sources: SourceRef[];
 }
 

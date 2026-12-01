@@ -49,11 +49,13 @@
       "regionalOnly": "Treni regionali: orari e avvisi sul sito Trenitalia.",
       "check389": "Il servizio è stato sospeso e ripreso più volte: controlla prima di partire.",
       "cableCarSeasonal": "Orari stagionali, con periodi di chiusura: controlla le date.",
-      "busOperators": "Aziende citate dalle fonti: {operators}."
+      "busOperators": "Aziende citate dalle fonti: {operators}.",
+      "regionBusTables": "Tabelle orari del bacino Palermo–Trapani della Regione: l’elenco è in aggiornamento, controlla anche il sito dell’azienda."
     }
   },
   "links": {
     "site": "Sito ufficiale",
+    "portal": "Scheda su italia.it",
     "timetable": "Orari e avvisi",
     "tickets": "Biglietti e tariffe",
     "howToGet": "Come arrivare",

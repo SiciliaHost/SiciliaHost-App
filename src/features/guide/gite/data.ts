@@ -67,7 +67,6 @@ export const TRIPS: readonly Trip[] = [
     links: [
       { url: URLS.amatRoutes, label: 'timetable' },
       { url: URLS.regione389, label: 'serviceNotice' },
-      { url: 'https://turismo.comune.palermo.it/', label: 'site' },
     ],
     sources: [wiki('Monreale')],
   },
@@ -116,7 +115,7 @@ export const TRIPS: readonly Trip[] = [
     links: [
       { url: URLS.trenitalia, label: 'timetable' },
       { url: URLS.rfiCefalu, label: 'serviceNotice' },
-      { url: 'https://www.italia.it/it/sicilia/palermo/duomo-di-cefalu', label: 'site' },
+      { url: 'https://www.italia.it/it/sicilia/palermo/duomo-di-cefalu', label: 'portal' },
     ],
     beachId: 'cefalu',
     sources: [wiki('Cefal%C3%B9')],
@@ -136,6 +135,7 @@ export const TRIPS: readonly Trip[] = [
         lines: [],
         operator: 'AST',
         check: { url: URLS.regioneBus, label: 'timetable' },
+        note: 'regionBusTables',
         sources: [ref('https://www.rome2rio.com/s/Palermo-Terminal-Bus/Corleone', 'aggregator')],
       },
     ],
@@ -177,7 +177,7 @@ export const TRIPS: readonly Trip[] = [
     see: ['tempio', 'teatro'],
     timings: [],
     transit: [],
-    links: [{ url: 'https://www.italia.it/it/sicilia/calatafimi/luoghi-della-cultura/parco-archeologico-di-segesta', label: 'site' }],
+    links: [{ url: 'https://www.italia.it/it/sicilia/calatafimi/luoghi-della-cultura/parco-archeologico-di-segesta', label: 'portal' }],
     sources: [wiki('Segesta'), italia('sicilia/calatafimi/luoghi-della-cultura/parco-archeologico-di-segesta')],
   },
   {
@@ -202,7 +202,7 @@ export const TRIPS: readonly Trip[] = [
       },
     ],
     links: [
-      { url: 'https://www.italia.it/it/sicilia/trapani/saline-di-trapani', label: 'site' },
+      { url: 'https://www.italia.it/it/sicilia/trapani/saline-di-trapani', label: 'portal' },
       { url: URLS.regioneBus, label: 'timetable' },
     ],
     sources: [italia('sicilia/trapani/saline-di-trapani')],

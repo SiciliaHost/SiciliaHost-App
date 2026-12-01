@@ -49,11 +49,13 @@
       "regionalOnly": "Pociągi regionalne: rozkłady i komunikaty na stronie Trenitalia.",
       "check389": "Kurs był kilka razy zawieszany i przywracany: sprawdź przed wyjazdem.",
       "cableCarSeasonal": "Godziny sezonowe, z okresami zamknięcia: sprawdź daty.",
-      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}."
+      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}.",
+      "regionBusTables": "Tabele rozkładów regionu dla basenu Palermo–Trapani: lista jest aktualizowana, sprawdź też stronę przewoźnika."
     }
   },
   "links": {
     "site": "Strona oficjalna",
+    "portal": "Strona na italia.it",
     "timetable": "Rozkład i komunikaty",
     "tickets": "Bilety i ceny",
     "howToGet": "Jak dojechać",

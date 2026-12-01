@@ -64,11 +64,13 @@
       "regionalOnly": "Regional trains: times and notices on the Trenitalia site. In November 2026 RFI published a notice on the Palermo Centrale–Cefalù line.",
       "check389": "The service has been suspended and restored several times: check before you go.",
       "cableCarSeasonal": "Seasonal hours with closure periods: check the dates.",
-      "busOperators": "Operators named by the sources: {operators}."
+      "busOperators": "Operators named by the sources: {operators}.",
+      "regionBusTables": "The Region’s timetable tables for the Palermo–Trapani basin: the list is being updated, so also check the operator’s site."
     }
   },
   "links": {
     "site": "Official site",
+    "portal": "Page on italia.it",
     "timetable": "Times and notices",
     "tickets": "Tickets and fares",
     "howToGet": "Getting there",
@@ -165,7 +167,7 @@
     "zingaro": {
       "summary": "A reserve you explore on foot along its trails, with pebble coves. Open every day from 8:00 to 16:00, with two entrances: Scopello to the south, San Vito Lo Capo to the north.",
       "see": {
-        "sentieri": "Four trails, from 7 to 13 km",
+        "sentieri": "Trails from 7 to 13 km",
         "cale": "The pebble coves along the coast"
       },
       "car": "From Palermo it is a full day: the south entrance is about 1 km from Scopello, the north entrance about 12 km from San Vito Lo Capo."

@@ -49,11 +49,13 @@
       "regionalOnly": "Regional trains: times and notices on the Trenitalia site.",
       "check389": "The service has been suspended and restored several times: check before you go.",
       "cableCarSeasonal": "Seasonal hours with closure periods: check the dates.",
-      "busOperators": "Operators named by the sources: {operators}."
+      "busOperators": "Operators named by the sources: {operators}.",
+      "regionBusTables": "The Region’s timetable tables for the Palermo–Trapani basin: the list is being updated, so also check the operator’s site."
     }
   },
   "links": {
     "site": "Official site",
+    "portal": "Page on italia.it",
     "timetable": "Times and notices",
     "tickets": "Tickets and fares",
     "howToGet": "Getting there",

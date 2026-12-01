@@ -191,6 +191,7 @@ export const BEACHES: readonly Beach[] = [
         lines: [],
         operator: 'AST',
         check: { url: URLS.regioneBus, label: 'timetable' },
+        note: 'regionBusTables',
         sources: [wiki('San_Vito_Lo_Capo')],
       },
     ],
