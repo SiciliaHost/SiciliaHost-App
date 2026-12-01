@@ -64,7 +64,14 @@ alive() {
 }
 
 open_link() {
-  xcrun simctl openurl "$UDID" "$SCHEME://$1"
+  # Sui runner Intel `simctl openurl` a volte va in timeout (code=60) con l'app viva: si riprova
+  # una volta, poi alive() decide se l'app c'è ancora.
+  if ! xcrun simctl openurl "$UDID" "$SCHEME://$1"; then
+    echo "openurl $1 non riuscito, riprovo"
+    sleep 10
+    alive "$2-openurl"
+    xcrun simctl openurl "$UDID" "$SCHEME://$1"
+  fi
   sleep "$3"
   alive "$2"
   shot "$2"
