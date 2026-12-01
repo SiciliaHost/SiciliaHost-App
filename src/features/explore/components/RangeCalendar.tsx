@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
   checkOutOnly: { borderColor: colors.corallo },
   selected: { backgroundColor: colors.corallo, borderColor: colors.corallo },
   struck: { textDecorationLine: 'line-through' },
-  price: { fontSize: 10, lineHeight: 14 },
+  price: { fontSize: 11, lineHeight: 14 },
   footer: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, borderTopWidth: 1, borderTopColor: colors.ombra12, paddingTop: spacing.sm },
   summary: { flex: 1 },
 });

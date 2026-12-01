@@ -280,10 +280,11 @@ describe('Scheda casa', () => {
   });
 
   it('la disponibilità mostra le notti occupate e non le fa scegliere', async () => {
-    blocked = [{ start: addDays(today, 5), end: addDays(today, 7) }];
+    // Oggi: la sua cella c'è sempre nel mese che il calendario apre (a fine mese +5 giorni no).
+    blocked = [{ start: today, end: addDays(today, 1) }];
     await render('/casa/kalsa');
     await userEvent.press(await screen.findByTestId('hub-tile:availability'));
-    const day = await screen.findByTestId(`day-${addDays(today, 5)}`);
+    const day = await screen.findByTestId(`day-${today}`);
     await waitFor(() => expect(day).toBeDisabled());
     expect(day.props.accessibilityLabel).toMatch(/taken/i);
   });
