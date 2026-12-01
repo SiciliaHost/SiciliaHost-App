@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { BecomeHostScreen } from '@/features/events/info/InfoScreens';
 
-export default function DiventaHostScreen() {
-  return <Placeholder route="diventa-host" titleKey="routes.becomeHost" />;
+export default function BecomeHostRoute() {
+  return <BecomeHostScreen />;
 }

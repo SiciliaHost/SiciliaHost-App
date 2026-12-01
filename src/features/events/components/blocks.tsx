@@ -3,7 +3,7 @@ import type { ReactNode } from 'react';
 import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
 import { colors, radius, spacing } from '@/theme';
-import { AppText, type AppTextProps } from '@/ui';
+import { AppText, PressableScale, type AppTextProps } from '@/ui';
 
 /** Un titolo di sezione e il suo contenuto: più aria sopra il blocco che sotto il titolo. */
 export function Section({ title, children, style }: { title: string; children: ReactNode; style?: StyleProp<ViewStyle> }) {
@@ -70,4 +70,37 @@ const styles = StyleSheet.create({
   itemText: { flex: 1 },
   fact: { gap: spacing.xs },
   rule: { borderTopWidth: 1, borderTopColor: colors.ombra12, paddingTop: spacing.md },
+  link: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
+  linkText: { textDecorationLine: 'underline', textDecorationColor: colors.sole },
+  pill: { paddingHorizontal: spacing.md, paddingVertical: spacing.xs, borderRadius: radius.postcard, borderWidth: 1, borderColor: colors.ombra },
+  pillText: { fontFamily: 'Karla_700Bold' },
 });
+
+/** Un link dentro il testo (fonti, credito della foto): sottolineato in Sole, bersaglio da 44. */
+export function TextLink({ label, onPress, color = 'ombra', accessibilityHint }: { label: string; onPress: () => void; color?: AppTextProps['color']; accessibilityHint?: string }) {
+  return (
+    <PressableScale
+      accessibilityRole="link"
+      accessibilityLabel={label}
+      accessibilityHint={accessibilityHint}
+      onPress={onPress}
+      scaleTo={0.98}
+      style={styles.link}
+    >
+      <AppText variant="bodyStrong" color={color} style={styles.linkText}>
+        {label}
+      </AppText>
+    </PressableScale>
+  );
+}
+
+/** Un nome dentro un contorno: gli artisti di un evento. Non si tocca. */
+export function Pill({ label }: { label: string }) {
+  return (
+    <View style={styles.pill}>
+      <AppText variant="small" style={styles.pillText}>
+        {label}
+      </AppText>
+    </View>
+  );
+}

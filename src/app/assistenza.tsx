@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { SupportScreen } from '@/features/events/forms/SupportScreen';
 
-export default function AssistenzaScreen() {
-  return <Placeholder route="assistenza" titleKey="routes.support" />;
+export default function SupportRoute() {
+  return <SupportScreen />;
 }

@@ -33,3 +33,12 @@ export function safeSources(event: Pick<PublicEventDetail, 'articleSources'>): E
     return host ? [{ url, title: title || host, host }] : [];
   });
 }
+
+/** Il colore della locandina arriva dal server: si usa solo se è un esadecimale a sei cifre. */
+export const ACCENT_FALLBACK = '#1C63C4';
+export const accentOf = (color: string | undefined): string => (color && /^#[0-9a-f]{6}$/i.test(color) ? color : ACCENT_FALLBACK);
+
+export function truncate(text: string, max: number): string {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  return clean.length <= max ? clean : `${clean.slice(0, max - 1).trimEnd()}…`;
+}

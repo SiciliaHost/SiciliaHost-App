@@ -1,4 +1,4 @@
-import { calendarFileUrl, directionsUrl, eventPageUrl, safeSources } from '@/features/events/detail/detailModel';
+import { accentOf, calendarFileUrl, directionsUrl, eventPageUrl, safeSources, truncate } from '@/features/events/detail/detailModel';
 import { loadEvent } from '@/features/events/detail/loadEvent';
 
 import { makeEventDetail } from './fixtures/events';
@@ -64,5 +64,17 @@ describe('dettaglio', () => {
   it('indirizzi del sito per condividere e per il calendario', () => {
     expect(eventPageUrl(makeEventDetail(), 'fr')).toBe('https://siciliahost.com/fr/eventi/ev-1/festa-di-prova-palermo');
     expect(calendarFileUrl('a b')).toBe('https://siciliahost.com/api/eventi/a%20b/ics');
+  });
+});
+
+describe('colore e testi', () => {
+  it('il colore della locandina vale solo se è un esadecimale', () => {
+    expect(accentOf('#A1B2C3')).toBe('#A1B2C3');
+    for (const bad of ['red', '#fff', 'url(x)', '#A1B2C3; x', undefined]) expect(accentOf(bad)).toBe('#1C63C4');
+  });
+
+  it('truncate accorcia senza lasciare spazi in coda', () => {
+    expect(truncate('uno  due\ntre quattro', 12)).toBe('uno due tre…');
+    expect(truncate('breve', 12)).toBe('breve');
   });
 });

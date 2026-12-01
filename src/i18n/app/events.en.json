@@ -1,7 +1,6 @@
 {
   "common": {
-    "openFailed": "This phone can't open the link.",
-    "optionalField": "{label} (optional)"
+    "openFailed": "This phone can't open the link."
   },
   "hub": {
     "title": "Guest Hub",
@@ -38,7 +37,6 @@
   "list": {
     "genreFilter": "Filter by category",
     "whenFilter": "Filter by date",
-    "clearSearch": "Clear search",
     "refreshFailed": "Couldn't refresh: you're seeing the previous list."
   },
   "detail": {

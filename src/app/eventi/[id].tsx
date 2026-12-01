@@ -1,6 +1,8 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { useLocalSearchParams } from 'expo-router';
 
-export default function EventiIdScreen() {
-  return <Placeholder route="eventi/[id]" titleKey="routes.eventDetail" />;
+import { EventDetailScreen } from '@/features/events/detail/EventDetailScreen';
+
+export default function EventDetailRoute() {
+  const { id } = useLocalSearchParams<{ id: string }>();
+  return <EventDetailScreen key={id} id={id ?? ''} />;
 }

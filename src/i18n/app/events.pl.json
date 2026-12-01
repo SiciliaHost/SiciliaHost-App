@@ -1,7 +1,6 @@
 {
   "common": {
-    "openFailed": "Ten telefon nie może otworzyć linku.",
-    "optionalField": "{label} (opcjonalnie)"
+    "openFailed": "Ten telefon nie może otworzyć linku."
   },
   "hub": {
     "title": "Guest Hub",
@@ -38,7 +37,6 @@
   "list": {
     "genreFilter": "Filtruj według kategorii",
     "whenFilter": "Filtruj według daty",
-    "clearSearch": "Wyczyść wyszukiwanie",
     "refreshFailed": "Nie udało się odświeżyć: widzisz poprzednią listę."
   },
   "detail": {

@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { EventsScreen } from '@/features/events/list/EventsScreen';
 
-export default function EventsScreen() {
-  return <Placeholder route="(tabs)/eventi" titleKey="tabs.events" tab />;
+export default function EventsTab() {
+  return <EventsScreen />;
 }
