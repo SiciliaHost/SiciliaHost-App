@@ -241,7 +241,7 @@ describe('invio', () => {
   it('navetta: corse e orario finiscono nella richiesta', async () => {
     await openReady();
     await fillDetails();
-    await userEvent.press(screen.getByRole('checkbox', { name: /navetta/ }));
+    await fireEvent(screen.getByRole('switch', { name: /navetta/ }), 'valueChange', true);
     await type('Arrivo (giorno del check-in): Orario del volo (facoltativo)', '2330');
     await userEvent.press(screen.getByRole('radio', { name: 'Partenza (giorno del check-out): Non mi serve' }));
     expect(screen.queryByLabelText('Partenza (giorno del check-out): Orario del volo (facoltativo)')).toBeNull();
@@ -252,7 +252,7 @@ describe('invio', () => {
   it('un orario scritto a metà blocca l’invio', async () => {
     await openReady();
     await fillDetails();
-    await userEvent.press(screen.getByRole('checkbox', { name: /navetta/ }));
+    await fireEvent(screen.getByRole('switch', { name: /navetta/ }), 'valueChange', true);
     await type('Arrivo (giorno del check-in): Orario del volo (facoltativo)', '2');
     await press('Richiedi la prenotazione');
     expect(screen.getByText(/Scrivi l'orario come 14:30/)).toBeOnTheScreen();

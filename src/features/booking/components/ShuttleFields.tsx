@@ -9,7 +9,7 @@ import { AppText, Input, selectionHaptic } from '@/ui';
 import { useMoney, useT } from '../format';
 import { formatTimeInput, SHUTTLE_DIRECTIONS, tripQuote, type ShuttleFormState, type TripChoice } from '../logic/shuttle';
 import type { DateRange } from '../logic/stay';
-import { CheckRow } from './CheckRow';
+import { SwitchRow } from './SwitchRow';
 import { TicketText } from './TicketText';
 
 export interface ShuttleFieldsProps {
@@ -29,7 +29,7 @@ export function ShuttleFields({ state, onChange, range, invalid }: ShuttleFields
 
   return (
     <View style={styles.box}>
-      <CheckRow label={t('optionLabel')} hint={t('optionHint')} checked={state.on} onChange={(on) => onChange({ ...state, on })} />
+      <SwitchRow label={t('optionLabel')} hint={t('optionHint')} value={state.on} onChange={(on) => onChange({ ...state, on })} />
       {state.on ? (
         <View style={styles.trips}>
           {SHUTTLE_DIRECTIONS.map((direction) => {

@@ -204,22 +204,25 @@ le due rotte; test `__tests__/booking-deposit-screen.test.tsx`.
 8. Registri (DESIGN.md): `prenota` è di navigazione (gruppo bordato come BookingWidget, filetti,
    ricevuta per l'anteprima); `prenotazione-inviata` e `pagamento` sono nel registro
    incorniciato dei funnel (`FunnelCard`: bordo Ombra, ombra netta, testata Cielo).
-9. Corallo: giorni scelti nel calendario (come da DESIGN.md) e un solo invito per schermata:
+9. Controlli di sistema dove DESIGN.md lo chiede: la navetta è un `Switch` (`SwitchRow`); consenso
+   e scelta dell'aeroporto restano disegnati (casella e pillole in Ombra).
+10. Corallo: giorni scelti nel calendario (come da DESIGN.md) e un solo invito per schermata:
    «Scegli le date» poi «Richiedi la prenotazione»; «Torna alla home»; il pulsante PayPal, oppure
    «Copia l'IBAN» se c'è solo il bonifico. Selezioni (caselle, aeroporti) in Ombra.
-10. L'invio sta in un piede fisso sotto lo scorrimento, dentro il `KeyboardAvoidingView` di
+11. L'invio sta in un piede fisso sotto lo scorrimento, dentro il `KeyboardAvoidingView` di
     `Screen`: nessuna modifica a `src/ui`.
-11. Monospazio solo per cifre: `TicketText` mette in mono il solo prezzo/data dentro la frase.
+12. Monospazio solo per cifre: `TicketText` mette in mono il solo prezzo/data dentro la frase.
     L'IBAN e la causale restano in Karla.
-12. Il consenso: link a privacy e termini sotto la casella (un link dentro la casella la
+13. Il consenso: link a privacy e termini sotto la casella (un link dentro la casella la
     spunterebbe per sbaglio).
-13. `prenotazione-inviata` non ripete il titolo nell'intestazione (c'è già nella testata).
+14. `prenotazione-inviata` non ripete il titolo nell'intestazione (c'è già nella testata).
 
 ## Non verificato
 
 - Nessuna schermata è stata vista su un dispositivo, un emulatore o un simulatore (vietati
   nell'incarico): niente controllo di spaziature, caratteri grandi, contrasto reale, tastiera
   su Android (edge-to-edge), sfocatura, molle. Solo test con testing-library.
-- Il filtro di jest dei worktree: in un worktree `npm run verify` non esegue i test (vedi note).
+- Il filtro di jest nei worktree era rotto (`verify` verde senza test): corretto su `main` in
+  `144b659`; dopo l'unione `npm run verify` esegue tutti i test (398 in 21 suite).
 - Intl su Android: non verificato (come per tutta l'app). Le date usano solo opzioni già provate
   su Hermes iOS (`weekday`, `day`, `month`, `year`, `hour`, `minute`).
