@@ -17,7 +17,12 @@ Con il titolare si parla in italiano; commit in italiano.
 | `npx expo-doctor` | controlla le versioni |
 
 **Android** (solo nel checkout principale `SiciliaHost-App`, **mai in un worktree**: su Windows
-CMake si rompe oltre 260 caratteri; i worktree eseguono solo `npm run verify`):
+CMake si rompe oltre 260 caratteri; i worktree eseguono solo `npm run verify`). Anche nel checkout
+principale il limite si supera: `plugins/withShortCmakePaths.js` sposta le cartelle di lavoro C++
+in `C:\shcxx\` (solo cache, cancellabile a mano; `SH_CXX_DIR` per cambiarla) e mette
+`expo.android.cmakeObjectPathMax=0`, così CMake accorcia i nomi degli oggetti (il valore di Expo,
+1024, lo impedisce). Servono tutte e due. `subst` non serve: l'autolinking di Expo torna ai
+percorsi di `C:`.
 
 ```powershell
 $env:ANDROID_HOME="$env:LOCALAPPDATA\Android\Sdk"; npx expo prebuild -p android; cd android; .\gradlew.bat assembleDebug "-PreactNativeArchitectures=arm64-v8a"

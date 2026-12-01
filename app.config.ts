@@ -46,6 +46,8 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
   ],
   // L'APK di debug include il bundle JavaScript: il titolare lo prova sul telefono senza Metro.
   './plugins/withBundledDebug',
+  // Windows: senza percorsi corti la compilazione C++ supera i 260 caratteri.
+  './plugins/withShortCmakePaths',
 ];
 if (googleIosClientId) {
   plugins.push([
