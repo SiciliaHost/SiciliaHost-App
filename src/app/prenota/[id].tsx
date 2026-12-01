@@ -1,6 +1,3 @@
-// Area B — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { BookScreen } from '@/features/booking/screens/BookScreen';
 
-export default function PrenotaIdScreen() {
-  return <Placeholder route="prenota/[id]" titleKey="routes.book" />;
-}
+export default BookScreen;
