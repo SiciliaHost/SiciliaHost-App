@@ -187,10 +187,39 @@ le due rotte; test `__tests__/booking-deposit-screen.test.tsx`.
 
 ## Decisioni prese
 
-1. «Oggi» è il giorno di Roma (il sito usa il giorno UTC).
-2. Niente selettore di date o di orario nativi: calendario proprio, orario scritto (`HH:MM`).
-3. Se la disponibilità non si carica si può comunque inviare: il server ricontrolla.
-4. Risposta con caparra ma senza token (il tipo lo consente): `prenotazione-inviata` con
+1. «Oggi» è il giorno di Roma (il sito usa il giorno UTC); l'ultimo check-in è oggi + 549 giorni.
+2. Niente selettore di date o di orario nativi: calendario proprio (un mese alla volta, settimane
+   da lunedì), orario scritto con il tastierino (`HH:MM`, i due punti li mette l'app).
+3. Se la disponibilità non si carica si può comunque inviare (il server ricontrolla), con un
+   avviso e «Ricarica il calendario».
+4. Risposta con caparra ma senza token (il tipo lo consente): `prenotazione-inviata?email=1` con
    «controlla l'email».
-5. Con `payment-details` si offre «Scrivi all'host» (`messaggi/nuovo?casa=`, area C).
-6. Errori d'invio sempre tradotti: mai il messaggio inglese del server (il sito lo mostra).
+5. Con `payment-details` il modulo si chiude e si offre «Scrivi all'host» (`messaggi/nuovo?casa=`,
+   area C). Con `not-found` la schermata diventa «Casa non disponibile».
+6. Errori d'invio sempre tradotti: mai il messaggio inglese del server (il sito lo mostra). Con
+   rete assente o timeout si avverte di non rimandare se è già arrivata un'email.
+7. Dopo l'invio `router.replace` (Indietro non riporta al modulo). Se l'ospite ha lasciato la
+   schermata mentre l'invio era in volo, `router.push`: la prenotazione esiste e le istruzioni
+   gli si aprono sopra.
+8. Registri (DESIGN.md): `prenota` è di navigazione (gruppo bordato come BookingWidget, filetti,
+   ricevuta per l'anteprima); `prenotazione-inviata` e `pagamento` sono nel registro
+   incorniciato dei funnel (`FunnelCard`: bordo Ombra, ombra netta, testata Cielo).
+9. Corallo: giorni scelti nel calendario (come da DESIGN.md) e un solo invito per schermata:
+   «Scegli le date» poi «Richiedi la prenotazione»; «Torna alla home»; il pulsante PayPal, oppure
+   «Copia l'IBAN» se c'è solo il bonifico. Selezioni (caselle, aeroporti) in Ombra.
+10. L'invio sta in un piede fisso sotto lo scorrimento, dentro il `KeyboardAvoidingView` di
+    `Screen`: nessuna modifica a `src/ui`.
+11. Monospazio solo per cifre: `TicketText` mette in mono il solo prezzo/data dentro la frase.
+    L'IBAN e la causale restano in Karla.
+12. Il consenso: link a privacy e termini sotto la casella (un link dentro la casella la
+    spunterebbe per sbaglio).
+13. `prenotazione-inviata` non ripete il titolo nell'intestazione (c'è già nella testata).
+
+## Non verificato
+
+- Nessuna schermata è stata vista su un dispositivo, un emulatore o un simulatore (vietati
+  nell'incarico): niente controllo di spaziature, caratteri grandi, contrasto reale, tastiera
+  su Android (edge-to-edge), sfocatura, molle. Solo test con testing-library.
+- Il filtro di jest dei worktree: in un worktree `npm run verify` non esegue i test (vedi note).
+- Intl su Android: non verificato (come per tutta l'app). Le date usano solo opzioni già provate
+  su Hermes iOS (`weekday`, `day`, `month`, `year`, `hour`, `minute`).
