@@ -33,8 +33,10 @@ export interface Contact extends Sourced {
   /** Nome proprio o testo breve. */
   name: GuideText;
   number?: string;
-  /** Indirizzo scritto dalla fonte, per cercarlo nelle Mappe. */
+  /** Indirizzo scritto dalla fonte: si mostra e si cerca nelle Mappe. */
   address?: string;
+  /** Solo per cercare il luogo nelle Mappe quando la fonte non dà un indirizzo: non si mostra. */
+  mapQuery?: string;
   note?: GuideText;
   url?: string;
 }
@@ -53,7 +55,7 @@ export const HOSPITALS: Contact[] = [
     id: 'di-cristina',
     name: gt('Ospedale Di Cristina · Pronto soccorso pediatrico', 'Di Cristina hospital · Paediatric emergency', 'Hôpital Di Cristina · Urgences pédiatriques', 'Szpital Di Cristina · Pogotowie dziecięce'),
     number: '091 6666028',
-    address: 'Ospedale Di Cristina, Palermo',
+    mapQuery: 'Ospedale Di Cristina, Palermo',
     note: gt('Padiglione Centrale, piano terra. Il numero è per informazioni.', 'Central pavilion, ground floor. The number is for information.', 'Pavillon central, rez-de-chaussée. Le numéro est pour des renseignements.', 'Pawilon Centralny, parter. Numer służy do informacji.'),
     source: 'https://www.arnascivico.it/index.php/il-pronto-soccorso',
     verifiedAt: VERIFIED,
@@ -151,10 +153,10 @@ export const ZTL_HOURS_TEXT = gt(
 );
 
 export const ZTL_RULE = gt(
-  'Quando la ZTL è attiva, per entrare in auto serve un pass. Il pass giornaliero si attiva con l’app PalerMobilità o allo sportello. Prezzo e regole per le case vacanze: sul portale ufficiale.',
-  'When the ZTL is active you need a pass to enter by car. The day pass is activated with the PalerMobilità app or at the desk. Price and rules for holiday homes: on the official portal.',
-  'Quand la ZTL est active, il faut un pass pour entrer en voiture. Le pass journalier s’active avec l’appli PalerMobilità ou au guichet. Prix et règles pour les logements de vacances : sur le portail officiel.',
-  'Gdy strefa ZTL jest aktywna, do wjazdu autem potrzebna jest przepustka. Przepustkę dzienną aktywuje się w aplikacji PalerMobilità lub w okienku. Cena i zasady dla domów wakacyjnych: na oficjalnym portalu.'
+  'Quando la ZTL è attiva, per entrare in auto serve un pass. Il pass giornaliero si attiva con l’app PalerMobilità o allo sportello. Prezzo del pass e regole: sul portale ufficiale.',
+  'When the ZTL is active you need a pass to enter by car. The day pass is activated with the PalerMobilità app or at the desk. Pass price and rules: on the official portal.',
+  'Quand la ZTL est active, il faut un pass pour entrer en voiture. Le pass journalier s’active avec l’appli PalerMobilità ou au guichet. Prix du pass et règles : sur le portail officiel.',
+  'Gdy strefa ZTL jest aktywna, do wjazdu autem potrzebna jest przepustka. Przepustkę dzienną aktywuje się w aplikacji PalerMobilità lub w okienku. Cena przepustki i zasady: na oficjalnym portalu.'
 );
 
 export const ZTL_DESK = gt('Sportello ZTL: Via A. Borrelli 16, lun-ven 8:00-13:00 (lun e mer anche 14:45-17:00).', 'ZTL desk: Via A. Borrelli 16, Mon-Fri 8:00-13:00 (Mon and Wed also 14:45-17:00).', 'Guichet ZTL : Via A. Borrelli 16, lun-ven 8 h-13 h (lun et mer aussi 14 h 45-17 h).', 'Okienko ZTL: Via A. Borrelli 16, pon-pt 8:00-13:00 (pon i śr także 14:45-17:00).');

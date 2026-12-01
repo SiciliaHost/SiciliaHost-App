@@ -46,7 +46,8 @@
     "inactiveToday": "ZTL not active now · resumes today at {time}",
     "inactiveTomorrow": "ZTL not active now · resumes tomorrow at {time}",
     "inactiveOn": "ZTL not active now · resumes {day} at {time}",
-    "portal": "Official ZTL portal"
+    "portal": "Official ZTL portal",
+    "caveat": "Holidays and ordinances can change the hours: the portal prevails."
   },
   "blue": {
     "title": "Blue-line parking"

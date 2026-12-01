@@ -137,6 +137,9 @@ export function NumeriScreen({ now: fixedNow }: { now?: Date } = {}) {
             {a('ztl.title')}
           </AppText>
           <NowLine testID="ztl-status" active={ztl.state === 'open'} text={ztlText} />
+          <AppText variant="small" color="ombra45">
+            {a('ztl.caveat')}
+          </AppText>
           <AppText variant="small" color="ombra70">
             {l(ZTL_RULE)}
           </AppText>

@@ -96,7 +96,7 @@ export const AIRPORT_OPTIONS: AirportOption[] = [
       note: gt('a passeggero, solo con almeno 4 passeggeri', 'per passenger, only with at least 4 passengers', 'par passager, seulement à partir de 4 passagers', 'za osobę, tylko od 4 pasażerów'),
     },
     details: [
-      gt('Due stalli nella zona Arrivi. Si prenota sul sito delle cooperative.', 'Two bays in the Arrivals area. Book on the cooperatives’ website.', 'Deux emplacements dans la zone Arrivées. Réservation sur le site des coopératives.', 'Dwa stanowiska w strefie przylotów. Rezerwacja na stronie kooperatyw.'),
+      gt('Due stalli nella zona Arrivi. Si prenota sul sito della Coop. Trinacria.', 'Two bays in the Arrivals area. Book on the Coop. Trinacria website.', 'Deux emplacements dans la zone Arrivées. Réservation sur le site de la Coop. Trinacria.', 'Dwa stanowiska w strefie przylotów. Rezerwacja na stronie Coop. Trinacria.'),
     ],
     officialUrl: `${AIRPORT}/taxi/`,
     ticketsUrl: 'https://www.6878.it/taxi-sharing',

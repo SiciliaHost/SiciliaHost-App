@@ -39,7 +39,7 @@ export function ContactCard({ contact, children, testID }: { contact: Contact; c
       {children}
       <View style={styles.actions}>
         {contact.number ? <Button variant="secondary" label={`${t('call')} ${contact.number}`} icon={<Icon name="phone" size={20} />} onPress={() => call(contact.number!, name)} /> : null}
-        {contact.address ? <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name, address: contact.address })} /> : null}
+        {contact.address || contact.mapQuery ? <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name, address: contact.address ?? contact.mapQuery })} /> : null}
         {contact.url ? <Button variant="link" label={t('website')} onPress={() => openLink(contact.url!)} /> : null}
       </View>
       <SourceNote source={contact.source} verifiedAt={contact.verifiedAt} />

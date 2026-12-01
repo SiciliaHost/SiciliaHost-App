@@ -46,7 +46,8 @@
     "inactiveToday": "ZTL teraz nieaktywna · wznowienie dziś o {time}",
     "inactiveTomorrow": "ZTL teraz nieaktywna · wznowienie jutro o {time}",
     "inactiveOn": "ZTL teraz nieaktywna · wznowienie: {day}, {time}",
-    "portal": "Oficjalny portal ZTL"
+    "portal": "Oficjalny portal ZTL",
+    "caveat": "Święta i zarządzenia mogą zmienić godziny: obowiązuje portal."
   },
   "blue": {
     "title": "Niebieskie strefy parkowania"

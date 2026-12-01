@@ -46,7 +46,8 @@
     "inactiveToday": "ZTL non active maintenant · reprend aujourd’hui à {time}",
     "inactiveTomorrow": "ZTL non active maintenant · reprend demain à {time}",
     "inactiveOn": "ZTL non active maintenant · reprend {day} à {time}",
-    "portal": "Portail officiel ZTL"
+    "portal": "Portail officiel ZTL",
+    "caveat": "Jours fériés et arrêtés peuvent modifier les horaires : le portail fait foi."
   },
   "blue": {
     "title": "Zones bleues"

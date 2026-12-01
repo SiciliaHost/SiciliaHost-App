@@ -46,7 +46,8 @@
     "inactiveToday": "ZTL non attiva adesso · riprende oggi alle {time}",
     "inactiveTomorrow": "ZTL non attiva adesso · riprende domani alle {time}",
     "inactiveOn": "ZTL non attiva adesso · riprende {day} alle {time}",
-    "portal": "Portale ufficiale ZTL"
+    "portal": "Portale ufficiale ZTL",
+    "caveat": "Festivi e ordinanze possono cambiare gli orari: fa fede il portale."
   },
   "blue": {
     "title": "Strisce blu"
