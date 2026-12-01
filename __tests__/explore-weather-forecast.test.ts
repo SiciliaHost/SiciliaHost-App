@@ -1,6 +1,6 @@
 // Meteo di Palermo (MET Norway, Locationforecast 2.0 compact): lettura della risposta, mappa dei
 // simboli, minime e massime per giorno in ora di Roma. Dati inventati ma della forma vera.
-import { parseForecast, skyFromSymbol } from '@/features/explore/weather/forecast';
+import { inRome, parseForecast, romeOffsetHours, skyFromSymbol } from '@/features/explore/weather/forecast';
 
 interface Entry {
   time: string;
@@ -87,27 +87,32 @@ describe('parseForecast', () => {
 
   it('i giorni sono in ora di Roma: oggi, poi i successivi, con minima e massima', () => {
     const forecast = parseForecast(SAMPLE, NOW, 3);
-    expect(forecast?.days.map((day) => day.date)).toEqual(['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04']);
+    expect(forecast?.today?.date).toBe('2026-12-01');
+    expect(forecast?.next.map((day) => day.date)).toEqual(['2026-12-02', '2026-12-03', '2026-12-04']);
     // Oggi: dalle 11:00 alle 23:00 di Roma (ore 10:00-22:00 UTC); 23:00 UTC è già il 2 dicembre.
-    expect(forecast?.days[0]).toMatchObject({ min: 14, max: 20 });
+    expect(forecast?.today).toMatchObject({ min: 14, max: 20 });
     // 2 dicembre: da 23:00 UTC dell'1 a 22:59 UTC del 2.
-    expect(forecast?.days[1]).toMatchObject({ min: 12, max: 20 });
-    expect(forecast?.days[2]).toMatchObject({ min: 13, max: 21 });
+    expect(forecast?.next[0]).toMatchObject({ min: 12, max: 20 });
+    expect(forecast?.next[1]).toMatchObject({ min: 13, max: 21 });
   });
 
   it('il cielo del giorno è quello della parte centrale (verso le 14), con il simbolo diurno', () => {
     const forecast = parseForecast(SAMPLE, NOW, 3);
     // Oggi, 14:00 di Roma = 13:00 UTC: l'intervallo di 6 ore dice «lightrain».
-    expect(forecast?.days[0].sky).toBe('rain');
-    // 2 dicembre: 12:00 UTC (le 12 di Roma) → il 6h dell'ora 11:00 UTC (12:00 Roma) è il più vicino alle 14.
-    expect(forecast?.days[1].sky).toBe('thunder');
-    expect(forecast?.days[2].sky).toBe('sleet');
-    expect(forecast?.days[3].sky).toBe('clear');
+    expect(forecast?.today?.sky).toBe('rain');
+    // 2 dicembre: il 6h dell'ora 11:00 UTC (12:00 Roma) è il più vicino alle 14.
+    expect(forecast?.next[0].sky).toBe('thunder');
+    expect(forecast?.next[1].sky).toBe('sleet');
+    expect(forecast?.next[2].sky).toBe('clear');
   });
 
-  it('un giorno non fa mai da «ora»: il cielo di un giorno futuro non è mai notturno', () => {
-    const forecast = parseForecast(SAMPLE, NOW, 3);
-    expect(forecast?.days.every((day) => !('night' in day))).toBe(true);
+  it('dalle 15 di Roma oggi non si mostra più: la massima è passata e un numero parziale mentirebbe', () => {
+    // 14:00 UTC = 15:00 a Roma.
+    const afternoon = parseForecast(SAMPLE, new Date('2026-12-01T14:00:00Z'), 3);
+    expect(afternoon?.today).toBeNull();
+    expect(afternoon?.next.map((day) => day.date)).toEqual(['2026-12-02', '2026-12-03', '2026-12-04']);
+    // 13:59 UTC = 14:59 a Roma: ancora sì.
+    expect(parseForecast(SAMPLE, new Date('2026-12-01T13:59:00Z'), 3)?.today).not.toBeNull();
   });
 
   it('di notte l\'icona di ora è quella notturna', () => {
@@ -126,7 +131,7 @@ describe('parseForecast', () => {
       air_temperature_min: 15.2,
       air_temperature_max: 22.6,
     };
-    expect(parseForecast(data, NOW, 0)?.days[0]).toMatchObject({ min: 15, max: 23 });
+    expect(parseForecast(data, NOW, 0)?.today).toMatchObject({ min: 15, max: 23 });
   });
 
   it('risposte malformate o vuote: nessun meteo, nessuna eccezione', () => {
@@ -139,5 +144,32 @@ describe('parseForecast', () => {
 
   it('aggiunge la data dell\'ultimo aggiornamento della sorgente', () => {
     expect(parseForecast(SAMPLE, NOW)?.updatedAt).toBe('2026-12-01T10:05:00Z');
+  });
+});
+
+describe('ora di Roma senza Intl', () => {
+  it('scarto: 1 ora d\'inverno, 2 d\'estate, con i passaggi alle 01:00 UTC dell\'ultima domenica', () => {
+    expect(romeOffsetHours(new Date('2026-12-01T10:00:00Z'))).toBe(1);
+    expect(romeOffsetHours(new Date('2026-07-01T10:00:00Z'))).toBe(2);
+    expect(romeOffsetHours(new Date('2026-03-29T00:59:59Z'))).toBe(1);
+    expect(romeOffsetHours(new Date('2026-03-29T01:00:00Z'))).toBe(2);
+    expect(romeOffsetHours(new Date('2026-10-25T00:59:59Z'))).toBe(2);
+    expect(romeOffsetHours(new Date('2026-10-25T01:00:00Z'))).toBe(1);
+  });
+
+  it('giorno e ora, anche a cavallo della mezzanotte e dell\'anno', () => {
+    expect(inRome(new Date('2026-12-01T22:30:00Z'))).toEqual({ day: '2026-12-01', hour: 23 });
+    expect(inRome(new Date('2026-12-01T23:00:00Z'))).toEqual({ day: '2026-12-02', hour: 0 });
+    expect(inRome(new Date('2026-07-01T22:30:00Z'))).toEqual({ day: '2026-07-02', hour: 0 });
+    expect(inRome(new Date('2026-12-31T23:30:00Z'))).toEqual({ day: '2027-01-01', hour: 0 });
+  });
+
+  it('coincide con Intl dove Intl c\'è (Node), per tutto un anno', () => {
+    const intl = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' });
+    const hours = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', hour: '2-digit', hourCycle: 'h23' });
+    for (let h = 0; h < 366 * 24; h += 7) {
+      const date = new Date(Date.UTC(2026, 0, 1) + h * 3_600_000);
+      expect(inRome(date)).toEqual({ day: intl.format(date), hour: Number(hours.format(date)) });
+    }
   });
 });

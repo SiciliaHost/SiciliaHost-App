@@ -21,8 +21,14 @@ export interface WeatherDay {
 
 export interface Forecast {
   current: { temperature: number; sky: SkyKind | null; night: boolean };
-  /** Oggi per primo, poi i giorni dopo. Oggi conta solo le ore che restano. */
-  days: WeatherDay[];
+  /**
+   * Minima e massima di oggi, calcolate sulle ore che restano (la previsione parte da adesso).
+   * `null` dalle 15 di Roma in poi: a quel punto la massima del giorno è già passata e un numero
+   * parziale sembrerebbe quello vero. Meglio non mostrarlo.
+   */
+  today: WeatherDay | null;
+  /** I giorni dopo oggi (fino a `daysAhead`), ciascuno con tutte le sue ore. */
+  next: WeatherDay[];
   /** `meta.updated_at` della sorgente, se c'è. */
   updatedAt: string | null;
 }
@@ -35,6 +41,8 @@ const HOUR_MS = 60 * 60 * 1000;
 const STALE_AFTER_MS = 3 * HOUR_MS;
 const REPRESENTATIVE_HOUR = 14;
 const DAYTIME = { from: 8, to: 20 } as const;
+/** Dalle 15 di Roma la massima di oggi è passata: «oggi» non si mostra più. */
+const TODAY_RANGE_UNTIL_HOUR = 15;
 
 /**
  * Dal `symbol_code` di MET (es. `lightrainshowersandthunder_night`) al tipo di cielo. Si guarda la
@@ -59,20 +67,26 @@ export function skyFromSymbol(code: string | undefined | null): Sky | null {
   return sky ? { sky, night } : null;
 }
 
-const romeParts = new Intl.DateTimeFormat('en-CA', {
-  timeZone: 'Europe/Rome',
-  year: 'numeric',
-  month: '2-digit',
-  day: '2-digit',
-  hour: '2-digit',
-  hourCycle: 'h23',
-});
+// L'ora di Roma si calcola con le regole dell'ora legale europea (ultima domenica di marzo e di
+// ottobre, alle 01:00 UTC), senza Intl: sul telefono (Hermes) `formatToParts` e `hourCycle` non
+// sono verificati, e un'eccezione qui toglierebbe il meteo senza che i test lo vedano.
+function lastSundayUtc(year: number, month: number): number {
+  const lastDay = new Date(Date.UTC(year, month + 1, 0, 1));
+  return lastDay.getTime() - lastDay.getUTCDay() * 24 * HOUR_MS;
+}
+
+/** Scarto di Roma da UTC, in ore: 2 con l'ora legale, 1 senza. */
+export function romeOffsetHours(date: Date): number {
+  const year = date.getUTCFullYear();
+  const summer = date.getTime() >= lastSundayUtc(year, 2) && date.getTime() < lastSundayUtc(year, 9);
+  return summer ? 2 : 1;
+}
 
 /** Giorno (AAAA-MM-GG) e ora (0-23) di Roma di un istante. */
-function inRome(date: Date): { day: string; hour: number } {
-  const parts: Record<string, string> = {};
-  for (const part of romeParts.formatToParts(date)) parts[part.type] = part.value;
-  return { day: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) % 24 };
+export function inRome(date: Date): { day: string; hour: number } {
+  const local = new Date(date.getTime() + romeOffsetHours(date) * HOUR_MS);
+  const pad = (n: number) => String(n).padStart(2, '0');
+  return { day: `${local.getUTCFullYear()}-${pad(local.getUTCMonth() + 1)}-${pad(local.getUTCDate())}`, hour: local.getUTCHours() };
 }
 
 interface Entry {
@@ -139,7 +153,7 @@ export function parseForecast(data: unknown, now: Date = new Date(), daysAhead =
   const nowEntry = past.length > 0 ? past[past.length - 1] : entries[0];
   if (now.getTime() - nowEntry.at.getTime() > STALE_AFTER_MS) return null;
 
-  const today = inRome(now).day;
+  const { day: todayDate, hour: nowHour } = inRome(now);
   const byDay = new Map<string, { entry: Entry; hour: number }[]>();
   for (const entry of entries) {
     if (entry.at.getTime() + HOUR_MS <= now.getTime()) continue; // l'ora è già passata
@@ -149,18 +163,25 @@ export function parseForecast(data: unknown, now: Date = new Date(), daysAhead =
     byDay.set(day, list);
   }
 
-  const wanted = [...byDay.keys()].filter((day) => day >= today).sort().slice(0, daysAhead + 1);
-  const days: WeatherDay[] = wanted.map((date) => {
+  const summarise = (date: string): WeatherDay => {
     const list = byDay.get(date) ?? [];
     const temperatures = list.flatMap(({ entry }) => [entry.temperature, entry.min ?? entry.temperature, entry.max ?? entry.temperature]);
     return { date, min: Math.round(Math.min(...temperatures)), max: Math.round(Math.max(...temperatures)), sky: daySky(list) };
-  });
+  };
+
+  const today = byDay.has(todayDate) && nowHour < TODAY_RANGE_UNTIL_HOUR ? summarise(todayDate) : null;
+  const next = [...byDay.keys()]
+    .filter((day) => day > todayDate)
+    .sort()
+    .slice(0, daysAhead)
+    .map(summarise);
 
   const sky = skyFromSymbol(nowEntry.next1 ?? nowEntry.next6);
   const updatedAt = isObject(data.properties.meta) && typeof data.properties.meta.updated_at === 'string' ? data.properties.meta.updated_at : null;
   return {
     current: { temperature: Math.round(nowEntry.temperature), sky: sky?.sky ?? null, night: sky?.night ?? false },
-    days,
+    today,
+    next,
     updatedAt,
   };
 }

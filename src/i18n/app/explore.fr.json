@@ -43,6 +43,7 @@
     "place": "Palerme · {sky}",
     "attribution": "Données : MET Norway",
     "summary": "Météo à Palerme : {temperature} degrés actuellement, {sky}. Aujourd'hui minimum {min}, maximum {max}.",
+    "summaryNow": "Météo à Palerme : {temperature} degrés actuellement, {sky}.",
     "dayLabel": "{day} : {sky}, minimum {min}, maximum {max}",
     "dayNoSky": "{day} : minimum {min}, maximum {max}"
   },

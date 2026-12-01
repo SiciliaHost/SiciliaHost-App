@@ -13,8 +13,6 @@ import type { Forecast, SkyKind, WeatherDay } from '../weather/forecast';
 import { useWeather } from '../weather/useWeather';
 import { Drawing, type DrawingName } from './Drawing';
 
-const NO_DAYS = 3;
-
 export function skyDrawing(sky: SkyKind, night = false): DrawingName {
   if (sky === 'clear') return night ? 'moon' : 'sky-clear';
   if (sky === 'partly') return night ? 'sky-partly-night' : 'sky-partly';
@@ -28,19 +26,15 @@ function weekday(date: string, locale: string, style: 'short' | 'long'): string 
 
 function describe(t: Translate, forecast: Forecast, days: WeatherDay[], locale: string): string {
   const sky = (kind: SkyKind | null) => (kind ? t(`sky.${kind}`) : '');
-  const today = forecast.days[0];
-  const head = t('summary', {
-    temperature: forecast.current.temperature,
-    sky: sky(forecast.current.sky),
-    min: today?.min ?? forecast.current.temperature,
-    max: today?.max ?? forecast.current.temperature,
-  });
+  const today = forecast.today;
+  const now = { temperature: forecast.current.temperature, sky: sky(forecast.current.sky) };
+  const head = today ? t('summary', { ...now, min: today.min, max: today.max }) : t('summaryNow', now);
   const rest = days.map((day) =>
     day.sky
       ? t('dayLabel', { day: weekday(day.date, locale, 'long'), sky: sky(day.sky), min: day.min, max: day.max })
       : t('dayNoSky', { day: weekday(day.date, locale, 'long'), min: day.min, max: day.max })
   );
-  return [head, ...rest].join('. ');
+  return [head, ...rest].map((part) => part.replace(/\.$/, '')).join('. ');
 }
 
 export function WeatherStrip() {
@@ -58,14 +52,13 @@ function Loaded({ forecast }: { forecast: Forecast }) {
   const t = useT('app.explore.weather');
   const { language } = useLanguage();
   const { current } = forecast;
-  const today = forecast.days[0];
-  const next = forecast.days.slice(1, 1 + NO_DAYS);
+  const { today, next } = forecast;
 
   return (
     <View
       testID="weather"
       accessible
-      accessibilityLabel={`${t('title')}. ${describe(t, forecast, next, language)}. ${t('attribution')}`}
+      accessibilityLabel={`${describe(t, forecast, next, language)}. ${t('attribution')}`}
       style={styles.strip}
     >
       <View style={styles.row}>

@@ -43,6 +43,7 @@
     "place": "Palermo · {sky}",
     "attribution": "Dati: MET Norway",
     "summary": "Meteo a Palermo: adesso {temperature} gradi, {sky}. Oggi minima {min}, massima {max}.",
+    "summaryNow": "Meteo a Palermo: adesso {temperature} gradi, {sky}.",
     "dayLabel": "{day}: {sky}, minima {min}, massima {max}",
     "dayNoSky": "{day}: minima {min}, massima {max}"
   },

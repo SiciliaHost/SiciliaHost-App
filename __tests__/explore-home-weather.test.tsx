@@ -35,8 +35,8 @@ jest.setTimeout(30_000);
 
 const FORECAST: Forecast = {
   current: { temperature: 21, sky: 'clear', night: false },
-  days: [
-    { date: '2026-12-01', min: 14, max: 22, sky: 'clear' },
+  today: { date: '2026-12-01', min: 14, max: 22, sky: 'clear' },
+  next: [
     { date: '2026-12-02', min: 13, max: 20, sky: 'cloudy' },
     { date: '2026-12-03', min: 12, max: 19, sky: 'rain' },
     { date: '2026-12-04', min: 11, max: 18, sky: 'clear' },

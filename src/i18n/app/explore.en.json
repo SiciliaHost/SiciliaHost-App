@@ -43,6 +43,7 @@
     "place": "Palermo · {sky}",
     "attribution": "Data: MET Norway",
     "summary": "Weather in Palermo: now {temperature} degrees, {sky}. Today low {min}, high {max}.",
+    "summaryNow": "Weather in Palermo: now {temperature} degrees, {sky}.",
     "dayLabel": "{day}: {sky}, low {min}, high {max}",
     "dayNoSky": "{day}: low {min}, high {max}"
   },

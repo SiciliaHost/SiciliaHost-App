@@ -11,8 +11,8 @@ jest.mock('@/features/explore/weather/source', () => ({ weather: { get: () => mo
 
 const FORECAST: Forecast = {
   current: { temperature: 21, sky: 'partly', night: false },
-  days: [
-    { date: '2026-12-01', min: 14, max: 22, sky: 'rain' },
+  today: { date: '2026-12-01', min: 14, max: 22, sky: 'rain' },
+  next: [
     { date: '2026-12-02', min: 13, max: 20, sky: 'thunder' },
     { date: '2026-12-03', min: 12, max: 19, sky: null },
     { date: '2026-12-04', min: 11, max: 18, sky: 'clear' },
@@ -63,6 +63,17 @@ describe('WeatherStrip', () => {
     expect(await screen.findByText(place)).toBeOnTheScreen();
     expect(screen.getByText(range)).toBeOnTheScreen();
     expect(screen.getByText(attribution)).toBeOnTheScreen();
+  });
+
+  it('di sera, senza minima e massima di oggi, non le inventa e mostra i giorni dopo', async () => {
+    mockGet.mockResolvedValue({ ...FORECAST, today: null });
+    await renderIn('it');
+    expect(await screen.findByText('21°')).toBeOnTheScreen();
+    expect(screen.queryByText(/Min 14/)).toBeNull();
+    expect(screen.getByText('20°')).toBeOnTheScreen();
+    const label = String(screen.getByTestId('weather').props.accessibilityLabel);
+    expect(label).toContain('adesso 21 gradi, Poco nuvoloso. mercoledì');
+    expect(label).not.toContain('Oggi minima');
   });
 
   it('mentre carica c\'è uno scheletro, non un errore', async () => {
