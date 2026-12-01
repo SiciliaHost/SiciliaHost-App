@@ -1,0 +1,102 @@
+{
+  "title": "Prochains départs",
+  "destinationFallback": "votre destination",
+  "to": "Vers {name}",
+  "from": {
+    "label": "Départ",
+    "gps": "Votre position",
+    "center": "Centre de Palerme (Quattro Canti)",
+    "home": "Votre logement",
+    "homeNamed": "{name}",
+    "picked": "Le point choisi sur la carte",
+    "change": "Changer de départ"
+  },
+  "permission": {
+    "title": "Les arrêts près de vous",
+    "body": "Pour trouver les arrêts AMAT les plus proches, nous devons savoir où vous êtes. Nous utilisons la position uniquement lorsque l’application est ouverte : nous ne l’enregistrons pas et elle arrive sur nos serveurs arrondie à une dizaine de mètres.",
+    "allow": "Utiliser ma position",
+    "locating": "Recherche de votre position…",
+    "deniedTitle": "Sans la position",
+    "denied": "Pas de souci : choisissez votre point de départ et nous vous indiquons quand même les prochains départs.",
+    "blocked": "La position est bloquée pour SiciliaHost. Pour l’utiliser, activez-la dans les Réglages du téléphone.",
+    "settings": "Ouvrir les Réglages",
+    "retry": "Réessayer",
+    "servicesOff": "La localisation du téléphone est désactivée. Activez-la dans les Réglages, ou choisissez votre départ.",
+    "timeout": "Impossible de trouver votre position (peut-être êtes-vous à l’intérieur). Réessayez ou choisissez votre départ.",
+    "unavailable": "Impossible de lire la position. Réessayez ou choisissez votre départ."
+  },
+  "origin": {
+    "title": "Ou partir de…",
+    "gps": "Ma position",
+    "center": "Le centre de Palerme",
+    "home": "Mon logement",
+    "homeNamed": "Depuis {name}",
+    "pick": "Un point sur la carte"
+  },
+  "pick": {
+    "title": "Choisissez le point de départ",
+    "hint": "Touchez la carte à l’endroit où vous voulez partir.",
+    "chosen": "Point choisi",
+    "confirm": "Partir d’ici",
+    "close": "Fermer",
+    "mapLabel": "Carte pour choisir le point de départ"
+  },
+  "list": {
+    "title": "À prendre près d’ici",
+    "walk": "{minutes} min à pied · {meters} m",
+    "walkLong": "{minutes, plural, one {# minute} many {# minutes} other {# minutes}} à pied, {meters} mètres",
+    "stopName": "Arrêt {name}",
+    "tooEarly": "Trop tôt pour y arriver à pied",
+    "tram": "Tram",
+    "bus": "Bus",
+    "line": "{kind} {line}",
+    "toward": "vers {headsign}",
+    "openMap": "Touchez un horaire pour voir l’arrêt et l’itinéraire sur la carte.",
+    "notice": "Horaires théoriques, pas en temps réel : le passage réel peut avoir du retard.",
+    "outside": "Cette position est hors de Palerme et les horaires AMAT ne couvrent que la ville. Choisissez un départ à Palerme.",
+    "loading": "Recherche des prochains départs…",
+    "train": "Train"
+  },
+  "time": {
+    "now": "maintenant",
+    "nowLong": "part maintenant",
+    "in": "dans {minutes} min",
+    "inLong": "{minutes, plural, one {dans # minute} many {dans # minutes} other {dans # minutes}}",
+    "at": "à {time}",
+    "departureLabel": "{line} {headsign}, part à {time}, {relative}. Montre l’arrêt sur la carte.",
+    "departureLabelFar": "{line} {headsign}, part à {time}. Montre l’arrêt sur la carte.",
+    "onTime": "à l’heure",
+    "late": "+{minutes} min",
+    "lateLong": "{minutes, plural, one {# minute de retard} many {# minutes de retard} other {# minutes de retard}}",
+    "onTimeLong": "à l’heure"
+  },
+  "fallback": {
+    "expired": "Les horaires AMAT que nous avons ne sont plus à jour : nous ne les affichons pas.",
+    "empty": "Nous ne trouvons pas de départs proches vers {name} dans les prochaines heures.",
+    "action": "Comment y aller",
+    "hint": "Ouvre Google Maps avec l’itinéraire en bus et tram",
+    "failed": "Google Maps vous indique quand même comment y aller en transports en commun.",
+    "stale": "Les horaires AMAT que nous avons datent de plus de deux mois : pour ne pas vous donner d’informations erronées, nous ne les affichons pas."
+  },
+  "map": {
+    "title": "Arrêt {name}",
+    "close": "Fermer la carte",
+    "label": "Carte avec l’arrêt, l’itinéraire et la destination",
+    "you": "Vous",
+    "legend": "Les pointillés sont à pied, à vol d’oiseau.",
+    "stepsTitle": "L’itinéraire",
+    "walkToStop": "Marchez {meters} m (environ {minutes} min) jusqu’à l’arrêt {stop}",
+    "ride": "{line} {headsign}, part à {time}",
+    "getOff": "Descendez à {stop}, arrivée à {time}",
+    "walkToDestination": "Marchez {meters} m (environ {minutes} min) jusqu’à {destination}",
+    "noArrival": "Pour le dernier tronçon jusqu’à {destination}, utilisez « Comment y aller »."
+  },
+  "missing": {
+    "title": "Nous ne savons pas où vous voulez aller",
+    "body": "Ouvrez les départs depuis un lieu du Guide : il apporte la destination."
+  },
+  "button": {
+    "label": "Bus et tram : prochains départs",
+    "hint": "Affiche les horaires AMAT des arrêts proches de vous vers {name}"
+  }
+}

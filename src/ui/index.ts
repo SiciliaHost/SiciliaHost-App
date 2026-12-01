@@ -9,7 +9,7 @@ export { Screen, TAB_EDGES, type ScreenProps } from './Screen';
 export { Icon, ICON_NAMES, type IconName, type IconProps } from './Icon';
 export { Logo } from './Logo';
 export { MapView, MAP_BASE_URL, type MapViewProps } from './map/MapView';
-export type { LatLng, MapPin, MapContent } from './map/mapHtml';
+export type { LatLng, MapPin, MapContent, RouteMapData, RoutePlace } from './map/mapHtml';
 export { Hub, HubTile, type HubProps, type HubSection, type HubTileProps } from './hub/Hub';
 export { previewLines, visibleSections, hubColumns, type HubPreview } from './hub/hubLogic';
 export { TabBarInsetProvider, useTabBarInset, useInTabs, useKeyboardVisible } from './tabbar/TabBarInset';
