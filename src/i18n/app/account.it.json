@@ -1,1 +1,49 @@
-{}
+{
+  "invite": {
+    "staysTitle": "I tuoi soggiorni in un posto solo",
+    "staysBody": "Accedi per vedere le prenotazioni, aprire il Guest Hub e aggiungere un soggiorno con il codice dell'host.",
+    "messagesTitle": "Scrivi con gli host",
+    "messagesBody": "Accedi per leggere le risposte e mandare messaggi.",
+    "profileBody": "Accedi per ritrovare soggiorni e messaggi."
+  },
+  "verify": {
+    "body": "Ti abbiamo inviato un link di conferma a {email}. Aprilo, poi torna qui.",
+    "otherAccount": "Usa un altro account"
+  },
+  "stays": {
+    "title": "I miei soggiorni",
+    "upcomingEmpty": "Nessun soggiorno in arrivo.",
+    "past": "Passati e annullati",
+    "addWithCode": "Aggiungi con codice",
+    "findHouse": "Cerca una casa",
+    "openHubFor": "Apri il Guest Hub di {house}",
+    "writeHostFor": "Scrivi all'host di {house}"
+  },
+  "profile": {
+    "title": "Profilo",
+    "accountPreview": "Esci o elimina l'account",
+    "messagesPreview": "Le conversazioni con gli host",
+    "verifyPreview": "Verifica la tua email",
+    "unread": "{count, plural, one {# conversazione da leggere} other {# conversazioni da leggere}}",
+    "info": "Assistenza e informazioni legali",
+    "infoPreview": "Privacy, termini e cookie",
+    "becomeHost": "Diventa host",
+    "becomeHostPreview": "Affida la tua casa a SiciliaHost",
+    "accountDeleted": "Il tuo account è stato eliminato."
+  },
+  "delete": {
+    "confirmApple": "Per sicurezza ti chiederemo di confermare con Apple.",
+    "userMismatch": "Hai confermato con un account diverso. Usa quello con cui hai fatto l'accesso.",
+    "unavailable": "Da questo telefono non possiamo confermare il tuo accesso. Elimina l'account dal telefono con cui ti sei registrato, oppure scrivi all'assistenza.",
+    "passwordRequired": "Scrivi la tua password per confermare."
+  },
+  "messages": {
+    "firstHint": "L'host ti risponde qui. Non scrivere dati di pagamento o documenti.",
+    "draftHint": "Non scrivere dati di pagamento.",
+    "showDetails": "Dettagli e recapiti",
+    "hideDetails": "Nascondi i dettagli",
+    "noHouseTitle": "Scegli prima una casa",
+    "noHouseBody": "Apri la scheda di una casa e usa «Scrivi all'host».",
+    "verifyFirst": "Verifica la tua email per leggere e mandare messaggi."
+  }
+}

@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { NewConversationView } from '@/features/account/components/NewConversationView';
 
 export default function MessaggiNuovoScreen() {
-  return <Placeholder route="messaggi/nuovo" titleKey="routes.newConversation" />;
+  return <NewConversationView testID="route:messaggi/nuovo" />;
 }

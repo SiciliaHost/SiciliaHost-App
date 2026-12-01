@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { RegisterView } from '@/features/account/components/RegisterView';
 
 export default function RegistratiScreen() {
-  return <Placeholder route="registrati" titleKey="routes.signUp" />;
+  return <RegisterView testID="route:registrati" />;
 }

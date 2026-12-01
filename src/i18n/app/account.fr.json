@@ -1,1 +1,49 @@
-{}
+{
+  "invite": {
+    "staysTitle": "Tous vos séjours au même endroit",
+    "staysBody": "Connectez-vous pour voir vos réservations, ouvrir le Guest Hub et ajouter un séjour avec le code de votre hôte.",
+    "messagesTitle": "Écrivez aux hôtes",
+    "messagesBody": "Connectez-vous pour lire les réponses et envoyer des messages.",
+    "profileBody": "Connectez-vous pour retrouver vos séjours et vos messages."
+  },
+  "verify": {
+    "body": "Nous avons envoyé un lien de confirmation à {email}. Ouvrez-le, puis revenez ici.",
+    "otherAccount": "Utiliser un autre compte"
+  },
+  "stays": {
+    "title": "Mes séjours",
+    "upcomingEmpty": "Aucun séjour à venir.",
+    "past": "Passés et annulés",
+    "addWithCode": "Ajouter avec un code",
+    "findHouse": "Chercher un logement",
+    "openHubFor": "Ouvrir le Guest Hub de {house}",
+    "writeHostFor": "Écrire à l'hôte de {house}"
+  },
+  "profile": {
+    "title": "Profil",
+    "accountPreview": "Se déconnecter ou supprimer le compte",
+    "messagesPreview": "Vos conversations avec les hôtes",
+    "verifyPreview": "Vérifiez votre e-mail",
+    "unread": "{count, plural, one {# conversation à lire} other {# conversations à lire}}",
+    "info": "Assistance et mentions légales",
+    "infoPreview": "Confidentialité, conditions et cookies",
+    "becomeHost": "Devenir hôte",
+    "becomeHostPreview": "Confiez votre logement à SiciliaHost",
+    "accountDeleted": "Votre compte a été supprimé."
+  },
+  "delete": {
+    "confirmApple": "Par sécurité, nous vous demanderons de confirmer avec Apple.",
+    "userMismatch": "Vous avez confirmé avec un autre compte. Utilisez celui de votre connexion.",
+    "unavailable": "Impossible de confirmer votre connexion depuis ce téléphone. Supprimez le compte depuis le téléphone avec lequel vous vous êtes inscrit, ou contactez l'assistance.",
+    "passwordRequired": "Saisissez votre mot de passe pour confirmer."
+  },
+  "messages": {
+    "firstHint": "L'hôte vous répond ici. N'envoyez ni données de paiement ni documents.",
+    "draftHint": "N'envoyez pas de données de paiement.",
+    "showDetails": "Détails et contacts",
+    "hideDetails": "Masquer les détails",
+    "noHouseTitle": "Choisissez d'abord un logement",
+    "noHouseBody": "Ouvrez la page d'un logement et utilisez « Écrire à l'hôte ».",
+    "verifyFirst": "Vérifiez votre e-mail pour lire et envoyer des messages."
+  }
+}

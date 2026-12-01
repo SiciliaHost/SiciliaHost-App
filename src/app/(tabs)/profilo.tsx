@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { ProfileView } from '@/features/account/components/ProfileView';
 
 export default function ProfileScreen() {
-  return <Placeholder route="(tabs)/profilo" titleKey="tabs.profile" tab />;
+  return <ProfileView testID="route:(tabs)/profilo" />;
 }

@@ -1,1 +1,49 @@
-{}
+{
+  "invite": {
+    "staysTitle": "Wszystkie pobyty w jednym miejscu",
+    "staysBody": "Zaloguj się, aby zobaczyć rezerwacje, otworzyć Guest Hub i dodać pobyt kodem od gospodarza.",
+    "messagesTitle": "Pisz do gospodarzy",
+    "messagesBody": "Zaloguj się, aby czytać odpowiedzi i wysyłać wiadomości.",
+    "profileBody": "Zaloguj się, aby wrócić do swoich pobytów i wiadomości."
+  },
+  "verify": {
+    "body": "Wysłaliśmy link potwierdzający na adres {email}. Otwórz go, a potem wróć tutaj.",
+    "otherAccount": "Użyj innego konta"
+  },
+  "stays": {
+    "title": "Moje pobyty",
+    "upcomingEmpty": "Brak nadchodzących pobytów.",
+    "past": "Minione i anulowane",
+    "addWithCode": "Dodaj za pomocą kodu",
+    "findHouse": "Znajdź dom",
+    "openHubFor": "Otwórz Guest Hub: {house}",
+    "writeHostFor": "Napisz do gospodarza: {house}"
+  },
+  "profile": {
+    "title": "Profil",
+    "accountPreview": "Wyloguj się lub usuń konto",
+    "messagesPreview": "Rozmowy z gospodarzami",
+    "verifyPreview": "Potwierdź adres e-mail",
+    "unread": "{count, plural, one {# nieprzeczytana rozmowa} few {# nieprzeczytane rozmowy} many {# nieprzeczytanych rozmów} other {# nieprzeczytanej rozmowy}}",
+    "info": "Pomoc i informacje prawne",
+    "infoPreview": "Prywatność, regulamin i pliki cookie",
+    "becomeHost": "Zostań gospodarzem",
+    "becomeHostPreview": "Powierz swój dom SiciliaHost",
+    "accountDeleted": "Twoje konto zostało usunięte."
+  },
+  "delete": {
+    "confirmApple": "Ze względów bezpieczeństwa poprosimy o potwierdzenie przez Apple.",
+    "userMismatch": "Potwierdzono innym kontem. Użyj tego, którym się logujesz.",
+    "unavailable": "Z tego telefonu nie możemy potwierdzić logowania. Usuń konto z telefonu, na którym się zarejestrowano, albo napisz do pomocy.",
+    "passwordRequired": "Wpisz hasło, aby potwierdzić."
+  },
+  "messages": {
+    "firstHint": "Gospodarz odpowie tutaj. Nie wysyłaj danych do płatności ani dokumentów.",
+    "draftHint": "Nie wysyłaj danych do płatności.",
+    "showDetails": "Szczegóły i kontakt",
+    "hideDetails": "Ukryj szczegóły",
+    "noHouseTitle": "Najpierw wybierz dom",
+    "noHouseBody": "Otwórz stronę domu i wybierz „Napisz do gospodarza”.",
+    "verifyFirst": "Potwierdź adres e-mail, aby czytać i wysyłać wiadomości."
+  }
+}

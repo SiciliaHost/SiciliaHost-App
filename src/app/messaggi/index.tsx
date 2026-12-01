@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { MessagesView } from '@/features/account/components/MessagesView';
 
 export default function MessaggiIndexScreen() {
-  return <Placeholder route="messaggi/index" titleKey="routes.messages" />;
+  return <MessagesView testID="route:messaggi/index" />;
 }

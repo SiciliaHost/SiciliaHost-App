@@ -1,1 +1,49 @@
-{}
+{
+  "invite": {
+    "staysTitle": "All your stays in one place",
+    "staysBody": "Sign in to see your bookings, open the Guest Hub and add a stay with the code from your host.",
+    "messagesTitle": "Message your hosts",
+    "messagesBody": "Sign in to read replies and send messages.",
+    "profileBody": "Sign in to find your stays and messages again."
+  },
+  "verify": {
+    "body": "We sent a confirmation link to {email}. Open it, then come back here.",
+    "otherAccount": "Use another account"
+  },
+  "stays": {
+    "title": "My stays",
+    "upcomingEmpty": "No upcoming stays.",
+    "past": "Past and cancelled",
+    "addWithCode": "Add with a code",
+    "findHouse": "Find a home",
+    "openHubFor": "Open the Guest Hub for {house}",
+    "writeHostFor": "Message the host of {house}"
+  },
+  "profile": {
+    "title": "Profile",
+    "accountPreview": "Sign out or delete your account",
+    "messagesPreview": "Your conversations with hosts",
+    "verifyPreview": "Verify your email",
+    "unread": "{count, plural, one {# unread conversation} other {# unread conversations}}",
+    "info": "Support and legal information",
+    "infoPreview": "Privacy, terms and cookies",
+    "becomeHost": "Become a host",
+    "becomeHostPreview": "Entrust your home to SiciliaHost",
+    "accountDeleted": "Your account has been deleted."
+  },
+  "delete": {
+    "confirmApple": "For your security we will ask you to confirm with Apple.",
+    "userMismatch": "You confirmed with a different account. Use the one you signed in with.",
+    "unavailable": "We can't confirm your sign-in from this phone. Delete the account from the phone you registered with, or contact support.",
+    "passwordRequired": "Enter your password to confirm."
+  },
+  "messages": {
+    "firstHint": "The host replies here. Don't send payment details or documents.",
+    "draftHint": "Don't send payment details.",
+    "showDetails": "Details and contacts",
+    "hideDetails": "Hide details",
+    "noHouseTitle": "Choose a home first",
+    "noHouseBody": "Open a home page and use “Message the host”.",
+    "verifyFirst": "Verify your email to read and send messages."
+  }
+}

@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { StaysView } from '@/features/account/components/StaysView';
 
 export default function StaysScreen() {
-  return <Placeholder route="(tabs)/soggiorni" titleKey="tabs.stays" tab />;
+  return <StaysView testID="route:(tabs)/soggiorni" />;
 }

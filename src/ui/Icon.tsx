@@ -10,6 +10,7 @@ export const ICON_NAMES = [
   'explore', 'stays', 'experiences', 'events', 'messages', 'profile', 'back', 'close', 'search',
   'info', 'wifi', 'pin', 'calendar', 'rules', 'key', 'bed', 'users', 'globe', 'shield', 'help',
   'logout', 'phone', 'tips', 'clock', 'photos', 'price', 'home', 'bus',
+  'check', 'forward',
 ] as const;
 
 export type IconName = (typeof ICON_NAMES)[number];
@@ -57,6 +58,8 @@ export function Icon({ name, size = 24, color = colors.ombra }: IconProps) {
       </>
     ),
     back: draw('M14.5 5.5 8 12l6.5 6.5'),
+    forward: draw('M9.5 5.5 16 12l-6.5 6.5'),
+    check: draw('M5 12.5l4.5 4.5L19 7.5'),
     close: draw('M6.5 6.5l11 11M17.5 6.5l-11 11'),
     search: (
       <>
