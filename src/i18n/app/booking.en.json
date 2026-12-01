@@ -1,1 +1,53 @@
-{}
+{
+  "gone": {
+    "title": "Home not available",
+    "body": "This home can no longer be booked. Please choose another one."
+  },
+  "house": {
+    "photo": "Photo of {title}"
+  },
+  "availability": {
+    "failed": "We can't show the booked nights. We'll check them again when you send your request.",
+    "reload": "Reload the calendar"
+  },
+  "calendar": {
+    "blockedLegend": "Struck-through days are taken.",
+    "dayUnavailable": "{date}, not available",
+    "dayCheckIn": "{date}, check-in",
+    "dayCheckOut": "{date}, check-out",
+    "dayInStay": "{date}, part of your stay",
+    "datesEmpty": "To be chosen",
+    "change": "Change dates",
+    "done": "Close the calendar"
+  },
+  "dates": {
+    "past": "The check-in date has passed: choose other dates.",
+    "tooFar": "That date is too far ahead: you can book up to about a year and a half in advance.",
+    "tooLong": "A stay can last at most {nights, plural, one {# night} other {# nights}}."
+  },
+  "fields": {
+    "nameRequired": "Enter your full name.",
+    "emailInvalid": "Enter a valid email address.",
+    "timeInvalid": "Write the time as 14:30, or leave the field empty.",
+    "timeLabel": "Flight time (optional)",
+    "timePlaceholder": "14:30"
+  },
+  "submit": {
+    "consentHint": "To send your request, accept the privacy notice and the booking terms.",
+    "fixFields": "Check the fields marked above.",
+    "maybeSent": "If you have already received an email from SiciliaHost, your request went through: don't send it again."
+  },
+  "sent": {
+    "checkEmail": "We have emailed you the details for paying the deposit: open the link in the message.",
+    "stays": "Go to my stays"
+  },
+  "deposit": {
+    "invalidTitle": "Invalid link",
+    "copyField": "Copy {field}",
+    "copiedField": "{field}: copied",
+    "copyIban": "Copy the IBAN",
+    "copyFailed": "We couldn't copy it. Press and hold the text to select it.",
+    "openFailed": "We couldn't open PayPal. Try again.",
+    "refreshFailed": "Couldn't refresh. Pull down to try again."
+  }
+}

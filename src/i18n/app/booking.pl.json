@@ -1,1 +1,53 @@
-{}
+{
+  "gone": {
+    "title": "Dom niedostępny",
+    "body": "Tego domu nie można już zarezerwować. Wybierz inny."
+  },
+  "house": {
+    "photo": "Zdjęcie: {title}"
+  },
+  "availability": {
+    "failed": "Nie możemy pokazać zajętych nocy. Sprawdzimy je ponownie przy wysyłaniu prośby.",
+    "reload": "Wczytaj kalendarz ponownie"
+  },
+  "calendar": {
+    "blockedLegend": "Przekreślone dni są zajęte.",
+    "dayUnavailable": "{date}, niedostępny",
+    "dayCheckIn": "{date}, przyjazd",
+    "dayCheckOut": "{date}, wyjazd",
+    "dayInStay": "{date}, w trakcie pobytu",
+    "datesEmpty": "Do wyboru",
+    "change": "Zmień daty",
+    "done": "Zamknij kalendarz"
+  },
+  "dates": {
+    "past": "Data przyjazdu już minęła: wybierz inne daty.",
+    "tooFar": "To zbyt odległa data: rezerwować można z wyprzedzeniem do około półtora roku.",
+    "tooLong": "Pobyt może trwać najwyżej {nights, plural, one {# noc} few {# noce} many {# nocy} other {# nocy}}."
+  },
+  "fields": {
+    "nameRequired": "Podaj imię i nazwisko.",
+    "emailInvalid": "Podaj prawidłowy adres e-mail.",
+    "timeInvalid": "Wpisz godzinę w formacie 14:30 albo zostaw pole puste.",
+    "timeLabel": "Godzina lotu (opcjonalnie)",
+    "timePlaceholder": "14:30"
+  },
+  "submit": {
+    "consentHint": "Aby wysłać prośbę, zaakceptuj politykę prywatności i warunki rezerwacji.",
+    "fixFields": "Sprawdź pola zaznaczone powyżej.",
+    "maybeSent": "Jeśli masz już e-mail od SiciliaHost, prośba dotarła: nie wysyłaj jej ponownie."
+  },
+  "sent": {
+    "checkEmail": "Dane do wpłaty zadatku wysłaliśmy e-mailem: otwórz link z wiadomości.",
+    "stays": "Przejdź do moich pobytów"
+  },
+  "deposit": {
+    "invalidTitle": "Nieprawidłowy link",
+    "copyField": "Kopiuj: {field}",
+    "copiedField": "{field}: skopiowano",
+    "copyIban": "Kopiuj numer IBAN",
+    "copyFailed": "Nie udało się skopiować. Przytrzymaj tekst, aby go zaznaczyć.",
+    "openFailed": "Nie udało się otworzyć PayPal. Spróbuj ponownie.",
+    "refreshFailed": "Nie udało się odświeżyć. Pociągnij w dół, aby spróbować ponownie."
+  }
+}

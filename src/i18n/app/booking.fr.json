@@ -1,1 +1,53 @@
-{}
+{
+  "gone": {
+    "title": "Logement indisponible",
+    "body": "Ce logement ne peut plus être réservé. Choisissez-en un autre."
+  },
+  "house": {
+    "photo": "Photo de {title}"
+  },
+  "availability": {
+    "failed": "Impossible d'afficher les nuits occupées. Nous les vérifierons à l'envoi de votre demande.",
+    "reload": "Recharger le calendrier"
+  },
+  "calendar": {
+    "blockedLegend": "Les jours barrés sont occupés.",
+    "dayUnavailable": "{date}, indisponible",
+    "dayCheckIn": "{date}, arrivée",
+    "dayCheckOut": "{date}, départ",
+    "dayInStay": "{date}, pendant le séjour",
+    "datesEmpty": "À choisir",
+    "change": "Modifier les dates",
+    "done": "Fermer le calendrier"
+  },
+  "dates": {
+    "past": "La date d'arrivée est passée : choisissez d'autres dates.",
+    "tooFar": "Cette date est trop lointaine : on réserve jusqu'à environ un an et demi à l'avance.",
+    "tooLong": "Un séjour peut durer au maximum {nights, plural, one {# nuit} other {# nuits}}."
+  },
+  "fields": {
+    "nameRequired": "Indiquez vos nom et prénom.",
+    "emailInvalid": "Indiquez une adresse e-mail valide.",
+    "timeInvalid": "Écrivez l'heure sous la forme 14:30, ou laissez le champ vide.",
+    "timeLabel": "Heure du vol (facultatif)",
+    "timePlaceholder": "14:30"
+  },
+  "submit": {
+    "consentHint": "Pour envoyer la demande, acceptez la politique de confidentialité et les conditions de réservation.",
+    "fixFields": "Vérifiez les champs signalés ci-dessus.",
+    "maybeSent": "Si vous avez déjà reçu un e-mail de SiciliaHost, la demande est bien partie : ne la renvoyez pas."
+  },
+  "sent": {
+    "checkEmail": "Nous vous avons envoyé par e-mail les coordonnées pour verser l'acompte : ouvrez le lien du message.",
+    "stays": "Voir mes séjours"
+  },
+  "deposit": {
+    "invalidTitle": "Lien non valide",
+    "copyField": "Copier : {field}",
+    "copiedField": "{field} : copié",
+    "copyIban": "Copier l'IBAN",
+    "copyFailed": "La copie a échoué. Appuyez longuement sur le texte pour le sélectionner.",
+    "openFailed": "Impossible d'ouvrir PayPal. Réessayez.",
+    "refreshFailed": "Actualisation impossible. Tirez vers le bas pour réessayer."
+  }
+}
