@@ -44,6 +44,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'palazzo-normanni',
     name: 'Palazzo dei Normanni e Cappella Palatina',
+    short: 'Palazzo Reale',
     zone: 'Albergheria',
     coordinates: { lat: 38.11128, lng: 13.35341 },
     coordinatesSource: wikidata('Q1473825'),
@@ -68,6 +69,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'cattedrale',
     name: 'Cattedrale di Palermo',
+    short: 'Cattedrale',
     zone: 'Cassaro',
     coordinates: { lat: 38.11444, lng: 13.35611 },
     coordinatesSource: wikidata('Q1478407'),
@@ -81,6 +83,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
     areas: [
       {
         id: 'monumentale',
+        name: 'Area Monumentale della Cattedrale',
         price: { kind: 'range', fromEur: 1, toEur: 18 },
         ticketUrl: 'https://www.ticket-shop-cattedraledipalermo.it/',
         schedule: {
@@ -102,6 +105,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'monreale-duomo',
     name: 'Duomo di Monreale',
+    short: 'Monreale',
     zone: 'Monreale',
     coordinates: { lat: 38.08186, lng: 13.29207 },
     coordinatesSource: wikidata('Q1303856'),
@@ -114,6 +118,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
     areas: [
       {
         id: 'chiostro',
+        name: 'Chiostro di Monreale',
         price: { kind: 'paid', fullEur: 8 },
         ticketUrl: 'https://www.coopculture.it/it/prodotti/biglietto-chiostro-di-santa-maria-nuova-monreale',
         schedule: { periods: [{ hours: { ...on(MON_SAT, [slot('09:00', '18:30')]), sun: [slot('09:00', '13:00')] } }], festiviAsSunday: true, firstSunday: {} },
@@ -125,6 +130,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'teatro-massimo',
     name: 'Teatro Massimo',
+    short: 'Teatro Massimo',
     zone: 'Politeama',
     coordinates: { lat: 38.12028, lng: 13.35722 },
     coordinatesSource: wikidata('Q261439'),
@@ -149,6 +155,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'abatellis',
     name: 'Galleria Regionale di Palazzo Abatellis',
+    short: 'Abatellis',
     zone: 'Kalsa',
     coordinates: { lat: 38.11667, lng: 13.37111 },
     coordinatesSource: wikidata('Q1255652'),
@@ -166,6 +173,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'salinas',
     name: 'Museo archeologico regionale Antonio Salinas',
+    short: 'Salinas',
     zone: 'Olivella',
     coordinates: { lat: 38.12095, lng: 13.36007 },
     coordinatesSource: wikidata('Q1954237'),
@@ -186,6 +194,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'martorana',
     name: 'Chiesa della Martorana',
+    short: 'Martorana',
     zone: 'Piazza Bellini',
     coordinates: { lat: 38.11478, lng: 13.36287 },
     coordinatesSource: wikidata('Q1644597'),
@@ -203,6 +212,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'san-cataldo',
     name: 'Chiesa di San Cataldo',
+    short: 'San Cataldo',
     zone: 'Piazza Bellini',
     coordinates: { lat: 38.11472, lng: 13.3625 },
     coordinatesSource: wikidata('Q2066497'),
@@ -218,6 +228,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'san-giovanni-eremiti',
     name: 'San Giovanni degli Eremiti',
+    short: 'Eremiti',
     zone: 'Albergheria',
     coordinates: { lat: 38.10972, lng: 13.35472 },
     coordinatesSource: wikidata('Q745359'),
@@ -236,6 +247,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'catacombe-cappuccini',
     name: 'Catacombe dei Cappuccini',
+    short: 'Cappuccini',
     zone: 'Cuba-Calatafimi',
     coordinates: { lat: 38.11167, lng: 13.33917 },
     coordinatesSource: wikidata('Q1728834'),
@@ -250,6 +262,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'quattro-canti',
     name: 'Quattro Canti',
+    short: 'Quattro Canti',
     zone: 'Centro storico',
     coordinates: { lat: 38.11568, lng: 13.36149 },
     coordinatesSource: wikidata('Q1665695'),
@@ -263,6 +276,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'zisa',
     name: 'Castello della Zisa',
+    short: 'Zisa',
     zone: 'Zisa',
     coordinates: { lat: 38.11578, lng: 13.3411 },
     coordinatesSource: wikidata('Q1000054'),
@@ -283,6 +297,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'orto-botanico',
     name: 'Orto botanico',
+    short: 'Orto botanico',
     zone: 'Kalsa',
     coordinates: { lat: 38.1125, lng: 13.3725 },
     coordinatesSource: wikidata('Q894656'),
@@ -317,6 +332,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'steri',
     name: 'Palazzo Steri-Chiaramonte',
+    short: 'Steri',
     zone: 'Kalsa',
     coordinates: { lat: 38.11765, lng: 13.37012 },
     coordinatesSource: wikidata('Q2047529'),
@@ -338,6 +354,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'gam',
     name: "Galleria d'Arte Moderna (GAM)",
+    short: 'GAM',
     zone: 'Kalsa',
     coordinates: { lat: 38.11516, lng: 13.3657 },
     coordinatesSource: wikidata('Q1492337'),
@@ -352,6 +369,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'marionette',
     name: 'Museo internazionale delle Marionette Pasqualino',
+    short: 'Marionette',
     zone: 'Kalsa',
     coordinates: { lat: 38.11855, lng: 13.37071 },
     coordinatesSource: wikidata('Q1954250'),
@@ -372,6 +390,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'ponte-ammiraglio',
     name: "Ponte dell'Ammiraglio",
+    short: 'Ponte',
     zone: 'Brancaccio',
     coordinates: { lat: 38.105, lng: 13.375 },
     coordinatesSource: wikidata('Q1262976'),
@@ -385,6 +404,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'palazzina-cinese',
     name: 'Palazzina Cinese',
+    short: 'Pal. Cinese',
     zone: 'Parco della Favorita',
     coordinates: { lat: 38.16655, lng: 13.33037 },
     coordinatesSource: wikidata('Q2047508'),
@@ -403,6 +423,7 @@ export const MUSEUM_PLACES: MuseumPlace[] = [
   {
     id: 'santa-cita',
     name: 'Oratorio di Santa Cita',
+    short: 'Santa Cita',
     zone: 'Kalsa',
     coordinates: { lat: 38.12089, lng: 13.36377 },
     coordinatesSource: wikidata('Q1562597'),

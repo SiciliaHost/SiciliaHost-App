@@ -1,1 +1,154 @@
-{}
+{
+  "filters": {
+    "label": "Filter places",
+    "all": "All",
+    "church": "Churches",
+    "museum": "Museums",
+    "palace": "Palaces & theatres",
+    "site": "Other places",
+    "unesco": "UNESCO",
+    "openNow": "Open now"
+  },
+  "list": {
+    "title": "Places",
+    "description": "Hours and prices come from the City of Palermo's official list (updated 9 September 2026) and, where more precise, from the places' own pages. Opening hours change on public holidays: ask the venue.",
+    "mapLabel": "Map of Palermo and Monreale cultural sites",
+    "count": "{count, plural, one {# place} other {# places}}",
+    "empty": "No places match these filters.",
+    "reset": "Clear filters",
+    "unesco": "Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale (UNESCO)"
+  },
+  "status": {
+    "openUntilLast": "Open until {until} · last entry {last}",
+    "lastEntryUntil": "Last entry at {time}",
+    "lastEntryPassed": "Last entry passed · closes at {time}",
+    "verifyHoliday": "Public holiday: hours change, ask the venue or check the official site",
+    "verifySeason": "Hours for this period are not stated: check the official site",
+    "closedVerifyNext": "Closed · {day}: hours to be confirmed",
+    "always": "Always accessible",
+    "verifySeasonShort": "to be confirmed"
+  },
+  "badge": {
+    "unesco": "UNESCO",
+    "freeToday": "Free today",
+    "freeTodayBooking": "Free today, booking required"
+  },
+  "price": {
+    "free": "Free entry",
+    "paid": "Full price {price}",
+    "range": "From {from} to {to}"
+  },
+  "actions": {
+    "tickets": "Official tickets",
+    "week": "Hours this week",
+    "weekHide": "Hide hours",
+    "closedDay": "closed",
+    "parts": "Also here, with their own hours and ticket"
+  },
+  "itinerary": {
+    "title": "Half a day on foot",
+    "description": "Two walks in visiting order. Distances are as the crow flies; each stop's status is as of now.",
+    "legDistance": "about {distance} from the previous stop",
+    "closedStops": "{count, plural, one {# stop closed right now} other {# stops closed right now}}",
+    "allOpen": "All stops are open right now",
+    "total": "About {distance} in total, as the crow flies",
+    "arabo-normanno": {
+      "title": "Arab-Norman Palermo",
+      "description": "From the Palazzo dei Normanni to the Martorana: the UNESCO monuments of the centre, plus the crossroads of the Quattro Canti."
+    },
+    "kalsa": {
+      "title": "Museums of the Kalsa",
+      "description": "From the Modern Art Gallery to the Botanical Garden, via Steri, the Puppet Museum and Abatellis."
+    }
+  },
+  "freeSunday": {
+    "title": "Free Sundays",
+    "body": "On the first Sunday of every month entry is free at the places below (source: City of Palermo). Next: {date}.",
+    "todayTitle": "Today is the first Sunday of the month",
+    "todayBody": "Entry is free at the places below.",
+    "booking": "At the Zisa you only get in free by booking on CoopCulture.",
+    "notIncluded": "The Palazzo dei Normanni, the Cathedral and the Teatro Massimo are not on the list."
+  },
+  "places": {
+    "palazzo-normanni": {
+      "summary": "Residence of the Norman kings and today the seat of the Sicilian Regional Assembly. The Palatine Chapel, with its golden mosaics, is the most visited part.",
+      "hoursNote": "The time slots are last entry times. Every Sunday the Palatine Chapel is closed from 9:30 to 11:00; on Tuesdays and Wednesdays the Royal Apartments cannot be visited. Closed on 25 December and 1 January. This month's closures and notices are on the Foundation's website.",
+      "priceNote": "Full price €19 Thursday to Monday and on public holidays; Tuesday and Wednesday €15.50. Reductions on the website."
+    },
+    "cattedrale": {
+      "summary": "Palermo's cathedral, where styles from different eras overlap. The Monumental Area covers the treasury, crypt, royal tombs and roofs.",
+      "hoursNote": "The hours above are those of the cathedral itself; on Sundays it opens in slots and services may limit access.",
+      "priceNote": "The Monumental Area ticket ranges from €1 to €18 depending on the route and is bought on the Cathedral's website.",
+      "areas": {
+        "monumentale": "Monumental Area: treasury, crypt, royal tombs and roofs"
+      }
+    },
+    "monreale-duomo": {
+      "summary": "Monreale Cathedral, in the town above Palermo, is part of the UNESCO site and famous for its mosaics.",
+      "hoursNote": "On Sunday mornings there are masses (10:30 and 12:00): visits start at 2 pm. The cloister has its own hours and ticket.",
+      "areas": {
+        "chiostro": "Cloister: its own ticket, free on the first Sunday of the month"
+      }
+    },
+    "teatro-massimo": {
+      "summary": "Palermo's great opera house, visited on a guided tour of about 40 minutes.",
+      "hoursNote": "Last entry at 5:20 pm from November to March, 6:20 pm from April to October.",
+      "priceNote": "Full price €14, under 26 €7, Palermo residents €4, free under 6. Combined with Palazzo Butera €19."
+    },
+    "abatellis": {
+      "summary": "Palermo's regional art gallery, housed in a fifteenth-century palace in the Kalsa."
+    },
+    "salinas": {
+      "summary": "Palermo's regional archaeological museum, in the heart of the old centre.",
+      "priceNote": "Full price €8. Combined with the Botanical Garden and the Doderlein Museum €13."
+    },
+    "martorana": {
+      "summary": "Santa Maria dell'Ammiraglio, known as the Martorana, is a Norman church on Piazza Bellini and part of the UNESCO site.",
+      "hoursNote": "The City writes «6:30 pm (6:00 pm in winter)» without dates: here 6:00 pm is used all year. On Sundays it opens at 1 pm.",
+      "priceNote": "Full price €4 (€3 with the Circuito del Sacro); museum with choir loft €6."
+    },
+    "san-cataldo": {
+      "summary": "A small Norman church with three red domes on Piazza Bellini, part of the UNESCO site.",
+      "priceNote": "Full price €2.50 (€1.50 with the Circuito del Sacro)."
+    },
+    "san-giovanni-eremiti": {
+      "summary": "A Norman church with red domes and a small cloister garden, part of the UNESCO site."
+    },
+    "catacombe-cappuccini": {
+      "summary": "Corridors lined with mummified bodies from past centuries, in the Capuchin convent. An impressive visit."
+    },
+    "quattro-canti": {
+      "summary": "The Baroque crossing of via Maqueda and the Cassaro that divides the old centre into four districts. An open-air square, always accessible."
+    },
+    "zisa": {
+      "summary": "A palace of the Norman kings with Arab forms, in the Zisa park; part of the UNESCO site.",
+      "priceNote": "Full price €8. Free on the first Sunday of the month, but only with a booking on CoopCulture."
+    },
+    "orto-botanico": {
+      "summary": "The University of Palermo's botanical garden, between the Kalsa and Villa Giulia.",
+      "hoursNote": "Opens at 9 am (10 am on Sundays and holidays); last entry is one hour before closing. Closes at 5 pm from November to February, 6 pm in March and October, 7 pm in April, 8 pm from May to August; for September the source gives no hours.",
+      "priceNote": "Full price €8, reduced €5, free under 6. Combined with Steri €12."
+    },
+    "steri": {
+      "summary": "A fourteenth-century palace on Piazza Marina, now home to the University, visited on a guided tour.",
+      "priceNote": "Full price €8. Combined with the Botanical Garden €12."
+    },
+    "gam": {
+      "summary": "Palermo's Modern Art Gallery, in via Sant'Anna."
+    },
+    "marionette": {
+      "summary": "The museum of marionettes and the Sicilian puppet theatre, with pieces from all over the world. Shows have their own times, on the museum's website.",
+      "priceNote": "€5; €10 with a show."
+    },
+    "ponte-ammiraglio": {
+      "summary": "The twelfth-century Norman bridge, part of the UNESCO site. You look at it from outside, at any hour."
+    },
+    "palazzina-cinese": {
+      "summary": "A nineteenth-century royal villa in the Favorita park. Open only on some days: on Sundays only the first of the month, free."
+    },
+    "santa-cita": {
+      "summary": "A Baroque oratory with stuccoes by Giacomo Serpotta. Closed on Tuesdays.",
+      "priceNote": "€6: combined ticket with the Oratorio del Rosario in San Domenico (€1 off with the Circuito del Sacro)."
+    }
+  }
+}

@@ -1,1 +1,117 @@
-{}
+{
+  "markets": {
+    "title": "Historic markets",
+    "description": "The four markets of the old centre. Only Ballarò has written opening hours: for the others the source only says «usually», so we never write «open now».",
+    "mapLabel": "Map of Palermo's historic markets",
+    "findHere": "Look for: {dishes}",
+    "status": {
+      "usuallyMorning": "Usually lively in the morning",
+      "usuallyMorningAfternoon": "Usually lively in the morning and afternoon",
+      "unofficial": "Unofficial hours: on the spot they may change."
+    },
+    "about": {
+      "ballaro": "The oldest of Palermo's markets, in the Albergheria district: fruit, vegetables, spices, meat and fish, plus street food from the stalls. The «abbanniate», the vendors' calls, are part of the place.",
+      "vucciria": "The name comes from «bucceria», the butcher's. By day a few stalls remain; in the evening it is mostly a meeting place with bars, music and street food.",
+      "capo": "You enter through Porta Carini. It has always been the meat market; among the stalls you also find sfincione, panelle and crocchè. The name comes from Arabic, the upper part of the «qadi's street».",
+      "borgo-vecchio": "A neighbourhood market off the beaten track of the better-known ones: fruit, vegetables and groceries, with North African influences."
+    }
+  },
+  "walk": {
+    "title": "Walking route",
+    "description": "From Il Capo to Ballarò via the Vucciria: about {distance} as the crow flies, all in the old centre. Best in the morning, when the markets are usually active.",
+    "legDistance": "about {distance} from the previous stop",
+    "lookFor": "Look for: {dishes}",
+    "end": "To finish, something sweet: cannolo, iris or granita with brioche.",
+    "map": "Open in Maps"
+  },
+  "dishes": {
+    "title": "Dishes to try",
+    "description": "What they are, when they are eaten and what to watch out for. No venues recommended: you find these dishes at the markets and from street vendors.",
+    "filterLabel": "Type of dish",
+    "filter": {
+      "all": "All",
+      "street": "Street food",
+      "sweet": "Sweets"
+    },
+    "contains": "Contains",
+    "variants": "In some versions",
+    "disclaimer": "The warnings only report what the sources say: they are not a complete list and recipes change from shop to shop. If you have allergies or intolerances, always ask for the ingredients.",
+    "pat": "Traditional agri-food product (PAT)",
+    "when": {
+      "breakfast": "For breakfast",
+      "anytime": "Any time of day",
+      "santaLucia": "On Santa Lucia, 13 December",
+      "easter": "At Easter",
+      "carnival": "At Carnival",
+      "market": "At the markets and from vendors"
+    },
+    "warning": {
+      "offal": "Offal",
+      "gluten": "Gluten",
+      "sesame": "Sesame",
+      "dairy": "Dairy",
+      "eggs": "Eggs",
+      "nuts": "Tree nuts",
+      "fish": "Fish",
+      "meat": "Meat",
+      "lard": "Lard",
+      "fried": "Fried"
+    },
+    "santaLucia": {
+      "title": "Santa Lucia, 13 December",
+      "soon": "In {days, plural, one {# day} other {# days}} Palermo eats arancine and cuccìa; panelle also have a sweet version.",
+      "today": "Today is Santa Lucia: Palermo eats arancine and cuccìa; panelle also have a sweet version."
+    }
+  },
+  "dish": {
+    "pani-ca-meusa": {
+      "gloss": "spleen sandwich",
+      "what": "A sesame bread roll (vastedda) filled with veal spleen and lung, boiled and fried in lard. Eaten «schietto» (salt, pepper and lemon) or «maritato» (with ricotta or caciocavallo cheese). Sold by street vendors, for example at the Vucciria and Ballarò."
+    },
+    "panelle": {
+      "gloss": "chickpea fritters",
+      "what": "Thin fritters of chickpea flour, water, salt and parsley. Eaten on their own or in a bread roll, often with crocchè. For Santa Lucia, on 13 December, there is also a sweet version."
+    },
+    "crocche": {
+      "gloss": "potato croquettes",
+      "what": "Croquettes of mashed potato, salt, pepper and mint, fried without breadcrumbs (in Palermo also called «cazzilli»). Other versions contain eggs, cheese, breadcrumbs or cured meats."
+    },
+    "arancina": {
+      "gloss": "fried rice ball",
+      "what": "A breaded, fried rice ball, often with saffron, filled with ragù and peas or with ham and mozzarella (the «al burro» kind). In Palermo it is «arancina» and round; in Catania «arancino» and pointed. The Accademia della Crusca accepts both forms."
+    },
+    "sfincione": {
+      "gloss": "thick focaccia with tomato and onion",
+      "what": "Soft focaccia topped with tomato sauce, onion, anchovies, oregano and caciocavallo cheese. You find it at the market stalls, for example at Il Capo."
+    },
+    "stigghiola": {
+      "gloss": "grilled lamb intestines",
+      "what": "Lamb intestines (sometimes kid or veal) with parsley, wrapped around a spring onion and cooked over charcoal. Served hot with salt and lemon."
+    },
+    "frittola": {
+      "gloss": "boiled and browned offal",
+      "what": "Small pieces of veal offal, first boiled and then browned in lard with bay leaf, pepper and lemon. Eaten in a roll or on greaseproof paper."
+    },
+    "quarume": {
+      "gloss": "boiled veal tripe",
+      "what": "A street dish: parts of veal tripe boiled with onion, celery, carrot and parsley, served hot in the broth or dry, with salt, pepper and oil."
+    },
+    "iris": {
+      "gloss": "filled fried pastry",
+      "what": "A Palermo sweet: fried leavened dough filled with ricotta cream and chocolate, eaten hot; there is also a baked version. A Palermo pastry chef made the first one in 1901 for Mascagni's opera «Iris»."
+    },
+    "cannolo": {
+      "gloss": "fried shell with ricotta",
+      "what": "A fried pastry shell (flour, Marsala, sugar, lard) rolled up and filled with sweetened sheep's ricotta, with candied fruit or chocolate chips. Originally a Carnival sweet; today it is eaten all year."
+    },
+    "cassata": {
+      "gloss": "ricotta cake with marzipan",
+      "what": "A cake of sweetened ricotta with sponge cake, marzipan (almond-based) and candied fruit. Traditionally an Easter sweet."
+    },
+    "granita": {
+      "gloss": "granita with brioche",
+      "what": "A spoonable dessert of water, sugar and fruit juice or other flavours (lemon, almond, black mulberry, coffee…), served with the brioche with the «tuppo» (a little knob on top), made with eggs. It is the typical Sicilian breakfast, especially in summer and on the coast.",
+      "note": "On the traditional products list (PAT): lemon, almond and black mulberry granita."
+    }
+  }
+}

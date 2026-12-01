@@ -1,1 +1,117 @@
-{}
+{
+  "markets": {
+    "title": "Mercati storici",
+    "description": "I quattro mercati del centro. Solo Ballarò ha un orario scritto: per gli altri la fonte dice soltanto «di solito», e noi non scriviamo «aperto ora».",
+    "mapLabel": "Mappa dei mercati storici di Palermo",
+    "findHere": "Da cercare qui: {dishes}",
+    "status": {
+      "usuallyMorning": "Di solito animato la mattina",
+      "usuallyMorningAfternoon": "Di solito animato mattina e pomeriggio",
+      "unofficial": "Orari non ufficiali: sul posto possono cambiare."
+    },
+    "about": {
+      "ballaro": "Il più antico dei mercati di Palermo, nel quartiere Albergheria: frutta, verdura, spezie, carne e pesce, e cibo di strada dai banchi. Le «abbanniate», i richiami dei venditori, fanno parte del posto.",
+      "vucciria": "Il nome viene da «bucceria», la macelleria. Di giorno restano alcuni banchi; la sera è soprattutto un ritrovo con locali, musica e cibo di strada.",
+      "capo": "Si entra da Porta Carini. Da sempre è il mercato della carne; tra i banchi si trovano anche sfincione, panelle e crocchè. Il nome viene dall'arabo, dalla parte alta della «strada del qadi».",
+      "borgo-vecchio": "Mercato di quartiere, fuori dal giro dei mercati più noti: frutta, verdura e alimentari, con influssi nordafricani."
+    }
+  },
+  "walk": {
+    "title": "Percorso a piedi",
+    "description": "Dal Capo a Ballarò passando dalla Vucciria: circa {distance} in linea d'aria, tutto nel centro storico. Meglio di mattina, quando i mercati sono di solito attivi.",
+    "legDistance": "circa {distance} dalla tappa prima",
+    "lookFor": "Da cercare: {dishes}",
+    "end": "Per finire, un dolce: cannolo, iris o granita con brioche.",
+    "map": "Apri in Mappe"
+  },
+  "dishes": {
+    "title": "Piatti da provare",
+    "description": "Cosa sono, quando si mangiano e a cosa fare attenzione. Nessun locale consigliato: i piatti si trovano nei mercati e dagli ambulanti.",
+    "filterLabel": "Tipo di piatto",
+    "filter": {
+      "all": "Tutti",
+      "street": "Da strada",
+      "sweet": "Dolci"
+    },
+    "contains": "Contiene",
+    "variants": "In alcune versioni",
+    "disclaimer": "Le avvertenze riportano solo ciò che dicono le fonti: non sono un elenco completo e le ricette cambiano da bottega a bottega. Con allergie o intolleranze chiedi sempre gli ingredienti.",
+    "pat": "Prodotto agroalimentare tradizionale (PAT)",
+    "when": {
+      "breakfast": "A colazione",
+      "anytime": "A tutte le ore",
+      "santaLucia": "A Santa Lucia, 13 dicembre",
+      "easter": "A Pasqua",
+      "carnival": "A Carnevale",
+      "market": "Nei mercati e dagli ambulanti"
+    },
+    "warning": {
+      "offal": "Frattaglie",
+      "gluten": "Glutine",
+      "sesame": "Sesamo",
+      "dairy": "Latticini",
+      "eggs": "Uova",
+      "nuts": "Frutta a guscio",
+      "fish": "Pesce",
+      "meat": "Carne",
+      "lard": "Strutto",
+      "fried": "Fritto"
+    },
+    "santaLucia": {
+      "title": "Santa Lucia, 13 dicembre",
+      "soon": "Tra {days, plural, one {# giorno} other {# giorni}} a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce.",
+      "today": "Oggi è Santa Lucia: a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce."
+    }
+  },
+  "dish": {
+    "pani-ca-meusa": {
+      "gloss": "panino con la milza",
+      "what": "Panino di vastedda col sesamo, farcito con milza e polmone di vitello cotti e soffritti nello strutto. Lo si mangia «schietto» (sale, pepe e limone) o «maritato» (con ricotta o caciocavallo). Lo vendono gli ambulanti, per esempio alla Vucciria e a Ballarò."
+    },
+    "panelle": {
+      "gloss": "frittelle di farina di ceci",
+      "what": "Frittelle sottili di farina di ceci, acqua, sale e prezzemolo. Si mangiano da sole o nel panino, spesso insieme ai crocchè. Per Santa Lucia, il 13 dicembre, ne esiste anche una versione dolce."
+    },
+    "crocche": {
+      "gloss": "crocchette di patate",
+      "what": "Crocchette di purea di patate, sale, pepe e menta, fritte senza panatura (a Palermo si chiamano anche «cazzilli»). In altre versioni ci sono uova, formaggio, pangrattato o salumi."
+    },
+    "arancina": {
+      "gloss": "palla di riso fritta",
+      "what": "Palla di riso impanata e fritta, spesso allo zafferano, col ripieno di ragù e piselli oppure di prosciutto e mozzarella (al burro). A Palermo si dice «arancina» e ha forma tonda; a Catania «arancino» e forma a punta. L'Accademia della Crusca ammette tutte e due le forme."
+    },
+    "sfincione": {
+      "gloss": "focaccia alta con pomodoro e cipolla",
+      "what": "Focaccia soffice condita con salsa di pomodoro, cipolla, acciughe, origano e caciocavallo. Si trova ai banchi dei mercati, per esempio al Capo."
+    },
+    "stigghiola": {
+      "gloss": "budella di agnello alla brace",
+      "what": "Budella di agnello (a volte di capretto o di vitello) con prezzemolo, arrotolate attorno a un cipollotto e cotte alla brace. Si servono calde, con sale e limone."
+    },
+    "frittola": {
+      "gloss": "frattaglie bollite e rosolate",
+      "what": "Pezzetti di frattaglie di vitello, prima bolliti e poi rosolati nello strutto con alloro, pepe e limone. Si mangiano nel panino o su carta oleata."
+    },
+    "quarume": {
+      "gloss": "trippa di vitello bollita",
+      "what": "Piatto di strada: parti della trippa di vitello bollite con cipolla, sedano, carota e prezzemolo, servite calde nel brodo o asciutte, con sale, pepe e olio."
+    },
+    "iris": {
+      "gloss": "dolce fritto ripieno",
+      "what": "Dolce palermitano di pasta lievitata fritta, ripiena di crema di ricotta e cioccolato, da mangiare caldo; esiste anche al forno. Fu preparata nel 1901 da un pasticciere palermitano in occasione dell'opera «Iris» di Mascagni."
+    },
+    "cannolo": {
+      "gloss": "scorza fritta con la ricotta",
+      "what": "Scorza di pasta fritta (farina, Marsala, zucchero, strutto) arrotolata e riempita di ricotta di pecora zuccherata, con canditi o gocce di cioccolato. In origine era un dolce di Carnevale; oggi si mangia tutto l'anno."
+    },
+    "cassata": {
+      "gloss": "torta di ricotta e pasta reale",
+      "what": "Torta di ricotta zuccherata con pan di Spagna, pasta reale (a base di mandorle) e frutta candita. Tradizionalmente è un dolce del periodo pasquale."
+    },
+    "granita": {
+      "gloss": "granita con la brioche",
+      "what": "Dolce al cucchiaio di acqua, zucchero e succo di frutta o altro (limone, mandorla, gelsi neri, caffè…), servito con la brioscia col «tuppo», fatta con uova. È la colazione tipica dei siciliani, soprattutto d'estate e sulla costa.",
+      "note": "Nell'elenco dei prodotti tradizionali (PAT): granita di limone, di mandorla e di gelsi neri."
+    }
+  }
+}

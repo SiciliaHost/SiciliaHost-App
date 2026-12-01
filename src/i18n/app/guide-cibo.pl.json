@@ -1,1 +1,117 @@
-{}
+{
+  "markets": {
+    "title": "Historyczne targi",
+    "description": "Cztery targi starego centrum. Tylko Ballarò ma godziny otwarcia zapisane w źródle: dla pozostałych źródło mówi jedynie «zwykle», więc nigdy nie piszemy «otwarte teraz».",
+    "mapLabel": "Mapa historycznych targów Palermo",
+    "findHere": "Czego tu szukać: {dishes}",
+    "status": {
+      "usuallyMorning": "Zwykle tętni życiem rano",
+      "usuallyMorningAfternoon": "Zwykle tętni życiem rano i po południu",
+      "unofficial": "Godziny nieoficjalne: na miejscu mogą się zmienić."
+    },
+    "about": {
+      "ballaro": "Najstarszy z targów Palermo, w dzielnicy Albergheria: owoce, warzywa, przyprawy, mięso i ryby oraz uliczne jedzenie ze straganów. Okrzyki sprzedawców, «abbanniate», są częścią tego miejsca.",
+      "vucciria": "Nazwa pochodzi od «bucceria», czyli rzeźni. W dzień zostało kilka straganów; wieczorem to głównie miejsce spotkań z lokalami, muzyką i ulicznym jedzeniem.",
+      "capo": "Wchodzi się przez Porta Carini. Od zawsze to targ mięsny; między straganami znajdziesz też sfincione, panelle i crocchè. Nazwa pochodzi z arabskiego, od górnej części «ulicy kadiego».",
+      "borgo-vecchio": "Targ dzielnicowy, poza trasą najbardziej znanych targów: owoce, warzywa i artykuły spożywcze, z wpływami północnoafrykańskimi."
+    }
+  },
+  "walk": {
+    "title": "Trasa pieszo",
+    "description": "Od Il Capo do Ballarò przez Vucciria: około {distance} w linii prostej, wszystko w starym centrum. Najlepiej rano, kiedy targi są zwykle czynne.",
+    "legDistance": "około {distance} od poprzedniego przystanku",
+    "lookFor": "Czego szukać: {dishes}",
+    "end": "Na koniec coś słodkiego: cannolo, iris albo granita z brioche.",
+    "map": "Otwórz w Mapach"
+  },
+  "dishes": {
+    "title": "Dania do spróbowania",
+    "description": "Czym są, kiedy się je je i na co uważać. Bez polecania lokali: te dania znajdziesz na targach i u sprzedawców ulicznych.",
+    "filterLabel": "Rodzaj dania",
+    "filter": {
+      "all": "Wszystkie",
+      "street": "Uliczne",
+      "sweet": "Słodkie"
+    },
+    "contains": "Zawiera",
+    "variants": "W niektórych wersjach",
+    "disclaimer": "Ostrzeżenia podają tylko to, co mówią źródła: to nie jest pełna lista, a przepisy różnią się w zależności od lokalu. Przy alergii lub nietolerancji zawsze pytaj o składniki.",
+    "pat": "Tradycyjny produkt rolno-spożywczy (PAT)",
+    "when": {
+      "breakfast": "Na śniadanie",
+      "anytime": "O każdej porze",
+      "santaLucia": "W Santa Lucia, 13 grudnia",
+      "easter": "Na Wielkanoc",
+      "carnival": "W karnawale",
+      "market": "Na targach i u sprzedawców"
+    },
+    "warning": {
+      "offal": "Podroby",
+      "gluten": "Gluten",
+      "sesame": "Sezam",
+      "dairy": "Nabiał",
+      "eggs": "Jajka",
+      "nuts": "Orzechy",
+      "fish": "Ryba",
+      "meat": "Mięso",
+      "lard": "Smalec",
+      "fried": "Smażone"
+    },
+    "santaLucia": {
+      "title": "Santa Lucia, 13 grudnia",
+      "soon": "Za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}} w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko.",
+      "today": "Dziś Santa Lucia: w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko."
+    }
+  },
+  "dish": {
+    "pani-ca-meusa": {
+      "gloss": "bułka ze śledzioną",
+      "what": "Bułka z sezamem (vastedda) z nadzieniem ze śledziony i płuc cielęcych, gotowanych, a potem smażonych na smalcu. Je się ją «schietto» (sól, pieprz i cytryna) albo «maritato» (z ricottą lub serem caciocavallo). Sprzedają ją sprzedawcy uliczni, na przykład na Vucciria i w Ballarò."
+    },
+    "panelle": {
+      "gloss": "placki z mąki z ciecierzycy",
+      "what": "Cienkie placki z mąki z ciecierzycy, wody, soli i natki pietruszki. Je się je same albo w bułce, często razem z crocchè. Na Santa Lucia, 13 grudnia, jest też wersja na słodko."
+    },
+    "crocche": {
+      "gloss": "krokiety ziemniaczane",
+      "what": "Krokiety z puree ziemniaczanego, soli, pieprzu i mięty, smażone bez panierki (w Palermo mówi się też «cazzilli»). W innych wersjach są jajka, ser, bułka tarta lub wędliny."
+    },
+    "arancina": {
+      "gloss": "smażona kula ryżowa",
+      "what": "Panierowana i smażona kula ryżowa, często z szafranem, nadziewana ragù z groszkiem albo szynką i mozzarellą (wersja «al burro»). W Palermo mówi się «arancina» i ma kształt okrągły; w Katanii «arancino» i kształt stożkowy. Accademia della Crusca dopuszcza obie formy."
+    },
+    "sfincione": {
+      "gloss": "gruba focaccia z pomidorem i cebulą",
+      "what": "Miękka focaccia z sosem pomidorowym, cebulą, anchois, oregano i serem caciocavallo. Znajdziesz ją na straganach targów, na przykład w Il Capo."
+    },
+    "stigghiola": {
+      "gloss": "jagnięce jelita z rusztu",
+      "what": "Jagnięce jelita (czasem koźlęce lub cielęce) z natką pietruszki, owinięte wokół dymki i pieczone na żarze. Podawane na gorąco, z solą i cytryną."
+    },
+    "frittola": {
+      "gloss": "gotowane i obsmażone podroby",
+      "what": "Kawałki cielęcych podrobów, najpierw gotowane, potem obsmażone na smalcu z liściem laurowym, pieprzem i cytryną. Je się je w bułce albo na papierze tłuszczoodpornym."
+    },
+    "quarume": {
+      "gloss": "gotowane flaki cielęce",
+      "what": "Danie uliczne: części flaków cielęcych gotowane z cebulą, selerem, marchewką i pietruszką, podawane na gorąco w wywarze albo na sucho, z solą, pieprzem i oliwą."
+    },
+    "iris": {
+      "gloss": "smażony słodki wypiek z nadzieniem",
+      "what": "Słodki wypiek z Palermo: smażone ciasto drożdżowe z kremem z ricotty i czekoladą, jedzone na ciepło; jest też wersja pieczona. W 1901 roku palermitański cukiernik przygotował go z okazji opery Mascagniego «Iris»."
+    },
+    "cannolo": {
+      "gloss": "smażona rurka z ricottą",
+      "what": "Smażona rurka z ciasta (mąka, Marsala, cukier, smalec) nadziewana słodzoną ricottą z owczego mleka, z kandyzowanymi owocami lub kawałkami czekolady. Pierwotnie karnawałowy przysmak; dziś je się go przez cały rok."
+    },
+    "cassata": {
+      "gloss": "ciasto z ricotty i marcepanu",
+      "what": "Ciasto ze słodzonej ricotty z biszkoptem, marcepanem (na bazie migdałów) i kandyzowanymi owocami. Tradycyjnie wielkanocny przysmak."
+    },
+    "granita": {
+      "gloss": "granita z brioche",
+      "what": "Deser na łyżkę z wody, cukru i soku owocowego lub innych smaków (cytryna, migdały, czarne morwy, kawa…), podawany z brioche z «tuppo» (małą kulką na wierzchu), robioną z jajek. To typowe sycylijskie śniadanie, zwłaszcza latem i na wybrzeżu.",
+      "note": "Na liście produktów tradycyjnych (PAT): granita cytrynowa, migdałowa i z czarnych morw."
+    }
+  }
+}

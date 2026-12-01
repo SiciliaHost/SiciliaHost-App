@@ -15,6 +15,8 @@ export type Price =
 /** Una parte del luogo con orari e prezzo propri (la Cattedrale e la sua area monumentale, il Duomo di Monreale e il chiostro). */
 export interface MuseumArea {
   id: string;
+  /** Nome proprio della parte. */
+  name: string;
   schedule: Schedule;
   price: Price;
   ticketUrl?: string;
@@ -24,6 +26,8 @@ export interface MuseumPlace extends Sourced {
   id: string;
   /** Nome proprio: non si traduce. */
   name: string;
+  /** Etichetta corta per la pillola della mappa. */
+  short: string;
   zone: string;
   coordinates: LatLng;
   /** Da dove vengono le coordinate (voce di Wikidata, proprietà P625). */

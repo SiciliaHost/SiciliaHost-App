@@ -1,1 +1,154 @@
-{}
+{
+  "filters": {
+    "label": "Filtruj miejsca",
+    "all": "Wszystkie",
+    "church": "Kościoły",
+    "museum": "Muzea",
+    "palace": "Pałace i teatry",
+    "site": "Inne miejsca",
+    "unesco": "UNESCO",
+    "openNow": "Otwarte teraz"
+  },
+  "list": {
+    "title": "Miejsca",
+    "description": "Godziny i ceny z oficjalnej listy miasta Palermo (aktualizacja z 9 września 2026) oraz, tam gdzie dokładniejsze, ze stron samych miejsc. W święta godziny się zmieniają: zapytaj w miejscu.",
+    "mapLabel": "Mapa miejsc kultury w Palermo i Monreale",
+    "count": "{count, plural, one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}}",
+    "empty": "Brak miejsc dla tych filtrów.",
+    "reset": "Wyczyść filtry",
+    "unesco": "Arabsko-normańskie Palermo oraz katedry w Cefalù i Monreale (UNESCO)"
+  },
+  "status": {
+    "openUntilLast": "Otwarte do {until} · ostatnie wejście {last}",
+    "lastEntryUntil": "Ostatnie wejście o {time}",
+    "lastEntryPassed": "Ostatnie wejście minęło · zamknięcie o {time}",
+    "verifyHoliday": "Święto: godziny się zmieniają, zapytaj w miejscu lub sprawdź oficjalną stronę",
+    "verifySeason": "Brak godzin na ten okres: sprawdź oficjalną stronę",
+    "closedVerifyNext": "Zamknięte · {day}: godziny do sprawdzenia",
+    "always": "Zawsze dostępne",
+    "verifySeasonShort": "do sprawdzenia"
+  },
+  "badge": {
+    "unesco": "UNESCO",
+    "freeToday": "Dziś bezpłatnie",
+    "freeTodayBooking": "Dziś bezpłatnie, po rezerwacji"
+  },
+  "price": {
+    "free": "Wstęp wolny",
+    "paid": "Bilet normalny {price}",
+    "range": "Od {from} do {to}"
+  },
+  "actions": {
+    "tickets": "Oficjalne bilety",
+    "week": "Godziny w tygodniu",
+    "weekHide": "Ukryj godziny",
+    "closedDay": "zamknięte",
+    "parts": "Także tutaj, z własnymi godzinami i biletem"
+  },
+  "itinerary": {
+    "title": "Pół dnia pieszo",
+    "description": "Dwie trasy w kolejności zwiedzania. Odległości w linii prostej; stan każdego przystanku jest na teraz.",
+    "legDistance": "około {distance} od poprzedniego przystanku",
+    "closedStops": "{count, plural, one {# przystanek zamknięty teraz} few {# przystanki zamknięte teraz} many {# przystanków zamkniętych teraz} other {# przystanku zamkniętego teraz}}",
+    "allOpen": "Wszystkie przystanki są teraz otwarte",
+    "total": "Razem około {distance} w linii prostej",
+    "arabo-normanno": {
+      "title": "Arabsko-normańskie Palermo",
+      "description": "Od Palazzo dei Normanni do Martorany: zabytki UNESCO w centrum oraz skrzyżowanie Quattro Canti."
+    },
+    "kalsa": {
+      "title": "Muzea Kalsy",
+      "description": "Od Galerii Sztuki Nowoczesnej do Ogrodu Botanicznego, przez Steri, Muzeum Marionetek i Abatellis."
+    }
+  },
+  "freeSunday": {
+    "title": "Bezpłatne niedziele",
+    "body": "W każdą pierwszą niedzielę miesiąca wstęp do miejsc poniżej jest bezpłatny (źródło: miasto Palermo). Następna: {date}.",
+    "todayTitle": "Dziś pierwsza niedziela miesiąca",
+    "todayBody": "Wstęp bezpłatny do miejsc poniżej.",
+    "booking": "W Zisie wstęp jest bezpłatny tylko po rezerwacji w CoopCulture.",
+    "notIncluded": "Palazzo dei Normanni, katedra i Teatro Massimo nie są na liście."
+  },
+  "places": {
+    "palazzo-normanni": {
+      "summary": "Rezydencja królów normańskich, dziś siedziba Sycylijskiego Zgromadzenia Regionalnego. Kaplica Palatyńska ze złotymi mozaikami to najczęściej zwiedzana część.",
+      "hoursNote": "Podane godziny to godziny ostatniego wejścia. W każdą niedzielę Kaplica Palatyńska jest zamknięta od 9:30 do 11:00; we wtorki i środy nie można zwiedzać Apartamentów Królewskich. Zamknięte 25 grudnia i 1 stycznia. Zamknięcia i komunikaty z tego miesiąca są na stronie Fundacji.",
+      "priceNote": "Bilet normalny 19 € od czwartku do poniedziałku i w święta; wtorek i środa 15,50 €. Ulgowe na stronie."
+    },
+    "cattedrale": {
+      "summary": "Katedra w Palermo, w której nakładają się style różnych epok. Strefa Monumentalna obejmuje skarbiec, kryptę, grobowce królewskie i dachy.",
+      "hoursNote": "Powyższe godziny dotyczą samej katedry; w niedzielę zwiedza się ją w przedziałach, a nabożeństwa mogą ograniczać dostęp.",
+      "priceNote": "Bilet do Strefy Monumentalnej kosztuje od 1 do 18 € zależnie od trasy i kupuje się go na stronie Katedry.",
+      "areas": {
+        "monumentale": "Strefa Monumentalna: skarbiec, krypta, grobowce królewskie i dachy"
+      }
+    },
+    "monreale-duomo": {
+      "summary": "Katedra w Monreale, w miasteczku nad Palermo, należy do obiektu UNESCO i słynie z mozaik.",
+      "hoursNote": "W niedzielę rano są msze (10:30 i 12:00): zwiedzanie od 14:00. Krużganek ma własne godziny i bilet.",
+      "areas": {
+        "chiostro": "Krużganek: własny bilet, bezpłatny w pierwszą niedzielę miesiąca"
+      }
+    },
+    "teatro-massimo": {
+      "summary": "Wielki teatr operowy Palermo, zwiedzany z przewodnikiem przez około 40 minut.",
+      "hoursNote": "Ostatnie wejście o 17:20 od listopada do marca, o 18:20 od kwietnia do października.",
+      "priceNote": "Bilet normalny 14 €, do 26 lat 7 €, mieszkańcy Palermo 4 €, bezpłatnie do 6 lat. Łączony z Palazzo Butera 19 €."
+    },
+    "abatellis": {
+      "summary": "Regionalna galeria sztuki w Palermo, w piętnastowiecznym pałacu w dzielnicy Kalsa."
+    },
+    "salinas": {
+      "summary": "Regionalne muzeum archeologiczne Palermo, w sercu starego centrum.",
+      "priceNote": "Bilet normalny 8 €. Łączony z Ogrodem Botanicznym i Muzeum Doderlein 13 €."
+    },
+    "martorana": {
+      "summary": "Santa Maria dell'Ammiraglio, zwana Martoraną, to normańska świątynia przy Piazza Bellini, część obiektu UNESCO.",
+      "hoursNote": "Miasto podaje «18:30 (18:00 zimą)» bez dat: tu przyjęto 18:00 przez cały rok. W niedzielę wejście od 13:00.",
+      "priceNote": "Bilet normalny 4 € (3 € z Circuito del Sacro); muzeum z chórem 6 €."
+    },
+    "san-cataldo": {
+      "summary": "Mały normański kościół z trzema czerwonymi kopułami przy Piazza Bellini, część obiektu UNESCO.",
+      "priceNote": "Bilet normalny 2,50 € (1,50 € z Circuito del Sacro)."
+    },
+    "san-giovanni-eremiti": {
+      "summary": "Normański kościół z czerwonymi kopułami i małym krużgankiem-ogrodem, część obiektu UNESCO."
+    },
+    "catacombe-cappuccini": {
+      "summary": "Korytarze z mumiami z minionych wieków w klasztorze kapucynów. Wizyta robi wrażenie."
+    },
+    "quattro-canti": {
+      "summary": "Barokowe skrzyżowanie via Maqueda i Cassaro, które dzieli stare centrum na cztery dzielnice. Plac pod gołym niebem, zawsze dostępny."
+    },
+    "zisa": {
+      "summary": "Pałac królów normańskich o arabskich formach, w parku Zisa; część obiektu UNESCO.",
+      "priceNote": "Bilet normalny 8 €. W pierwszą niedzielę miesiąca wstęp bezpłatny, ale tylko po rezerwacji w CoopCulture."
+    },
+    "orto-botanico": {
+      "summary": "Ogród botaniczny Uniwersytetu w Palermo, między Kalsą a Villa Giulia.",
+      "hoursNote": "Otwarty od 9:00 (w niedziele i święta od 10:00); ostatnie wejście godzinę przed zamknięciem. Zamyka się o 17:00 od listopada do lutego, o 18:00 w marcu i październiku, o 19:00 w kwietniu, o 20:00 od maja do sierpnia; na wrzesień źródło nie podaje godzin.",
+      "priceNote": "Bilet normalny 8 €, ulgowy 5 €, bezpłatnie do 6 lat. Łączony ze Steri 12 €."
+    },
+    "steri": {
+      "summary": "Czternastowieczny pałac przy Piazza Marina, dziś siedziba uniwersytetu, zwiedzany z przewodnikiem.",
+      "priceNote": "Bilet normalny 8 €. Łączony z Ogrodem Botanicznym 12 €."
+    },
+    "gam": {
+      "summary": "Galeria Sztuki Nowoczesnej w Palermo, przy via Sant'Anna."
+    },
+    "marionette": {
+      "summary": "Muzeum marionetek i sycylijskiego teatru lalek, z eksponatami z całego świata. Przedstawienia mają własne godziny, na stronie muzeum.",
+      "priceNote": "5 €; 10 € z przedstawieniem."
+    },
+    "ponte-ammiraglio": {
+      "summary": "Normański most z XII wieku, część obiektu UNESCO. Ogląda się go z zewnątrz, o każdej porze."
+    },
+    "palazzina-cinese": {
+      "summary": "Dziewiętnastowieczna willa królewska w parku Favorita. Otwarta tylko w niektóre dni: w niedzielę tylko pierwszą w miesiącu, bezpłatnie."
+    },
+    "santa-cita": {
+      "summary": "Barokowe oratorium ze sztukateriami Giacomo Serpotty. Zamknięte we wtorki.",
+      "priceNote": "6 €: bilet łączony z Oratorio del Rosario in San Domenico (1 € zniżki z Circuito del Sacro)."
+    }
+  }
+}

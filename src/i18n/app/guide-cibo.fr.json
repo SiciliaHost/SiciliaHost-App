@@ -1,1 +1,117 @@
-{}
+{
+  "markets": {
+    "title": "Marchés historiques",
+    "description": "Les quatre marchés du centre. Seul Ballarò a des horaires écrits : pour les autres, la source dit seulement «en général», et nous n'écrivons jamais «ouvert maintenant».",
+    "mapLabel": "Carte des marchés historiques de Palerme",
+    "findHere": "À chercher ici : {dishes}",
+    "status": {
+      "usuallyMorning": "En général animé le matin",
+      "usuallyMorningAfternoon": "En général animé le matin et l'après-midi",
+      "unofficial": "Horaires non officiels : sur place, ils peuvent changer."
+    },
+    "about": {
+      "ballaro": "Le plus ancien des marchés de Palerme, dans le quartier de l'Albergheria : fruits, légumes, épices, viande et poisson, et de la street food aux étals. Les «abbanniate», les cris des vendeurs, font partie des lieux.",
+      "vucciria": "Le nom vient de «bucceria», la boucherie. Le jour il reste quelques étals ; le soir, c'est surtout un lieu de rendez-vous avec bars, musique et street food.",
+      "capo": "On entre par la Porta Carini. C'est depuis toujours le marché de la viande ; entre les étals, on trouve aussi du sfincione, des panelle et des crocchè. Le nom vient de l'arabe, la partie haute de la «rue du cadi».",
+      "borgo-vecchio": "Un marché de quartier, hors du circuit des marchés les plus connus : fruits, légumes et épicerie, avec des influences nord-africaines."
+    }
+  },
+  "walk": {
+    "title": "Parcours à pied",
+    "description": "Du Capo à Ballarò en passant par la Vucciria : environ {distance} à vol d'oiseau, tout dans le centre historique. Mieux vaut y aller le matin, quand les marchés sont en général actifs.",
+    "legDistance": "environ {distance} depuis l'étape précédente",
+    "lookFor": "À chercher : {dishes}",
+    "end": "Pour finir, une douceur : cannolo, iris ou granité avec brioche.",
+    "map": "Ouvrir dans Plans"
+  },
+  "dishes": {
+    "title": "Plats à goûter",
+    "description": "Ce que c'est, quand on les mange et à quoi faire attention. Aucune adresse recommandée : on trouve ces plats sur les marchés et chez les vendeurs ambulants.",
+    "filterLabel": "Type de plat",
+    "filter": {
+      "all": "Tous",
+      "street": "De rue",
+      "sweet": "Sucrés"
+    },
+    "contains": "Contient",
+    "variants": "Dans certaines versions",
+    "disclaimer": "Les avertissements reprennent seulement ce que disent les sources : ce n'est pas une liste complète et les recettes changent d'une boutique à l'autre. En cas d'allergie ou d'intolérance, demandez toujours les ingrédients.",
+    "pat": "Produit agroalimentaire traditionnel (PAT)",
+    "when": {
+      "breakfast": "Au petit-déjeuner",
+      "anytime": "À toute heure",
+      "santaLucia": "À la Sainte-Lucie, le 13 décembre",
+      "easter": "À Pâques",
+      "carnival": "Au Carnaval",
+      "market": "Sur les marchés et chez les ambulants"
+    },
+    "warning": {
+      "offal": "Abats",
+      "gluten": "Gluten",
+      "sesame": "Sésame",
+      "dairy": "Produits laitiers",
+      "eggs": "Œufs",
+      "nuts": "Fruits à coque",
+      "fish": "Poisson",
+      "meat": "Viande",
+      "lard": "Saindoux",
+      "fried": "Frit"
+    },
+    "santaLucia": {
+      "title": "Sainte-Lucie, 13 décembre",
+      "soon": "Dans {days, plural, one {# jour} other {# jours}}, Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée.",
+      "today": "Aujourd'hui, c'est la Sainte-Lucie : Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée."
+    }
+  },
+  "dish": {
+    "pani-ca-meusa": {
+      "gloss": "sandwich à la rate",
+      "what": "Un petit pain au sésame (vastedda) garni de rate et de poumon de veau, bouillis puis sautés dans du saindoux. On le mange «schietto» (sel, poivre et citron) ou «maritato» (avec de la ricotta ou du caciocavallo). Les vendeurs ambulants le proposent, par exemple à la Vucciria et à Ballarò."
+    },
+    "panelle": {
+      "gloss": "beignets de farine de pois chiches",
+      "what": "De fins beignets de farine de pois chiches, d'eau, de sel et de persil. On les mange seuls ou dans un petit pain, souvent avec des crocchè. Pour la Sainte-Lucie, le 13 décembre, il en existe aussi une version sucrée."
+    },
+    "crocche": {
+      "gloss": "croquettes de pommes de terre",
+      "what": "Croquettes de purée de pommes de terre, sel, poivre et menthe, frites sans panure (à Palerme on dit aussi «cazzilli»). D'autres versions contiennent des œufs, du fromage, de la chapelure ou de la charcuterie."
+    },
+    "arancina": {
+      "gloss": "boule de riz frite",
+      "what": "Une boule de riz panée et frite, souvent au safran, fourrée de ragù et de petits pois ou de jambon et mozzarella (version «al burro»). À Palerme on dit «arancina», de forme ronde ; à Catane «arancino», en pointe. L'Accademia della Crusca admet les deux formes."
+    },
+    "sfincione": {
+      "gloss": "focaccia épaisse à la tomate et à l'oignon",
+      "what": "Une focaccia moelleuse garnie de sauce tomate, d'oignon, d'anchois, d'origan et de caciocavallo. On la trouve aux étals des marchés, par exemple au Capo."
+    },
+    "stigghiola": {
+      "gloss": "boyaux d'agneau grillés",
+      "what": "Des boyaux d'agneau (parfois de chevreau ou de veau) au persil, enroulés autour d'un oignon nouveau et cuits à la braise. Servis chauds, avec du sel et du citron."
+    },
+    "frittola": {
+      "gloss": "abats bouillis puis dorés",
+      "what": "De petits morceaux d'abats de veau, d'abord bouillis puis dorés dans du saindoux avec laurier, poivre et citron. On les mange dans un petit pain ou sur du papier gras."
+    },
+    "quarume": {
+      "gloss": "tripes de veau bouillies",
+      "what": "Un plat de rue : des morceaux de tripes de veau bouillis avec oignon, céleri, carotte et persil, servis chauds dans leur bouillon ou secs, avec sel, poivre et huile."
+    },
+    "iris": {
+      "gloss": "pâtisserie frite fourrée",
+      "what": "Une douceur de Palerme : pâte levée frite, fourrée de crème de ricotta et de chocolat, à manger chaude ; il existe aussi une version au four. Un pâtissier palermitain en a préparé une en 1901 à l'occasion de l'opéra «Iris» de Mascagni."
+    },
+    "cannolo": {
+      "gloss": "coque frite à la ricotta",
+      "what": "Une coque de pâte frite (farine, Marsala, sucre, saindoux) roulée et remplie de ricotta de brebis sucrée, avec des fruits confits ou des pépites de chocolat. À l'origine une douceur de Carnaval ; aujourd'hui on en mange toute l'année."
+    },
+    "cassata": {
+      "gloss": "gâteau de ricotta et pâte d'amandes",
+      "what": "Un gâteau de ricotta sucrée avec du biscuit, de la pâte d'amandes et des fruits confits. Traditionnellement, une douceur de Pâques."
+    },
+    "granita": {
+      "gloss": "granité avec brioche",
+      "what": "Un dessert à la cuillère d'eau, de sucre et de jus de fruit ou autre (citron, amande, mûre noire, café…), servi avec la brioche au «tuppo» (la petite boule du dessus), faite avec des œufs. C'est le petit-déjeuner typique des Siciliens, surtout l'été et sur la côte.",
+      "note": "Sur la liste des produits traditionnels (PAT) : granité au citron, à l'amande et à la mûre noire."
+    }
+  }
+}

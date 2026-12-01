@@ -1,1 +1,154 @@
-{}
+{
+  "filters": {
+    "label": "Filtra i luoghi",
+    "all": "Tutti",
+    "church": "Chiese",
+    "museum": "Musei",
+    "palace": "Palazzi e teatri",
+    "site": "Altri luoghi",
+    "unesco": "UNESCO",
+    "openNow": "Aperti ora"
+  },
+  "list": {
+    "title": "Luoghi",
+    "description": "Orari e prezzi dall'elenco ufficiale del Comune di Palermo (aggiornato al 9 settembre 2026) e, dove sono più precise, dalle pagine dei luoghi. Nei giorni di festa gli orari cambiano: chiedi al luogo.",
+    "mapLabel": "Mappa dei luoghi di cultura di Palermo e Monreale",
+    "count": "{count, plural, one {# luogo} other {# luoghi}}",
+    "empty": "Nessun luogo con questi filtri.",
+    "reset": "Togli i filtri",
+    "unesco": "Palermo arabo-normanna e cattedrali di Cefalù e Monreale (UNESCO)"
+  },
+  "status": {
+    "openUntilLast": "Aperto fino alle {until} · ultimo ingresso {last}",
+    "lastEntryUntil": "Ultimo ingresso alle {time}",
+    "lastEntryPassed": "Ultimo ingresso passato · chiude alle {time}",
+    "verifyHoliday": "Giorno di festa: l'orario cambia, chiedi al luogo o guarda il sito ufficiale",
+    "verifySeason": "Orario di questo periodo non indicato: verifica sul sito ufficiale",
+    "closedVerifyNext": "Chiuso · {day}: orario da verificare",
+    "always": "Sempre visitabile",
+    "verifySeasonShort": "da verificare"
+  },
+  "badge": {
+    "unesco": "UNESCO",
+    "freeToday": "Gratuito oggi",
+    "freeTodayBooking": "Gratuito oggi, con prenotazione"
+  },
+  "price": {
+    "free": "Ingresso gratuito",
+    "paid": "Intero {price}",
+    "range": "Da {from} a {to}"
+  },
+  "actions": {
+    "tickets": "Biglietti ufficiali",
+    "week": "Orari della settimana",
+    "weekHide": "Nascondi gli orari",
+    "closedDay": "chiuso",
+    "parts": "Anche qui, con orari e biglietto propri"
+  },
+  "itinerary": {
+    "title": "Mezza giornata a piedi",
+    "description": "Due giri in ordine di visita. Le distanze sono in linea d'aria; lo stato di ogni tappa è quello di adesso.",
+    "legDistance": "circa {distance} dalla tappa prima",
+    "closedStops": "{count, plural, one {# tappa chiusa adesso} other {# tappe chiuse adesso}}",
+    "allOpen": "Tutte le tappe sono aperte adesso",
+    "total": "In tutto circa {distance} in linea d'aria",
+    "arabo-normanno": {
+      "title": "Palermo arabo-normanna",
+      "description": "Dal Palazzo dei Normanni alla Martorana: i monumenti UNESCO del centro, più il crocevia dei Quattro Canti."
+    },
+    "kalsa": {
+      "title": "Musei della Kalsa",
+      "description": "Dalla Galleria d'Arte Moderna all'Orto botanico, passando per Steri, Marionette e Abatellis."
+    }
+  },
+  "freeSunday": {
+    "title": "Domeniche gratuite",
+    "body": "Ogni prima domenica del mese l'ingresso è gratuito nei luoghi qui sotto (fonte: Comune di Palermo). Prossima: {date}.",
+    "todayTitle": "Oggi è la prima domenica del mese",
+    "todayBody": "Ingresso gratuito nei luoghi qui sotto.",
+    "booking": "Alla Zisa si entra gratis solo prenotando su CoopCulture.",
+    "notIncluded": "Il Palazzo dei Normanni, la Cattedrale e il Teatro Massimo non sono nell'elenco."
+  },
+  "places": {
+    "palazzo-normanni": {
+      "summary": "Residenza dei re normanni e oggi sede dell'Assemblea regionale siciliana. La Cappella Palatina, con i mosaici dorati, è la parte più visitata.",
+      "hoursNote": "Le fasce indicano l'ultimo ingresso. Tutte le domeniche la Cappella Palatina è chiusa dalle 9:30 alle 11:00; martedì e mercoledì gli Appartamenti Reali non sono visitabili. Chiuso il 25 dicembre e il 1° gennaio. Chiusure e avvisi del mese sono sul sito della Fondazione.",
+      "priceNote": "Intero 19 € da giovedì a lunedì e nei festivi; martedì e mercoledì 15,50 €. Ridotti sul sito."
+    },
+    "cattedrale": {
+      "summary": "La cattedrale di Palermo, dove si sovrappongono stili di epoche diverse. Dall'Area Monumentale si visitano tesoro, cripta, tombe reali e tetti.",
+      "hoursNote": "Gli orari qui sopra sono quelli della cattedrale; la domenica si visita a fasce e la liturgia può limitare l'accesso.",
+      "priceNote": "Il biglietto dell'Area Monumentale va da 1 a 18 € secondo il percorso e si compra sul sito della Cattedrale.",
+      "areas": {
+        "monumentale": "Area Monumentale: tesoro, cripta, tombe reali e tetti"
+      }
+    },
+    "monreale-duomo": {
+      "summary": "Il Duomo di Monreale, nella cittadina sopra Palermo, fa parte del sito UNESCO ed è famoso per i suoi mosaici.",
+      "hoursNote": "La domenica mattina ci sono le messe (10:30 e 12:00): si visita dalle 14:00. Il chiostro ha orari e biglietto propri.",
+      "areas": {
+        "chiostro": "Chiostro: biglietto proprio, gratuito la prima domenica del mese"
+      }
+    },
+    "teatro-massimo": {
+      "summary": "Il grande teatro lirico di Palermo, che si visita con una visita guidata di circa 40 minuti.",
+      "hoursNote": "Ultimo ingresso alle 17:20 da novembre a marzo, alle 18:20 da aprile a ottobre.",
+      "priceNote": "Intero 14 €, under 26 7 €, residenti a Palermo 4 €, gratis sotto i 6 anni. Cumulativo col Palazzo Butera 19 €."
+    },
+    "abatellis": {
+      "summary": "La galleria regionale d'arte di Palermo, ospitata in un palazzo quattrocentesco della Kalsa."
+    },
+    "salinas": {
+      "summary": "Il museo archeologico regionale di Palermo, nel cuore del centro storico.",
+      "priceNote": "Intero 8 €. Cumulativo con Orto botanico e Museo Doderlein 13 €."
+    },
+    "martorana": {
+      "summary": "Santa Maria dell'Ammiraglio, detta la Martorana, è una chiesa normanna di piazza Bellini e fa parte del sito UNESCO.",
+      "hoursNote": "Il Comune scrive «18:30 (18:00 in inverno)» senza date: qui si usa 18:00 tutto l'anno. La domenica si entra dalle 13:00.",
+      "priceNote": "Intero 4 € (3 € con il Circuito del Sacro); museo con cantoria 6 €."
+    },
+    "san-cataldo": {
+      "summary": "Piccola chiesa normanna dalle tre cupole rosse, in piazza Bellini, parte del sito UNESCO.",
+      "priceNote": "Intero 2,50 € (1,50 € con il Circuito del Sacro)."
+    },
+    "san-giovanni-eremiti": {
+      "summary": "Chiesa normanna con le cupole rosse e un piccolo chiostro-giardino, parte del sito UNESCO."
+    },
+    "catacombe-cappuccini": {
+      "summary": "Corridoi con i corpi mummificati dei secoli passati, nel convento dei Cappuccini. Una visita che impressiona."
+    },
+    "quattro-canti": {
+      "summary": "L'incrocio barocco tra via Maqueda e il Cassaro che divide il centro storico in quattro quartieri. Una piazza all'aperto, sempre accessibile."
+    },
+    "zisa": {
+      "summary": "Palazzo dei re normanni dalle forme arabe, nel parco della Zisa; fa parte del sito UNESCO.",
+      "priceNote": "Intero 8 €. La prima domenica del mese è gratuito, ma solo con prenotazione su CoopCulture."
+    },
+    "orto-botanico": {
+      "summary": "Il giardino botanico dell'Università di Palermo, tra Kalsa e Villa Giulia.",
+      "hoursNote": "Apre alle 9 (domenica e festivi alle 10); l'ultimo ingresso è un'ora prima della chiusura. Chiude alle 17 da novembre a febbraio, alle 18 a marzo e a ottobre, alle 19 ad aprile, alle 20 da maggio ad agosto; per settembre la fonte non dà l'orario.",
+      "priceNote": "Intero 8 €, ridotto 5 €, gratis sotto i 6 anni. Cumulativo con lo Steri 12 €."
+    },
+    "steri": {
+      "summary": "Palazzo trecentesco di piazza Marina, oggi sede dell'Università, che si visita con visita guidata.",
+      "priceNote": "Intero 8 €. Cumulativo con l'Orto botanico 12 €."
+    },
+    "gam": {
+      "summary": "La Galleria d'Arte Moderna di Palermo, in via Sant'Anna."
+    },
+    "marionette": {
+      "summary": "Il museo delle marionette e dell'opera dei pupi, con pezzi di tutto il mondo. Gli spettacoli hanno orari propri, sul sito del museo.",
+      "priceNote": "5 €; 10 € con spettacolo."
+    },
+    "ponte-ammiraglio": {
+      "summary": "Il ponte normanno del XII secolo, parte del sito UNESCO. Si guarda da fuori, a ogni ora."
+    },
+    "palazzina-cinese": {
+      "summary": "Villa reale dell'Ottocento nel parco della Favorita. Aperta solo alcuni giorni: la domenica solo la prima del mese, gratis."
+    },
+    "santa-cita": {
+      "summary": "Oratorio barocco con gli stucchi di Giacomo Serpotta. Chiuso il martedì.",
+      "priceNote": "6 €: biglietto cumulativo con l'Oratorio del Rosario in San Domenico (sconto di 1 € col Circuito del Sacro)."
+    }
+  }
+}

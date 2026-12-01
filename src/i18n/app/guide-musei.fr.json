@@ -1,1 +1,154 @@
-{}
+{
+  "filters": {
+    "label": "Filtrer les lieux",
+    "all": "Tous",
+    "church": "Églises",
+    "museum": "Musées",
+    "palace": "Palais et théâtres",
+    "site": "Autres lieux",
+    "unesco": "UNESCO",
+    "openNow": "Ouverts maintenant"
+  },
+  "list": {
+    "title": "Lieux",
+    "description": "Horaires et tarifs tirés de la liste officielle de la Ville de Palerme (mise à jour le 9 septembre 2026) et, quand elles sont plus précises, des pages des lieux. Les jours fériés, les horaires changent : demandez au lieu.",
+    "mapLabel": "Carte des lieux de culture de Palerme et Monreale",
+    "count": "{count, plural, one {# lieu} other {# lieux}}",
+    "empty": "Aucun lieu avec ces filtres.",
+    "reset": "Retirer les filtres",
+    "unesco": "Palerme arabo-normande et cathédrales de Cefalù et Monreale (UNESCO)"
+  },
+  "status": {
+    "openUntilLast": "Ouvert jusqu'à {until} · dernière entrée {last}",
+    "lastEntryUntil": "Dernière entrée à {time}",
+    "lastEntryPassed": "Dernière entrée passée · ferme à {time}",
+    "verifyHoliday": "Jour férié : l'horaire change, demandez au lieu ou consultez le site officiel",
+    "verifySeason": "Horaire de cette période non indiqué : vérifiez sur le site officiel",
+    "closedVerifyNext": "Fermé · {day} : horaire à vérifier",
+    "always": "Toujours accessible",
+    "verifySeasonShort": "à vérifier"
+  },
+  "badge": {
+    "unesco": "UNESCO",
+    "freeToday": "Gratuit aujourd'hui",
+    "freeTodayBooking": "Gratuit aujourd'hui, sur réservation"
+  },
+  "price": {
+    "free": "Entrée gratuite",
+    "paid": "Plein tarif {price}",
+    "range": "De {from} à {to}"
+  },
+  "actions": {
+    "tickets": "Billets officiels",
+    "week": "Horaires de la semaine",
+    "weekHide": "Masquer les horaires",
+    "closedDay": "fermé",
+    "parts": "Aussi ici, avec horaires et billet propres"
+  },
+  "itinerary": {
+    "title": "Une demi-journée à pied",
+    "description": "Deux parcours dans l'ordre de visite. Les distances sont à vol d'oiseau ; l'état de chaque étape est celui d'à présent.",
+    "legDistance": "environ {distance} depuis l'étape précédente",
+    "closedStops": "{count, plural, one {# étape fermée en ce moment} other {# étapes fermées en ce moment}}",
+    "allOpen": "Toutes les étapes sont ouvertes en ce moment",
+    "total": "Environ {distance} au total, à vol d'oiseau",
+    "arabo-normanno": {
+      "title": "Palerme arabo-normande",
+      "description": "Du Palazzo dei Normanni à la Martorana : les monuments UNESCO du centre, plus le carrefour des Quattro Canti."
+    },
+    "kalsa": {
+      "title": "Musées de la Kalsa",
+      "description": "De la Galerie d'art moderne au Jardin botanique, en passant par le Steri, les Marionnettes et Abatellis."
+    }
+  },
+  "freeSunday": {
+    "title": "Dimanches gratuits",
+    "body": "Chaque premier dimanche du mois, l'entrée est gratuite dans les lieux ci-dessous (source : Ville de Palerme). Prochain : {date}.",
+    "todayTitle": "Aujourd'hui, c'est le premier dimanche du mois",
+    "todayBody": "Entrée gratuite dans les lieux ci-dessous.",
+    "booking": "À la Zisa, l'entrée n'est gratuite que sur réservation via CoopCulture.",
+    "notIncluded": "Le Palazzo dei Normanni, la cathédrale et le Teatro Massimo ne figurent pas dans la liste."
+  },
+  "places": {
+    "palazzo-normanni": {
+      "summary": "Résidence des rois normands, aujourd'hui siège de l'Assemblée régionale sicilienne. La chapelle Palatine, avec ses mosaïques dorées, est la partie la plus visitée.",
+      "hoursNote": "Les plages horaires sont les heures de dernière entrée. Chaque dimanche, la chapelle Palatine est fermée de 9h30 à 11h00 ; le mardi et le mercredi, les Appartements royaux ne se visitent pas. Fermé le 25 décembre et le 1er janvier. Les fermetures et avis du mois sont sur le site de la Fondation.",
+      "priceNote": "Plein tarif 19 € du jeudi au lundi et les jours fériés ; mardi et mercredi 15,50 €. Tarifs réduits sur le site."
+    },
+    "cattedrale": {
+      "summary": "La cathédrale de Palerme, où se superposent des styles de différentes époques. La Zone monumentale comprend le trésor, la crypte, les tombeaux royaux et les toits.",
+      "hoursNote": "Les horaires ci-dessus sont ceux de la cathédrale ; le dimanche, on la visite par plages et les offices peuvent limiter l'accès.",
+      "priceNote": "Le billet de la Zone monumentale va de 1 à 18 € selon le parcours et s'achète sur le site de la Cathédrale.",
+      "areas": {
+        "monumentale": "Zone monumentale : trésor, crypte, tombeaux royaux et toits"
+      }
+    },
+    "monreale-duomo": {
+      "summary": "Le Duomo de Monreale, dans la ville au-dessus de Palerme, fait partie du site UNESCO et est célèbre pour ses mosaïques.",
+      "hoursNote": "Le dimanche matin, il y a des messes (10h30 et 12h00) : on visite à partir de 14h00. Le cloître a ses propres horaires et son billet.",
+      "areas": {
+        "chiostro": "Cloître : billet propre, gratuit le premier dimanche du mois"
+      }
+    },
+    "teatro-massimo": {
+      "summary": "Le grand opéra de Palerme, que l'on visite avec une visite guidée d'environ 40 minutes.",
+      "hoursNote": "Dernière entrée à 17h20 de novembre à mars, à 18h20 d'avril à octobre.",
+      "priceNote": "Plein tarif 14 €, moins de 26 ans 7 €, résidents de Palerme 4 €, gratuit avant 6 ans. Combiné avec le Palazzo Butera 19 €."
+    },
+    "abatellis": {
+      "summary": "La galerie régionale d'art de Palerme, installée dans un palais du XVᵉ siècle de la Kalsa."
+    },
+    "salinas": {
+      "summary": "Le musée archéologique régional de Palerme, au cœur du centre historique.",
+      "priceNote": "Plein tarif 8 €. Combiné avec le Jardin botanique et le musée Doderlein 13 €."
+    },
+    "martorana": {
+      "summary": "Santa Maria dell'Ammiraglio, dite la Martorana, est une église normande de la piazza Bellini et fait partie du site UNESCO.",
+      "hoursNote": "La Ville écrit «18h30 (18h00 en hiver)» sans dates : ici on utilise 18h00 toute l'année. Le dimanche, on entre à partir de 13h00.",
+      "priceNote": "Plein tarif 4 € (3 € avec le Circuito del Sacro) ; musée avec tribune 6 €."
+    },
+    "san-cataldo": {
+      "summary": "Petite église normande aux trois coupoles rouges, piazza Bellini, qui fait partie du site UNESCO.",
+      "priceNote": "Plein tarif 2,50 € (1,50 € avec le Circuito del Sacro)."
+    },
+    "san-giovanni-eremiti": {
+      "summary": "Église normande aux coupoles rouges et petit cloître-jardin, partie du site UNESCO."
+    },
+    "catacombe-cappuccini": {
+      "summary": "Des couloirs avec les corps momifiés des siècles passés, dans le couvent des Capucins. Une visite impressionnante."
+    },
+    "quattro-canti": {
+      "summary": "Le carrefour baroque entre la via Maqueda et le Cassaro, qui divise le centre historique en quatre quartiers. Une place en plein air, toujours accessible."
+    },
+    "zisa": {
+      "summary": "Palais des rois normands aux formes arabes, dans le parc de la Zisa ; il fait partie du site UNESCO.",
+      "priceNote": "Plein tarif 8 €. Gratuit le premier dimanche du mois, mais uniquement sur réservation via CoopCulture."
+    },
+    "orto-botanico": {
+      "summary": "Le jardin botanique de l'Université de Palerme, entre la Kalsa et la Villa Giulia.",
+      "hoursNote": "Ouvre à 9h (10h le dimanche et les jours fériés) ; la dernière entrée est une heure avant la fermeture. Ferme à 17h de novembre à février, à 18h en mars et octobre, à 19h en avril, à 20h de mai à août ; pour septembre, la source ne donne pas l'horaire.",
+      "priceNote": "Plein tarif 8 €, réduit 5 €, gratuit avant 6 ans. Combiné avec le Steri 12 €."
+    },
+    "steri": {
+      "summary": "Palais du XIVᵉ siècle de la piazza Marina, aujourd'hui siège de l'Université, qui se visite avec une visite guidée.",
+      "priceNote": "Plein tarif 8 €. Combiné avec le Jardin botanique 12 €."
+    },
+    "gam": {
+      "summary": "La Galerie d'art moderne de Palerme, via Sant'Anna."
+    },
+    "marionette": {
+      "summary": "Le musée des marionnettes et de l'opera dei pupi, avec des pièces du monde entier. Les spectacles ont leurs propres horaires, sur le site du musée.",
+      "priceNote": "5 € ; 10 € avec spectacle."
+    },
+    "ponte-ammiraglio": {
+      "summary": "Le pont normand du XIIᵉ siècle, partie du site UNESCO. On le regarde de l'extérieur, à toute heure."
+    },
+    "palazzina-cinese": {
+      "summary": "Villa royale du XIXᵉ siècle dans le parc de la Favorita. Ouverte seulement certains jours : le dimanche, uniquement le premier du mois, gratuit."
+    },
+    "santa-cita": {
+      "summary": "Oratoire baroque aux stucs de Giacomo Serpotta. Fermé le mardi.",
+      "priceNote": "6 € : billet combiné avec l'Oratorio del Rosario in San Domenico (1 € de moins avec le Circuito del Sacro)."
+    }
+  }
+}

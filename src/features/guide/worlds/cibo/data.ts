@@ -107,7 +107,7 @@ export const DISHES: Dish[] = [
     kind: 'street',
     warnings: ['gluten', 'fried'],
     variantWarnings: ['meat', 'dairy', 'nuts', 'fish'],
-    when: ['anytime', 'santaLucia'],
+    when: ['santaLucia'],
     pat: true,
     sources: [
       wiki('Arancino'),
