@@ -1,6 +1,3 @@
-// Area B — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { DepositScreen } from '@/features/booking/screens/DepositScreen';
 
-export default function PagamentoBookingIdScreen() {
-  return <Placeholder route="pagamento/[bookingId]" titleKey="routes.payment" />;
-}
+export default DepositScreen;

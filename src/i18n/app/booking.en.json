@@ -3,7 +3,9 @@
     "title": "Home not available",
     "body": "This home can no longer be booked. Please choose another one."
   },
-  "house": { "photo": "Photo of {title}" },
+  "house": {
+    "photo": "Photo of {title}"
+  },
   "availability": {
     "failed": "We can't show the booked nights. We'll check them again when you send your request.",
     "reload": "Reload the calendar"
@@ -40,6 +42,7 @@
     "stays": "Go to my stays"
   },
   "deposit": {
+    "invalidTitle": "Invalid link",
     "copyField": "Copy {field}",
     "copiedField": "{field}: copied",
     "copyIban": "Copy the IBAN",

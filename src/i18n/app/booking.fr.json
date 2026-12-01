@@ -3,7 +3,9 @@
     "title": "Logement indisponible",
     "body": "Ce logement ne peut plus être réservé. Choisissez-en un autre."
   },
-  "house": { "photo": "Photo de {title}" },
+  "house": {
+    "photo": "Photo de {title}"
+  },
   "availability": {
     "failed": "Impossible d'afficher les nuits occupées. Nous les vérifierons à l'envoi de votre demande.",
     "reload": "Recharger le calendrier"
@@ -40,6 +42,7 @@
     "stays": "Voir mes séjours"
   },
   "deposit": {
+    "invalidTitle": "Lien non valide",
     "copyField": "Copier : {field}",
     "copiedField": "{field} : copié",
     "copyIban": "Copier l'IBAN",

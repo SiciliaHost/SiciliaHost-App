@@ -3,7 +3,9 @@
     "title": "Dom niedostępny",
     "body": "Tego domu nie można już zarezerwować. Wybierz inny."
   },
-  "house": { "photo": "Zdjęcie: {title}" },
+  "house": {
+    "photo": "Zdjęcie: {title}"
+  },
   "availability": {
     "failed": "Nie możemy pokazać zajętych nocy. Sprawdzimy je ponownie przy wysyłaniu prośby.",
     "reload": "Wczytaj kalendarz ponownie"
@@ -40,6 +42,7 @@
     "stays": "Przejdź do moich pobytów"
   },
   "deposit": {
+    "invalidTitle": "Nieprawidłowy link",
     "copyField": "Kopiuj: {field}",
     "copiedField": "{field}: skopiowano",
     "copyIban": "Kopiuj numer IBAN",

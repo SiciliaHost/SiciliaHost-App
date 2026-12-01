@@ -1,6 +1,3 @@
-// Area B — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { RequestSentScreen } from '@/features/booking/screens/RequestSentScreen';
 
-export default function PrenotazioneInviataScreen() {
-  return <Placeholder route="prenotazione-inviata" titleKey="routes.requestSent" />;
-}
+export default RequestSentScreen;
