@@ -8,7 +8,7 @@ import { spacing } from '@/theme';
 
 import { Header } from './Header';
 import { Logo } from './Logo';
-import { Screen, TAB_EDGES } from './Screen';
+import { Screen } from './Screen';
 import { AppText } from './Text';
 
 export interface PlaceholderProps {
@@ -22,7 +22,13 @@ export interface PlaceholderProps {
 export function Placeholder({ route, titleKey, tab = false, logo = false }: PlaceholderProps) {
   const t = useTranslations('app.core' as never) as (key: string) => string;
   return (
-    <Screen testID={`route:${route}`} edges={tab ? TAB_EDGES : undefined} header={<Header title={t(titleKey)} back={!tab} />}>
+    // Le schede principali non hanno intestazione: il titolo è la prima riga del contenuto.
+    <Screen testID={`route:${route}`} header={tab ? undefined : <Header title={t(titleKey)} />}>
+      {tab ? (
+        <AppText variant="title" accessibilityRole="header">
+          {t(titleKey)}
+        </AppText>
+      ) : null}
       <View style={styles.body}>
         {logo ? <Logo size={96} wordmark /> : null}
         <AppText color="ombra70" align="center">

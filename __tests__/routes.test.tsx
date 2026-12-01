@@ -3,6 +3,7 @@
 // testID="route:<file>" sul contenitore, in ogni suo stato (anche mentre carica). Le aree NON
 // modificano questo file: qui tutto il backend è già finto e non risponde mai, quindi ogni
 // schermata resta in caricamento.
+import { userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
@@ -62,6 +63,10 @@ const ROUTES: [path: string, file: string][] = [
   ['/termini', 'termini'],
   ['/cookie', 'cookie'],
   ['/diventa-host', 'diventa-host'],
+  // Schermate di prova
+  ['/dev/mappa', 'dev/mappa'],
+  ['/dev/hub', 'dev/hub'],
+  ['/dev/barra', 'dev/barra'],
 ];
 
 // A cache fredda (CI, worktree appena creato) il primo render compila tutta l'app al volo e
@@ -74,12 +79,31 @@ describe('rotte', () => {
     expect(await screen.findByTestId(`route:${file}`)).toBeOnTheScreen();
   });
 
-  it('mostra la barra con le quattro schede', async () => {
+  it('mostra la barra con le quattro schede, e le schede principali non hanno intestazione', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     await screen.findByTestId('route:(tabs)/index');
-    for (const label of [/Explore/, /Events/, /Stays/, /Profile/]) {
-      expect(screen.getAllByRole('button', { name: label }).length + screen.queryAllByRole('tab', { name: label }).length).toBeGreaterThan(0);
-    }
+    for (const label of ['Explore', 'Events', 'Stays', 'Profile']) expect(screen.getByRole('tab', { name: label })).toBeOnTheScreen();
+    expect(screen.queryByRole('button', { name: 'Back' })).toBeNull();
+  });
+
+  it('toccando una voce della pillola si cambia scheda (con il router vero)', async () => {
+    await renderRouter('./src/app', { initialUrl: '/' });
+    await screen.findByTestId('route:(tabs)/index');
+    await userEvent.press(screen.getByRole('tab', { name: 'Events' }));
+    expect(await screen.findByTestId('route:(tabs)/eventi')).toBeOnTheScreen();
+    expect(screen).toHavePathname('/eventi');
+    expect(screen.getByRole('tab', { name: 'Events' })).toBeSelected();
+  });
+
+  it('il menu a riquadri apre e chiude una sezione senza cambiare rotta', async () => {
+    await renderRouter('./src/app', { initialUrl: '/dev/hub' });
+    await screen.findByTestId('route:dev/hub');
+    await userEvent.press(screen.getByRole('button', { name: /^Wi-Fi/ }));
+    expect(screen.getByText('Rete: Casa-di-prova')).toBeOnTheScreen();
+    expect(screen).toHavePathname('/dev/hub');
+    await userEvent.press(screen.getByRole('button', { name: 'Back' }));
+    expect(screen.getByRole('button', { name: /^Wi-Fi/ })).toBeOnTheScreen();
+    expect(screen).toHavePathname('/dev/hub');
   });
 
   it('un percorso sconosciuto mostra la pagina «non trovata» tradotta', async () => {
