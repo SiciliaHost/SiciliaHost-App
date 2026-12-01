@@ -1,0 +1,82 @@
+// Ogni riga della tabella §6 della specifica deve avere la sua rotta. Il test monta le rotte
+// VERE di src/app. Le aree sostituiscono i segnaposto: quando una schermata cambia, deve
+// conservare testID="route:<file>" sul contenitore (o l'area aggiorna la sua riga qui).
+import { renderRouter, screen } from 'expo-router/testing-library';
+
+jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
+jest.mock('@/api/firebase', () => ({
+  accountAuth: () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' }),
+  guestHubAuth: () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' }),
+}));
+jest.mock('firebase/auth', () => ({
+  onAuthStateChanged: (_auth: unknown, next: (user: null) => void) => {
+    next(null);
+    return () => undefined;
+  },
+  signOut: async () => undefined,
+}));
+
+const ROUTES: [path: string, file: string][] = [
+  // Area A
+  ['/', '(tabs)/index'],
+  ['/search', 'search'],
+  ['/zona/palermo-kalsa', 'zona/[slug]'],
+  ['/casa/abc', 'casa/[id]'],
+  // Area B
+  ['/prenota/abc', 'prenota/[id]'],
+  ['/prenotazione-inviata', 'prenotazione-inviata'],
+  ['/pagamento/b1?t=segreto', 'pagamento/[bookingId]'],
+  // Area C
+  ['/accedi', 'accedi'],
+  ['/registrati', 'registrati'],
+  ['/soggiorni', '(tabs)/soggiorni'],
+  ['/profilo', '(tabs)/profilo'],
+  ['/messaggi', 'messaggi/index'],
+  ['/messaggi/c1', 'messaggi/[id]'],
+  ['/messaggi/nuovo?casa=abc', 'messaggi/nuovo'],
+  // Area D
+  ['/hub/b1', 'hub/[bookingId]'],
+  ['/guest/CODICE', 'guest/[code]'],
+  ['/eventi', '(tabs)/eventi'],
+  ['/eventi/e1', 'eventi/[id]'],
+  ['/eventi/proponi', 'eventi/proponi'],
+  ['/esperienze', 'esperienze'],
+  ['/assistenza', 'assistenza'],
+  ['/privacy', 'privacy'],
+  ['/termini', 'termini'],
+  ['/cookie', 'cookie'],
+  ['/diventa-host', 'diventa-host'],
+];
+
+describe('rotte', () => {
+  it.each(ROUTES)('%s apre %s', async (path, file) => {
+    await renderRouter('./src/app', { initialUrl: path });
+    expect(await screen.findByTestId(`route:${file}`)).toBeOnTheScreen();
+  });
+
+  it('mostra la barra con le quattro schede', async () => {
+    await renderRouter('./src/app', { initialUrl: '/' });
+    await screen.findByTestId('route:(tabs)/index');
+    for (const label of [/Explore/, /Events/, /Stays/, /Profile/]) {
+      expect(screen.getAllByRole('button', { name: label }).length + screen.queryAllByRole('tab', { name: label }).length).toBeGreaterThan(0);
+    }
+  });
+
+  it('un percorso sconosciuto mostra la pagina «non trovata» tradotta', async () => {
+    await renderRouter('./src/app', { initialUrl: '/non-esiste' });
+    expect(await screen.findByTestId('route:+not-found')).toBeOnTheScreen();
+    expect(screen.getByText('Page not found')).toBeOnTheScreen();
+  });
+
+  it('dev/formati mostra plurali, data, prezzo e stato di Auth in it ed en', async () => {
+    await renderRouter('./src/app', { initialUrl: '/dev/formati' });
+    await screen.findByTestId('route:dev/formati');
+    for (const text of ['1 notte · 3 notti', '1 night · 3 nights']) expect(screen.getByText(text)).toBeOnTheScreen();
+    expect(screen.getByText(/martedì 1 dicembre 2026.*19:30/)).toBeOnTheScreen();
+    expect(screen.getByText(/Tuesday, December 1, 2026.*07:30\sPM/)).toBeOnTheScreen();
+    expect(screen.getByText(/^1234,50\s€$/)).toBeOnTheScreen();
+    expect(screen.getByText('€1,234.50')).toBeOnTheScreen();
+    expect(await screen.findAllByText(/persistenza LOCAL · nessun utente/)).toHaveLength(2);
+    expect(screen.getByText(/AsyncStorage: scrittura e lettura OK/)).toBeOnTheScreen();
+  });
+});
