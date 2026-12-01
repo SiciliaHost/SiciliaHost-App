@@ -14,7 +14,8 @@ type Shape = string | ['o' | '•', number, number, number] | ['□', number, nu
 
 type ExtraName =
   | 'kitchen' | 'tv' | 'fridge' | 'freezer' | 'oven' | 'stove' | 'microwave' | 'coffee'
-  | 'van' | 'share' | 'minus' | 'plus' | 'filters' | 'chevron';
+  | 'van' | 'share' | 'minus' | 'plus' | 'filters' | 'chevron'
+  | 'sky-clear' | 'sky-partly' | 'sky-partly-night' | 'sky-cloudy' | 'sky-fog' | 'sky-rain' | 'sky-sleet' | 'sky-snow' | 'sky-thunder';
 
 export type DrawingName = HouseIconName | AmenityKey | ExtraName;
 
@@ -22,6 +23,9 @@ const sleeperBed = (left: number, right: number): Shape[] => [
   `M${left} 19v-7.5A1.5 1.5 0 0 1 ${left + 1.5} 10h${right - left - 3}a1.5 1.5 0 0 1 1.5 1.5V19M${left} 15h${right - left}`,
   `M${left + 2} 10V6.5A1.5 1.5 0 0 1 ${left + 3.5} 5h${right - left - 7}A1.5 1.5 0 0 1 ${right - 2} 6.5V10`,
 ];
+
+// Il meteo: una nuvola sola, in alto (sotto c'è posto per pioggia, neve, fulmine) e un punto Sole.
+const CLOUD_UP = 'M7.5 15A4 4 0 0 1 7 7.1 5.5 5.5 0 0 1 17.6 6.3 4.35 4.35 0 0 1 17 15Z';
 
 const DRAWINGS: Record<DrawingName, Shape[]> = {
   guests: [['o', 9, 8, 3.2], 'M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5', 'M15.5 5.2a3 3 0 0 1 0 5.6M17.5 13.8c2 .6 3.5 2.4 3.5 5.2', ['•', 9, 8, 1]],
@@ -86,6 +90,15 @@ const DRAWINGS: Record<DrawingName, Shape[]> = {
   plus: ['M6 12h12M12 6v12'],
   filters: ['M4 7h10M18 7h2M4 17h2M10 17h10', ['o', 16, 7, 2], ['o', 8, 17, 2]],
   chevron: ['M6 9.500 12 15.500l6-6'],
+  'sky-clear': [['o', 12, 12, 4], 'M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4', ['•', 12, 12, 1.2]],
+  'sky-partly': [['o', 8, 8, 2.8], 'M8 2.5v1.2M2.5 8h1.2M4.1 4.1l.9.9M11.9 4.1 11 5', 'M9.5 19.5a3.5 3.5 0 0 1-.4-6.97 4.8 4.8 0 0 1 9.2 1.2 3.6 3.6 0 0 1-.8 5.77Z', ['•', 8, 8, 1]],
+  'sky-partly-night': ['M10 3.2a4.3 4.3 0 1 0 5.3 6.2A3.6 3.6 0 0 1 10 3.2Z', 'M9.5 19.5a3.5 3.5 0 0 1-.4-6.97 4.8 4.8 0 0 1 9.2 1.2 3.6 3.6 0 0 1-.8 5.77Z', ['•', 14, 4.5, 0.9]],
+  'sky-cloudy': ['M7.5 19A4.5 4.5 0 0 1 7 10.1 6 6 0 0 1 18.6 9.2 4.9 4.9 0 0 1 17.5 19Z', ['•', 12, 14.5, 1.1]],
+  'sky-fog': [CLOUD_UP, 'M4 18h16M7 21.5h10', ['•', 12, 11, 1]],
+  'sky-rain': [CLOUD_UP, 'M8 18.5 7 21.5M12 18.5l-1 3M16 18.5l-1 3', ['•', 12, 11, 1]],
+  'sky-sleet': [CLOUD_UP, 'M8 18.5 7 21.5M16 18.5l-1 3M12 19.5h.01M12 22h.01', ['•', 12, 11, 1]],
+  'sky-snow': [CLOUD_UP, 'M8 19h.01M12 21.5h.01M16 19h.01M10 21.8h.01M14 19.2h.01', ['•', 12, 11, 1]],
+  'sky-thunder': [CLOUD_UP, 'M12.8 16 10 20h3.8l-2 3', ['•', 12, 11, 1]],
 };
 
 export interface DrawingProps {

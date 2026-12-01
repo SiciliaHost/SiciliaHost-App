@@ -11,6 +11,7 @@ import { PropertyCard } from '../components/PropertyCard';
 import { SearchPill } from '../components/SearchPill';
 import { SearchSheet } from '../components/SearchSheet';
 import { zonesOf } from '../components/CatalogueSearchSheet';
+import { WeatherStrip } from '../components/WeatherStrip';
 import { WhyBookHere } from '../components/WhyBookHere';
 import { ZoneLinks } from '../components/ZoneLinks';
 import { useCatalogue } from '../data';
@@ -57,6 +58,7 @@ export function HomeScreen() {
         {home('title')}
       </AppText>
       <SearchPill query={{}} onPress={() => setSearching(true)} />
+      <WeatherStrip />
 
       {catalogue.status === 'loading' ? <LoadingState rows={2} /> : null}
       {catalogue.status === 'error' ? <ErrorState error={catalogue.error} onRetry={catalogue.retry} /> : null}

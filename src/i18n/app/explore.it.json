@@ -26,5 +26,24 @@
     "areaPreview": "Area approssimata sulla mappa",
     "photoCount": "Foto {current} di {total}",
     "availabilityMissing": "Date occupate non caricate"
+  },
+  "weather": {
+    "title": "Meteo a Palermo",
+    "sky": {
+      "clear": "Sereno",
+      "partly": "Poco nuvoloso",
+      "cloudy": "Nuvoloso",
+      "fog": "Nebbia",
+      "rain": "Pioggia",
+      "sleet": "Pioggia e neve",
+      "snow": "Neve",
+      "thunder": "Temporale"
+    },
+    "range": "Min {min}° · Max {max}°",
+    "place": "Palermo · {sky}",
+    "attribution": "Dati: MET Norway",
+    "summary": "Meteo a Palermo: adesso {temperature} gradi, {sky}. Oggi minima {min}, massima {max}.",
+    "dayLabel": "{day}: {sky}, minima {min}, massima {max}",
+    "dayNoSky": "{day}: minima {min}, massima {max}"
   }
 }

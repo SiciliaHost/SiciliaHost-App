@@ -26,5 +26,24 @@
     "areaPreview": "Zone approximative sur la carte",
     "photoCount": "Photo {current} sur {total}",
     "availabilityMissing": "Dates occupées non chargées"
+  },
+  "weather": {
+    "title": "Météo à Palerme",
+    "sky": {
+      "clear": "Dégagé",
+      "partly": "Peu nuageux",
+      "cloudy": "Nuageux",
+      "fog": "Brouillard",
+      "rain": "Pluie",
+      "sleet": "Pluie et neige",
+      "snow": "Neige",
+      "thunder": "Orage"
+    },
+    "range": "Min {min}° · Max {max}°",
+    "place": "Palerme · {sky}",
+    "attribution": "Données : MET Norway",
+    "summary": "Météo à Palerme : {temperature} degrés actuellement, {sky}. Aujourd'hui minimum {min}, maximum {max}.",
+    "dayLabel": "{day} : {sky}, minimum {min}, maximum {max}",
+    "dayNoSky": "{day} : minimum {min}, maximum {max}"
   }
 }

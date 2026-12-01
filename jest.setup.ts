@@ -32,3 +32,7 @@ jest.mock('expo-blur', () => {
   const { View } = require('react-native');
   return { BlurView: (props: Record<string, unknown>) => createElement(View, { testID: 'blur', ...props }) };
 });
+
+// Il meteo di Palermo (MET Norway): nei test non si chiama mai la rete vera. La promessa non si
+// risolve, come il resto del backend finto; i test del meteo la sostituiscono con un loro `jest.mock`.
+jest.mock('@/features/explore/weather/source', () => ({ weather: { get: () => new Promise(() => undefined) } }));
