@@ -125,7 +125,8 @@ export function ProfileView({ testID }: { testID: string }) {
       testID={testID}
       sections={sections}
       header={<ProfileHeader deleted={deleted} />}
-      open={open}
+      // Uscito l'utente, una sezione che richiede l'account non resta aperta in memoria.
+      open={user || open === 'language' || open === 'info' ? open : null}
       onOpenChange={(key) => {
         // «Diventa host» è una rotta dell'area D: il riquadro apre quella, non una sezione.
         if (key === 'host') router.push('/diventa-host');

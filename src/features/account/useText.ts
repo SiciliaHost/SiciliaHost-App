@@ -19,7 +19,8 @@ export function useDates() {
   return {
     day,
     shortDay,
-    longDay: (iso: string) => format.dateTime(isoToDate(iso), { dateStyle: 'long', timeZone: 'UTC' }),
+    // Opzioni esplicite: dateStyle non è verificato su Hermes.
+    longDay: (iso: string) => format.dateTime(isoToDate(iso), { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }),
     range: (from: string, to: string) => `${shortDay(from)} – ${day(to)}`,
     // Un istante (epoch ms), nel fuso di Roma impostato dal provider.
     time: (ms: number) => format.dateTime(new Date(ms), { hour: '2-digit', minute: '2-digit' }),
