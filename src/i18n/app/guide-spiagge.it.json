@@ -1,0 +1,105 @@
+{
+  "title": "Spiagge",
+  "subtitle": "Dove fare il bagno vicino a Palermo e oltre.",
+  "filters": {
+    "label": "Filtra le spiagge",
+    "groundTitle": "Fondo",
+    "transitTitle": "Come arrivi",
+    "sabbia": "Sabbia",
+    "ciottoli": "Ciottoli",
+    "scogli": "Scogli",
+    "any": "Tutte",
+    "train": "In treno",
+    "bus": "In autobus",
+    "carOnly": "Solo in auto",
+    "reserve": "In una riserva",
+    "reset": "Azzera i filtri"
+  },
+  "list": {
+    "count": "{count, plural, one {# spiaggia} other {# spiagge}}",
+    "empty": "Nessuna spiaggia con questi filtri.",
+    "emptyHint": "Prova a toglierne uno."
+  },
+  "card": {
+    "distance": "Circa {km} km in linea d’aria",
+    "roadKm": "{km} km su strada",
+    "fullDay": "Ci vuole una giornata",
+    "reserve": "Riserva naturale"
+  },
+  "detail": {
+    "howToTitle": "Come arrivare",
+    "publicTransit": "Con i mezzi",
+    "car": "In auto",
+    "carDefault": "Il tempo in auto lo calcola l’app Mappe: apri la destinazione e scegli il percorso.",
+    "noPublic": "Le fonti che abbiamo letto non indicano mezzi pubblici: si va in auto.",
+    "linesLabel": "Linee {lines}",
+    "fullDayNote": "Qui serve una giornata: in linea d’aria sono circa {km} km da Palermo e la strada è più lunga. Il tempo esatto lo dice l’app Mappe, noi non lo stimiamo.",
+    "verifiedOn": "Dati controllati il {date}",
+    "sources": "Fonti"
+  },
+  "transit": {
+    "modes": {
+      "train": "Treno",
+      "bus": "Autobus",
+      "cableCar": "Funivia"
+    },
+    "notes": {
+      "coastLine": "Fermata sulla linea costiera: orari e avvisi sul sito Trenitalia.",
+      "regionalOnly": "Treni regionali: orari e avvisi sul sito Trenitalia.",
+      "check389": "Il servizio è stato sospeso e ripreso più volte: controlla prima di partire.",
+      "cableCarSeasonal": "Orari stagionali, con periodi di chiusura: controlla le date.",
+      "busOperators": "Aziende citate dalle fonti: {operators}."
+    }
+  },
+  "links": {
+    "site": "Sito ufficiale",
+    "timetable": "Orari e avvisi",
+    "tickets": "Biglietti e tariffe",
+    "howToGet": "Come arrivare",
+    "serviceNotice": "Avviso sul servizio"
+  },
+  "zingaro": {
+    "hours": "Aperta tutti i giorni dalle 8:00 alle 16:00.",
+    "prices": "Prezzi e modalità di pagamento: sul sito della riserva.",
+    "entrances": "Ingresso sud: a circa 1 km dal borgo di Scopello. Ingresso nord: a circa 12 km da San Vito Lo Capo.",
+    "water": "I pozzi e gli abbeveratoi hanno solo acqua non potabile: porta la tua.",
+    "trailsTitle": "I sentieri",
+    "trailLine": "{km} km · circa {hours} ore{oneWay}",
+    "oneWay": " (sola andata)",
+    "trails": {
+      "costiero": "Sentiero costiero, dall’ingresso sud all’ingresso nord",
+      "mezza-costa": "Sentiero di mezza costa, dall’ingresso nord alla Casa Forestale",
+      "alto": "Sentiero alto, dall’ingresso sud alla Casa Forestale",
+      "passo-del-lupo": "Sentiero Passo del Lupo, dall’ingresso nord a contrada Marinella"
+    }
+  },
+  "places": {
+    "mondello": {
+      "summary": "La baia più amata di Palermo: sabbia bianca e fine per circa 1,5 km tra Monte Pellegrino e Monte Gallo, con lo storico stabilimento liberty su palafitte.",
+      "car": "In auto: uscita A29 Tommaso Natale–Mondello, oppure dai viali del Parco della Favorita."
+    },
+    "sferracavallo": {
+      "summary": "Borgata marinara a nord di Mondello. A nord c’è la Baia del Corallo, fatta solo di scogli e scivoli naturali; a sud Barcarello."
+    },
+    "barcarello": {
+      "summary": "A sud di Sferracavallo, un litorale formato dall’accumulo di organismi marini (un reef), con un porticciolo."
+    },
+    "isola-delle-femmine": {
+      "summary": "Costa bassa e per lo più rocciosa, davanti all’isolotto con la torre e la riserva naturale gestita dalla LIPU."
+    },
+    "capo-zafferano": {
+      "summary": "Promontorio di calette rocciose: Cala dell’Osta, detta anche Tre Piscine o Cala del Cuore, e il Lido del Carabiniere. Alle spalle, l’area archeologica di Solunto.",
+      "car": "In auto sulla SS 113, subito dopo il bivio per Bagheria, poi verso Aspra e le indicazioni per Mongerbino."
+    },
+    "cefalu": {
+      "summary": "La spiaggia di sabbia del paese, sotto il centro storico con il duomo UNESCO e la rocca che lo domina. È a circa 70 km da Palermo."
+    },
+    "zingaro": {
+      "summary": "Calette di ciottoli sotto pareti di roccia, in una riserva da percorrere sui sentieri: le trovi lungo il sentiero costiero.",
+      "car": "In auto dall’A29: svincolo Castellammare del Golfo, poi SS 187 verso Trapani e, dopo circa 4 km, le indicazioni per Scopello."
+    },
+    "san-vito-lo-capo": {
+      "summary": "Tre chilometri di sabbia dorata sulla punta occidentale della Sicilia; a Castelluzzo ci sono calette tranquille per fare il bagno."
+    }
+  }
+}

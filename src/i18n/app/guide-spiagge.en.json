@@ -1,0 +1,105 @@
+{
+  "title": "Beaches",
+  "subtitle": "Where to swim near Palermo and further out.",
+  "filters": {
+    "label": "Filter beaches",
+    "groundTitle": "Shore",
+    "transitTitle": "How you get there",
+    "sabbia": "Sand",
+    "ciottoli": "Pebbles",
+    "scogli": "Rocks",
+    "any": "All",
+    "train": "By train",
+    "bus": "By bus",
+    "carOnly": "Car only",
+    "reserve": "In a nature reserve",
+    "reset": "Clear filters"
+  },
+  "list": {
+    "count": "{count, plural, one {# beach} other {# beaches}}",
+    "empty": "No beach matches these filters.",
+    "emptyHint": "Try removing one."
+  },
+  "card": {
+    "distance": "About {km} km as the crow flies",
+    "roadKm": "{km} km by road",
+    "fullDay": "Needs a full day",
+    "reserve": "Nature reserve"
+  },
+  "detail": {
+    "howToTitle": "Getting there",
+    "publicTransit": "By public transport",
+    "car": "By car",
+    "carDefault": "The Maps app works out the driving time: open the destination and pick the route.",
+    "noPublic": "The sources we read list no public transport here: you will need a car.",
+    "linesLabel": "Lines {lines}",
+    "fullDayNote": "Plan a full day: it is about {km} km from Palermo as the crow flies, and the road is longer. The Maps app gives the exact time; we do not estimate it.",
+    "verifiedOn": "Checked on {date}",
+    "sources": "Sources"
+  },
+  "transit": {
+    "modes": {
+      "train": "Train",
+      "bus": "Bus",
+      "cableCar": "Cable car"
+    },
+    "notes": {
+      "coastLine": "Stop on the coastal line: times and notices on the Trenitalia site.",
+      "regionalOnly": "Regional trains: times and notices on the Trenitalia site.",
+      "check389": "The service has been suspended and restored several times: check before you go.",
+      "cableCarSeasonal": "Seasonal hours with closure periods: check the dates.",
+      "busOperators": "Operators named by the sources: {operators}."
+    }
+  },
+  "links": {
+    "site": "Official site",
+    "timetable": "Times and notices",
+    "tickets": "Tickets and fares",
+    "howToGet": "Getting there",
+    "serviceNotice": "Service notice"
+  },
+  "zingaro": {
+    "hours": "Open every day from 8:00 to 16:00.",
+    "prices": "Prices and payment methods: on the reserve’s website.",
+    "entrances": "South entrance: about 1 km from the village of Scopello. North entrance: about 12 km from San Vito Lo Capo.",
+    "water": "Wells and drinking troughs hold non-drinkable water only: bring your own.",
+    "trailsTitle": "Trails",
+    "trailLine": "{km} km · about {hours} hours{oneWay}",
+    "oneWay": " (one way)",
+    "trails": {
+      "costiero": "Coastal trail, south entrance to north entrance",
+      "mezza-costa": "Mid-coast trail, north entrance to the Forestry House",
+      "alto": "High trail, south entrance to the Forestry House",
+      "passo-del-lupo": "Passo del Lupo trail, north entrance to Marinella"
+    }
+  },
+  "places": {
+    "mondello": {
+      "summary": "Palermo’s best-loved bay: fine white sand for about 1.5 km between Monte Pellegrino and Monte Gallo, with the historic Liberty-style bathing house on stilts.",
+      "car": "By car: A29 exit Tommaso Natale–Mondello, or through the Parco della Favorita avenues."
+    },
+    "sferracavallo": {
+      "summary": "A seaside district north of Mondello. To the north lies the Baia del Corallo, nothing but rocks and natural slipways; to the south, Barcarello."
+    },
+    "barcarello": {
+      "summary": "South of Sferracavallo, a shore built up by the accumulation of marine organisms (a reef), with a small harbour."
+    },
+    "isola-delle-femmine": {
+      "summary": "A low, mostly rocky coast facing the islet with its tower and the nature reserve run by LIPU."
+    },
+    "capo-zafferano": {
+      "summary": "A headland of rocky coves: Cala dell’Osta, also called Tre Piscine or Cala del Cuore, and the Lido del Carabiniere. Behind it, the archaeological site of Solunto.",
+      "car": "By car on the SS 113, just past the Bagheria turn-off, then towards Aspra and the signs for Mongerbino."
+    },
+    "cefalu": {
+      "summary": "The town’s sandy beach, below the old town with its UNESCO cathedral and the rock that towers over it. About 70 km from Palermo."
+    },
+    "zingaro": {
+      "summary": "Pebble coves under rock walls, in a reserve you explore on foot along its trails: you will find them along the coastal trail.",
+      "car": "By car from the A29: exit Castellammare del Golfo, then SS 187 towards Trapani and, after about 4 km, the signs for Scopello."
+    },
+    "san-vito-lo-capo": {
+      "summary": "Three kilometres of golden sand at Sicily’s western tip; at Castelluzzo there are quiet coves for swimming."
+    }
+  }
+}

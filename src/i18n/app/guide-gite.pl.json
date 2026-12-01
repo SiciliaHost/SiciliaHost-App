@@ -1,0 +1,173 @@
+{
+  "title": "Wycieczki jednodniowe",
+  "subtitle": "Z Palermo, tam i z powrotem w jeden dzień.",
+  "filters": {
+    "label": "Filtruj wycieczki",
+    "themeTitle": "Czego szukasz",
+    "commitmentTitle": "Ile masz czasu",
+    "any": "Wszystkie",
+    "half": "Pół dnia",
+    "full": "Cały dzień",
+    "reset": "Wyczyść filtry",
+    "themes": {
+      "storia": "Historia",
+      "mare": "Morze",
+      "natura": "Przyroda",
+      "ville": "Wille",
+      "borghi": "Miasteczka",
+      "archeologia": "Archeologia"
+    }
+  },
+  "list": {
+    "count": "{count, plural, one {# wycieczka} few {# wycieczki} many {# wycieczek} other {# wycieczki}}",
+    "empty": "Żadna wycieczka nie spełnia tych filtrów.",
+    "emptyHint": "Spróbuj jeden zdjąć."
+  },
+  "card": {
+    "distance": "Około {km} km w linii prostej",
+    "roadKm": "{km} km drogą",
+    "commitment": {
+      "half": "Pół dnia",
+      "full": "Cały dzień"
+    },
+    "advice": "Nasza rada, nie rozkład jazdy"
+  },
+  "detail": {
+    "seeTitle": "Co zobaczyć",
+    "howToTitle": "Jak dojechać",
+    "publicTransit": "Transportem publicznym",
+    "car": "Samochodem",
+    "carDefault": "Czas jazdy liczy aplikacja Mapy: otwórz cel i wybierz trasę.",
+    "noPublic": "Źródła, które przeczytaliśmy, nie podają transportu publicznego odpowiedniego na wycieczkę jednodniową: lepiej jechać samochodem.",
+    "linesLabel": "Linie {lines}",
+    "noDuration": "Czas przejazdu i rozkłady: na stronie oficjalnej, bo zmieniają się z sezonem.",
+    "itinerariesIn": "Dni, w których się pojawia",
+    "verifiedOn": "Dane sprawdzone {date}",
+    "beachLink": "Zobacz plażę",
+    "sources": "Źródła"
+  },
+  "timings": {
+    "cableCar": "Kolejka Trapani–Erice: przejazd {minutes} minut",
+    "trailCoastal": "Szlak nadmorski: około {minutes} minut w jedną stronę",
+    "trailMidCoast": "Szlak w połowie zbocza: około {minutes} minut",
+    "trailHigh": "Szlak górny: około {minutes} minut"
+  },
+  "transit": {
+    "modes": {
+      "train": "Pociąg",
+      "bus": "Autobus",
+      "cableCar": "Kolejka linowa"
+    },
+    "notes": {
+      "coastLine": "Przystanek na linii nadmorskiej: rozkłady i komunikaty na stronie Trenitalia.",
+      "regionalOnly": "Pociągi regionalne: rozkłady i komunikaty na stronie Trenitalia. W listopadzie 2026 RFI opublikowała komunikat o linii Palermo Centrale–Cefalù.",
+      "check389": "Kurs był kilka razy zawieszany i przywracany: sprawdź przed wyjazdem.",
+      "cableCarSeasonal": "Godziny sezonowe, z okresami zamknięcia: sprawdź daty.",
+      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}."
+    }
+  },
+  "links": {
+    "site": "Strona oficjalna",
+    "timetable": "Rozkład i komunikaty",
+    "tickets": "Bilety i ceny",
+    "howToGet": "Jak dojechać",
+    "serviceNotice": "Komunikat o kursowaniu"
+  },
+  "itinerariesTitle": "Gotowe pomysły na dzień",
+  "itinerariesNote": "To nasze propozycje, nie oficjalne rozkłady: otwórz linki, by sprawdzić godziny otwarcia i dojazd.",
+  "legKm": "Od pierwszego do ostatniego przystanku: około {km} km w linii prostej",
+  "parts": {
+    "mattina": "Rano",
+    "pomeriggio": "Po południu",
+    "giornata": "Cały dzień"
+  },
+  "itineraries": {
+    "cefaluIntera": {
+      "title": "Cefalù, cały dzień",
+      "text": "Katedra i skała, obiad w miasteczku, kąpiel po południu. Przed wyjazdem sprawdź ostatni pociąg powrotny."
+    },
+    "villeEMare": {
+      "title": "Wille i morze",
+      "text": "Rano wille w Bagherii; po południu morze przy Capo Zafferano, przy tej samej drodze SS 113."
+    },
+    "monrealeBagheria": {
+      "title": "Monreale i Bagheria",
+      "text": "Monreale rano, Bagheria po południu. Leżą po przeciwnych stronach Palermo: komunikacją publiczną potrzeba cierpliwości."
+    },
+    "ovest": {
+      "title": "Zingaro i Segesta",
+      "text": "Rezerwat zamykają o 16:00, więc jedź rano. Segesta po południu: sprawdź godzinę zamknięcia parku."
+    },
+    "trapaniErice": {
+      "title": "Erice i Trapani",
+      "text": "Rano Erice, kolejką linową z Trapani; po południu saliny i Muzeum Soli."
+    },
+    "corleone": {
+      "title": "Corleone i jego wąwozy",
+      "text": "Dzień na miasteczko i Gole del Drago, wzdłuż potoku Frattina."
+    }
+  },
+  "places": {
+    "monreale": {
+      "summary": "Katedra i zespół klasztorny ufundowane przez Wilhelma II, na liście UNESCO od 2015 roku razem z arabsko-normańskim Palermo i Cefalù. Tuż przy Palermo.",
+      "see": {
+        "duomo": "Katedra normańska",
+        "chiostro": "Krużganek zespołu klasztornego"
+      },
+      "car": "Leży tuż przy Palermo: samochodem to najkrótsza wycieczka."
+    },
+    "bagheria": {
+      "summary": "„Miasto willi”: szlacheckie rezydencje i muzeum sztuki kilka kilometrów od Palermo, ze stacją kolejową od 1863 roku.",
+      "see": {
+        "ville": "Szlacheckie wille",
+        "villaPalagonia": "Villa Palagonia",
+        "villaCattolica": "Villa Cattolica z muzeum poświęconym Renato Guttuso"
+      }
+    },
+    "cefalu": {
+      "summary": "Katedra z listy UNESCO, skała górująca nad centrum i piaszczysta plaża miasteczka. Około 70 km na wschód od Palermo.",
+      "see": {
+        "duomo": "Katedra",
+        "rocca": "Skała nad miasteczkiem",
+        "spiaggia": "Piaszczysta plaża miasteczka"
+      }
+    },
+    "corleone": {
+      "summary": "Miasteczko w głębi lądu z dwoma miejscami przyrodniczymi: wąwozem Gole del Drago i wodospadem Cascata delle Due Rocche.",
+      "see": {
+        "goleDelDrago": "Gole del Drago, z wyżłobieniami olbrzymów wzdłuż potoku Frattina",
+        "cascata": "Wodospad Cascata delle Due Rocche"
+      }
+    },
+    "erice": {
+      "summary": "Wioska na szczycie góry nad Trapani, z cyklopowymi murami i Zamkiem Wenus. Kolejka linowa jedzie około 10 minut.",
+      "see": {
+        "mura": "Cyklopowe mury Porta Carmine",
+        "castello": "Zamek Wenus",
+        "funivia": "Kolejka linowa z Trapani"
+      }
+    },
+    "segesta": {
+      "summary": "Świątynia dorycka z V wieku p.n.e. i teatr hellenistyczny z widokiem na zatokę.",
+      "see": {
+        "tempio": "Świątynia dorycka",
+        "teatro": "Teatr hellenistyczny"
+      }
+    },
+    "trapani-saline": {
+      "summary": "Rezerwat Saline di Trapani e Paceco, utworzony w 1995 roku i zarządzany przez WWF, z Muzeum Soli w Nubii.",
+      "see": {
+        "saline": "Saliny i rezerwat",
+        "museoSale": "Muzeum Soli w Nubii"
+      }
+    },
+    "zingaro": {
+      "summary": "Rezerwat do zwiedzania pieszo szlakami, z żwirowymi zatoczkami. Otwarty codziennie od 8:00 do 16:00, z dwoma wejściami: Scopello na południu, San Vito Lo Capo na północy.",
+      "see": {
+        "sentieri": "Cztery szlaki, od 7 do 13 km",
+        "cale": "Żwirowe zatoczki wzdłuż wybrzeża"
+      },
+      "car": "Z Palermo to cały dzień: wejście południowe jest około 1 km od Scopello, północne około 12 km od San Vito Lo Capo."
+    }
+  }
+}

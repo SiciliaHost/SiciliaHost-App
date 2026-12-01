@@ -1,0 +1,173 @@
+{
+  "title": "Gite in un giorno",
+  "subtitle": "Da Palermo, andata e ritorno in giornata.",
+  "filters": {
+    "label": "Filtra le gite",
+    "themeTitle": "Che cosa cerchi",
+    "commitmentTitle": "Quanto tempo hai",
+    "any": "Tutte",
+    "half": "Mezza giornata",
+    "full": "Giornata intera",
+    "reset": "Azzera i filtri",
+    "themes": {
+      "storia": "Storia",
+      "mare": "Mare",
+      "natura": "Natura",
+      "ville": "Ville",
+      "borghi": "Borghi",
+      "archeologia": "Archeologia"
+    }
+  },
+  "list": {
+    "count": "{count, plural, one {# gita} other {# gite}}",
+    "empty": "Nessuna gita con questi filtri.",
+    "emptyHint": "Prova a toglierne uno."
+  },
+  "card": {
+    "distance": "Circa {km} km in linea d’aria",
+    "roadKm": "{km} km su strada",
+    "commitment": {
+      "half": "Mezza giornata",
+      "full": "Giornata intera"
+    },
+    "advice": "Un nostro consiglio, non un orario"
+  },
+  "detail": {
+    "seeTitle": "Cosa vedere",
+    "howToTitle": "Come arrivare",
+    "publicTransit": "Con i mezzi",
+    "car": "In auto",
+    "carDefault": "Il tempo in auto lo calcola l’app Mappe: apri la destinazione e scegli il percorso.",
+    "noPublic": "Le fonti che abbiamo letto non indicano mezzi pubblici adatti a una gita in giornata: conviene l’auto.",
+    "linesLabel": "Linee {lines}",
+    "noDuration": "Durata e orari dei mezzi: li trovi sul sito, perché cambiano di stagione in stagione.",
+    "itinerariesIn": "Giornate che la comprendono",
+    "verifiedOn": "Dati controllati il {date}",
+    "beachLink": "Vedi la spiaggia",
+    "sources": "Fonti"
+  },
+  "timings": {
+    "cableCar": "Funivia Trapani–Erice: {minutes} minuti di corsa",
+    "trailCoastal": "Sentiero costiero: circa {minutes} minuti, sola andata",
+    "trailMidCoast": "Sentiero di mezza costa: circa {minutes} minuti",
+    "trailHigh": "Sentiero alto: circa {minutes} minuti"
+  },
+  "transit": {
+    "modes": {
+      "train": "Treno",
+      "bus": "Autobus",
+      "cableCar": "Funivia"
+    },
+    "notes": {
+      "coastLine": "Fermata sulla linea costiera: orari e avvisi sul sito Trenitalia.",
+      "regionalOnly": "Treni regionali: orari e avvisi sul sito Trenitalia. A novembre 2026 RFI ha pubblicato un avviso sulla linea Palermo Centrale–Cefalù.",
+      "check389": "Il servizio è stato sospeso e ripreso più volte: controlla prima di partire.",
+      "cableCarSeasonal": "Orari stagionali, con periodi di chiusura: controlla le date.",
+      "busOperators": "Aziende citate dalle fonti: {operators}."
+    }
+  },
+  "links": {
+    "site": "Sito ufficiale",
+    "timetable": "Orari e avvisi",
+    "tickets": "Biglietti e tariffe",
+    "howToGet": "Come arrivare",
+    "serviceNotice": "Avviso sul servizio"
+  },
+  "itinerariesTitle": "Giornate già pensate",
+  "itinerariesNote": "Sono nostre proposte, non orari ufficiali: apri i link per controllare aperture e mezzi.",
+  "legKm": "Tra la prima e l’ultima tappa: circa {km} km in linea d’aria",
+  "parts": {
+    "mattina": "Mattina",
+    "pomeriggio": "Pomeriggio",
+    "giornata": "Tutto il giorno"
+  },
+  "itineraries": {
+    "cefaluIntera": {
+      "title": "Cefalù, tutta la giornata",
+      "text": "Duomo e rocca, pranzo in paese, bagno nel pomeriggio. Prima di partire controlla l’ultimo treno di ritorno."
+    },
+    "villeEMare": {
+      "title": "Ville e mare",
+      "text": "La mattina le ville di Bagheria; il pomeriggio il mare di Capo Zafferano, che sta sulla stessa SS 113."
+    },
+    "monrealeBagheria": {
+      "title": "Monreale e Bagheria",
+      "text": "Monreale al mattino, Bagheria al pomeriggio. Stanno ai due lati opposti di Palermo: con i mezzi serve pazienza."
+    },
+    "ovest": {
+      "title": "Zingaro e Segesta",
+      "text": "La riserva chiude alle 16:00: ci vai la mattina. Segesta nel pomeriggio: controlla l’ora di chiusura del parco."
+    },
+    "trapaniErice": {
+      "title": "Erice e Trapani",
+      "text": "La mattina Erice, con la funivia da Trapani; il pomeriggio le saline e il Museo del Sale."
+    },
+    "corleone": {
+      "title": "Corleone e le sue gole",
+      "text": "Una giornata per il paese e le Gole del Drago, lungo il torrente Frattina."
+    }
+  },
+  "places": {
+    "monreale": {
+      "summary": "Il duomo e il complesso monastico voluti da Guglielmo II, patrimonio UNESCO dal 2015 con Palermo arabo-normanna e Cefalù. Sono alle porte di Palermo.",
+      "see": {
+        "duomo": "Il duomo normanno",
+        "chiostro": "Il chiostro del complesso monastico"
+      },
+      "car": "Sta alle porte di Palermo: in auto è la gita più breve."
+    },
+    "bagheria": {
+      "summary": "La «città delle ville»: residenze nobiliari e museo d’arte a pochi chilometri da Palermo, con la stazione dal 1863.",
+      "see": {
+        "ville": "Le ville nobiliari",
+        "villaPalagonia": "Villa Palagonia",
+        "villaCattolica": "Villa Cattolica, con il museo dedicato a Renato Guttuso"
+      }
+    },
+    "cefalu": {
+      "summary": "Il duomo UNESCO, la rocca che domina il centro e la spiaggia di sabbia del paese. Sta a circa 70 km a est di Palermo.",
+      "see": {
+        "duomo": "Il duomo",
+        "rocca": "La rocca sopra il paese",
+        "spiaggia": "La spiaggia di sabbia del paese"
+      }
+    },
+    "corleone": {
+      "summary": "Un paese dell’entroterra con due luoghi naturali: le Gole del Drago e la Cascata delle Due Rocche.",
+      "see": {
+        "goleDelDrago": "Le Gole del Drago, con le marmitte dei giganti lungo il torrente Frattina",
+        "cascata": "La Cascata delle Due Rocche"
+      }
+    },
+    "erice": {
+      "summary": "Borgo in cima al monte sopra Trapani, con le mura ciclopiche e il Castello di Venere. Ci si sale in funivia in circa 10 minuti.",
+      "see": {
+        "mura": "Le mura ciclopiche di Porta Carmine",
+        "castello": "Il Castello di Venere",
+        "funivia": "La funivia da Trapani"
+      }
+    },
+    "segesta": {
+      "summary": "Il tempio dorico del V secolo a.C. e il teatro di età ellenistica con la vista sul golfo.",
+      "see": {
+        "tempio": "Il tempio dorico",
+        "teatro": "Il teatro ellenistico"
+      }
+    },
+    "trapani-saline": {
+      "summary": "La riserva delle Saline di Trapani e Paceco, istituita nel 1995 e gestita dal WWF, con il Museo del Sale a Nubia.",
+      "see": {
+        "saline": "Le saline e la riserva",
+        "museoSale": "Il Museo del Sale, a Nubia"
+      }
+    },
+    "zingaro": {
+      "summary": "Una riserva da percorrere a piedi lungo i sentieri, con calette di ciottoli. Aperta tutti i giorni dalle 8:00 alle 16:00, con due ingressi: Scopello a sud, San Vito Lo Capo a nord.",
+      "see": {
+        "sentieri": "Quattro sentieri, da 7 a 13 km",
+        "cale": "Le calette di ciottoli lungo la costa"
+      },
+      "car": "Da Palermo è una giornata intera: l’ingresso sud è a circa 1 km da Scopello, l’ingresso nord a circa 12 km da San Vito Lo Capo."
+    }
+  }
+}

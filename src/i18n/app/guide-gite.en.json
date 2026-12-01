@@ -1,0 +1,173 @@
+{
+  "title": "Day trips",
+  "subtitle": "From Palermo, there and back in a day.",
+  "filters": {
+    "label": "Filter trips",
+    "themeTitle": "What you are after",
+    "commitmentTitle": "How much time you have",
+    "any": "All",
+    "half": "Half a day",
+    "full": "Full day",
+    "reset": "Clear filters",
+    "themes": {
+      "storia": "History",
+      "mare": "Sea",
+      "natura": "Nature",
+      "ville": "Villas",
+      "borghi": "Villages",
+      "archeologia": "Archaeology"
+    }
+  },
+  "list": {
+    "count": "{count, plural, one {# trip} other {# trips}}",
+    "empty": "No trip matches these filters.",
+    "emptyHint": "Try removing one."
+  },
+  "card": {
+    "distance": "About {km} km as the crow flies",
+    "roadKm": "{km} km by road",
+    "commitment": {
+      "half": "Half a day",
+      "full": "Full day"
+    },
+    "advice": "Our suggestion, not a timetable"
+  },
+  "detail": {
+    "seeTitle": "What to see",
+    "howToTitle": "Getting there",
+    "publicTransit": "By public transport",
+    "car": "By car",
+    "carDefault": "The Maps app works out the driving time: open the destination and pick the route.",
+    "noPublic": "The sources we read list no public transport suited to a day trip: you will want a car.",
+    "linesLabel": "Lines {lines}",
+    "noDuration": "Journey times and timetables: on the official site, because they change with the season.",
+    "itinerariesIn": "Days that include it",
+    "verifiedOn": "Checked on {date}",
+    "beachLink": "See the beach",
+    "sources": "Sources"
+  },
+  "timings": {
+    "cableCar": "Trapani–Erice cable car: {minutes}-minute ride",
+    "trailCoastal": "Coastal trail: about {minutes} minutes, one way",
+    "trailMidCoast": "Mid-coast trail: about {minutes} minutes",
+    "trailHigh": "High trail: about {minutes} minutes"
+  },
+  "transit": {
+    "modes": {
+      "train": "Train",
+      "bus": "Bus",
+      "cableCar": "Cable car"
+    },
+    "notes": {
+      "coastLine": "Stop on the coastal line: times and notices on the Trenitalia site.",
+      "regionalOnly": "Regional trains: times and notices on the Trenitalia site. In November 2026 RFI published a notice on the Palermo Centrale–Cefalù line.",
+      "check389": "The service has been suspended and restored several times: check before you go.",
+      "cableCarSeasonal": "Seasonal hours with closure periods: check the dates.",
+      "busOperators": "Operators named by the sources: {operators}."
+    }
+  },
+  "links": {
+    "site": "Official site",
+    "timetable": "Times and notices",
+    "tickets": "Tickets and fares",
+    "howToGet": "Getting there",
+    "serviceNotice": "Service notice"
+  },
+  "itinerariesTitle": "Days we have thought through",
+  "itinerariesNote": "These are our suggestions, not official timetables: open the links to check opening times and transport.",
+  "legKm": "First to last stop: about {km} km as the crow flies",
+  "parts": {
+    "mattina": "Morning",
+    "pomeriggio": "Afternoon",
+    "giornata": "All day"
+  },
+  "itineraries": {
+    "cefaluIntera": {
+      "title": "Cefalù, all day",
+      "text": "Cathedral and rock, lunch in town, a swim in the afternoon. Before you leave, check the last train back."
+    },
+    "villeEMare": {
+      "title": "Villas and sea",
+      "text": "Morning at the villas of Bagheria; afternoon swimming at Capo Zafferano, on the same SS 113."
+    },
+    "monrealeBagheria": {
+      "title": "Monreale and Bagheria",
+      "text": "Monreale in the morning, Bagheria in the afternoon. They lie on opposite sides of Palermo: by public transport, be patient."
+    },
+    "ovest": {
+      "title": "Zingaro and Segesta",
+      "text": "The reserve closes at 16:00, so go in the morning. Segesta in the afternoon: check the park’s closing time."
+    },
+    "trapaniErice": {
+      "title": "Erice and Trapani",
+      "text": "Erice in the morning, by cable car from Trapani; the salt pans and the Salt Museum in the afternoon."
+    },
+    "corleone": {
+      "title": "Corleone and its gorges",
+      "text": "A day for the town and the Gole del Drago, along the Frattina stream."
+    }
+  },
+  "places": {
+    "monreale": {
+      "summary": "The cathedral and monastic complex commissioned by William II, a UNESCO site since 2015 together with Arab-Norman Palermo and Cefalù. Right on Palermo’s doorstep.",
+      "see": {
+        "duomo": "The Norman cathedral",
+        "chiostro": "The cloister of the monastic complex"
+      },
+      "car": "It sits at Palermo’s edge: by car it is the shortest trip."
+    },
+    "bagheria": {
+      "summary": "The “city of villas”: noble residences and an art museum a few kilometres from Palermo, with its railway station since 1863.",
+      "see": {
+        "ville": "The noble villas",
+        "villaPalagonia": "Villa Palagonia",
+        "villaCattolica": "Villa Cattolica, with the museum dedicated to Renato Guttuso"
+      }
+    },
+    "cefalu": {
+      "summary": "The UNESCO cathedral, the rock that rises above the centre and the town’s sandy beach. About 70 km east of Palermo.",
+      "see": {
+        "duomo": "The cathedral",
+        "rocca": "The rock above the town",
+        "spiaggia": "The town’s sandy beach"
+      }
+    },
+    "corleone": {
+      "summary": "An inland town with two natural sights: the Gole del Drago gorge and the Cascata delle Due Rocche waterfall.",
+      "see": {
+        "goleDelDrago": "The Gole del Drago, with giants’ kettles along the Frattina stream",
+        "cascata": "The Cascata delle Due Rocche waterfall"
+      }
+    },
+    "erice": {
+      "summary": "A hilltop village above Trapani, with its cyclopean walls and the Castle of Venus. The cable car takes about 10 minutes.",
+      "see": {
+        "mura": "The cyclopean walls of Porta Carmine",
+        "castello": "The Castle of Venus",
+        "funivia": "The cable car from Trapani"
+      }
+    },
+    "segesta": {
+      "summary": "The 5th-century BC Doric temple and the Hellenistic theatre with its view over the gulf.",
+      "see": {
+        "tempio": "The Doric temple",
+        "teatro": "The Hellenistic theatre"
+      }
+    },
+    "trapani-saline": {
+      "summary": "The Saline di Trapani e Paceco reserve, established in 1995 and run by WWF, with the Salt Museum at Nubia.",
+      "see": {
+        "saline": "The salt pans and the reserve",
+        "museoSale": "The Salt Museum, at Nubia"
+      }
+    },
+    "zingaro": {
+      "summary": "A reserve you explore on foot along its trails, with pebble coves. Open every day from 8:00 to 16:00, with two entrances: Scopello to the south, San Vito Lo Capo to the north.",
+      "see": {
+        "sentieri": "Four trails, from 7 to 13 km",
+        "cale": "The pebble coves along the coast"
+      },
+      "car": "From Palermo it is a full day: the south entrance is about 1 km from Scopello, the north entrance about 12 km from San Vito Lo Capo."
+    }
+  }
+}
