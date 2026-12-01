@@ -35,7 +35,8 @@
     "linesLabel": "Lignes {lines}",
     "fullDayNote": "Prévoyez une journée : c’est à environ {km} km de Palerme à vol d’oiseau, et la route est plus longue. L’appli Plans donne le temps exact ; nous ne l’estimons pas.",
     "verifiedOn": "Données vérifiées le {date}",
-    "sources": "Sources"
+    "sources": "Sources",
+    "linkFailed": "Impossible d’ouvrir le lien sur ce téléphone."
   },
   "transit": {
     "modes": {

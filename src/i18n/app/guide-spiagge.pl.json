@@ -35,7 +35,8 @@
     "linesLabel": "Linie {lines}",
     "fullDayNote": "Zaplanuj cały dzień: w linii prostej to około {km} km od Palermo, a droga jest dłuższa. Dokładny czas poda aplikacja Mapy; my go nie szacujemy.",
     "verifiedOn": "Dane sprawdzone {date}",
-    "sources": "Źródła"
+    "sources": "Źródła",
+    "linkFailed": "Nie mogę otworzyć linku na tym telefonie."
   },
   "transit": {
     "modes": {

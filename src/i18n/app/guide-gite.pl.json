@@ -44,7 +44,8 @@
     "itinerariesIn": "Dni, w których się pojawia",
     "verifiedOn": "Dane sprawdzone {date}",
     "beachLink": "Zobacz plażę",
-    "sources": "Źródła"
+    "sources": "Źródła",
+    "linkFailed": "Nie mogę otworzyć linku na tym telefonie."
   },
   "timings": {
     "cableCar": "Kolejka Trapani–Erice: przejazd {minutes} minut",

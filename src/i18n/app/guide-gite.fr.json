@@ -44,7 +44,8 @@
     "itinerariesIn": "Journées qui l’incluent",
     "verifiedOn": "Données vérifiées le {date}",
     "beachLink": "Voir la plage",
-    "sources": "Sources"
+    "sources": "Sources",
+    "linkFailed": "Impossible d’ouvrir le lien sur ce téléphone."
   },
   "timings": {
     "cableCar": "Téléphérique Trapani–Erice : {minutes} minutes de trajet",

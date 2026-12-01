@@ -44,7 +44,8 @@
     "itinerariesIn": "Giornate che la comprendono",
     "verifiedOn": "Dati controllati il {date}",
     "beachLink": "Vedi la spiaggia",
-    "sources": "Fonti"
+    "sources": "Fonti",
+    "linkFailed": "Non riesco ad aprire il link su questo telefono."
   },
   "timings": {
     "cableCar": "Funivia Trapani–Erice: {minutes} minuti di corsa",

@@ -32,9 +32,18 @@ import exploreFr from './app/explore.fr.json';
 import exploreIt from './app/explore.it.json';
 import explorePl from './app/explore.pl.json';
 
+import guideGiteEn from './app/guide-gite.en.json';
+import guideGiteFr from './app/guide-gite.fr.json';
+import guideGiteIt from './app/guide-gite.it.json';
+import guideGitePl from './app/guide-gite.pl.json';
+import guideSpiaggeEn from './app/guide-spiagge.en.json';
+import guideSpiaggeFr from './app/guide-spiagge.fr.json';
+import guideSpiaggeIt from './app/guide-spiagge.it.json';
+import guideSpiaggePl from './app/guide-spiagge.pl.json';
+
 import type { AppLanguage } from './languages';
 
-export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events'] as const;
+export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events', 'guideSpiagge', 'guideGite'] as const;
 export type AppArea = (typeof APP_AREAS)[number];
 
 export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
@@ -43,6 +52,8 @@ export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
   booking: { it: bookingIt, en: bookingEn, fr: bookingFr, pl: bookingPl },
   account: { it: accountIt, en: accountEn, fr: accountFr, pl: accountPl },
   events: { it: eventsIt, en: eventsEn, fr: eventsFr, pl: eventsPl },
+  guideSpiagge: { it: guideSpiaggeIt, en: guideSpiaggeEn, fr: guideSpiaggeFr, pl: guideSpiaggePl },
+  guideGite: { it: guideGiteIt, en: guideGiteEn, fr: guideGiteFr, pl: guideGitePl },
 };
 
 const siteCatalogs: Record<AppLanguage, object> = { it: siteIt, en: siteEn, fr: siteFr, pl: sitePl };

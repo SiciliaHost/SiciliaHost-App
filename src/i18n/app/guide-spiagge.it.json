@@ -35,7 +35,8 @@
     "linesLabel": "Linee {lines}",
     "fullDayNote": "Qui serve una giornata: in linea d’aria sono circa {km} km da Palermo e la strada è più lunga. Il tempo esatto lo dice l’app Mappe, noi non lo stimiamo.",
     "verifiedOn": "Dati controllati il {date}",
-    "sources": "Fonti"
+    "sources": "Fonti",
+    "linkFailed": "Non riesco ad aprire il link su questo telefono."
   },
   "transit": {
     "modes": {

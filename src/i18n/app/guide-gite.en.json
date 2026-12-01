@@ -44,7 +44,8 @@
     "itinerariesIn": "Days that include it",
     "verifiedOn": "Checked on {date}",
     "beachLink": "See the beach",
-    "sources": "Sources"
+    "sources": "Sources",
+    "linkFailed": "I can’t open the link on this phone."
   },
   "timings": {
     "cableCar": "Trapani–Erice cable car: {minutes}-minute ride",
