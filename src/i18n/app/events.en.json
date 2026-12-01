@@ -35,9 +35,27 @@
     "signInAction": "Sign in"
   },
   "list": {
-    "genreFilter": "Filter by category",
-    "whenFilter": "Filter by date",
-    "refreshFailed": "Couldn't refresh: you're seeing the previous list."
+    "refreshFailed": "Couldn't refresh: you're seeing the previous list.",
+    "category": "Category",
+    "allCategories": "All",
+    "categoryButton": "Category: {value}",
+    "quickFilters": "Quick filters",
+    "free": "Free only",
+    "today": "Today only",
+    "tomorrow": "Tomorrow only",
+    "weekend": "This weekend",
+    "dates": "Dates",
+    "datesButton": "Dates: {value}",
+    "others": "More events",
+    "allEvents": "All events",
+    "count": "{count, plural, one {# event} other {# events}}",
+    "previous": "Previous",
+    "next": "Next {count}",
+    "pageOf": "Page {page} of {total}",
+    "mapEmptyTitle": "None of these events has a point on the map",
+    "mapEmptyBody": "Locations are being added gradually: events with these filters exist, but only in the list.",
+    "mapEmptyAction": "See the list",
+    "mapPickHint": "Tap a point to see the event."
   },
   "detail": {
     "posterLabel": "Poster for {title}",
@@ -84,5 +102,16 @@
     "today": "Today",
     "tomorrow": "Tomorrow",
     "rail": "Featured events"
+  },
+  "calendar": {
+    "title": "Choose dates",
+    "start": "First day",
+    "end": "Last day",
+    "pickStart": "Tap a day. For several days, then tap the last one.",
+    "pickEnd": "For several days, tap the last one too.",
+    "clear": "Clear dates",
+    "show": "Show {count, plural, one {# event} other {# events}}",
+    "showAll": "Show events",
+    "none": "No events on these dates"
   }
 }

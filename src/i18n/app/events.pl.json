@@ -35,9 +35,27 @@
     "signInAction": "Zaloguj się"
   },
   "list": {
-    "genreFilter": "Filtruj według kategorii",
-    "whenFilter": "Filtruj według daty",
-    "refreshFailed": "Nie udało się odświeżyć: widzisz poprzednią listę."
+    "refreshFailed": "Nie udało się odświeżyć: widzisz poprzednią listę.",
+    "category": "Kategoria",
+    "allCategories": "Wszystkie",
+    "categoryButton": "Kategoria: {value}",
+    "quickFilters": "Szybkie filtry",
+    "free": "Tylko bezpłatne",
+    "today": "Tylko dziś",
+    "tomorrow": "Tylko jutro",
+    "weekend": "W ten weekend",
+    "dates": "Daty",
+    "datesButton": "Daty: {value}",
+    "others": "Pozostałe wydarzenia",
+    "allEvents": "Wszystkie wydarzenia",
+    "count": "{count, plural, one {# wydarzenie} few {# wydarzenia} many {# wydarzeń} other {# wydarzenia}}",
+    "previous": "Poprzednie",
+    "next": "Następne {count}",
+    "pageOf": "Strona {page} z {total}",
+    "mapEmptyTitle": "Żadne z tych wydarzeń nie ma punktu na mapie",
+    "mapEmptyBody": "Lokalizacje pojawiają się stopniowo: wydarzenia z tymi filtrami są, ale tylko na liście.",
+    "mapEmptyAction": "Zobacz listę",
+    "mapPickHint": "Dotknij punktu, aby zobaczyć wydarzenie."
   },
   "detail": {
     "posterLabel": "Plakat: {title}",
@@ -84,5 +102,16 @@
     "today": "Dzisiaj",
     "tomorrow": "Jutro",
     "rail": "Wyróżnione wydarzenia"
+  },
+  "calendar": {
+    "title": "Wybierz daty",
+    "start": "Pierwszy dzień",
+    "end": "Ostatni dzień",
+    "pickStart": "Dotknij dnia. Dla kilku dni dotknij potem ostatniego.",
+    "pickEnd": "Dla kilku dni dotknij także ostatniego.",
+    "clear": "Wyczyść daty",
+    "show": "Pokaż {count, plural, one {# wydarzenie} few {# wydarzenia} many {# wydarzeń} other {# wydarzenia}}",
+    "showAll": "Pokaż wydarzenia",
+    "none": "Brak wydarzeń w tych dniach"
   }
 }
