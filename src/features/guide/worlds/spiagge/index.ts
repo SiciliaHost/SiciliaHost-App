@@ -1,0 +1,1 @@
+export { SpiaggeScreen } from './SpiaggeScreen';

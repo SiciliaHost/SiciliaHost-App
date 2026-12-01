@@ -1,0 +1,66 @@
+{
+  "title": "Guida di Palermo",
+  "intro": "Tutto ciò che serve a chi arriva: dall'aeroporto ai numeri utili.",
+  "tiles": {
+    "aeroporto": {
+      "title": "Trasporti dall'aeroporto",
+      "subtitle": "Bus, treno, taxi e navetta"
+    },
+    "spiagge": {
+      "title": "Spiagge",
+      "subtitle": "Il mare di Palermo, spiaggia per spiaggia"
+    },
+    "cibo": {
+      "title": "Cibo di strada e mercati",
+      "subtitle": "Arancine, panelle, Ballarò"
+    },
+    "musei": {
+      "title": "Musei e monumenti",
+      "subtitle": "Palazzi, chiese, cappelle"
+    },
+    "gite": {
+      "title": "Gite in un giorno",
+      "subtitle": "Cefalù, Monreale, Segesta"
+    },
+    "numeri": {
+      "title": "Numeri utili",
+      "subtitle": "112, guardia medica, farmacie"
+    }
+  },
+  "common": {
+    "openNow": "Aperto ora",
+    "openUntil": "Aperto fino alle {time}",
+    "openAlways": "Aperto 24 ore su 24",
+    "closedNow": "Chiuso ora",
+    "reopensToday": "Chiuso · riapre oggi alle {time}",
+    "reopensTomorrow": "Chiuso · riapre domani alle {time}",
+    "reopensOn": "Chiuso · riapre {day} alle {time}",
+    "map": "Apri in Mappe",
+    "call": "Chiama",
+    "website": "Sito ufficiale",
+    "fromCenter": "{distance} dal centro",
+    "fromHome": "{distance} da casa",
+    "source": "Fonte",
+    "verifiedOn": "verificato il {date}",
+    "callTitle": "Chiamare {name}?",
+    "callBody": "Si apre il telefono con il numero {number}.",
+    "callAction": "Chiama",
+    "cancel": "Annulla",
+    "openFailed": "Non riesco ad aprire il link su questo telefono.",
+    "officialHours": "Orari sul sito ufficiale",
+    "comingTitle": "In arrivo",
+    "comingBody": "Stiamo preparando questa sezione: tornerà presto con informazioni verificate.",
+    "backToGuide": "Torna alla Guida",
+    "sources": "Fonti e verifiche",
+    "sourcesNote": "Ogni dato indica la sua fonte ufficiale e la data dell'ultimo controllo. Orari e prezzi possono cambiare: nel dubbio fa fede il sito ufficiale.",
+    "weekday": {
+      "mon": "lunedì",
+      "tue": "martedì",
+      "wed": "mercoledì",
+      "thu": "giovedì",
+      "fri": "venerdì",
+      "sat": "sabato",
+      "sun": "domenica"
+    }
+  }
+}

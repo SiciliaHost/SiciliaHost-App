@@ -27,6 +27,7 @@ import eventsEn from './app/events.en.json';
 import eventsFr from './app/events.fr.json';
 import eventsIt from './app/events.it.json';
 import eventsPl from './app/events.pl.json';
+import { guideCatalogs } from './app/guide';
 import exploreEn from './app/explore.en.json';
 import exploreFr from './app/explore.fr.json';
 import exploreIt from './app/explore.it.json';
@@ -34,7 +35,7 @@ import explorePl from './app/explore.pl.json';
 
 import type { AppLanguage } from './languages';
 
-export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events'] as const;
+export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events', 'guide'] as const;
 export type AppArea = (typeof APP_AREAS)[number];
 
 export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
@@ -43,6 +44,7 @@ export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
   booking: { it: bookingIt, en: bookingEn, fr: bookingFr, pl: bookingPl },
   account: { it: accountIt, en: accountEn, fr: accountFr, pl: accountPl },
   events: { it: eventsIt, en: eventsEn, fr: eventsFr, pl: eventsPl },
+  guide: guideCatalogs,
 };
 
 const siteCatalogs: Record<AppLanguage, object> = { it: siteIt, en: siteEn, fr: siteFr, pl: sitePl };
