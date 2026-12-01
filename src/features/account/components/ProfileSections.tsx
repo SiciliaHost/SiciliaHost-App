@@ -64,7 +64,12 @@ export function LanguageSection() {
   async function choose(next: AppLanguage) {
     if (next === language) return;
     setError(null);
-    await setLanguage(next);
+    try {
+      await setLanguage(next);
+    } catch (caught) {
+      setError(t(`app.core.errors.${toApiError(caught).key}`));
+      return;
+    }
     // Le email di Firebase (verifica, nuova password) partono nella nuova lingua.
     accountAuth().languageCode = next;
     if (user) {

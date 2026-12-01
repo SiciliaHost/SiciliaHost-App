@@ -43,7 +43,13 @@ export function useSubmitBooking(onDone: (result: CreateBookingResult, mounted: 
     }
     // Riuscito: il pulsante resta spento finché si cambia schermata. Fuori dal try: un errore
     // qui non deve far sembrare fallito un invio che è andato.
-    done.current(result, mounted.current);
+    try {
+      done.current(result, mounted.current);
+    } catch (error) {
+      // La prenotazione esiste: il pulsante resta spento (niente doppio invio), ma si dice cosa è
+      // successo invece di lasciare la schermata muta.
+      if (mounted.current) setProblem({ ...submitProblem(error), maybeSent: true });
+    }
   }, []);
 
   const clearProblem = useCallback(() => setProblem(null), []);

@@ -1,5 +1,6 @@
 // «Elimina account»: conferma esplicita nella stessa schermata (niente finestre), riautenticazione
 // del provider con cui si è entrati e, per Apple, revoca del consenso (specifica §9-bis).
+import { useRouter } from 'expo-router';
 import type { User } from 'firebase/auth';
 import { useState } from 'react';
 import { Platform, StyleSheet, View } from 'react-native';
@@ -17,6 +18,7 @@ import { Notice } from './parts';
 
 export function DeleteAccountPanel({ user, onDeleted }: { user: User; onDeleted: () => void }) {
   const { signOut } = useAuth();
+  const router = useRouter();
   const t = useText();
   const [open, setOpen] = useState(false);
   const [password, setPassword] = useState('');
@@ -83,7 +85,12 @@ export function DeleteAccountPanel({ user, onDeleted }: { user: User; onDeleted:
             <AppText color="ombra70">{t('profile.deleteGoogleReauth')}</AppText>
           ) : null}
           <Notice text={error} />
-          {method !== 'unavailable' ? <Button label={t('profile.deleteConfirm')} onPress={() => void confirm()} loading={busy} /> : null}
+          {method !== 'unavailable' ? (
+            <Button label={t('profile.deleteConfirm')} onPress={() => void confirm()} loading={busy} />
+          ) : (
+            // Per esempio un account solo Apple su Android: la richiesta passa dall'assistenza.
+            <Button label={t('app.core.routes.support')} onPress={() => router.push('/assistenza')} />
+          )}
           <Button variant="secondary" label={t('profile.deleteCancel')} onPress={close} disabled={busy} />
         </View>
       ) : (
