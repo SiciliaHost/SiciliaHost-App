@@ -4,6 +4,13 @@ name: ios
 # superato viene annullato. Per saltarlo in un push: «[skip ios]» nel messaggio dell'ultimo commit.
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        # Se i runner arm64 non prendono il job (poca capacità su GitHub), c'è quello Intel.
+        description: Runner macOS 26
+        type: choice
+        options: [macos-26, macos-26-intel]
+        default: macos-26
   push:
     branches: [main]
     paths-ignore:
@@ -21,7 +28,7 @@ permissions:
 jobs:
   ios:
     if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ios]')
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner || 'macos-26' }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v7
@@ -45,7 +52,7 @@ jobs:
           mkdir -p ci-artifacts
           if ! xcodebuild -workspace ios/SiciliaHost.xcworkspace -scheme SiciliaHost \
               -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
-              -derivedDataPath ios/build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build \
+              -derivedDataPath ios/build ARCHS="$(uname -m)" CODE_SIGNING_ALLOWED=NO build \
               > ci-artifacts/xcodebuild.log 2>&1; then
             grep -nE "error:|\*\* BUILD FAILED \*\*|The following build commands failed" -A4 ci-artifacts/xcodebuild.log | tail -120
             tail -40 ci-artifacts/xcodebuild.log
