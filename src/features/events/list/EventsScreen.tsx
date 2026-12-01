@@ -254,7 +254,7 @@ export function EventsScreen() {
         </View>
       ) : null}
       {controls}
-      {showList && !noEvents ? (
+      {showList && !noEvents && listed.length > 0 ? (
         <AppText variant="headline" accessibilityRole="header" onLayout={(event) => (listTop.current = event.nativeEvent.layout.y)}>
           {heading}
         </AppText>
