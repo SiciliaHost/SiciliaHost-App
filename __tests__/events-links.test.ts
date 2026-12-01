@@ -4,7 +4,7 @@ import { nativeMapUrl, openMaps, openUrl, safePhoneUrl, safeWebUrl, safeWhatsapp
 
 const open = jest.spyOn(Linking, 'openURL');
 beforeEach(() => {
-  open.mockReset().mockResolvedValue(true);
+  open.mockReset().mockResolvedValue(undefined);
 });
 
 describe('link del server: passano solo quelli attesi', () => {
