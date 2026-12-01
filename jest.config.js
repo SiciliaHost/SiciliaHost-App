@@ -23,6 +23,8 @@ module.exports = {
   setupFiles: [...(jestExpoPreset.setupFiles ?? []), '<rootDir>/jest.setup.ts'],
   moduleNameMapper: {
     ...(jestExpoPreset.moduleNameMapper ?? {}),
+    '^react-native-reanimated$': '<rootDir>/test-mocks/reanimated.js',
+    '^react-native-reanimated/mock$': '<rootDir>/test-mocks/reanimated-mock.js',
     '^@/assets/(.*)$': '<rootDir>/assets/$1',
     '^@/(.*)$': '<rootDir>/src/$1',
   },

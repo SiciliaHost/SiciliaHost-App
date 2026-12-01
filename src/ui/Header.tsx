@@ -1,4 +1,6 @@
-// Intestazione delle schermate fuori dalle schede (le navigazioni native sono nascoste).
+// Intestazione compatta del secondo livello (struttura di CompactTopBar dell'app host): una sola
+// riga con freccia indietro, titolo su al massimo due righe e azioni a destra. Le aree sicure le
+// gestisce Screen. Le schede principali NON hanno intestazione.
 import { useRouter } from 'expo-router';
 import type { ReactNode } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
@@ -11,9 +13,10 @@ import { AppText } from './Text';
 
 export interface HeaderProps {
   title?: string;
-  /** false per le schermate senza ritorno (le schede). */
+  /** false: senza freccia (per esempio il menu a riquadri aperto da una scheda). */
   back?: boolean;
   onBack?: () => void;
+  /** Azioni a destra, sulla stessa riga. */
   right?: ReactNode;
 }
 
@@ -22,7 +25,7 @@ export function Header({ title, back = true, onBack, right }: HeaderProps) {
   const t = useTranslations('app.core.common' as never) as (key: string) => string;
   const goBack = onBack ?? (() => (router.canGoBack() ? router.back() : router.replace('/')));
   return (
-    <View style={styles.row}>
+    <View style={[styles.row, !back && styles.noBack]}>
       {back ? (
         <Pressable accessibilityRole="button" accessibilityLabel={t('back')} onPress={goBack} style={({ pressed }) => [styles.back, pressed && styles.pressed]}>
           <Icon name="back" />
@@ -30,7 +33,7 @@ export function Header({ title, back = true, onBack, right }: HeaderProps) {
       ) : null}
       <View style={styles.titleBox}>
         {title ? (
-          <AppText variant={back ? 'headline' : 'title'} accessibilityRole="header">
+          <AppText variant="cardTitle" accessibilityRole="header" numberOfLines={2} ellipsizeMode="tail">
             {title}
           </AppText>
         ) : null}
@@ -41,17 +44,9 @@ export function Header({ title, back = true, onBack, right }: HeaderProps) {
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.md, paddingHorizontal: spacing.gutter, paddingVertical: spacing.sm, minHeight: 56 },
-  back: {
-    width: touch.min,
-    height: touch.min,
-    borderRadius: radius.pill,
-    alignItems: 'center',
-    justifyContent: 'center',
-    backgroundColor: colors.calcePuro,
-    borderWidth: 1,
-    borderColor: colors.ombra12,
-  },
+  row: { flexDirection: 'row', alignItems: 'center', gap: spacing.xs, paddingHorizontal: spacing.sm, paddingVertical: 2, minHeight: touch.button },
+  noBack: { paddingLeft: spacing.gutter },
+  back: { width: touch.min, height: touch.min, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center' },
   pressed: { backgroundColor: colors.ombra12 },
   titleBox: { flex: 1 },
 });

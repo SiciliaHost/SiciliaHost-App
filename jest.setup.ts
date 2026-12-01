@@ -18,3 +18,17 @@ jest.mock('expo-constants', () => {
   const merged = Object.create(constants, { expoConfig: { value: appConfig, enumerable: true } });
   return { ...actual, __esModule: true, default: merged };
 });
+
+// Animazioni, aptica e sfocatura: moduli nativi, nei test si usano i finti.
+jest.mock('expo-haptics', () => ({
+  ImpactFeedbackStyle: { Light: 'light' },
+  AndroidHaptics: { Context_Click: 'context-click', Segment_Tick: 'segment-tick' },
+  impactAsync: jest.fn(async () => undefined),
+  selectionAsync: jest.fn(async () => undefined),
+  performAndroidHapticsAsync: jest.fn(async () => undefined),
+}));
+jest.mock('expo-blur', () => {
+  const { createElement } = require('react');
+  const { View } = require('react-native');
+  return { BlurView: (props: Record<string, unknown>) => createElement(View, { testID: 'blur', ...props }) };
+});

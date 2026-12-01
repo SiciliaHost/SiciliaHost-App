@@ -1,15 +1,23 @@
 // Contenitore. Di norma il registro di navigazione (filetto leggero, ombra morbida); `framed` è
-// il registro incorniciato di DESIGN.md (funnel, Guest Hub, eventi).
+// il registro incorniciato di DESIGN.md (funnel, Guest Hub, eventi). Con `onPress` è toccabile:
+// rientra con una molla e dà un'aptica leggera (serve accessibilityLabel).
 import { StyleSheet, View, type ViewProps } from 'react-native';
 
 import { colors, radius, shadow, spacing } from '@/theme';
 
+import { PressableScale } from './PressableScale';
+
 export interface CardProps extends ViewProps {
   framed?: boolean;
+  onPress?: () => void;
 }
 
-export function Card({ framed = false, style, ...rest }: CardProps) {
-  return <View {...rest} style={[styles.base, framed ? styles.framed : styles.soft, style]} />;
+export function Card({ framed = false, onPress, style, ...rest }: CardProps) {
+  const surface = [styles.base, framed ? styles.framed : styles.soft, style];
+  if (onPress) {
+    return <PressableScale accessibilityRole="button" {...rest} onPress={onPress} scaleTo={0.98} style={surface} />;
+  }
+  return <View {...rest} style={surface} />;
 }
 
 const styles = StyleSheet.create({

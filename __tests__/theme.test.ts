@@ -46,8 +46,21 @@ describe('token di DESIGN.md', () => {
     ['coralloFondo', 'calce'],
     ['calce', 'cielo'],
     ['verde', 'calcePuro'],
+    ['soleScuro', 'calcePuro'],
+    ['soleScuro', 'calce'],
+    ['calce', 'ombra'],
   ] as const)('%s su %s raggiunge il contrasto AA (4.5)', (foreground, background) => {
     expect(contrast(colors[foreground], colors[background])).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it('DESIGN.md riporta gli stessi colori del tema', () => {
+    const frontmatter = require('fs').readFileSync('DESIGN.md', 'utf8').split('---')[1] as string;
+    const block = frontmatter.split('colors:')[1].split('typography:')[0];
+    const documented = Object.fromEntries(
+      [...block.matchAll(/^ {2}([a-z0-9-]+): "(.+)"$/gm)].map(([, name, value]) => [name, value])
+    );
+    const camel = (name: string) => name.replace(/-(\w)/g,(_m, letter: string) => letter.toUpperCase());
+    expect(Object.fromEntries(Object.entries(documented).map(([name, value]) => [camel(name), value]))).toEqual(colors);
   });
 
   it('ogni famiglia usata dal tema ha il suo file caricato', () => {
