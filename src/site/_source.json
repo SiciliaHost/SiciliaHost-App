@@ -4,7 +4,6 @@
   "sha": "5d265c80c123b154929700e92fc90c6b93549b29",
   "excludedNamespaces": [
     "host",
-    "zones",
     "seo"
   ],
   "files": [

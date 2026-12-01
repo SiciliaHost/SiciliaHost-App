@@ -959,6 +959,101 @@
       "contactAfterConfirm": "Le téléphone et le WhatsApp de l'hôte apparaissent ici une fois la réservation confirmée."
     }
   },
+  "zones": {
+    "browseTitle": "Locations de vacances par quartier",
+    "browseIntro": "Choisissez où séjourner : en ville, au bord de la mer ou sur les collines autour de Palerme.",
+    "housesHeading": "Les logements de ce quartier",
+    "otherZones": "Autres quartiers",
+    "fallbackTitle": "Locations de vacances · {place}",
+    "fallbackIntro": "Les locations de vacances sélectionnées par SiciliaHost dans ce secteur : {place}. Réservez directement auprès du propriétaire, sans commission.",
+    "fallbackDescription": "Locations de vacances sélectionnées dans ce secteur : {place}. Réservez directement auprès du propriétaire, sans commission.",
+    "texts": {
+      "palermo": {
+        "name": "Palerme",
+        "title": "Location de vacances à Palerme",
+        "intro": "Palerme se découvre à pied : les marchés historiques de Ballarò, du Capo et de la Vucciria, la street food, les palais baroques et l'itinéraire arabo-normand inscrit à l'UNESCO, de la chapelle Palatine à la cathédrale. La plage de Mondello est à une demi-heure, et c'est d'ici que partent les excursions vers Monreale et Cefalù.",
+        "description": "Locations de vacances et appartements à Palerme, choisis un à un : centre historique, marchés, plage de Mondello. Réservez en direct, sans commission."
+      },
+      "centro-storico": {
+        "name": "Centre historique",
+        "title": "Location de vacances dans le centre historique de Palerme",
+        "intro": "Loger dans le centre historique, c'est tout avoir à quelques pas : les Quattro Canti, la cathédrale, le palais des Normands et sa chapelle Palatine, le Teatro Massimo et les marchés. Une grande partie du centre est en zone à trafic limité : ici, pas besoin de voiture, tout se fait à pied.",
+        "description": "Locations de vacances dans le centre historique de Palerme : Quattro Canti, cathédrale et marchés à pied. Réservez en direct, sans commission."
+      },
+      "kalsa": {
+        "name": "Kalsa",
+        "title": "Location de vacances à la Kalsa, Palerme",
+        "intro": "La Kalsa est le quartier d'origine arabe de Palerme, face à la mer : le palais Abatellis et sa galerie régionale, la piazza Magione, lo Spasimo et, tout près, la promenade du Foro Italico et les ficus géants de la piazza Marina. Un quartier authentique, calme le jour et animé le soir.",
+        "description": "Locations de vacances à la Kalsa, le quartier arabe de Palerme en bord de mer : Foro Italico, piazza Marina, palais Abatellis. Réservez sans commission."
+      },
+      "vucciria": {
+        "name": "Vucciria",
+        "title": "Location de vacances à la Vucciria, Palerme",
+        "intro": "La Vucciria est l'un des marchés historiques de Palerme, entre la via Roma et le vieux port de la Cala, près de l'église San Domenico. Le soir, elle s'anime de bars et de street food : le bon choix si vous aimez sortir et voulez le centre et le vieux port à pied.",
+        "description": "Locations de vacances à la Vucciria, au cœur de Palerme : marché historique, street food et vie nocturne à deux pas. Réservez sans commission."
+      },
+      "ballaro": {
+        "name": "Ballarò",
+        "title": "Location de vacances à Ballarò, Palerme",
+        "intro": "Ballarò est le plus ancien marché de Palerme, dans le quartier de l'Albergheria : étals de fruits, de poisson et street food dès le matin. L'église de Casa Professa, le palais des Normands et la cathédrale sont à quelques pas.",
+        "description": "Locations de vacances à Ballarò, le plus ancien marché de Palerme : palais des Normands et cathédrale à quelques pas. Réservez sans commission."
+      },
+      "capo": {
+        "name": "Capo",
+        "title": "Location de vacances au Capo, Palerme",
+        "intro": "Le Capo est le quartier du marché du même nom, entre la cathédrale et le Teatro Massimo : ruelles, ateliers et étals de fruits et de poisson. Une base pratique pour visiter le centre à pied, dans l'un des quartiers les plus authentiques de la ville.",
+        "description": "Locations de vacances au Capo, entre la cathédrale et le Teatro Massimo de Palerme : marché historique et centre à pied. Réservez sans commission."
+      },
+      "politeama": {
+        "name": "Politeama et via Libertà",
+        "title": "Location de vacances quartier Politeama, Palerme",
+        "intro": "Politeama et la via Libertà, c'est la Palerme du XIXe siècle : le Teatro Politeama Garibaldi, les palais Art nouveau, les boutiques et le Giardino Inglese. Le Teatro Massimo et le centre historique sont à quelques minutes à pied, avec restaurants et transports pratiques.",
+        "description": "Locations de vacances quartier Politeama et via Libertà à Palerme : boutiques, théâtres et centre historique à pied. Réservez sans commission."
+      },
+      "mondello": {
+        "name": "Mondello",
+        "title": "Location de vacances à Mondello",
+        "intro": "Mondello est la plage de Palerme : une baie de sable clair entre le Monte Pellegrino et le Monte Gallo, à environ 11 km du centre, avec son établissement de bains Art nouveau sur l'eau. Idéal pour avoir la mer en bas de chez soi et la ville accessible en bus ou en voiture.",
+        "description": "Locations de vacances à Mondello, la plage de Palerme : la mer en bas de chez vous et le centre à 11 km. Réservez en direct, sans commission."
+      },
+      "sferracavallo": {
+        "name": "Sferracavallo",
+        "title": "Location de vacances à Sferracavallo",
+        "intro": "Sferracavallo est un village de pêcheurs au nord de Mondello, réputé pour ses trattorias de poisson. La côte est rocheuse, avec les eaux claires de la réserve de Capo Gallo toute proche : un endroit calme à quelques kilomètres de la ville.",
+        "description": "Locations de vacances à Sferracavallo, village de pêcheurs près de Mondello et de la réserve de Capo Gallo. Réservez en direct, sans commission."
+      },
+      "isola-delle-femmine": {
+        "name": "Isola delle Femmine",
+        "title": "Location de vacances à Isola delle Femmine",
+        "intro": "Isola delle Femmine est une petite ville en bord de mer à l'ouest de Palerme, face à l'îlot qui lui donne son nom, aujourd'hui réserve naturelle. Plages et eau limpide à quelques kilomètres de l'aéroport : pratique si vous arrivez ou repartez en avion.",
+        "description": "Locations de vacances à Isola delle Femmine, en bord de mer à l'ouest de Palerme, près de l'aéroport. Réservez en direct, sans commission."
+      },
+      "terrasini": {
+        "name": "Terrasini",
+        "title": "Location de vacances à Terrasini",
+        "intro": "Terrasini donne sur le golfe de Castellammare, à quelques kilomètres de l'aéroport Falcone-Borsellino : falaises de roche rouge, criques et un petit centre au bord de l'eau. Une bonne base pour explorer la côte ouest.",
+        "description": "Locations de vacances à Terrasini : criques, falaises et aéroport de Palerme à quelques kilomètres. Réservez en direct, sans commission."
+      },
+      "cefalu": {
+        "name": "Cefalù",
+        "title": "Location de vacances à Cefalù",
+        "intro": "Cefalù se trouve à environ 70 km à l'est de Palerme, à une heure de train environ : un bourg médiéval au pied de la Rocca, avec une cathédrale normande inscrite à l'UNESCO et une longue plage au pied du centre historique.",
+        "description": "Locations de vacances à Cefalù : cathédrale normande, centre historique et plage à deux pas, à une heure de Palerme. Réservez sans commission."
+      },
+      "monreale": {
+        "name": "Monreale",
+        "title": "Location de vacances à Monreale",
+        "intro": "Monreale domine Palerme, à environ 8 km de la ville : sa cathédrale aux mosaïques dorées et son cloître sont des chefs-d'œuvre de l'art normand, avec vue sur la Conca d'Oro. Un endroit plus paisible, avec la ville à portée de main.",
+        "description": "Locations de vacances à Monreale : la cathédrale aux mosaïques, la vue sur la Conca d'Oro et Palerme à 8 km. Réservez en direct, sans commission."
+      },
+      "bagheria": {
+        "name": "Bagheria",
+        "title": "Location de vacances à Bagheria",
+        "intro": "Bagheria est à environ 15 km à l'est de Palerme, reliée en train : c'est la ville des villas baroques du XVIIIe siècle, comme la villa Palagonia « des monstres » et la villa Cattolica avec le musée Guttuso. Près de la mer d'Aspra et de Capo Zafferano.",
+        "description": "Locations de vacances à Bagheria, la ville des villas baroques à 15 km de Palerme, près de la mer d'Aspra. Réservez en direct, sans commission."
+      }
+    }
+  },
   "diventaHost": {
     "badge": "Projet SiciliaHost • Hôtes Partenaires",
     "title": "Accueillez avec SiciliaHost : l'excellence en Sicile",

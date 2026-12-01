@@ -959,6 +959,101 @@
       "contactAfterConfirm": "Telefon i WhatsApp gospodarza pojawią się tutaj po potwierdzeniu rezerwacji."
     }
   },
+  "zones": {
+    "browseTitle": "Domy wakacyjne według okolicy",
+    "browseIntro": "Wybierz, gdzie chcesz mieszkać: w mieście, nad morzem lub na wzgórzach wokół Palermo.",
+    "housesHeading": "Domy w tej okolicy",
+    "otherZones": "Inne okolice",
+    "fallbackTitle": "Domy wakacyjne · {place}",
+    "fallbackIntro": "Domy wakacyjne wybrane przez SiciliaHost w tej okolicy: {place}. Rezerwujesz bezpośrednio u właściciela, bez prowizji.",
+    "fallbackDescription": "Wybrane domy wakacyjne w tej okolicy: {place}. Rezerwujesz bezpośrednio u właściciela, bez prowizji.",
+    "texts": {
+      "palermo": {
+        "name": "Palermo",
+        "title": "Domy wakacyjne w Palermo",
+        "intro": "Palermo najlepiej poznawać pieszo: historyczne targi Ballarò, Capo i Vucciria, street food, barokowe pałace i arabsko-normański szlak z listy UNESCO, od Kaplicy Palatyńskiej po katedrę. Plaża w Mondello jest około pół godziny drogi stąd, a stąd wyrusza się też na wycieczki do Monreale i Cefalù.",
+        "description": "Wybrane domy wakacyjne i apartamenty w Palermo: stare miasto, targi, plaża w Mondello. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      },
+      "centro-storico": {
+        "name": "Stare miasto",
+        "title": "Domy wakacyjne na starym mieście w Palermo",
+        "intro": "Nocleg na starym mieście oznacza, że wszystko masz kilka kroków od siebie: Quattro Canti, katedrę, Pałac Normanów z Kaplicą Palatyńską, Teatro Massimo i targi. Duża część centrum to strefa ograniczonego ruchu: samochód nie jest tu potrzebny, wszędzie dojdziesz pieszo.",
+        "description": "Domy wakacyjne na starym mieście w Palermo: Quattro Canti, katedra i targi w zasięgu spaceru. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "kalsa": {
+        "name": "Kalsa",
+        "title": "Domy wakacyjne w dzielnicy Kalsa, Palermo",
+        "intro": "Kalsa to nadmorska dzielnica Palermo o arabskich korzeniach: Palazzo Abatellis z galerią regionalną, piazza Magione, Lo Spasimo, a tuż obok promenada Foro Italico i olbrzymie fikusy na piazza Marina. Autentyczna okolica, spokojna w dzień i tętniąca życiem wieczorem.",
+        "description": "Domy wakacyjne w Kalsie, arabskiej dzielnicy Palermo nad morzem: Foro Italico, piazza Marina, Palazzo Abatellis. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "vucciria": {
+        "name": "Vucciria",
+        "title": "Domy wakacyjne w dzielnicy Vucciria, Palermo",
+        "intro": "Vucciria to jeden z historycznych targów Palermo, między via Roma a starym portem La Cala, w pobliżu kościoła San Domenico. Wieczorem wypełnia się barami i street foodem: dobre miejsce dla miłośników życia nocnego, z centrum i starym portem w zasięgu spaceru.",
+        "description": "Domy wakacyjne w Vucciria, w sercu Palermo: historyczny targ, street food i życie nocne tuż obok. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "ballaro": {
+        "name": "Ballarò",
+        "title": "Domy wakacyjne przy targu Ballarò, Palermo",
+        "intro": "Ballarò to najstarszy targ Palermo, w dzielnicy Albergheria: stragany z owocami, rybami i street foodem od wczesnego rana. Kościół Casa Professa, Pałac Normanów i katedra są kilka minut spacerem.",
+        "description": "Domy wakacyjne przy Ballarò, najstarszym targu Palermo: Pałac Normanów i katedra kilka minut pieszo. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "capo": {
+        "name": "Capo",
+        "title": "Domy wakacyjne w dzielnicy Capo, Palermo",
+        "intro": "Capo to dzielnica targu o tej samej nazwie, między katedrą a Teatro Massimo: uliczki, warsztaty i stragany z owocami i rybami. Wygodna baza do zwiedzania centrum pieszo, w jednej z najbardziej autentycznych części miasta.",
+        "description": "Domy wakacyjne w Capo, między katedrą a Teatro Massimo w Palermo: historyczny targ i centrum pieszo. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "politeama": {
+        "name": "Politeama i via Libertà",
+        "title": "Domy wakacyjne w okolicy Politeama, Palermo",
+        "intro": "Politeama i via Libertà to XIX-wieczne Palermo: Teatro Politeama Garibaldi, secesyjne kamienice, sklepy i ogród Giardino Inglese. Teatro Massimo i stare miasto są kilka minut pieszo, z restauracjami i dobrą komunikacją.",
+        "description": "Domy wakacyjne w okolicy Politeama i via Libertà w Palermo: sklepy, teatry i stare miasto pieszo. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "mondello": {
+        "name": "Mondello",
+        "title": "Domy wakacyjne w Mondello",
+        "intro": "Mondello to plaża Palermo: zatoka z jasnym piaskiem między Monte Pellegrino a Monte Gallo, około 11 km od centrum, z secesyjnym kąpieliskiem na wodzie. Idealne, jeśli chcesz mieć morze pod domem, a miasto w zasięgu autobusu lub samochodu.",
+        "description": "Domy wakacyjne w Mondello, na plaży Palermo: morze pod domem, centrum miasta 11 km. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      },
+      "sferracavallo": {
+        "name": "Sferracavallo",
+        "title": "Domy wakacyjne w Sferracavallo",
+        "intro": "Sferracavallo to wioska rybacka na północ od Mondello, słynąca z rybnych trattorii. Wybrzeże jest skaliste, a tuż obok czysta woda rezerwatu Capo Gallo: spokojne miejsce kilka kilometrów od miasta.",
+        "description": "Domy wakacyjne w Sferracavallo, wiosce rybackiej przy Mondello i rezerwacie Capo Gallo. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      },
+      "isola-delle-femmine": {
+        "name": "Isola delle Femmine",
+        "title": "Domy wakacyjne w Isola delle Femmine",
+        "intro": "Isola delle Femmine to nadmorskie miasteczko na zachód od Palermo, naprzeciw wysepki, od której wzięło nazwę, dziś rezerwatu przyrody. Plaże i czysta woda kilka kilometrów od lotniska: wygodne, jeśli przylatujesz lub odlatujesz.",
+        "description": "Domy wakacyjne w Isola delle Femmine, nad morzem na zachód od Palermo, blisko lotniska. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      },
+      "terrasini": {
+        "name": "Terrasini",
+        "title": "Domy wakacyjne w Terrasini",
+        "intro": "Terrasini leży nad zatoką Castellammare, kilka kilometrów od lotniska Falcone-Borsellino: klify z czerwonej skały, zatoczki i niewielkie centrum nad morzem. Dobra baza do zwiedzania zachodniego wybrzeża.",
+        "description": "Domy wakacyjne w Terrasini: zatoczki, klify nad morzem i lotnisko Palermo kilka kilometrów dalej. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "cefalu": {
+        "name": "Cefalù",
+        "title": "Domy wakacyjne w Cefalù",
+        "intro": "Cefalù leży około 70 km na wschód od Palermo, mniej więcej godzinę pociągiem: średniowieczne miasteczko u stóp skały La Rocca, z normańską katedrą z listy UNESCO i długą plażą tuż przy starym mieście.",
+        "description": "Domy wakacyjne w Cefalù: normańska katedra, stare miasto i plaża obok siebie, godzinę od Palermo. Rezerwujesz u właściciela, bez prowizji."
+      },
+      "monreale": {
+        "name": "Monreale",
+        "title": "Domy wakacyjne w Monreale",
+        "intro": "Monreale spogląda na Palermo z wysoka, około 8 km od miasta: katedra ze złotymi mozaikami i krużgankiem to arcydzieło sztuki normańskiej, z widokiem na Conca d'Oro. Spokojniejsze miejsce, z miastem w zasięgu ręki.",
+        "description": "Domy wakacyjne w Monreale: katedra z mozaikami, widok na Conca d'Oro i Palermo 8 km dalej. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      },
+      "bagheria": {
+        "name": "Bagheria",
+        "title": "Domy wakacyjne w Bagherii",
+        "intro": "Bagheria leży około 15 km na wschód od Palermo, z połączeniem kolejowym: to miasto barokowych willi z XVIII wieku, takich jak Villa Palagonia, „willa potworów”, i Villa Cattolica z muzeum Guttuso. Blisko morza w Aspra i przylądka Capo Zafferano.",
+        "description": "Domy wakacyjne w Bagherii, mieście barokowych willi 15 km od Palermo, blisko morza w Aspra. Rezerwujesz bezpośrednio u właściciela, bez prowizji."
+      }
+    }
+  },
   "diventaHost": {
     "badge": "Projekt SiciliaHost • Partnerzy Host",
     "title": "Wynajmuj z SiciliaHost: doskonałość na Sycylii",

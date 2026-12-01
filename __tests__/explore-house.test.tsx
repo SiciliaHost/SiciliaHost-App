@@ -236,11 +236,21 @@ describe('testi delle zone con il catalogo vero', () => {
     </IntlProvider>
   );
 
-  it('oggi il sito non porta `zones`: l’hook dà i generici; quando arriverà, i suoi', async () => {
+  it('con `zones` del sito usa i testi scritti; senza, ripiega sui generici', async () => {
     const zone = { slug: 'palermo-kalsa', parts: ['Palermo', 'Kalsa'], textKey: 'kalsa', propertyIds: ['k'] };
     const { result } = await renderHook(() => useZoneTexts(), { wrapper });
-    expect(result.current.copy(zone).title).toBe('Case vacanza · Kalsa, Palermo');
+    expect(result.current.copy(zone).title).toBe('Case vacanza alla Kalsa, Palermo');
+    expect(result.current.copy(zone).name).toBe('Kalsa');
     expect(result.current.text('housesHeading')).toBe('Le case in questa zona');
+
+    const { zones: _zones, ...withoutZones } = getMessages('it') as Record<string, unknown>;
+    const noZones = ({ children }: { children: React.ReactNode }) => (
+      <IntlProvider locale="it" messages={withoutZones as never}>
+        {children}
+      </IntlProvider>
+    );
+    const before = await renderHook(() => useZoneTexts(), { wrapper: noZones });
+    expect(before.result.current.copy(zone).title).toBe('Case vacanza · Kalsa, Palermo');
 
     const withZones = ({ children }: { children: React.ReactNode }) => (
       <IntlProvider

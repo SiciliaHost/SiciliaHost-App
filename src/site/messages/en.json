@@ -959,6 +959,101 @@
       "contactAfterConfirm": "The host's phone and WhatsApp appear here once the booking is confirmed."
     }
   },
+  "zones": {
+    "browseTitle": "Holiday rentals by area",
+    "browseIntro": "Choose where to stay: in the city, by the sea or on the hills around Palermo.",
+    "housesHeading": "Homes in this area",
+    "otherZones": "Other areas",
+    "fallbackTitle": "Holiday rentals · {place}",
+    "fallbackIntro": "Holiday homes hand-picked by SiciliaHost in this area: {place}. Book directly with the owner, no fees.",
+    "fallbackDescription": "Hand-picked holiday homes in this area: {place}. Book directly with the owner, no fees.",
+    "texts": {
+      "palermo": {
+        "name": "Palermo",
+        "title": "Holiday rentals in Palermo",
+        "intro": "Palermo is a city to explore on foot: the historic markets of Ballarò, the Capo and the Vucciria, street food, Baroque palaces and the UNESCO-listed Arab-Norman route, from the Palatine Chapel to the Cathedral. Mondello beach is about half an hour away, and day trips to Monreale and Cefalù start here.",
+        "description": "Hand-picked holiday homes and apartments in Palermo: old town, markets, Mondello beach. Book directly with the owner, no booking fees."
+      },
+      "centro-storico": {
+        "name": "Old town",
+        "title": "Holiday rentals in Palermo's old town",
+        "intro": "Staying in the old town puts everything within a short walk: the Quattro Canti, the Cathedral, the Norman Palace with the Palatine Chapel, the Teatro Massimo and the markets. Much of the centre is a limited-traffic zone: you won't need a car here, everything is on foot.",
+        "description": "Holiday rentals in Palermo's old town: Quattro Canti, Cathedral and markets on foot. Book directly with the owner, no booking fees."
+      },
+      "kalsa": {
+        "name": "Kalsa",
+        "title": "Holiday rentals in the Kalsa, Palermo",
+        "intro": "The Kalsa is Palermo's seafront quarter of Arab origin: Palazzo Abatellis with the regional gallery, Piazza Magione, Lo Spasimo and, close by, the Foro Italico promenade and the giant fig trees of Piazza Marina. An authentic neighbourhood, quiet by day and lively at night.",
+        "description": "Holiday rentals in the Kalsa, Palermo's Arab quarter by the sea: Foro Italico, Piazza Marina, Palazzo Abatellis. Book with the owner, no fees."
+      },
+      "vucciria": {
+        "name": "Vucciria",
+        "title": "Holiday rentals in the Vucciria, Palermo",
+        "intro": "The Vucciria is one of Palermo's historic markets, between Via Roma and the old harbour of La Cala, near the church of San Domenico. In the evening it fills with bars and street food: the right area if you love nightlife and want the centre and the old port on foot.",
+        "description": "Holiday rentals in the Vucciria, in the heart of Palermo: historic market, street food and nightlife on your doorstep. Book with the owner, no fees."
+      },
+      "ballaro": {
+        "name": "Ballarò",
+        "title": "Holiday rentals in Ballarò, Palermo",
+        "intro": "Ballarò is Palermo's oldest market, in the Albergheria quarter: stalls of fruit, fish and street food from early morning. The church of Casa Professa, the Norman Palace and the Cathedral are a short walk away.",
+        "description": "Holiday rentals in Ballarò, Palermo's oldest market: the Norman Palace and the Cathedral a short walk away. Book with the owner, no fees."
+      },
+      "capo": {
+        "name": "Capo",
+        "title": "Holiday rentals in the Capo, Palermo",
+        "intro": "The Capo is the quarter of the market of the same name, between the Cathedral and the Teatro Massimo: alleys, workshops and stalls of fruit and fish. A handy base for seeing the centre on foot, in one of the city's most authentic areas.",
+        "description": "Holiday rentals in the Capo, between Palermo's Cathedral and Teatro Massimo: historic market and old town on foot. Book with the owner, no fees."
+      },
+      "politeama": {
+        "name": "Politeama and Via Libertà",
+        "title": "Holiday rentals near the Politeama, Palermo",
+        "intro": "Politeama and Via Libertà are 19th-century Palermo: the Teatro Politeama Garibaldi, Art Nouveau palaces, shops and the Giardino Inglese. The Teatro Massimo and the old town are a few minutes' walk away, with restaurants and good transport links.",
+        "description": "Holiday rentals around the Politeama and Via Libertà in Palermo: shops, theatres and the old town on foot. Book with the owner, no booking fees."
+      },
+      "mondello": {
+        "name": "Mondello",
+        "title": "Holiday rentals in Mondello",
+        "intro": "Mondello is Palermo's beach: a bay of pale sand between Monte Pellegrino and Monte Gallo, about 11 km from the centre, with its Art Nouveau bathing pavilion over the water. Ideal if you want the sea on your doorstep and the city within reach by bus or car.",
+        "description": "Holiday rentals in Mondello, Palermo's beach: the sea on your doorstep and the city centre 11 km away. Book directly with the owner, no booking fees."
+      },
+      "sferracavallo": {
+        "name": "Sferracavallo",
+        "title": "Holiday rentals in Sferracavallo",
+        "intro": "Sferracavallo is a fishing village north of Mondello, known for its seafood trattorias. The coast is rocky, with the clear water of the Capo Gallo nature reserve nearby: a quiet spot a few kilometres from the city.",
+        "description": "Holiday rentals in Sferracavallo, a fishing village near Mondello and the Capo Gallo reserve. Book directly with the owner, no booking fees."
+      },
+      "isola-delle-femmine": {
+        "name": "Isola delle Femmine",
+        "title": "Holiday rentals in Isola delle Femmine",
+        "intro": "Isola delle Femmine is a seaside town west of Palermo, facing the islet it is named after, now a nature reserve. Beaches and clear water a few kilometres from the airport: handy if you fly in or out.",
+        "description": "Holiday rentals in Isola delle Femmine, by the sea west of Palermo and close to the airport. Book directly with the owner, no booking fees."
+      },
+      "terrasini": {
+        "name": "Terrasini",
+        "title": "Holiday rentals in Terrasini",
+        "intro": "Terrasini looks out over the Gulf of Castellammare, a few kilometres from Falcone-Borsellino airport: red rock cliffs, coves and a compact centre by the sea. A good base for exploring the west coast.",
+        "description": "Holiday rentals in Terrasini: coves, sea cliffs and Palermo airport a few kilometres away. Book directly with the owner, no booking fees."
+      },
+      "cefalu": {
+        "name": "Cefalù",
+        "title": "Holiday rentals in Cefalù",
+        "intro": "Cefalù lies about 70 km east of Palermo, around an hour by train: a medieval town at the foot of La Rocca, with a UNESCO-listed Norman cathedral and a long beach right by the old town.",
+        "description": "Holiday rentals in Cefalù: Norman cathedral, old town and beach a short walk apart, an hour from Palermo. Book with the owner, no booking fees."
+      },
+      "monreale": {
+        "name": "Monreale",
+        "title": "Holiday rentals in Monreale",
+        "intro": "Monreale looks down on Palermo from about 8 km away: its cathedral, with golden mosaics and a cloister, is a masterpiece of Norman art, with views over the Conca d'Oro. A quieter place, with the city close at hand.",
+        "description": "Holiday rentals in Monreale: the mosaic cathedral, views over the Conca d'Oro and Palermo 8 km away. Book directly with the owner, no booking fees."
+      },
+      "bagheria": {
+        "name": "Bagheria",
+        "title": "Holiday rentals in Bagheria",
+        "intro": "Bagheria is about 15 km east of Palermo, linked by train: the town of 18th-century Baroque villas, such as Villa Palagonia, the \"villa of monsters\", and Villa Cattolica with the Guttuso museum. Close to the sea at Aspra and Capo Zafferano.",
+        "description": "Holiday rentals in Bagheria, the town of Baroque villas 15 km from Palermo, near the sea at Aspra. Book directly with the owner, no booking fees."
+      }
+    }
+  },
   "diventaHost": {
     "badge": "SiciliaHost Project • Host Partner",
     "title": "Host with SiciliaHost: excellence in Sicilian hospitality",

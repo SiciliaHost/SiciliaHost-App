@@ -959,6 +959,101 @@
       "contactAfterConfirm": "Telefono e WhatsApp dell'host compaiono qui quando la prenotazione è confermata."
     }
   },
+  "zones": {
+    "browseTitle": "Case vacanza per zona",
+    "browseIntro": "Scegli dove vuoi stare: in città, al mare o sulle colline intorno a Palermo.",
+    "housesHeading": "Le case in questa zona",
+    "otherZones": "Altre zone",
+    "fallbackTitle": "Case vacanza · {place}",
+    "fallbackIntro": "Le case vacanza selezionate da SiciliaHost in questa zona: {place}. Prenoti direttamente dal proprietario, senza commissioni.",
+    "fallbackDescription": "Case vacanza selezionate in questa zona: {place}. Prenoti direttamente dal proprietario, senza commissioni.",
+    "texts": {
+      "palermo": {
+        "name": "Palermo",
+        "title": "Case vacanza a Palermo",
+        "intro": "Palermo è una città da vivere a piedi: i mercati storici di Ballarò, del Capo e della Vucciria, lo street food, i palazzi barocchi e l'itinerario arabo-normanno patrimonio UNESCO, dalla Cappella Palatina alla Cattedrale. In mezz'ora si è sulla spiaggia di Mondello, e da qui partono le gite verso Monreale e Cefalù.",
+        "description": "Case vacanza e appartamenti a Palermo scelti uno per uno: centro storico, mercati, mare di Mondello. Prenoti dal proprietario, senza commissioni."
+      },
+      "centro-storico": {
+        "name": "Centro storico",
+        "title": "Case vacanza nel centro storico di Palermo",
+        "intro": "Dormire nel centro storico vuol dire avere tutto a pochi passi: i Quattro Canti, la Cattedrale, il Palazzo dei Normanni con la Cappella Palatina, il Teatro Massimo e i mercati. Gran parte del centro è zona a traffico limitato: qui l'auto non serve, ci si muove a piedi.",
+        "description": "Case vacanza nel centro storico di Palermo: Quattro Canti, Cattedrale e mercati a piedi. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "kalsa": {
+        "name": "Kalsa",
+        "title": "Case vacanza alla Kalsa, Palermo",
+        "intro": "La Kalsa è il quartiere di origine araba affacciato sul mare: Palazzo Abatellis con la Galleria regionale, piazza Magione, lo Spasimo e, a due passi, la passeggiata del Foro Italico e i grandi ficus di piazza Marina. Un quartiere autentico, tranquillo di giorno e vivace la sera.",
+        "description": "Case vacanza alla Kalsa, il quartiere arabo di Palermo sul mare: Foro Italico, piazza Marina, Palazzo Abatellis. Prenoti dal proprietario, senza commissioni."
+      },
+      "vucciria": {
+        "name": "Vucciria",
+        "title": "Case vacanza alla Vucciria, Palermo",
+        "intro": "La Vucciria è uno dei mercati storici di Palermo, tra via Roma e la Cala, vicino alla chiesa di San Domenico. Di sera si accende di locali e street food: è la zona giusta per chi ama la vita notturna e vuole il centro e il porto vecchio a piedi.",
+        "description": "Case vacanza alla Vucciria, nel cuore di Palermo: mercato storico, street food e vita notturna a due passi. Prenoti dal proprietario, senza commissioni."
+      },
+      "ballaro": {
+        "name": "Ballarò",
+        "title": "Case vacanza a Ballarò, Palermo",
+        "intro": "Ballarò è il mercato più antico di Palermo, nel quartiere dell'Albergheria: banchi di frutta, pesce e street food dalla mattina presto. A pochi passi ci sono la chiesa di Casa Professa, il Palazzo dei Normanni e la Cattedrale.",
+        "description": "Case vacanza a Ballarò, il mercato più antico di Palermo: Palazzo dei Normanni e Cattedrale a pochi passi. Prenoti dal proprietario, senza commissioni."
+      },
+      "capo": {
+        "name": "Capo",
+        "title": "Case vacanza al Capo, Palermo",
+        "intro": "Il Capo è il quartiere del mercato omonimo, tra la Cattedrale e il Teatro Massimo: vicoli, botteghe e banchi di frutta e pesce. Una base comoda per visitare il centro a piedi, in una delle zone più autentiche della città.",
+        "description": "Case vacanza al Capo, tra la Cattedrale e il Teatro Massimo di Palermo: mercato storico e centro a piedi. Prenoti dal proprietario, senza commissioni."
+      },
+      "politeama": {
+        "name": "Politeama e via Libertà",
+        "title": "Case vacanza in zona Politeama, Palermo",
+        "intro": "Politeama e via Libertà sono la Palermo ottocentesca: il Teatro Politeama Garibaldi, i palazzi liberty, i negozi e il Giardino Inglese. Il Teatro Massimo e il centro storico sono a pochi minuti a piedi, con ristoranti e collegamenti comodi.",
+        "description": "Case vacanza in zona Politeama e via Libertà a Palermo: negozi, teatri e centro storico a piedi. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "mondello": {
+        "name": "Mondello",
+        "title": "Case vacanza a Mondello",
+        "intro": "Mondello è la spiaggia di Palermo: una baia di sabbia chiara tra Monte Pellegrino e Monte Gallo, a circa 11 km dal centro, con il suo stabilimento liberty sull'acqua. Ideale per chi vuole il mare sotto casa e la città raggiungibile in autobus o in auto.",
+        "description": "Case vacanza a Mondello, la spiaggia di Palermo: mare sotto casa e centro città a 11 km. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "sferracavallo": {
+        "name": "Sferracavallo",
+        "title": "Case vacanza a Sferracavallo",
+        "intro": "Sferracavallo è un borgo di pescatori a nord di Mondello, famoso per le trattorie di pesce. La costa è rocciosa, con l'acqua limpida della riserva di Capo Gallo vicino: un posto tranquillo, a pochi chilometri dalla città.",
+        "description": "Case vacanza a Sferracavallo, borgo di pescatori vicino a Mondello e alla riserva di Capo Gallo. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "isola-delle-femmine": {
+        "name": "Isola delle Femmine",
+        "title": "Case vacanza a Isola delle Femmine",
+        "intro": "Isola delle Femmine è un paese sul mare a ovest di Palermo, davanti all'isolotto che le dà il nome, oggi riserva naturale. Spiagge e mare limpido, a pochi chilometri dall'aeroporto: comodo per chi arriva o riparte in aereo.",
+        "description": "Case vacanza a Isola delle Femmine, sul mare a ovest di Palermo e vicino all'aeroporto. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "terrasini": {
+        "name": "Terrasini",
+        "title": "Case vacanza a Terrasini",
+        "intro": "Terrasini si affaccia sul golfo di Castellammare, a pochi chilometri dall'aeroporto Falcone-Borsellino: falesie di roccia rossa, calette e un centro raccolto sul mare. Una buona base per esplorare la costa occidentale.",
+        "description": "Case vacanza a Terrasini: calette, falesie sul mare e aeroporto di Palermo a pochi chilometri. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "cefalu": {
+        "name": "Cefalù",
+        "title": "Case vacanza a Cefalù",
+        "intro": "Cefalù è a circa 70 km a est di Palermo, raggiungibile in treno in circa un'ora: un borgo medievale ai piedi della Rocca, con il Duomo normanno patrimonio UNESCO e una lunga spiaggia a ridosso del centro storico.",
+        "description": "Case vacanza a Cefalù: Duomo normanno, centro storico e spiaggia a pochi passi, a un'ora da Palermo. Prenoti dal proprietario, senza commissioni."
+      },
+      "monreale": {
+        "name": "Monreale",
+        "title": "Case vacanza a Monreale",
+        "intro": "Monreale guarda Palermo dall'alto, a circa 8 km dalla città: il Duomo con i mosaici dorati e il chiostro sono tra i capolavori dell'arte normanna, con la vista sulla Conca d'Oro. Un posto più quieto, con la città a portata di mano.",
+        "description": "Case vacanza a Monreale: il Duomo dei mosaici, la vista sulla Conca d'Oro e Palermo a 8 km. Prenoti direttamente dal proprietario, senza commissioni."
+      },
+      "bagheria": {
+        "name": "Bagheria",
+        "title": "Case vacanza a Bagheria",
+        "intro": "Bagheria è a circa 15 km a est di Palermo, collegata in treno: è la città delle ville barocche del Settecento, come Villa Palagonia «dei mostri» e Villa Cattolica con il museo Guttuso. Vicina al mare di Aspra e Capo Zafferano.",
+        "description": "Case vacanza a Bagheria, la città delle ville barocche a 15 km da Palermo, vicino al mare di Aspra. Prenoti dal proprietario, senza commissioni."
+      }
+    }
+  },
   "diventaHost": {
     "badge": "Progetto SiciliaHost • Host Partner",
     "title": "Accogli con SiciliaHost: l'eccellenza dell'ospitalità in Sicilia",

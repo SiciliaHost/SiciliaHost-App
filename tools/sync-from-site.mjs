@@ -24,7 +24,7 @@ const DEFAULT_REF = 'origin/master';
 
 // Namespace dei cataloghi che servono solo al sito (pannello host, pagine di zona per i motori di
 // ricerca, metadati SEO). Per riaverne uno basta toglierlo da qui e rifare il sync.
-const EXCLUDED_NAMESPACES = ['host', 'zones', 'seo'];
+const EXCLUDED_NAMESPACES = ['host', 'seo'];
 const LANGUAGES = ['it', 'en', 'fr', 'pl'];
 
 // Moduli di logica pura di site/src/lib/, copiati tali e quali.

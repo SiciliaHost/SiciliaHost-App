@@ -88,7 +88,7 @@ describe('Home', () => {
     expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
     expect(screen.getByTestId('property-card:mondello')).toBeOnTheScreen();
     expect(screen.getByText('Holiday homes and apartments in Palermo and beyond')).toBeOnTheScreen();
-    expect(screen.getByRole('button', { name: /Kalsa, Palermo, 1 home available/ })).toBeOnTheScreen();
+    expect(screen.getByRole('button', { name: /^Kalsa, 1 home available/ })).toBeOnTheScreen();
     expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
   });
 

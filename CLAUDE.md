@@ -72,7 +72,7 @@ __tests__/          test (mai dentro src/app: lì ogni file è una rotta)
   `testID="route:<file>"` sul contenitore (di norma `<Screen testID=…>`) **in ogni suo stato,
   anche mentre carica**: lo controlla `__tests__/routes.test.tsx`. Le aree **non modificano quel
   test** (il backend vi è già finto e non risponde mai): scrivono i propri in file nuovi.
-  Quando non resta nessun segnaposto si cancella `src/ui/Placeholder.tsx`.
+  Tutti i segnaposto sono stati sostituiti (fase 3): `src/ui/Placeholder.tsx` non esiste più.
 - Metro non esclude `.claude/` (jest ed ESLint sì): prima di una build Android nel checkout
   principale conviene che i worktree delle aree, con i loro `node_modules`, siano stati rimossi.
 - Domande: alla sessione orchestratrice, mai al titolare.
@@ -90,7 +90,7 @@ const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.
 
 - **Testi**: prima il catalogo del sito; le stringhe solo dell'app in `app/<area>.it.json` (più
   en/fr/pl: ciò che manca ripiega sull'italiano; un test rifiuta chiavi non presenti in italiano).
-  Namespace del sito esclusi: `host`, `zones`, `seo` (`EXCLUDED_NAMESPACES` in
+  Namespace del sito esclusi: `host`, `seo` (`EXCLUDED_NAMESPACES` in
   `tools/sync-from-site.mjs`; per riaverne uno si toglie da lì e si rifà il sync).
 - I tipi di `use-intl` non conoscono le chiavi: dove TypeScript protesta si tipizza `t` sul posto
   (vedi `src/ui/Header.tsx`).
