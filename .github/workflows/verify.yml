@@ -1,0 +1,28 @@
+name: verify
+
+on:
+  push:
+  workflow_dispatch:
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Configurazione Expo valida
+        run: npx expo config --type public > /dev/null
+      # typecheck, lint, test e sync-from-site --check (che in CI avvisa e passa: il repo del sito non c'è)
+      - run: npm run verify

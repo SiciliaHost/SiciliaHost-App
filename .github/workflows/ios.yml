@@ -1,0 +1,64 @@
+name: ios
+
+# I minuti macOS costano 10×: solo a mano o su main, mai per modifiche ai soli documenti, e un giro
+# superato viene annullato. Per saltarlo in un push: «[skip ios]» nel messaggio dell'ultimo commit.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**.md'
+      - '__tests__/**'
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  ios:
+    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ios]')
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Xcode 26 più recente
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          xcodebuild -version
+      - run: npm ci
+      - name: Prebuild iOS
+        run: npx expo prebuild --platform ios --no-install
+      - name: CocoaPods
+        working-directory: ios
+        run: pod install
+      - name: Build Release per il simulatore
+        run: |
+          set -o pipefail
+          mkdir -p ci-artifacts
+          if ! xcodebuild -workspace ios/SiciliaHost.xcworkspace -scheme SiciliaHost \
+              -configuration Release -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+              -derivedDataPath ios/build ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build \
+              > ci-artifacts/xcodebuild.log 2>&1; then
+            grep -nE "error:|\*\* BUILD FAILED \*\*|The following build commands failed" -A4 ci-artifacts/xcodebuild.log | tail -120
+            tail -40 ci-artifacts/xcodebuild.log
+            exit 1
+          fi
+          tail -3 ci-artifacts/xcodebuild.log
+      - name: Avvio nel simulatore e screenshot
+        run: bash tools/ci/ios-screenshots.sh ios/build/Build/Products/Release-iphonesimulator/SiciliaHost.app ci-artifacts
+      - name: Artefatti (schermate e log)
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: ios-schermate
+          path: ci-artifacts/
+          retention-days: 14
+          if-no-files-found: warn

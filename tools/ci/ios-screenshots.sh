@@ -1,0 +1,90 @@
+#!/usr/bin/env bash
+# CI iOS: installa l'app sul simulatore, la avvia e fotografa le schermate principali e quelle di
+# prova (aperte con i deep link siciliahost://). Fallisce se l'app si chiude.
+#   bash tools/ci/ios-screenshots.sh <percorso .app> <cartella di uscita>
+set -euo pipefail
+
+APP="$1"
+OUT="$2"
+BUNDLE=com.siciliahost.app
+SCHEME=siciliahost
+mkdir -p "$OUT"
+
+# Un iPhone «Pro» sul runtime iOS più recente disponibile.
+UDID=$(xcrun simctl list devices available -j | node -e '
+const { devices } = JSON.parse(require("fs").readFileSync(0, "utf8"));
+const runtimes = Object.keys(devices).filter((r) => r.includes("SimRuntime.iOS"))
+  .sort((a, b) => b.localeCompare(a, undefined, { numeric: true }));
+for (const runtime of runtimes) {
+  const list = devices[runtime];
+  const pick = list.find((d) => /^iPhone \d+ Pro$/.test(d.name)) || list.find((d) => d.name.startsWith("iPhone"));
+  if (pick) { console.log(pick.udid); process.stderr.write(`Simulatore: ${pick.name} (${runtime})\n`); break; }
+}')
+[ -n "$UDID" ] || { echo "Nessun simulatore iPhone disponibile"; exit 1; }
+
+boot() {
+  xcrun simctl boot "$UDID" 2>/dev/null || true
+  xcrun simctl bootstatus "$UDID" -b
+}
+
+boot
+# Senza questa approvazione `simctl openurl` mostra «Aprire in SiciliaHost?» invece di aprire.
+PLIST="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences/com.apple.launchservices.schemeapproval.plist"
+mkdir -p "$(dirname "$PLIST")"
+[ -f "$PLIST" ] || /usr/bin/plutil -create xml1 "$PLIST"
+/usr/libexec/PlistBuddy -c "Add :com.apple.CoreSimulator.CoreSimulatorBridge-->$SCHEME string $BUNDLE" "$PLIST" || true
+# Le preferenze si rileggono all'avvio.
+xcrun simctl shutdown "$UDID"
+boot
+
+xcrun simctl install "$UDID" "$APP"
+xcrun simctl spawn "$UDID" log stream --level info --style compact \
+  --predicate 'process == "SiciliaHost"' > "$OUT/app.log" 2>&1 &
+LOG_PID=$!
+trap 'kill $LOG_PID 2>/dev/null || true' EXIT
+
+shot() {
+  xcrun simctl io "$UDID" screenshot "$OUT/$1.png"
+}
+
+# Il processo dell'app è ancora vivo? (un crash non deve passare per uno screenshot della home di iOS)
+alive() {
+  if ! xcrun simctl spawn "$UDID" launchctl list | grep -q "UIKitApplication:$BUNDLE"; then
+    echo "ERRORE: l'app non è più in esecuzione ($1)"
+    shot "errore-$1"
+    tail -80 "$OUT/app.log" || true
+    cp ~/Library/Logs/DiagnosticReports/SiciliaHost*.ips "$OUT/" 2>/dev/null || true
+    exit 1
+  fi
+}
+
+open_link() {
+  xcrun simctl openurl "$UDID" "$SCHEME://$1"
+  sleep "$3"
+  alive "$2"
+  shot "$2"
+}
+
+xcrun simctl launch "$UDID" "$BUNDLE"
+sleep 30
+alive 01-esplora
+shot 01-esplora
+
+# La schermata del cancello della fase 1, con il deep link.
+open_link dev/formati 02-formati-deeplink 15
+open_link dev/mappa 03-mappa 20
+open_link eventi 04-eventi 6
+open_link soggiorni 05-soggiorni 6
+open_link profilo 06-profilo 6
+
+# Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche
+# che Auth riparte da una sessione già inizializzata.
+xcrun simctl terminate "$UDID" "$BUNDLE"
+sleep 3
+xcrun simctl launch "$UDID" "$BUNDLE" -shDevFormati 1
+sleep 20
+alive 07-formati-riavvio
+shot 07-formati-riavvio
+
+echo "Schermate in $OUT:"
+ls -la "$OUT"
