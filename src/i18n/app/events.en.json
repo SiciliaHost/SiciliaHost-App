@@ -1,1 +1,84 @@
-{}
+{
+  "common": {
+    "openFailed": "This phone can't open the link.",
+    "optionalField": "{label} (optional)"
+  },
+  "hub": {
+    "title": "Guest Hub",
+    "tiles": {
+      "wifi": "Wi-Fi",
+      "arrival": "Arrival and departure",
+      "address": "Address and map",
+      "rules": "House rules",
+      "tips": "Local tips",
+      "contacts": "Host contacts",
+      "events": "Events"
+    },
+    "networkLabel": "Network",
+    "wifiHint": "Open to copy the password",
+    "noPassword": "Open network, no password",
+    "copyPassword": "Copy password",
+    "copyNetwork": "Copy network name",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy. Press and hold the text to select it.",
+    "checkInShort": "Arrival {date}",
+    "checkOutShort": "Departure {date}",
+    "contactsCount": "{count, plural, one {# contact} other {# contacts}}",
+    "eventsCount": "{count, plural, one {# event during your stay} other {# events during your stay}}",
+    "hostRole": "Owner",
+    "managerRole": "House contact",
+    "callNumber": "Call {number}",
+    "whatsapp": "Message on WhatsApp",
+    "pendingNote": "Wi-Fi, address and contacts appear here once the booking is confirmed.",
+    "aboutHouse": "The house",
+    "signInTitle": "Sign in to see your stay",
+    "signInBody": "The Guest Hub of your booking opens from your account.",
+    "signInAction": "Sign in"
+  },
+  "list": {
+    "genreFilter": "Filter by category",
+    "whenFilter": "Filter by date",
+    "clearSearch": "Clear search",
+    "refreshFailed": "Couldn't refresh: you're seeing the previous list."
+  },
+  "detail": {
+    "posterLabel": "Poster for {title}",
+    "notFound": "This event is no longer available."
+  },
+  "propose": {
+    "datePlaceholder": "DD/MM/YYYY",
+    "dateHint": "Day, month and year: for example 05/07/2027.",
+    "timePlaceholder": "HH:MM",
+    "startError": "Enter the start time, for example 21:00.",
+    "posterNote": "You can't attach a poster from the app: you can send it to {email}.",
+    "consentError": "We need your confirmation before sending the event.",
+    "readPrivacy": "Read the privacy notice",
+    "fixErrors": "Check the highlighted fields."
+  },
+  "support": {
+    "title": "Support",
+    "intro": "A problem with the app, a booking or your account? Write to us.",
+    "nameLabel": "Name",
+    "emailLabel": "Email",
+    "emailHint": "We use it to reply to you.",
+    "messageLabel": "How can we help?",
+    "messageHint": "At least 10 characters. Don't include passwords or payment details.",
+    "submit": "Send message",
+    "sentTitle": "Message sent",
+    "sentBody": "We'll reply to the email address you gave us.",
+    "another": "Write another message",
+    "direct": "Or write to {email}.",
+    "writeEmail": "Write an email",
+    "errors": {
+      "name": "Enter your name (80 characters at most).",
+      "email": "The email doesn't look valid.",
+      "message": "The message must be between 10 and 2000 characters.",
+      "rate_limited": "Too many messages in a short time. Try again later.",
+      "send_failed": "We couldn't send your message. Try again shortly.",
+      "generic": "We couldn't send your message. Try again shortly."
+    }
+  },
+  "host": {
+    "openSite": "Open the page on the website"
+  }
+}

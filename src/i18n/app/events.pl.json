@@ -1,1 +1,84 @@
-{}
+{
+  "common": {
+    "openFailed": "Ten telefon nie może otworzyć linku.",
+    "optionalField": "{label} (opcjonalnie)"
+  },
+  "hub": {
+    "title": "Guest Hub",
+    "tiles": {
+      "wifi": "Wi-Fi",
+      "arrival": "Przyjazd i wyjazd",
+      "address": "Adres i mapa",
+      "rules": "Zasady domu",
+      "tips": "Lokalne wskazówki",
+      "contacts": "Kontakt z gospodarzem",
+      "events": "Wydarzenia"
+    },
+    "networkLabel": "Sieć",
+    "wifiHint": "Otwórz, aby skopiować hasło",
+    "noPassword": "Sieć bez hasła",
+    "copyPassword": "Kopiuj hasło",
+    "copyNetwork": "Kopiuj nazwę sieci",
+    "copied": "Skopiowano",
+    "copyFailed": "Nie udało się skopiować. Przytrzymaj tekst, aby go zaznaczyć.",
+    "checkInShort": "Przyjazd {date}",
+    "checkOutShort": "Wyjazd {date}",
+    "contactsCount": "{count, plural, one {# kontakt} few {# kontakty} many {# kontaktów} other {# kontaktu}}",
+    "eventsCount": "{count, plural, one {# wydarzenie podczas pobytu} few {# wydarzenia podczas pobytu} many {# wydarzeń podczas pobytu} other {# wydarzenia podczas pobytu}}",
+    "hostRole": "Właściciel",
+    "managerRole": "Opiekun domu",
+    "callNumber": "Zadzwoń: {number}",
+    "whatsapp": "Napisz na WhatsApp",
+    "pendingNote": "Wi-Fi, adres i kontakty pojawią się tutaj po potwierdzeniu rezerwacji.",
+    "aboutHouse": "O domu",
+    "signInTitle": "Zaloguj się, aby zobaczyć pobyt",
+    "signInBody": "Guest Hub Twojej rezerwacji otwiera się z Twojego konta.",
+    "signInAction": "Zaloguj się"
+  },
+  "list": {
+    "genreFilter": "Filtruj według kategorii",
+    "whenFilter": "Filtruj według daty",
+    "clearSearch": "Wyczyść wyszukiwanie",
+    "refreshFailed": "Nie udało się odświeżyć: widzisz poprzednią listę."
+  },
+  "detail": {
+    "posterLabel": "Plakat: {title}",
+    "notFound": "To wydarzenie nie jest już dostępne."
+  },
+  "propose": {
+    "datePlaceholder": "DD/MM/RRRR",
+    "dateHint": "Dzień, miesiąc i rok: na przykład 05/07/2027.",
+    "timePlaceholder": "GG:MM",
+    "startError": "Podaj godzinę rozpoczęcia, na przykład 21:00.",
+    "posterNote": "W aplikacji nie można dołączyć plakatu: możesz wysłać go na {email}.",
+    "consentError": "Aby wysłać wydarzenie, potrzebne jest Twoje potwierdzenie.",
+    "readPrivacy": "Przeczytaj informację o prywatności",
+    "fixErrors": "Sprawdź zaznaczone pola."
+  },
+  "support": {
+    "title": "Pomoc",
+    "intro": "Masz problem z aplikacją, rezerwacją lub kontem? Napisz do nas.",
+    "nameLabel": "Imię i nazwisko",
+    "emailLabel": "E-mail",
+    "emailHint": "Użyjemy go, aby Ci odpowiedzieć.",
+    "messageLabel": "Jak możemy pomóc?",
+    "messageHint": "Co najmniej 10 znaków. Nie podawaj haseł ani danych płatniczych.",
+    "submit": "Wyślij wiadomość",
+    "sentTitle": "Wiadomość wysłana",
+    "sentBody": "Odpowiemy na podany adres e-mail.",
+    "another": "Napisz kolejną wiadomość",
+    "direct": "Możesz też napisać na {email}.",
+    "writeEmail": "Napisz e-mail",
+    "errors": {
+      "name": "Podaj imię i nazwisko (maksymalnie 80 znaków).",
+      "email": "Adres e-mail wygląda na nieprawidłowy.",
+      "message": "Wiadomość musi mieć od 10 do 2000 znaków.",
+      "rate_limited": "Zbyt wiele wiadomości w krótkim czasie. Spróbuj później.",
+      "send_failed": "Nie udało się wysłać wiadomości. Spróbuj za chwilę.",
+      "generic": "Nie udało się wysłać wiadomości. Spróbuj za chwilę."
+    }
+  },
+  "host": {
+    "openSite": "Otwórz stronę w serwisie"
+  }
+}

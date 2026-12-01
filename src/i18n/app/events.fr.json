@@ -1,1 +1,84 @@
-{}
+{
+  "common": {
+    "openFailed": "Ce téléphone ne peut pas ouvrir le lien.",
+    "optionalField": "{label} (facultatif)"
+  },
+  "hub": {
+    "title": "Guest Hub",
+    "tiles": {
+      "wifi": "Wi-Fi",
+      "arrival": "Arrivée et départ",
+      "address": "Adresse et plan",
+      "rules": "Règles",
+      "tips": "Conseils sur place",
+      "contacts": "Contacts de l’hôte",
+      "events": "Événements"
+    },
+    "networkLabel": "Réseau",
+    "wifiHint": "Ouvrez pour copier le mot de passe",
+    "noPassword": "Réseau sans mot de passe",
+    "copyPassword": "Copier le mot de passe",
+    "copyNetwork": "Copier le nom du réseau",
+    "copied": "Copié",
+    "copyFailed": "Copie impossible. Appuyez longuement sur le texte pour le sélectionner.",
+    "checkInShort": "Arrivée {date}",
+    "checkOutShort": "Départ {date}",
+    "contactsCount": "{count, plural, one {# contact} other {# contacts}}",
+    "eventsCount": "{count, plural, one {# événement pendant le séjour} other {# événements pendant le séjour}}",
+    "hostRole": "Propriétaire",
+    "managerRole": "Référent du logement",
+    "callNumber": "Appeler le {number}",
+    "whatsapp": "Écrire sur WhatsApp",
+    "pendingNote": "Le Wi-Fi, l’adresse et les contacts s’affichent ici une fois la réservation confirmée.",
+    "aboutHouse": "Le logement",
+    "signInTitle": "Connectez-vous pour voir votre séjour",
+    "signInBody": "Le Guest Hub de votre réservation s’ouvre depuis votre compte.",
+    "signInAction": "Se connecter"
+  },
+  "list": {
+    "genreFilter": "Filtrer par catégorie",
+    "whenFilter": "Filtrer par date",
+    "clearSearch": "Effacer la recherche",
+    "refreshFailed": "Actualisation impossible : vous voyez la liste précédente."
+  },
+  "detail": {
+    "posterLabel": "Affiche de {title}",
+    "notFound": "Cet événement n’est plus disponible."
+  },
+  "propose": {
+    "datePlaceholder": "JJ/MM/AAAA",
+    "dateHint": "Jour, mois et année : par exemple 05/07/2027.",
+    "timePlaceholder": "HH:MM",
+    "startError": "Indiquez l’heure de début, par exemple 21:00.",
+    "posterNote": "L’affiche ne peut pas être jointe depuis l’application : vous pouvez l’envoyer à {email}.",
+    "consentError": "Votre confirmation est nécessaire pour envoyer l’événement.",
+    "readPrivacy": "Lire la politique de confidentialité",
+    "fixErrors": "Vérifiez les champs signalés."
+  },
+  "support": {
+    "title": "Assistance",
+    "intro": "Un problème avec l’application, une réservation ou votre compte ? Écrivez-nous.",
+    "nameLabel": "Nom",
+    "emailLabel": "E-mail",
+    "emailHint": "Elle nous sert à vous répondre.",
+    "messageLabel": "Comment pouvons-nous vous aider ?",
+    "messageHint": "Au moins 10 caractères. N’indiquez ni mot de passe ni données de paiement.",
+    "submit": "Envoyer le message",
+    "sentTitle": "Message envoyé",
+    "sentBody": "Nous vous répondrons à l’adresse e-mail indiquée.",
+    "another": "Écrire un autre message",
+    "direct": "Vous pouvez aussi écrire à {email}.",
+    "writeEmail": "Écrire un e-mail",
+    "errors": {
+      "name": "Indiquez votre nom (80 caractères au maximum).",
+      "email": "L’adresse e-mail ne semble pas valide.",
+      "message": "Le message doit contenir entre 10 et 2000 caractères.",
+      "rate_limited": "Trop d’envois rapprochés. Réessayez plus tard.",
+      "send_failed": "Nous n’avons pas pu envoyer le message. Réessayez dans un instant.",
+      "generic": "Nous n’avons pas pu envoyer le message. Réessayez dans un instant."
+    }
+  },
+  "host": {
+    "openSite": "Ouvrir la page sur le site"
+  }
+}
