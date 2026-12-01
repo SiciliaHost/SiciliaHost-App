@@ -1,6 +1,5 @@
-// Area C — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { LoginView } from '@/features/account/components/LoginView';
 
 export default function AccediScreen() {
-  return <Placeholder route="accedi" titleKey="routes.signIn" />;
+  return <LoginView testID="route:accedi" />;
 }

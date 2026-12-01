@@ -10,7 +10,7 @@ import {
   type ChatState,
 } from '@/features/account/chat';
 import { isoToDate } from '@/features/account/dates';
-import { hubHref, isHubOpen, splitStays, writeHostHref } from '@/features/account/stays';
+import { hubHref, isHubOpen, redeemErrorKey, splitStays, writeHostHref } from '@/features/account/stays';
 import type { MyBooking } from '@/site/firebaseTypes';
 import type { ChatMessage, ConversationView } from '@/site/messaging';
 
@@ -195,5 +195,17 @@ describe('nuova conversazione', () => {
       text: 'Ciao',
       language: 'it',
     });
+  });
+});
+
+describe('codice del Guest Hub', () => {
+  it.each([
+    ['not-found', 'profile.redeemInvalid'],
+    ['rate-limited', 'app.core.errors.rate-limited'],
+    ['network', 'app.core.errors.network'],
+    ['generic', 'profile.redeemError'],
+    ['email-not-verified', 'profile.redeemError'],
+  ] as const)('errore %s -> %s', (key, expected) => {
+    expect(redeemErrorKey(new ApiError(key))).toBe(expected);
   });
 });

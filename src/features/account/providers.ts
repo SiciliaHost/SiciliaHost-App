@@ -1,5 +1,6 @@
 // Accesso con Google e Apple, nativi. I pulsanti compaiono solo se authProviders() di @/config lo
 // dice. I moduli nativi si caricano qui dentro (require), solo quando servono davvero.
+/* eslint-disable @typescript-eslint/no-require-imports -- i moduli nativi si caricano solo quando servono (jest e le build senza id non li hanno) */
 import { GoogleAuthProvider, OAuthProvider, signInWithCredential, updateProfile } from 'firebase/auth';
 import { Platform } from 'react-native';
 

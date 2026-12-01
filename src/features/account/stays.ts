@@ -1,4 +1,5 @@
 // «I miei soggiorni»: ordine dell'elenco e collegamenti. Modulo puro.
+import { toApiError } from '@/api/errors';
 import type { MyBooking } from '@/site/firebaseTypes';
 
 import { addDays } from './dates';
@@ -23,3 +24,18 @@ export const hubHref = (booking: Pick<MyBooking, 'id'>): string => `/hub/${encod
 
 export const writeHostHref = (booking: Pick<MyBooking, 'id' | 'propertyId'>): string =>
   `/messaggi/nuovo?casa=${encodeURIComponent(booking.propertyId)}&prenotazione=${encodeURIComponent(booking.id)}`;
+
+/** Chiave completa del testo per un codice Guest Hub rifiutato. */
+export function redeemErrorKey(error: unknown): string {
+  switch (toApiError(error).key) {
+    case 'not-found':
+      return 'profile.redeemInvalid';
+    case 'rate-limited':
+    case 'network':
+    case 'timeout':
+    case 'unavailable':
+      return `app.core.errors.${toApiError(error).key}`;
+    default:
+      return 'profile.redeemError';
+  }
+}
