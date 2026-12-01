@@ -1,6 +1,8 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { useLocalSearchParams } from 'expo-router';
+
+import { MyStayHub } from '@/features/events/hub/GuestHubScreens';
 
 export default function HubBookingIdScreen() {
-  return <Placeholder route="hub/[bookingId]" titleKey="routes.guestHub" />;
+  const { bookingId } = useLocalSearchParams<{ bookingId: string }>();
+  return <MyStayHub key={bookingId} testID="route:hub/[bookingId]" bookingId={bookingId ?? ''} />;
 }
