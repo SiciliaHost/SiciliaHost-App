@@ -31,7 +31,12 @@
 3. **Date a metà:** a `/prenota` le date vanno solo in coppia. `guests` va solo se scelto dall'utente (ricerca, link o contatore).
 4. **«Oggi»** è il giorno di Roma (`todayInRome`), come per il server.
 5. **Camere e letti** è un riquadro del menu in più rispetto all'incarico (il sito ha la scheda).
-6. **Banner navetta** sempre, come sul sito.
+6. **Banner navetta** sempre, come sul sito (in fondo al menu, una riga che si apre).
+7. **Corallo:** `DESIGN.md` assegna al corallo anche i giorni scelti del calendario e il prezzo in promozione; l'unico *pulsante* corallo resta uno per schermata («Cerca» nella ricerca, «Prenota» nella scheda). Per questo il calendario usa il corallo e non l'Ombra.
+8. **Ricerca per zona:** il server filtra per nome esatto (`property.zone === zone`): il foglio di ricerca propone le zone che hanno case, scritte come le scrive l'host.
+9. **Interfaccia (skill impeccable, senza intervista per delega):** superficie «Operate», solo codice, nessuna immagine di prova; mondo e struttura fissati da `PRODUCT.md`, `DESIGN.md`, `docs/interfaccia.md`. Foto senza nulla sopra (contatore sotto), scheda casa = `Hub` con testa (galleria, titolo, zona, fatti, anteprima prezzo con «Prenota»), ricerca e filtri come fogli di sistema, nessuna stella/valutazione/cuore. Non verificata a vista: nessun emulatore, nessuna build.
+10. **Link del sito con una ricerca** (`/it?zone=…`): la home passa i parametri a `/search` una volta e si ripulisce.
+11. **Date cercate** portate nella scheda e lasciate cadere, con un avviso, se la disponibilità mostra una notte occupata; `guests` limitato a `maxGuests`.
 
 ## File
 

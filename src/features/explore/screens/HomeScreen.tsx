@@ -1,6 +1,6 @@
 // La scheda «Esplora»: ricerca a pillola, le case, «Case per zona» e perché prenotare qui. Senza
 // intestazione, come tutte le schede principali: le case stanno nel primo schermo.
-import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useLocalSearchParams, useRootNavigationState, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 
 import { buildZones } from '@/site/zones';
@@ -20,6 +20,7 @@ import { hasSearch, parseSearchQuery } from '../params';
 
 export function HomeScreen() {
   const router = useRouter();
+  const ready = !!useRootNavigationState()?.key;
   const params = useLocalSearchParams();
   const today = todayInRome();
   const catalogue = useCatalogue();
@@ -33,10 +34,19 @@ export function HomeScreen() {
   const incoming = parseSearchQuery(params, today);
   const incomingHref = hasSearch(incoming) ? searchHref(incoming) : null;
   useEffect(() => {
-    if (!incomingHref) return;
-    router.setParams({ zone: undefined, checkIn: undefined, checkOut: undefined, guests: undefined });
-    router.push(incomingHref);
-  }, [incomingHref, router]);
+    // Da un link a freddo la navigazione non è ancora montata (gli effetti dei figli girano prima
+    // di quelli del contenitore): si aspetta la fine del giro.
+    if (!incomingHref || !ready) return undefined;
+    let current = true;
+    void Promise.resolve().then(() => {
+      if (!current) return;
+      router.setParams({ zone: undefined, checkIn: undefined, checkOut: undefined, guests: undefined });
+      router.push(incomingHref);
+    });
+    return () => {
+      current = false;
+    };
+  }, [incomingHref, ready, router]);
 
   const properties = catalogue.status === 'ready' ? catalogue.data : [];
 
