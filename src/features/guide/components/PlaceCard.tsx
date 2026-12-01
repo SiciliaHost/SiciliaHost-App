@@ -6,11 +6,13 @@ import type { ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { useLanguage } from '@/i18n';
+import { TransitButton } from '@/features/transit';
 import { spacing } from '@/theme';
 import { AppText, Button, Card, Icon } from '@/ui';
 
 import { distanceLabel, PALERMO_CENTER } from '../geo';
 import { useGuideText } from '../localized';
+import { isInAmatArea } from '../transitZone';
 import type { GuideOrigin, GuidePlace } from '../model';
 import { useGuideActions } from '../useGuideActions';
 import { useGuideT } from '../useT';
@@ -22,12 +24,14 @@ export interface PlaceCardProps {
   /** Da dove misurare: il centro (predefinito) o la casa, se si conosce il punto esatto. */
   origin?: GuideOrigin;
   now?: Date;
+  /** false: niente «Bus e tram» (di norma compare solo se il luogo è a Palermo o nei dintorni serviti da AMAT). */
+  transit?: boolean;
   /** Altro contenuto del mondo sotto i dati (per esempio un menu o una nota). */
   children?: ReactNode;
   testID?: string;
 }
 
-export function PlaceCard({ place, origin = PALERMO_CENTER, now, children, testID }: PlaceCardProps) {
+export function PlaceCard({ place, origin = PALERMO_CENTER, now, transit = true, children, testID }: PlaceCardProps) {
   const t = useGuideT('common');
   const { language } = useLanguage();
   const l = useGuideText();
@@ -78,6 +82,9 @@ export function PlaceCard({ place, origin = PALERMO_CENTER, now, children, testI
       <View style={styles.actions}>
         <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name: place.name, coordinates: place.coordinates, address: place.address })} />
         {place.phone ? <Button variant="secondary" label={t('call')} icon={<Icon name="phone" size={20} />} onPress={() => call(place.phone!, place.name)} /> : null}
+        {transit && isInAmatArea(place.coordinates) ? (
+          <TransitButton testID={`${testID ?? 'place'}-transit`} destination={{ name: place.name, lat: place.coordinates.lat, lng: place.coordinates.lng }} />
+        ) : null}
         {place.officialUrl ? <Button variant="link" label={t('website')} onPress={() => openLink(place.officialUrl!)} /> : null}
       </View>
 

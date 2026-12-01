@@ -12,6 +12,7 @@ export { WEEKDAYS } from './model';
 export { ALWAYS_OPEN, everyDay, isOpenNow, nextOpening, openStatus, romeInstant, formatMinutes, toMinutes, type NextOpening, type OpenStatus } from './hours';
 export { PALERMO_CENTER, distanceKm, distanceLabel, formatDistance } from './geo';
 export { nativeMapUrl, transitUrl, openTransit, openInMaps, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
+export { isInAmatArea, AMAT_AREA, AIRPORT_PMO } from './transitZone';
 export { useGuideActions } from './useGuideActions';
 export { useGuideText, pickText, gt } from './localized';
 export { useGuideT, useSiteT, type GuideTranslate } from './useT';
