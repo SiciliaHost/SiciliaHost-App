@@ -8,7 +8,7 @@ module.exports = defineConfig([
     ignores: ['node_modules/', '.claude/', 'android/', 'ios/', '.expo/', 'coverage/', 'src/site/', 'src/ui/map/leafletAssets.ts'],
   },
   {
-    files: ['jest.setup.ts', '__tests__/**'],
+    files: ['jest.setup.ts', '__tests__/**', 'test-mocks/**'],
     languageOptions: { globals: { jest: 'readonly' } },
     rules: { '@typescript-eslint/no-require-imports': 'off' },
   },

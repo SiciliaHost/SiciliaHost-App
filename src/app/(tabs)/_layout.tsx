@@ -1,10 +1,13 @@
-// Barra a schede: Esplora · Eventi · Soggiorni · Profilo. La scheda attiva è Ombra, non
-// corallo (il corallo vuol dire solo «fai questo»).
+// Barra a schede: Esplora · Eventi · Soggiorni · Profilo, nella pillola flottante di
+// src/ui/tabbar. Le schede principali non hanno intestazione. Per un numero da leggere:
+// options.tabBarBadge sulla scheda.
 import { Tabs } from 'expo-router/js-tabs';
 import { useTranslations } from 'use-intl';
 
-import { colors, fonts } from '@/theme';
+import { colors } from '@/theme';
 import { Icon, type IconName } from '@/ui/Icon';
+import { PillTabBar } from '@/ui/tabbar/PillTabBar';
+import { TabBarInsetProvider } from '@/ui/tabbar/TabBarInset';
 
 const TABS: { name: string; key: string; icon: IconName }[] = [
   { name: 'index', key: 'explore', icon: 'explore' },
@@ -16,23 +19,19 @@ const TABS: { name: string; key: string; icon: IconName }[] = [
 export default function TabsLayout() {
   const t = useTranslations('app.core.tabs' as never) as (key: string) => string;
   return (
-    <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: colors.ombra,
-        tabBarInactiveTintColor: colors.ombra45,
-        tabBarStyle: { backgroundColor: colors.calcePuro, borderTopColor: colors.ombra12 },
-        tabBarLabelStyle: { fontFamily: fonts.bodyBold, fontSize: 12 },
-        sceneStyle: { backgroundColor: colors.calce },
-      }}
-    >
-      {TABS.map((tab) => (
-        <Tabs.Screen
-          key={tab.name}
-          name={tab.name}
-          options={{ title: t(tab.key), tabBarIcon: ({ color }) => <Icon name={tab.icon} color={String(color)} /> }}
-        />
-      ))}
-    </Tabs>
+    <TabBarInsetProvider>
+      <Tabs
+        tabBar={(props) => <PillTabBar {...props} />}
+        screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: colors.calce } }}
+      >
+        {TABS.map((tab) => (
+          <Tabs.Screen
+            key={tab.name}
+            name={tab.name}
+            options={{ title: t(tab.key), tabBarIcon: ({ color }) => <Icon name={tab.icon} color={String(color)} /> }}
+          />
+        ))}
+      </Tabs>
+    </TabBarInsetProvider>
   );
 }
