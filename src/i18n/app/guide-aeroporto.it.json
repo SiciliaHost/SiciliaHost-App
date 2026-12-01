@@ -1,1 +1,27 @@
-{}
+{
+  "compare": {
+    "title": "Confronto rapido",
+    "note": "Tempi e prezzi vengono dalle fonti ufficiali. Dove un dato non c’è, lo trovi sul sito ufficiale: non lo stimiamo."
+  },
+  "time": "Tempo",
+  "price": "Prezzo",
+  "frequency": "Frequenza",
+  "officialSite": "sul sito ufficiale",
+  "priceFrom": "da",
+  "tickets": "Biglietti",
+  "ztlLink": "Arrivi in auto? Vedi ZTL e parcheggi",
+  "shuttle": {
+    "title": "Navetta SiciliaHost",
+    "note": "Il servizio della tua casa: ti aspetta all’aeroporto.",
+    "calcTitle": "Quanto costa a quell’ora?",
+    "timeLabel": "Orario del volo",
+    "timeHint": "Per esempio 21:30",
+    "timeInvalid": "Scrivi l’orario così: 21:30",
+    "weekday": "Giorno feriale",
+    "holiday": "Domenica o festivo",
+    "standard": "Tariffa ordinaria, aeroporto di Palermo",
+    "night": "Tariffa notturna (dalle 22:00 alle 06:00)",
+    "cta": "Scegli la casa e aggiungi la navetta",
+    "holidayFare": "Tariffa festiva (domeniche e feste nazionali)"
+  }
+}

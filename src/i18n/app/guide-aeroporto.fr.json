@@ -1,1 +1,27 @@
-{}
+{
+  "compare": {
+    "title": "Comparaison rapide",
+    "note": "Durées et prix viennent des sources officielles. Quand une donnée manque, elle est sur le site officiel : nous ne l’estimons pas."
+  },
+  "time": "Durée",
+  "price": "Prix",
+  "frequency": "Fréquence",
+  "officialSite": "sur le site officiel",
+  "priceFrom": "dès",
+  "tickets": "Billets",
+  "ztlLink": "Vous arrivez en voiture ? Voir ZTL et parkings",
+  "shuttle": {
+    "title": "Navette SiciliaHost",
+    "note": "Le service de votre logement : on vous attend à l’aéroport.",
+    "calcTitle": "Combien à cette heure-là ?",
+    "timeLabel": "Heure du vol",
+    "timeHint": "Par exemple 21:30",
+    "timeInvalid": "Écrivez l’heure ainsi : 21:30",
+    "weekday": "Jour de semaine",
+    "holiday": "Dimanche ou jour férié",
+    "standard": "Tarif normal, aéroport de Palerme",
+    "night": "Tarif de nuit (de 22 h à 6 h)",
+    "cta": "Choisir un logement et ajouter la navette",
+    "holidayFare": "Tarif jour férié (dimanches et fêtes nationales)"
+  }
+}

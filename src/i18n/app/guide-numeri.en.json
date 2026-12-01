@@ -1,1 +1,54 @@
-{}
+{
+  "emergency": {
+    "title": "Emergencies",
+    "note": "If you are in danger, call straight away. Your phone asks you to confirm before dialling.",
+    "hero": "Call {number}: {name}",
+    "tile": "Call {number}, {name}"
+  },
+  "health": {
+    "title": "Health",
+    "note": "For a medical emergency call 118: the doctor on call is not an emergency service."
+  },
+  "guardia": {
+    "title": "Doctor on call (continuità assistenziale)",
+    "active": "On duty now",
+    "inactive": "Not on duty now: resumes at {time}",
+    "hours": "Weekdays: 20:00 to 8:00. Saturdays and days before holidays: from 10:00 to 8:00 the next day. Holidays: 24 hours a day.",
+    "holidays": "The calculation counts national holidays, not local ones.",
+    "sites": "List of locations (PDF)"
+  },
+  "tourist": {
+    "title": "Tourist doctor on call",
+    "inSeason": "Season under way",
+    "offSeason": "Off season: resumes on 16 June",
+    "season": "Every summer, from 16 June to 15 September, with daytime posts and posts open 24 hours a day.",
+    "sites": "This season’s locations and phone numbers"
+  },
+  "hospitals": {
+    "title": "Emergency departments and health contacts"
+  },
+  "services": {
+    "title": "Services"
+  },
+  "pharmacy": {
+    "title": "Pharmacies on duty",
+    "note": "The day and night rota is published by the Palermo Pharmacists’ Association.",
+    "day": "Daytime rota",
+    "night": "Night rota"
+  },
+  "traffic": {
+    "title": "ZTL and parking"
+  },
+  "ztl": {
+    "title": "Historic centre ZTL",
+    "active": "ZTL active now, until {time}",
+    "inactive": "ZTL not active now",
+    "inactiveToday": "ZTL not active now · resumes today at {time}",
+    "inactiveTomorrow": "ZTL not active now · resumes tomorrow at {time}",
+    "inactiveOn": "ZTL not active now · resumes {day} at {time}",
+    "portal": "Official ZTL portal"
+  },
+  "blue": {
+    "title": "Blue-line parking"
+  }
+}

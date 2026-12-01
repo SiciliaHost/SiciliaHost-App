@@ -1,1 +1,54 @@
-{}
+{
+  "emergency": {
+    "title": "Numery alarmowe",
+    "note": "Jeśli jesteś w niebezpieczeństwie, dzwoń od razu. Telefon poprosi o potwierdzenie przed wybraniem numeru.",
+    "hero": "Zadzwoń pod {number}: {name}",
+    "tile": "Zadzwoń pod {number}, {name}"
+  },
+  "health": {
+    "title": "Zdrowie",
+    "note": "W nagłym wypadku medycznym dzwoń pod 118: lekarz dyżurny to nie jest służba ratunkowa."
+  },
+  "guardia": {
+    "title": "Lekarz dyżurny (continuità assistenziale)",
+    "active": "Dyżur trwa",
+    "inactive": "Brak dyżuru: wznowienie o {time}",
+    "hours": "Dni robocze: od 20:00 do 8:00. Soboty i dni przed świętami: od 10:00 do 8:00 następnego dnia. Święta: całą dobę.",
+    "holidays": "Obliczenie uwzględnia święta państwowe, nie lokalne.",
+    "sites": "Lista punktów (PDF)"
+  },
+  "tourist": {
+    "title": "Turystyczny lekarz dyżurny",
+    "inSeason": "Sezon trwa",
+    "offSeason": "Poza sezonem: wznowienie 16 czerwca",
+    "season": "Co lato, od 16 czerwca do 15 września, z punktami dziennymi i czynnymi całą dobę.",
+    "sites": "Punkty i telefony w tym sezonie"
+  },
+  "hospitals": {
+    "title": "Pogotowie i kontakty medyczne"
+  },
+  "services": {
+    "title": "Usługi"
+  },
+  "pharmacy": {
+    "title": "Apteki dyżurne",
+    "note": "Dyżury dzienne i nocne publikuje Izba Aptekarska w Palermo.",
+    "day": "Dyżury dzienne",
+    "night": "Dyżury nocne"
+  },
+  "traffic": {
+    "title": "ZTL i parkingi"
+  },
+  "ztl": {
+    "title": "ZTL w centrum historycznym",
+    "active": "ZTL aktywna teraz, do {time}",
+    "inactive": "ZTL teraz nieaktywna",
+    "inactiveToday": "ZTL teraz nieaktywna · wznowienie dziś o {time}",
+    "inactiveTomorrow": "ZTL teraz nieaktywna · wznowienie jutro o {time}",
+    "inactiveOn": "ZTL teraz nieaktywna · wznowienie: {day}, {time}",
+    "portal": "Oficjalny portal ZTL"
+  },
+  "blue": {
+    "title": "Niebieskie strefy parkowania"
+  }
+}

@@ -13,5 +13,5 @@ export { ALWAYS_OPEN, everyDay, isOpenNow, nextOpening, openStatus, romeInstant,
 export { PALERMO_CENTER, distanceKm, distanceLabel, formatDistance } from './geo';
 export { nativeMapUrl, openInMaps, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
 export { useGuideActions } from './useGuideActions';
-export { useGuideText, pickText } from './localized';
-export { useGuideT, type GuideTranslate } from './useT';
+export { useGuideText, pickText, gt } from './localized';
+export { useGuideT, useSiteT, type GuideTranslate } from './useT';

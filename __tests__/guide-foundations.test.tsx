@@ -124,3 +124,47 @@ describe('rotte della Guida', () => {
     expect(await screen.findByTestId('route:guida/index')).toBeOnTheScreen();
   });
 });
+
+describe('PlaceCard', () => {
+  const { Alert, Linking } = require('react-native') as typeof import('react-native');
+  const { PlaceCard } = require('@/features/guide') as typeof import('@/features/guide');
+  const place = {
+    id: 'cappella-palatina',
+    name: 'Cappella Palatina',
+    zone: 'Palazzo dei Normanni',
+    coordinates: { lat: 38.1106, lng: 13.3538 },
+    hours: { tue: [{ from: '09:00', to: '17:00' }] },
+    price: { it: 'Ingresso a pagamento', en: 'Paid entry', fr: 'Entrée payante', pl: 'Wstęp płatny' },
+    phone: '091 7054879',
+    officialUrl: 'https://www.fondazionefedericosecondo.it',
+    source: 'https://www.fondazionefedericosecondo.it',
+    verifiedAt: '2026-12-01',
+  };
+  beforeEach(() => {
+    jest.spyOn(Alert, 'alert').mockImplementation(() => undefined);
+    jest.spyOn(Linking, 'openURL').mockResolvedValue(true as never);
+    (Alert.alert as jest.Mock).mockClear();
+    (Linking.openURL as jest.Mock).mockClear();
+  });
+  afterEach(() => jest.restoreAllMocks());
+
+  it('mostra aperto adesso, distanza dal centro, prezzo e fonte', async () => {
+    await render(wrap(<PlaceCard place={place} now={new Date('2026-12-01T09:00:00Z')} />));
+    expect(screen.getByLabelText('Aperto fino alle 17:00')).toBeOnTheScreen();
+    expect(screen.getByText(/dal centro/)).toBeOnTheScreen();
+    expect(screen.getByText('Ingresso a pagamento')).toBeOnTheScreen();
+    expect(screen.getByText(/fondazionefedericosecondo\.it · verificato il 1 dicembre 2026/)).toBeOnTheScreen();
+  });
+
+  it('chiama solo dopo conferma, apre le mappe e il sito (https)', async () => {
+    await render(wrap(<PlaceCard place={place} now={new Date('2026-12-01T09:00:00Z')} />));
+    await userEvent.press(screen.getByRole('button', { name: 'Chiama' }));
+    expect(Linking.openURL).not.toHaveBeenCalled();
+    ((Alert.alert as jest.Mock).mock.calls[0][2] as { onPress?: () => void }[])[1].onPress?.();
+    expect(Linking.openURL).toHaveBeenCalledWith('tel:0917054879');
+    await userEvent.press(screen.getByRole('button', { name: 'Sito ufficiale' }));
+    expect(Linking.openURL).toHaveBeenLastCalledWith('https://www.fondazionefedericosecondo.it');
+    await userEvent.press(screen.getByRole('button', { name: 'Apri in Mappe' }));
+    expect((Linking.openURL as jest.Mock).mock.calls.at(-1)?.[0]).toMatch(/38\.1106,13\.3538/);
+  });
+});

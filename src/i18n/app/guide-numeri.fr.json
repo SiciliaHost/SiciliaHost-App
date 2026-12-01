@@ -1,1 +1,54 @@
-{}
+{
+  "emergency": {
+    "title": "Urgences",
+    "note": "Si vous êtes en danger, appelez tout de suite. Le téléphone demande confirmation avant de composer.",
+    "hero": "Appeler le {number} : {name}",
+    "tile": "Appeler le {number}, {name}"
+  },
+  "health": {
+    "title": "Santé",
+    "note": "Pour une urgence médicale, appelez le 118 : la garde médicale n’est pas un service d’urgence."
+  },
+  "guardia": {
+    "title": "Garde médicale (continuità assistenziale)",
+    "active": "En service maintenant",
+    "inactive": "Pas en service maintenant : reprend à {time}",
+    "hours": "En semaine : de 20 h à 8 h. Samedis et veilles de jours fériés : de 10 h à 8 h le lendemain. Jours fériés : 24 h sur 24.",
+    "holidays": "Le calcul tient compte des jours fériés nationaux, pas des locaux.",
+    "sites": "Liste des sites (PDF)"
+  },
+  "tourist": {
+    "title": "Garde médicale touristique",
+    "inSeason": "Saison en cours",
+    "offSeason": "Hors saison : reprend le 16 juin",
+    "season": "Chaque été, du 16 juin au 15 septembre, avec des postes de jour et des postes ouverts 24 h sur 24.",
+    "sites": "Sites et téléphones de la saison"
+  },
+  "hospitals": {
+    "title": "Urgences et contacts de santé"
+  },
+  "services": {
+    "title": "Services"
+  },
+  "pharmacy": {
+    "title": "Pharmacies de garde",
+    "note": "Les gardes de jour et de nuit sont publiées par l’Ordre des pharmaciens de Palerme.",
+    "day": "Gardes de jour",
+    "night": "Gardes de nuit"
+  },
+  "traffic": {
+    "title": "ZTL et stationnement"
+  },
+  "ztl": {
+    "title": "ZTL du centre historique",
+    "active": "ZTL active maintenant, jusqu’à {time}",
+    "inactive": "ZTL non active maintenant",
+    "inactiveToday": "ZTL non active maintenant · reprend aujourd’hui à {time}",
+    "inactiveTomorrow": "ZTL non active maintenant · reprend demain à {time}",
+    "inactiveOn": "ZTL non active maintenant · reprend {day} à {time}",
+    "portal": "Portail officiel ZTL"
+  },
+  "blue": {
+    "title": "Zones bleues"
+  }
+}

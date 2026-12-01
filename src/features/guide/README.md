@@ -94,3 +94,25 @@ una lingua straniera. I segnaposto ICU (`{time}`) devono coincidere fra le lingu
 `siciliahost://guida` e `siciliahost://guida/<mondo>`. Test: `__tests__/guide-*.test.ts(x)`.
 Non verificato su un dispositivo: la resa delle tavole SVG ritagliate nei pulsanti, l'ombra `sun`
 dei pulsanti con la molla al tocco, i caratteri grandi.
+
+## Mondi già fatti: `aeroporto` e `numeri`
+
+Servono anche da esempio. Dati con fonte in `worlds/<mondo>/data.ts` (testi dei contenuti con `gt('it','en','fr','pl')`),
+funzioni pure in `status.ts`/`shuttle.ts` (con test), schermata in `<Mondo>Screen.tsx`, testi dell'interfaccia in
+`guide-<mondo>.<lingua>.json`. Cose imparate che valgono per tutti:
+
+- **Una cifra senza fonte leggibile non entra**: nella scheda si scrive «sul sito ufficiale» (`worlds.aeroporto.officialSite`)
+  e si dà il link. Le fonti ufficiali spesso hanno orari e prezzi in PDF o immagini: non si ricostruiscono a memoria.
+- **Il nome di un numero è quello della fonte** (112 = Carabinieri, 091 6954111 = centralino della Polizia Municipale,
+  non «sala operativa»): la scheda non promette ciò che la fonte non dice.
+- **Niente coordinate inventate**: `GuidePlace.coordinates` è obbligatorio (e `PlaceCard` calcola la distanza), quindi per
+  un recapito senza coordinate verificate si usa un tipo proprio del mondo (`Contact` in `numeri/data.ts`) e
+  `openMap({ name, address })`. Le Mappe cercano l'indirizzo scritto dalla fonte.
+- **«Attivo adesso»** come funzione pura con `now`: `guardiaMedicaStatus`, `isTouristGuardSeason`, `ztlStatus` (tabelle
+  `WeeklyHours` estiva/invernale; per un'attività che non è «aperto/chiuso» si usa `openStatus` e etichette proprie).
+- **Chiamare** passa sempre da `useGuideActions().call` (avviso di conferma, poi `tel:`). Un solo pulsante corallo per
+  schermata: il 112 in Numeri, la navetta in Aeroporto.
+- **Navetta SiciliaHost**: tariffe e regole da `@/site/shuttle` (mai ricopiate), testi dal catalogo del sito (`useSiteT('shuttle')`,
+  `t.rich('palermoRates', { m: … })` con la cifra in mono). Non si usa `estimatedHint` (ha «€50» scritto dentro).
+- Test per mondo: ogni `source`/`officialUrl` passa `safeWebUrl` (solo https), ogni `verifiedAt` è `AAAA-MM-GG`, ogni testo ha
+  le quattro lingue, ogni numero passa `telUrl`, la chiamata non parte prima della conferma.
