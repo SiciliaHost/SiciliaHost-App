@@ -78,5 +78,11 @@
   },
   "host": {
     "openSite": "Ouvrir la page sur le site"
+  },
+  "featured": {
+    "title": "À la une",
+    "today": "Aujourd’hui",
+    "tomorrow": "Demain",
+    "rail": "Événements à la une"
   }
 }
