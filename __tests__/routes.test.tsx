@@ -76,6 +76,8 @@ describe('rotte', () => {
     expect(screen.getByText(/Tuesday, December 1, 2026.*07:30\sPM/)).toBeOnTheScreen();
     expect(screen.getByText(/^1234,50\s€$/)).toBeOnTheScreen();
     expect(screen.getByText('€1,234.50')).toBeOnTheScreen();
+    expect(screen.getByText('Giorno di Roma (en-CA): 2026-12-01')).toBeOnTheScreen();
+    expect(screen.getByText('Plurale pl: 2 noce · 5 nocy')).toBeOnTheScreen();
     expect(await screen.findAllByText(/persistenza LOCAL · nessun utente/)).toHaveLength(2);
     expect(screen.getByText(/AsyncStorage: scrittura e lettura OK/)).toBeOnTheScreen();
   });

@@ -48,8 +48,13 @@ shot() {
 }
 
 # Il processo dell'app è ancora vivo? (un crash non deve passare per uno screenshot della home di iOS)
+# L'uscita si raccoglie prima: con pipefail un «grep -q» in coda può fallire anche quando trova
+# (launchctl riceve SIGPIPE). E una voce con PID «-» è un'app già morta.
 alive() {
-  if ! xcrun simctl spawn "$UDID" launchctl list | grep -q "UIKitApplication:$BUNDLE"; then
+  local jobs pid
+  jobs=$(xcrun simctl spawn "$UDID" launchctl list)
+  pid=$(awk -v name="UIKitApplication:$BUNDLE" 'index($3, name) == 1 { print $1 }' <<< "$jobs")
+  if ! [[ "$pid" =~ ^[0-9]+$ ]]; then
     echo "ERRORE: l'app non è più in esecuzione ($1)"
     shot "errore-$1"
     tail -80 "$OUT/app.log" || true

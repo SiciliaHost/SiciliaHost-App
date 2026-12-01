@@ -9,7 +9,7 @@ import { createFormatter, createTranslator } from 'use-intl';
 import { accountAuth, guestHubAuth } from '@/api/firebase';
 import { getMessages, TIME_ZONE } from '@/i18n';
 import { nativeIntl } from '@/i18n/nativeIntl';
-import { formatEventDateRange } from '@/site/eventDate';
+import { formatEventDateRange, romeCalendarDay } from '@/site/eventDate';
 import { spacing } from '@/theme';
 import { Card } from '@/ui/Card';
 import { Header } from '@/ui/Header';
@@ -45,6 +45,28 @@ function formats(language: 'it' | 'en'): { label: string; value: string }[] {
 interface Check {
   text: string;
   failed: boolean;
+}
+
+// Due controlli sul motore del telefono. Il formato «en-CA» deve dare AAAA-MM-GG: ci contano i
+// moduli copiati dal sito (eventDate, eventFilters, messaging.romeDay, stay.todayInRome). Il
+// polacco ha forme plurali sue: prova che i dati del polyfill ci sono.
+function engineChecks(): Check[] {
+  const check = (label: string, expected: string, compute: () => string): Check => {
+    try {
+      const value = compute();
+      return { text: `${label}: ${value}`, failed: value !== expected };
+    } catch (error) {
+      return { text: `${label}: ERRORE ${String(error)}`, failed: true };
+    }
+  };
+  const t = createTranslator({ locale: 'pl', messages: getMessages('pl') as never }) as unknown as (
+    key: string,
+    values: Record<string, number>
+  ) => string;
+  return [
+    check('Giorno di Roma (en-CA)', '2026-12-01', () => romeCalendarDay(SAMPLE.getTime())),
+    check('Plurale pl', '2 noce · 5 nocy', () => `${t('searchBar.nights', { nights: 2 })} · ${t('searchBar.nights', { nights: 5 })}`),
+  ];
 }
 
 type AuthUnderTest = ReturnType<typeof accountAuth> & { _getPersistenceType?: () => string };
@@ -102,11 +124,11 @@ export default function FormatsScreen() {
         <Card key={language} style={styles.card}>
           <AppText variant="cardTitle">{language}</AppText>
           {formats(language).map((row) => (
-            <View key={row.label}>
-              <AppText variant="caption" color="ombra45">
+            <View key={row.label} style={styles.row}>
+              <AppText variant="caption" color="ombra45" style={styles.label}>
                 {row.label}
               </AppText>
-              <AppText variant="small" color={row.value.startsWith('ERRORE') ? 'coralloFondo' : 'ombra'}>
+              <AppText variant="small" color={row.value.startsWith('ERRORE') ? 'coralloFondo' : 'ombra'} style={styles.value}>
                 {row.value}
               </AppText>
             </View>
@@ -119,7 +141,7 @@ export default function FormatsScreen() {
             {line}
           </AppText>
         ))}
-        {checks.map((check) => (
+        {[...engineChecks(), ...checks].map((check) => (
           <AppText key={check.text} variant="small" color={check.failed ? 'coralloFondo' : 'verde'}>
             {check.text}
           </AppText>
@@ -132,4 +154,7 @@ export default function FormatsScreen() {
 const styles = StyleSheet.create({
   content: { gap: spacing.sm },
   card: { padding: spacing.md, gap: spacing.xs },
+  row: { flexDirection: 'row', gap: spacing.sm },
+  label: { width: 68, paddingTop: 2 },
+  value: { flex: 1 },
 });
