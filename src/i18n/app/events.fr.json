@@ -35,9 +35,27 @@
     "signInAction": "Se connecter"
   },
   "list": {
-    "genreFilter": "Filtrer par catégorie",
-    "whenFilter": "Filtrer par date",
-    "refreshFailed": "Actualisation impossible : vous voyez la liste précédente."
+    "refreshFailed": "Actualisation impossible : vous voyez la liste précédente.",
+    "category": "Catégorie",
+    "allCategories": "Toutes",
+    "categoryButton": "Catégorie : {value}",
+    "quickFilters": "Filtres rapides",
+    "free": "Gratuit uniquement",
+    "today": "Aujourd’hui seulement",
+    "tomorrow": "Demain seulement",
+    "weekend": "Ce week-end",
+    "dates": "Dates",
+    "datesButton": "Dates : {value}",
+    "others": "Autres événements",
+    "allEvents": "Tous les événements",
+    "count": "{count, plural, one {# événement} other {# événements}}",
+    "previous": "Précédents",
+    "next": "Les {count} suivants",
+    "pageOf": "Page {page} sur {total}",
+    "mapEmptyTitle": "Aucun de ces événements n’a de point sur la carte",
+    "mapEmptyBody": "Les emplacements arrivent peu à peu : ces événements existent, mais seulement dans la liste.",
+    "mapEmptyAction": "Voir la liste",
+    "mapPickHint": "Touchez un point pour voir l’événement."
   },
   "detail": {
     "posterLabel": "Affiche de {title}",
@@ -84,5 +102,16 @@
     "today": "Aujourd’hui",
     "tomorrow": "Demain",
     "rail": "Événements à la une"
+  },
+  "calendar": {
+    "title": "Choisir les dates",
+    "start": "Premier jour",
+    "end": "Dernier jour",
+    "pickStart": "Touchez un jour. Pour plusieurs jours, touchez ensuite le dernier.",
+    "pickEnd": "Pour plusieurs jours, touchez aussi le dernier.",
+    "clear": "Effacer les dates",
+    "show": "Afficher {count, plural, one {# événement} other {# événements}}",
+    "showAll": "Afficher les événements",
+    "none": "Aucun événement à ces dates"
   }
 }

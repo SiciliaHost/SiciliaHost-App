@@ -12,7 +12,7 @@ import { colors, radius, spacing } from '@/theme';
 import { AppText, Button, selectionHaptic } from '@/ui';
 
 import { dayState, lastSelectableDate, monthOf, MONTHS_AHEAD, type DayState } from '../calendar';
-import { dateSpan, longDate, monthTitle, weekdayInitials } from '../dates';
+import { dateSpan, longDate, monthTitle, shortDate, weekdayInitials } from '../dates';
 import { useT } from '../i18n';
 import { RoundButton } from './Controls';
 
@@ -21,6 +21,18 @@ import { RoundButton } from './Controls';
 const MAX_CELL_SCALE = 1.3;
 const NO_BLOCKED: BlockedNights[] = [];
 
+/**
+ * I testi di chi sceglie giorni e non un soggiorno (gli eventi): al posto di «arrivo/partenza» e
+ * delle notti. Un solo giorno toccato è già una scelta valida; un secondo, più avanti, la estende.
+ */
+export interface RangeCalendarTexts {
+  start: string;
+  end: string;
+  pickStart: string;
+  pickEnd: string;
+  clear: string;
+}
+
 export interface RangeCalendarProps {
   today: string;
   checkIn: string;
@@ -28,9 +40,10 @@ export interface RangeCalendarProps {
   onChange: (checkIn: string, checkOut: string) => void;
   blocked?: BlockedNights[];
   priceFor?: (date: string) => number;
+  texts?: RangeCalendarTexts;
 }
 
-export function RangeCalendar({ today, checkIn, checkOut, onChange, blocked = NO_BLOCKED, priceFor }: RangeCalendarProps) {
+export function RangeCalendar({ today, checkIn, checkOut, onChange, blocked = NO_BLOCKED, priceFor, texts }: RangeCalendarProps) {
   const { language } = useLanguage();
   const search = useT('searchBar');
   const calendar = useT('propertyPage.calendar');
@@ -54,8 +67,8 @@ export function RangeCalendar({ today, checkIn, checkOut, onChange, blocked = NO
   const accessibilityLabel = (date: string, state: DayState) =>
     [
       longDate(date, language),
-      state.selected === 'start' ? search('checkInLabel') : null,
-      state.selected === 'end' ? search('checkOutLabel') : null,
+      state.selected === 'start' ? (texts?.start ?? search('checkInLabel')) : null,
+      state.selected === 'end' ? (texts?.end ?? search('checkOutLabel')) : null,
       state.taken && !state.past ? calendar('takenShort') : null,
       priceFor && !state.past && !state.taken && !state.checkOutOnly ? calendar('pricePerNight', { price: priceFor(date) }) : null,
     ]
@@ -130,17 +143,26 @@ export function RangeCalendar({ today, checkIn, checkOut, onChange, blocked = NO
           {hasRange ? (
             <>
               <AppText variant="date">{dateSpan(checkIn, checkOut, language)}</AppText>
+              {texts ? null : (
+                <AppText variant="small" color="ombra70">
+                  {search('nights', { nights: nightsBetween(checkIn, checkOut) })}
+                </AppText>
+              )}
+            </>
+          ) : texts && checkIn ? (
+            <>
+              <AppText variant="date">{shortDate(checkIn, language)}</AppText>
               <AppText variant="small" color="ombra70">
-                {search('nights', { nights: nightsBetween(checkIn, checkOut) })}
+                {texts.pickEnd}
               </AppText>
             </>
           ) : (
             <AppText variant="small" color="ombra70">
-              {picking ? search('pickCheckOut') : search('pickCheckIn')}
+              {picking ? (texts?.pickEnd ?? search('pickCheckOut')) : (texts?.pickStart ?? search('pickCheckIn'))}
             </AppText>
           )}
         </View>
-        {checkIn ? <Button label={search('clearDates')} variant="link" onPress={() => onChange('', '')} /> : null}
+        {checkIn ? <Button label={texts?.clear ?? search('clearDates')} variant="link" onPress={() => onChange('', '')} /> : null}
       </View>
     </View>
   );
