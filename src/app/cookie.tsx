@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { LegalScreen } from '@/features/events/info/InfoScreens';
 
 export default function CookieScreen() {
-  return <Placeholder route="cookie" titleKey="routes.cookie" />;
+  return <LegalScreen testID="route:cookie" kind="cookie" />;
 }

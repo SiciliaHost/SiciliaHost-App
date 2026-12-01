@@ -1,1 +1,82 @@
-{}
+{
+  "common": {
+    "openFailed": "Non riesco ad aprire il link su questo telefono."
+  },
+  "hub": {
+    "title": "Guest Hub",
+    "tiles": {
+      "wifi": "Wi-Fi",
+      "arrival": "Arrivo e partenza",
+      "address": "Indirizzo e mappa",
+      "rules": "Regole",
+      "tips": "Consigli locali",
+      "contacts": "Contatti host",
+      "events": "Eventi"
+    },
+    "networkLabel": "Rete",
+    "wifiHint": "Apri per copiare la password",
+    "noPassword": "Rete senza password",
+    "copyPassword": "Copia password",
+    "copyNetwork": "Copia nome rete",
+    "copied": "Copiato",
+    "copyFailed": "Non riesco a copiare. Tieni premuto sul testo per selezionarlo.",
+    "checkInShort": "Arrivo {date}",
+    "checkOutShort": "Partenza {date}",
+    "contactsCount": "{count, plural, one {# recapito} other {# recapiti}}",
+    "eventsCount": "{count, plural, one {# evento durante il soggiorno} other {# eventi durante il soggiorno}}",
+    "hostRole": "Proprietario",
+    "managerRole": "Referente della casa",
+    "callNumber": "Chiama {number}",
+    "whatsapp": "Scrivi su WhatsApp",
+    "pendingNote": "Wi-Fi, indirizzo e recapiti compaiono qui quando la prenotazione è confermata.",
+    "aboutHouse": "La casa",
+    "signInTitle": "Accedi per vedere il soggiorno",
+    "signInBody": "Il Guest Hub di una tua prenotazione si apre dal tuo account.",
+    "signInAction": "Accedi"
+  },
+  "list": {
+    "genreFilter": "Filtra per genere",
+    "whenFilter": "Filtra per data",
+    "refreshFailed": "Non riesco ad aggiornare: stai vedendo l'elenco di prima."
+  },
+  "detail": {
+    "posterLabel": "Locandina di {title}",
+    "notFound": "Questo evento non c'è più."
+  },
+  "propose": {
+    "datePlaceholder": "GG/MM/AAAA",
+    "dateHint": "Giorno, mese e anno: per esempio 05/07/2027.",
+    "timePlaceholder": "OO:MM",
+    "startError": "Indica l'ora di inizio, per esempio 21:00.",
+    "posterNote": "Dall'app non si può allegare la locandina: puoi mandarla a {email}.",
+    "consentError": "Per inviare l'evento serve la tua conferma.",
+    "readPrivacy": "Leggi l'informativa privacy",
+    "fixErrors": "Controlla i campi segnalati."
+  },
+  "support": {
+    "title": "Assistenza",
+    "intro": "Hai un problema con l'app, con una prenotazione o con il tuo account? Scrivici.",
+    "nameLabel": "Nome",
+    "emailLabel": "Email",
+    "emailHint": "La usiamo per risponderti.",
+    "messageLabel": "Come possiamo aiutarti?",
+    "messageHint": "Almeno 10 caratteri. Non scrivere password né dati di pagamento.",
+    "submit": "Invia messaggio",
+    "sentTitle": "Messaggio inviato",
+    "sentBody": "Ti rispondiamo all'indirizzo email che hai indicato.",
+    "another": "Scrivi un altro messaggio",
+    "direct": "In alternativa scrivi a {email}.",
+    "writeEmail": "Scrivi un'email",
+    "errors": {
+      "name": "Indica il tuo nome (al massimo 80 caratteri).",
+      "email": "L'email non sembra valida.",
+      "message": "Il messaggio deve avere tra 10 e 2000 caratteri.",
+      "rate_limited": "Troppi invii ravvicinati. Riprova più tardi.",
+      "send_failed": "Non siamo riusciti a inviare il messaggio. Riprova tra poco.",
+      "generic": "Non siamo riusciti a inviare il messaggio. Riprova tra poco."
+    }
+  },
+  "host": {
+    "openSite": "Apri la pagina sul sito"
+  }
+}

@@ -1,6 +1,8 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { useLocalSearchParams } from 'expo-router';
+
+import { GuestCodeHub } from '@/features/events/hub/GuestHubScreens';
 
 export default function GuestCodeScreen() {
-  return <Placeholder route="guest/[code]" titleKey="routes.guestHub" />;
+  const { code } = useLocalSearchParams<{ code: string }>();
+  return <GuestCodeHub key={code} testID="route:guest/[code]" code={code ?? ''} />;
 }

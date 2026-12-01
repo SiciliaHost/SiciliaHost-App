@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { LegalScreen } from '@/features/events/info/InfoScreens';
 
-export default function TerminiScreen() {
-  return <Placeholder route="termini" titleKey="routes.terms" />;
+export default function TermsScreen() {
+  return <LegalScreen testID="route:termini" kind="terms" />;
 }

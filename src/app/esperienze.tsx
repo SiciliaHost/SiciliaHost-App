@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { ExperiencesScreen } from '@/features/events/info/InfoScreens';
 
-export default function EsperienzeScreen() {
-  return <Placeholder route="esperienze" titleKey="routes.experiences" />;
+export default function ExperiencesRoute() {
+  return <ExperiencesScreen />;
 }

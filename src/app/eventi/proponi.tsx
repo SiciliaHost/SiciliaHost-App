@@ -1,6 +1,5 @@
-// Area D — sostituire
-import { Placeholder } from '@/ui/Placeholder';
+import { ProposeEventScreen } from '@/features/events/forms/ProposeEventScreen';
 
-export default function EventiProponiScreen() {
-  return <Placeholder route="eventi/proponi" titleKey="routes.proposeEvent" />;
+export default function ProposeEventRoute() {
+  return <ProposeEventScreen />;
 }
