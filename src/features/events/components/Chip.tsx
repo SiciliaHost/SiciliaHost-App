@@ -2,7 +2,7 @@
 // corallo (il corallo vuol dire solo «fai questo»).
 import { StyleSheet } from 'react-native';
 
-import { colors, radius, spacing, touch } from '@/theme';
+import { colors, fonts, radius, spacing, touch } from '@/theme';
 import { AppText, PressableScale } from '@/ui';
 
 export interface ChipProps {
@@ -44,5 +44,5 @@ const styles = StyleSheet.create({
   },
   selected: { backgroundColor: colors.ombra, borderColor: colors.ombra },
   disabled: { opacity: 0.45 },
-  label: { fontFamily: 'Karla_700Bold' },
+  label: { fontFamily: fonts.bodyBold },
 });

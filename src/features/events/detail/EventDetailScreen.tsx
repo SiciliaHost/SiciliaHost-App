@@ -57,7 +57,7 @@ function Missing() {
   const router = useRouter();
   const a = useT('app.events.detail');
   const page = useT('eventPage');
-  return <EmptyState title={a('notFound')} actionLabel={page('allEvents')} onAction={() => router.replace('/eventi')} />;
+  return <EmptyState title={a('notFound')} actionLabel={page('allEvents')} onAction={() => router.dismissTo('/eventi')} />;
 }
 
 function EventPage({ event }: { event: PublicEventDetail }) {
@@ -188,7 +188,7 @@ function EventPage({ event }: { event: PublicEventDetail }) {
         {ended ? (
           <Card accessibilityRole="alert">
             <AppText variant="bodyStrong">{page('ended')}</AppText>
-            <TextLink label={page('endedLink')} onPress={() => router.replace('/eventi')} />
+            <TextLink label={page('endedLink')} onPress={() => router.dismissTo('/eventi')} />
           </Card>
         ) : null}
 
@@ -198,7 +198,7 @@ function EventPage({ event }: { event: PublicEventDetail }) {
               {page('italianOnly')}
             </AppText>
           ) : null}
-          <AppText variant="headline" style={styles.lead} selectable>
+          <AppText variant="bodyStrong" selectable>
             {lead}
           </AppText>
           {article ? (
@@ -311,7 +311,7 @@ function EventPage({ event }: { event: PublicEventDetail }) {
                 <EventCard key={other.id} event={other} />
               ))}
             </View>
-            <Button variant="secondary" label={page('allEvents')} onPress={() => router.push('/eventi')} />
+            <Button variant="secondary" label={page('allEvents')} onPress={() => router.dismissTo('/eventi')} />
           </Section>
         ) : null}
       </View>
@@ -368,7 +368,6 @@ const styles = StyleSheet.create({
   facts: { gap: spacing.md },
   actions: { gap: spacing.md },
   first: { marginTop: 0 },
-  lead: { fontFamily: 'Karla_500Medium', fontSize: 18, lineHeight: 26, letterSpacing: 0 },
   fallback: { gap: spacing.md },
   pills: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   faq: { borderTopWidth: 1, borderTopColor: colors.ombra12 },

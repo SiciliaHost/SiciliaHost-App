@@ -91,7 +91,7 @@ export function ProposeEventScreen() {
           </AppText>
           <AppText color="ombra70">{form('thanksBody')}</AppText>
         </Card>
-        <Button label={form('backToEvents')} onPress={() => router.replace('/eventi')} />
+        <Button label={form('backToEvents')} onPress={() => router.dismissTo('/eventi')} />
       </Screen>
     );
   }
@@ -122,7 +122,7 @@ export function ProposeEventScreen() {
         autoCapitalize: 'sentences',
       })}
 
-      <View style={styles.group} accessibilityRole="radiogroup" accessibilityLabel={form('genresLabel')}>
+      <View style={styles.group}>
         <AppText variant="caption">{form('genresLabel')}</AppText>
         <View style={styles.chips}>
           {EVENT_GENRES.map((genre) => {

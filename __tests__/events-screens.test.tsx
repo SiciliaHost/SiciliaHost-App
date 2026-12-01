@@ -17,7 +17,7 @@ import { makeEvent, makeEventDetail } from './fixtures/events';
 const mockPush = jest.fn();
 const mockReplace = jest.fn();
 jest.mock('expo-router', () => ({
-  useRouter: () => ({ push: mockPush, replace: mockReplace, back: jest.fn(), canGoBack: () => true }),
+  useRouter: () => ({ push: mockPush, replace: mockReplace, dismissTo: jest.fn(), back: jest.fn(), canGoBack: () => true }),
 }));
 jest.mock('@/auth', () => ({ useAuth: jest.fn() }));
 jest.mock('@/api', () => {

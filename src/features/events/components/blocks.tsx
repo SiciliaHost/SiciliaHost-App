@@ -2,7 +2,7 @@
 import type { ReactNode } from 'react';
 import { StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 
-import { colors, radius, spacing } from '@/theme';
+import { colors, fonts, radius, spacing } from '@/theme';
 import { AppText, PressableScale, type AppTextProps } from '@/ui';
 
 /** Un titolo di sezione e il suo contenuto: più aria sopra il blocco che sotto il titolo. */
@@ -73,7 +73,7 @@ const styles = StyleSheet.create({
   link: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
   linkText: { textDecorationLine: 'underline', textDecorationColor: colors.sole },
   pill: { paddingHorizontal: spacing.md, paddingVertical: spacing.xs, borderRadius: radius.postcard, borderWidth: 1, borderColor: colors.ombra },
-  pillText: { fontFamily: 'Karla_700Bold' },
+  pillText: { fontFamily: fonts.bodyBold },
 });
 
 /** Un link dentro il testo (fonti, credito della foto): sottolineato in Sole, bersaglio da 44. */
