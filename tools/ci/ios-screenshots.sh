@@ -84,6 +84,19 @@ open_link eventi 04-eventi 6
 open_link soggiorni 05-soggiorni 6
 open_link profilo 06-profilo 6
 
+# Fase 3: le schermate delle aree A-D (dati veri del backend pubblico, nessun accesso).
+open_link search 08-ricerca 10
+open_link accedi 09-accedi 5
+open_link registrati 10-registrati 5
+open_link messaggi 11-messaggi 5
+open_link esperienze 12-esperienze 8
+open_link eventi/proponi 13-proponi-evento 5
+open_link assistenza 14-assistenza 5
+open_link privacy 15-privacy 5
+open_link diventa-host 16-diventa-host 5
+# Codice inventato: deve mostrare «codice non trovato», non un errore grezzo.
+open_link guest/CODICEFINTO0 17-guest-codice-errato 12
+
 # Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche
 # che Auth riparte da una sessione già inizializzata.
 xcrun simctl terminate "$UDID" "$BUNDLE"
