@@ -3,7 +3,7 @@
 import { useCallback } from 'react';
 import { Alert } from 'react-native';
 
-import { openInMaps, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
+import { openInMaps, openTransit as openTransitUrl, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
 import { useGuideT } from './useT';
 
 export function useGuideActions() {
@@ -17,6 +17,9 @@ export function useGuideActions() {
   );
 
   const openMap = useCallback((target: MapTarget) => void openInMaps(target).then(report), [report]);
+
+  /** Indicazioni con i mezzi pubblici verso il luogo, dall'app di mappe. */
+  const openTransit = useCallback((target: MapTarget) => void openTransitUrl(target).then(report), [report]);
 
   const openLink = useCallback(
     (url: string) => {
@@ -40,5 +43,5 @@ export function useGuideActions() {
     [report, t]
   );
 
-  return { openMap, openLink, call };
+  return { openMap, openTransit, openLink, call };
 }

@@ -23,5 +23,8 @@
     "night": "Tariffa notturna (dalle 22:00 alle 06:00)",
     "cta": "Scegli la casa e aggiungi la navetta",
     "holidayFare": "Tariffa festiva (domeniche e feste nazionali)"
-  }
+  },
+  "transit": "Indicazioni con i mezzi pubblici",
+  "transitHint": "Si apre l’app di mappe, dalla tua posizione",
+  "transitTo": "Stazione Centrale, Palermo"
 }

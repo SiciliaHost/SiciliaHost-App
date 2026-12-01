@@ -23,5 +23,8 @@
     "night": "Night fare (22:00 to 06:00)",
     "cta": "Choose a home and add the shuttle",
     "holidayFare": "Holiday fare (Sundays and national holidays)"
-  }
+  },
+  "transit": "Directions by public transport",
+  "transitHint": "Opens your maps app, from your location",
+  "transitTo": "Stazione Centrale, Palermo"
 }

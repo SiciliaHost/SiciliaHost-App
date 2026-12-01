@@ -23,5 +23,8 @@
     "night": "Taryfa nocna (od 22:00 do 06:00)",
     "cta": "Wybierz dom i dodaj transfer",
     "holidayFare": "Taryfa świąteczna (niedziele i święta państwowe)"
-  }
+  },
+  "transit": "Trasa transportem publicznym",
+  "transitHint": "Otwiera aplikację map, z Twojej lokalizacji",
+  "transitTo": "Stazione Centrale, Palermo"
 }

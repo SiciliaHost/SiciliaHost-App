@@ -23,5 +23,8 @@
     "night": "Tarif de nuit (de 22 h à 6 h)",
     "cta": "Choisir un logement et ajouter la navette",
     "holidayFare": "Tarif jour férié (dimanches et fêtes nationales)"
-  }
+  },
+  "transit": "Itinéraire en transports en commun",
+  "transitHint": "Ouvre l’appli de plans, depuis votre position",
+  "transitTo": "Stazione Centrale, Palermo"
 }

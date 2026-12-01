@@ -5,6 +5,7 @@
 import { useRouter } from 'expo-router';
 
 import { GuideSection, GuideWorld } from '../../components/GuideWorld';
+import { useGuideActions } from '../../useGuideActions';
 import { useGuideT } from '../../useT';
 import { Button } from '@/ui';
 
@@ -15,12 +16,14 @@ import { ShuttleSection } from './ShuttleSection';
 export function AeroportoScreen() {
   const a = useGuideT('worlds.aeroporto');
   const router = useRouter();
+  const { openTransit } = useGuideActions();
   return (
     <GuideWorld world="aeroporto" testID="route:guida/aeroporto">
       <GuideSection title={a('compare.title')} description={a('compare.note')} testID="airport-compare">
         {AIRPORT_OPTIONS.map((option) => (
           <OptionCard key={option.id} option={option} />
         ))}
+        <Button testID="airport-transit" variant="secondary" label={a('transit')} accessibilityHint={a('transitHint')} onPress={() => openTransit({ name: a('transitTo') })} />
         <Button variant="secondary" label={a('ztlLink')} onPress={() => router.push('/guida/numeri')} />
       </GuideSection>
       <GuideSection title={a('shuttle.title')} description={a('shuttle.note')}>

@@ -51,7 +51,9 @@ export function NumeriScreen() {
   Nessun pulsante corallo: l'invito corallo di una schermata resta uno, scelto da chi compone il mondo.
 - **Mappa**: `<MapView mode="pins" pins=… />` di `@/ui` (`LatLng`, `MapPin`). `exact` solo per un luogo
   che è davvero un punto pubblico (un museo, una spiaggia: sì; la casa: mai).
-- **Azioni**: `useGuideActions()` → `{ openMap({name, coordinates}), call(numero, nome), openLink(url) }`
+- **Azioni**: `useGuideActions()` → `{ openMap({name, coordinates}), openTransit({name, coordinates}), call(numero, nome), openLink(url) }`
+  (`openTransit` = «come arrivare» con i mezzi pubblici dall'app di mappe: Apple Maps `dirflg=r` su iOS, Google Maps `travelmode=transit`
+  altrove, origine = posizione di chi cerca; **mai API di orari**, che non esistono affidabili. Pura: `transitUrl(os, target)`)
   (la telefonata chiede sempre conferma; gli errori sono un avviso tradotto). Pure: `telUrl`,
   `safeWebUrl`, `nativeMapUrl`.
 - **Orari** (ora di Roma, `now` si passa sempre da fuori): `WeeklyHours` = `{ mon: [{from:'09:00',

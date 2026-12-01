@@ -102,6 +102,14 @@ describe('schermata', () => {
     expect(mockPush).toHaveBeenCalledWith('/search');
   });
 
+  it('«Indicazioni con i mezzi pubblici» apre l’app di mappe in modalità transit, senza API di orari', async () => {
+    await render(wrap(<AeroportoScreen />));
+    await userEvent.press(screen.getByTestId('airport-transit'));
+    const url = (Linking.openURL as jest.Mock).mock.calls.at(-1)?.[0] as string;
+    expect(url).toMatch(/travelmode=transit|dirflg=r/);
+    expect(url).toContain('Stazione%20Centrale');
+  });
+
   it('un orario scritto male dà un errore e nessun prezzo', async () => {
     await render(wrap(<AeroportoScreen />));
     await fireEvent.changeText(screen.getByTestId('airport-shuttle-time'), '99:99');

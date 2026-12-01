@@ -33,6 +33,21 @@ export function nativeMapUrl(os: string, { name, coordinates, address }: MapTarg
   return os === 'ios' ? `https://maps.apple.com/?q=${query}` : `geo:0,0?q=${query}`;
 }
 
+const destinationQuery = ({ name, coordinates, address }: MapTarget) =>
+  coordinates ? `${coordinates.lat},${coordinates.lng}` : (address ?? name ?? '');
+
+/**
+ * «Come arrivare» con i mezzi pubblici, calcolato dall'app di mappe (nessuna API di orari: gli orari
+ * veri li hanno Mappe e i siti ufficiali). L'origine è la posizione di chi cerca. Su iOS Apple Maps
+ * (`dirflg=r`), altrove Google Maps (`travelmode=transit`), che si apre nell'app se c'è.
+ * Senza coordinate verificate si dà un indirizzo o un nome da cercare: mai coordinate inventate.
+ */
+export function transitUrl(os: string, target: MapTarget): string {
+  const destination = encodeURIComponent(destinationQuery(target));
+  if (os === 'ios') return `https://maps.apple.com/?daddr=${destination}&dirflg=r`;
+  return `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=transit`;
+}
+
 /** Non lancia: false se il telefono non ha nulla che apra il link. */
 export async function openUrl(url: string): Promise<boolean> {
   try {
@@ -42,6 +57,8 @@ export async function openUrl(url: string): Promise<boolean> {
     return false;
   }
 }
+
+export const openTransit = (target: MapTarget, os: string = Platform.OS): Promise<boolean> => openUrl(transitUrl(os, target));
 
 export async function openInMaps(target: MapTarget, os: string = Platform.OS): Promise<boolean> {
   if (await openUrl(nativeMapUrl(os, target))) return true;
