@@ -1,0 +1,42 @@
+{
+  "note": "Cartella generata da tools/sync-from-site.mjs: file copiati dal sito. Non modificare a mano.",
+  "ref": "origin/master",
+  "sha": "5d265c80c123b154929700e92fc90c6b93549b29",
+  "excludedNamespaces": [
+    "host",
+    "zones",
+    "seo"
+  ],
+  "files": [
+    "accountErrors.ts",
+    "api.ts",
+    "authErrors.ts",
+    "availability.ts",
+    "bookingPolicy.ts",
+    "cardPrice.ts",
+    "checkoutCountdown.ts",
+    "dateRange.ts",
+    "eventDate.ts",
+    "eventFilters.ts",
+    "eventPage.ts",
+    "firebaseTypes.ts",
+    "localizedText.ts",
+    "mapConfig.ts",
+    "mapPins.ts",
+    "mapsUrl.ts",
+    "messages/en.json",
+    "messages/fr.json",
+    "messages/it.json",
+    "messages/pl.json",
+    "messaging.ts",
+    "pricePreview.ts",
+    "searchQuery.ts",
+    "serviceCatalog.ts",
+    "services.ts",
+    "shuttle.ts",
+    "stay.ts",
+    "stayFilters.ts",
+    "types.ts",
+    "zones.ts"
+  ]
+}

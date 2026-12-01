@@ -1,0 +1,20 @@
+// Finti comuni a tutti i test: moduli nativi che in Node non esistono.
+jest.mock('@react-native-async-storage/async-storage', () =>
+  require('@react-native-async-storage/async-storage/jest/async-storage-mock')
+);
+
+jest.mock('react-native-webview', () => {
+  const { createElement } = require('react');
+  const { View } = require('react-native');
+  const WebView = (props: Record<string, unknown>) => createElement(View, { testID: 'webview', ...props });
+  return { __esModule: true, WebView, default: WebView };
+});
+
+// expo-constants con la configurazione vera dell'app (jest-expo non legge app.config.ts).
+jest.mock('expo-constants', () => {
+  const actual = jest.requireActual('expo-constants');
+  const appConfig = require('./app.config').default;
+  const constants = actual.default ?? actual;
+  const merged = Object.create(constants, { expoConfig: { value: appConfig, enumerable: true } });
+  return { ...actual, __esModule: true, default: merged };
+});

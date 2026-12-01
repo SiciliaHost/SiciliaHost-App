@@ -1,0 +1,1044 @@
+{
+  "nav": {
+    "mainNavLabel": "Aree del sito",
+    "mobileNavLabel": "Naviga",
+    "home": "Home",
+    "experiences": "Esperienze",
+    "events": "Eventi",
+    "profile": "Profilo",
+    "languageSheetTitle": "Scegli la lingua",
+    "closeLanguageSheet": "Chiudi",
+    "stays": "Soggiorni",
+    "languageContinue": "Continua",
+    "messages": "Messaggi",
+    "messagesUnread": "{count, plural, one {# messaggio da leggere} other {# messaggi da leggere}}",
+    "host": "Host"
+  },
+  "esperienzePlaceholder": {
+    "title": "Esperienze",
+    "body": "Le esperienze a Palermo arriveranno presto su SiciliaHost."
+  },
+  "events": {
+    "title": "Eventi a Palermo",
+    "subtitle": "Concerti, sagre, mostre e serate in città e in provincia, aggiornati regolarmente.",
+    "allGenres": "Tutti",
+    "genres": {
+      "musica": "Musica",
+      "arte-cultura": "Arte e cultura",
+      "teatro-spettacolo": "Teatro e spettacolo",
+      "sagre-tradizioni": "Sagre e tradizioni",
+      "food-vino": "Food e vino",
+      "mercati": "Mercati",
+      "famiglia": "Famiglia",
+      "sport-benessere": "Sport e benessere",
+      "vita-notturna": "Vita notturna"
+    },
+    "searchLabel": "Cerca eventi",
+    "searchPlaceholder": "Titolo, luogo o artista",
+    "when": {
+      "all": "Tutte le date",
+      "today": "Oggi",
+      "weekend": "Questo weekend",
+      "week": "Prossimi 7 giorni",
+      "month": "Questo mese",
+      "range": "Scegli date",
+      "from": "Dal",
+      "to": "Al"
+    },
+    "runningTitle": "In corso",
+    "upcomingTitle": "In arrivo",
+    "until": "fino {elide, select, yes {all’} other {al }}{date}",
+    "noResults": "Nessun evento con questi filtri.",
+    "noEvents": "Nessun evento in programma al momento: torna a trovarci presto.",
+    "resetFilters": "Azzera filtri",
+    "viewList": "Elenco",
+    "viewMap": "Mappa",
+    "viewToggle": "Visualizzazione",
+    "showHouses": "Mostra case",
+    "notOnMap": "{count, plural, one {# evento non ha una posizione ed è solo nell'elenco} other {# eventi non hanno una posizione e sono solo nell'elenco}}",
+    "openEvent": "Vai all'evento",
+    "mapLabel": "Mappa degli eventi",
+    "backToList": "Torna agli eventi",
+    "openInMaps": "Apri in Google Maps",
+    "ticketsLink": "Biglietti e info",
+    "genericVenue": "Palermo",
+    "submitPrompt": "Organizzi un evento?",
+    "submitLink": "Proponilo qui"
+  },
+  "eventCard": {
+    "genericVenue": "Palermo"
+  },
+  "footer": {
+    "tagline": "Case vacanza a Palermo e dintorni, scelte e gestite con cura.",
+    "about": "SiciliaHost è un progetto di Alessandro Lo Verde, avviato nel 2026 dopo oltre 15 anni di esperienza nell'ospitalità turistica in Sicilia e 13 anni come host su Airbnb.",
+    "legalNote": "Locazione turistica in forma non imprenditoriale. Titolare: Alessandro Lo Verde — C.F. LVRLSN93P15G273F.",
+    "contactTitle": "Contatti",
+    "contactEmail": "info@siciliahost.com",
+    "contactAddress": "Via Isidoro La Lumia, 7, Palermo, Italia",
+    "linksTitle": "Informazioni legali",
+    "privacyLink": "Informativa privacy",
+    "cookieLink": "Informativa cookie",
+    "termsLink": "Condizioni di prenotazione"
+  },
+  "home": {
+    "eyebrow": "Prenoti dal proprietario · Senza commissioni",
+    "title": "Case vacanza e appartamenti a Palermo e dintorni",
+    "subtitle": "Appartamenti e case selezionati a Palermo e in provincia, pronti per il tuo prossimo soggiorno.",
+    "collectionTitle": "Le nostre case vacanza",
+    "resultsCount": "{count, plural, one {# casa disponibile} other {# case disponibili}}",
+    "noResults": "Nessuna casa corrisponde alla ricerca. Prova altre date o una zona più ampia.",
+    "listTab": "Elenco",
+    "mapTab": "Mappa",
+    "mapLabel": "Mappa delle case: ogni pin mostra la posizione della casa",
+    "mapZoomIn": "Ingrandisci",
+    "mapZoomOut": "Riduci",
+    "mapPickHint": "Tocca un pin sulla mappa per vedere la casa. L'indirizzo civico completo ti viene comunicato dopo la conferma della prenotazione.",
+    "mapOpen": "Apri",
+    "mapNotShown": "{count, plural, one {# casa non è mostrata sulla mappa} other {# case non sono mostrate sulla mappa}}",
+    "why": {
+      "title": "Perché prenotare su SiciliaHost",
+      "intro": "SiciliaHost è una raccolta di case vacanza a Palermo e dintorni, non un portale con migliaia di annunci. Ogni casa entra nella selezione solo se gli ospiti l'hanno premiata con valutazioni alte e se chi la gestisce dimostra un impegno costante nell'accoglienza: pulizia, cura dei dettagli, risposte rapide.",
+      "story": "Il progetto nasce dall'esperienza di Alessandro Lo Verde: oltre 15 anni nell'ospitalità turistica in Sicilia e 13 come host su Airbnb. L'idea è semplice: mettere in contatto diretto chi viaggia e chi apre la propria casa, senza intermediari in mezzo.",
+      "reasons": {
+        "selected": {
+          "title": "Case scelte una per una",
+          "body": "Solo case con valutazioni alte degli ospiti e host che curano ogni soggiorno con costanza. Poche case, tutte seguite da vicino."
+        },
+        "direct": {
+          "title": "Parli direttamente con l'host",
+          "body": "Scrivi all'host direttamente dal sito, prima e dopo la richiesta. A prenotazione confermata ricevi anche il suo numero di telefono e WhatsApp."
+        },
+        "price": {
+          "title": "Nessuna commissione, nessun intermediario",
+          "body": "Non paghi costi di servizio né ricarichi di piattaforma. Per confermare versi una caparra del 30% direttamente al proprietario, con PayPal o bonifico, rimborsata per intero se cancelli almeno 15 giorni prima del check-in."
+        },
+        "local": {
+          "title": "Palermo vista da chi ci vive",
+          "body": "Dopo la prenotazione hai una pagina dedicata al soggiorno, con le indicazioni per arrivare, le regole della casa e i consigli dell'host sulla zona."
+        }
+      }
+    },
+    "noResultsAction": "Mostra tutte le case"
+  },
+  "priceHonesty": {
+    "title": "Nessuna commissione tra te e il proprietario",
+    "body": "Prenoti direttamente con chi gestisce la casa: il prezzo che vedi è quello che paghi, senza il ricarico delle piattaforme.",
+    "short": "Prenoti diretto: nessuna commissione di piattaforma sul prezzo."
+  },
+  "searchBar": {
+    "zoneLabel": "Zona",
+    "zonePlaceholder": "Zona (es. Palermo, Mondello…)",
+    "checkInLabel": "Check-in",
+    "checkOutLabel": "Check-out",
+    "submit": "Cerca",
+    "guestsLabel": "Ospiti",
+    "guestsPlaceholder": "N.",
+    "title": "Cerca una casa",
+    "wherePlaceholder": "Palermo, Mondello…",
+    "datesLabel": "Date",
+    "datesAny": "Aggiungi le date",
+    "guestsAny": "Aggiungi ospiti",
+    "guestsCount": "{count, plural, one {# ospite} other {# ospiti}}",
+    "guestsFewer": "Un ospite in meno",
+    "guestsMore": "Un ospite in più",
+    "clearDates": "Cancella le date",
+    "clearAll": "Azzera",
+    "previousMonth": "Mese precedente",
+    "nextMonth": "Mese successivo",
+    "pickCheckIn": "Scegli il giorno di arrivo.",
+    "pickCheckOut": "Ora scegli il giorno di partenza.",
+    "nights": "{nights, plural, one {# notte} other {# notti}}",
+    "summaryWhere": "Dove vuoi andare?",
+    "summaryAnyDates": "Qualsiasi data",
+    "close": "Chiudi"
+  },
+  "propertyCard": {
+    "priceFromPerNight": "Da €{price} / notte",
+    "priceRich": "Da <b>€{price}</b> a notte"
+  },
+  "propertyPage": {
+    "amenitiesTitle": "Cosa offre questa casa",
+    "backToResults": "Torna ai risultati",
+    "locationTitle": "Dove si trova",
+    "locationNote": "La posizione esatta ti viene comunicata dopo la prenotazione.",
+    "locationNoteExact": "Posizione della casa sulla mappa. L'indirizzo civico completo viene comunicato dopo la conferma della prenotazione.",
+    "mapLabel": "Mappa della posizione della casa",
+    "mapZoomIn": "Ingrandisci",
+    "mapZoomOut": "Riduci",
+    "cinLabel": "CIN: {cin}",
+    "close": "Chiudi",
+    "readMore": "Leggi tutto",
+    "aboutTitle": "La casa",
+    "showAllAmenities": "Mostra tutti i {count} servizi",
+    "tabs": {
+      "label": "Dettagli della casa",
+      "overview": "Panoramica",
+      "sleeping": "Camere e letti",
+      "availability": "Disponibilità",
+      "location": "Posizione",
+      "rules": "Regole",
+      "host": "Host"
+    },
+    "gallery": {
+      "showAll": "Tutte le {count} foto",
+      "open": "Apri la foto {n}",
+      "previous": "Foto precedente",
+      "next": "Foto successiva",
+      "share": "Condividi",
+      "linkCopied": "Link copiato"
+    },
+    "facts": {
+      "label": "La casa in breve",
+      "guests": "{count, plural, one {# ospite} other {# ospiti}}",
+      "bedrooms": "{count, plural, one {# camera} other {# camere}}",
+      "beds": "{count, plural, one {# letto} other {# letti}}",
+      "bathrooms": "{count, plural, one {# bagno} other {# bagni}}",
+      "size": "{size} m²",
+      "petsAllowed": "Animali ammessi",
+      "privateParking": "Parcheggio privato"
+    },
+    "sleeping": {
+      "title": "Dove dormirai",
+      "summaryBedrooms": "{count, plural, one {# camera da letto} other {# camere da letto}}",
+      "summaryBeds": "{count, plural, one {# letto} other {# letti}}",
+      "summaryGuests": "fino a {count, plural, one {# ospite} other {# ospiti}}",
+      "optionalTitle": "Opzionale",
+      "optionalCrib": "Su richiesta: culla per bambini piccoli",
+      "room": {
+        "bedroom": "Camera da letto",
+        "bedroomNumbered": "Camera da letto {n}",
+        "living_room": "Soggiorno",
+        "living_roomNumbered": "Soggiorno {n}",
+        "other": "Altro spazio",
+        "otherNumbered": "Altro spazio {n}"
+      },
+      "bed": {
+        "double": "{count, plural, one {# letto matrimoniale} other {# letti matrimoniali}}",
+        "queen": "{count, plural, one {# letto queen size} other {# letti queen size}}",
+        "king": "{count, plural, one {# letto king size} other {# letti king size}}",
+        "single": "{count, plural, one {# letto singolo} other {# letti singoli}}",
+        "sofa_bed": "{count, plural, one {# divano letto} other {# divani letto}}",
+        "bunk": "{count, plural, one {# letto a castello} other {# letti a castello}}",
+        "crib": "{count, plural, one {# culla} other {# culle}}"
+      }
+    },
+    "calendar": {
+      "title": "Calendario disponibilità",
+      "loading": "Carico le date libere…",
+      "pickCheckIn": "Tocca il giorno di arrivo.",
+      "pickCheckOut": "Ora tocca il giorno di partenza.",
+      "previousMonth": "Mese precedente",
+      "nextMonth": "Mese successivo",
+      "error": "Non riusciamo a caricare le date occupate in questo momento: puoi comunque inviare la richiesta, la disponibilità viene verificata alla prenotazione.",
+      "legendFree": "Libero",
+      "legendTaken": "Occupato",
+      "legendSelected": "Le tue date",
+      "pricePerNight": "€{price} a notte",
+      "takenShort": "occupato",
+      "nights": "{nights, plural, one {# notte} other {# notti}}",
+      "clear": "Cancella",
+      "bookThese": "Prenota queste date"
+    },
+    "rules": {
+      "title": "Regole e condizioni",
+      "timesTitle": "Arrivo e partenza",
+      "checkInFrom": "Check-in dalle {time}",
+      "checkOutBy": "check-out entro le {time}",
+      "guestsTitle": "Ospiti",
+      "guestsBody": "Fino a {count, plural, one {# ospite} other {# ospiti}}, bambini inclusi.",
+      "cancellationTitle": "Cancellazione",
+      "cancellationBody": "Fino a {days} giorni prima del check-in la caparra ti viene rimborsata per intero; dopo resta all'host.",
+      "paymentTitle": "Pagamento",
+      "paymentDeposit": "Caparra del {percent}% da versare all'host con PayPal o bonifico dopo la richiesta; il saldo come concordato con l'host.",
+      "confirmationTitle": "Conferma",
+      "confirmationManual": "L'host verifica le date, ti invia i dati per la caparra e conferma la prenotazione appena la riceve.",
+      "confirmationInstant": "L'host verifica le date, ti invia i dati per la caparra e conferma la prenotazione appena la riceve.",
+      "groups": {
+        "terms": "Arrivo e condizioni",
+        "house": "Regole della casa",
+        "fees": "Costi extra",
+        "access": "Accessibilità e arrivo"
+      },
+      "house": {
+        "pets": {
+          "title": "Animali"
+        },
+        "smoking": {
+          "title": "Fumo"
+        },
+        "parties": {
+          "title": "Feste ed eventi"
+        },
+        "children": {
+          "title": "Bambini"
+        },
+        "quietHours": {
+          "title": "Silenzio",
+          "body": "Dalle {from} alle {to}"
+        },
+        "minAge": {
+          "title": "Età minima",
+          "body": "{age} anni"
+        },
+        "value": {
+          "allowed": "Sì",
+          "not_allowed": "No",
+          "on_request": "Su richiesta"
+        }
+      },
+      "fees": {
+        "touristTaxTitle": "Tassa di soggiorno",
+        "touristTaxBody": "{amount, number, ::currency/EUR} a persona e notte, da pagare sul posto",
+        "touristTaxMaxNights": "per un massimo di {nights, plural, one {# notte} other {# notti}}",
+        "touristTaxExempt": "Esenti i minori di {age} anni",
+        "cleaningTitle": "Pulizie finali",
+        "cleaningBody": "{amount, number, ::currency/EUR}, già incluse nel totale"
+      },
+      "access": {
+        "floorTitle": "Piano",
+        "floorGround": "Piano terra",
+        "floorN": "Piano {floor}",
+        "elevatorTitle": "Ascensore",
+        "stepFreeTitle": "Accesso senza gradini",
+        "yes": "Sì",
+        "no": "No",
+        "parkingTitle": "Parcheggio",
+        "parking": {
+          "none": "Non disponibile",
+          "private": "Privato",
+          "street": "In strada nelle vicinanze",
+          "paid": "A pagamento"
+        },
+        "checkInTitle": "Check-in",
+        "checkIn": {
+          "in_person": "Accoglienza di persona",
+          "keybox": "Self check-in con keybox",
+          "smart_lock": "Self check-in con serratura smart"
+        }
+      }
+    },
+    "booking": {
+      "sheetTitle": "Prenota il soggiorno",
+      "close": "Chiudi",
+      "book": "Prenota",
+      "pickDates": "Scegli le date",
+      "touristTaxNote": "Tassa di soggiorno: {amount, number, ::currency/EUR} a persona e notte, da pagare sul posto.",
+      "contactHost": "Hai una domanda? Scrivi all'host"
+    },
+    "paid": "a pagamento",
+    "nearby": {
+      "title": "Nei dintorni",
+      "transportTitle": "Come muoversi",
+      "type": {
+        "sea": "Mare",
+        "center": "Centro",
+        "supermarket": "Supermercato",
+        "airport": "Aeroporto",
+        "pharmacy": "Farmacia",
+        "restaurant": "Ristorante",
+        "bus_stop": "Fermata del bus"
+      },
+      "walk": "{minutes} min a piedi",
+      "car": "{minutes} min in auto"
+    },
+    "host": {
+      "title": "Il tuo host",
+      "hostedBy": "Host: {name}",
+      "languages": "Parla {languages}",
+      "call": "Chiama",
+      "whatsapp": "WhatsApp",
+      "email": "Scrivi una email"
+    },
+    "contact": {
+      "title": "Scrivi all'host",
+      "chatIntro": "Chiedi disponibilità o informazioni sulla casa con la chat del sito: l'host ti risponde qui e ti avvisiamo per email. Telefono e WhatsApp dell'host li vedi quando la prenotazione è confermata.",
+      "signInToWrite": "Per scrivere all'host accedi o crea un account gratuito: così ritrovi la conversazione in «Messaggi».",
+      "signIn": "Accedi",
+      "register": "Crea un account",
+      "verifyToWrite": "Verifica la tua email per scrivere all'host.",
+      "goToProfile": "Vai al profilo"
+    }
+  },
+  "amenities": {
+    "wifi": "Wi-Fi",
+    "air_conditioning": "Aria condizionata",
+    "heating": "Riscaldamento",
+    "pool": "Piscina",
+    "sea_view": "Vista mare",
+    "parking": "Parcheggio",
+    "washing_machine": "Lavatrice",
+    "dishwasher": "Lavastoviglie",
+    "terrace_balcony": "Terrazzo o balcone",
+    "workspace": "Spazio per lavorare"
+  },
+  "shuttle": {
+    "bannerTitle": "Navetta per i tuoi spostamenti",
+    "bannerIntro": "Ti aspettiamo all'aeroporto: aggiungi la navetta alla tua prenotazione.",
+    "palermoRates": "Aeroporto di Palermo: <m>€{standard}</m> a corsa, <m>€{peak}</m> nei festivi e di notte (dalle {from} alle {to})",
+    "trapaniRate": "Aeroporto di Trapani: <m>€{price}</m> a corsa",
+    "bannerNote": "Non è inclusa nel totale della prenotazione: si paga direttamente all'autista. La scegli al momento della prenotazione.",
+    "optionLabel": "Voglio la navetta dall'aeroporto",
+    "optionHint": "Facoltativa, si paga all'autista e non è nel totale.",
+    "direction": {
+      "arrival": "Arrivo (giorno del check-in)",
+      "departure": "Partenza (giorno del check-out)"
+    },
+    "airport": {
+      "PMO": "Aeroporto di Palermo",
+      "TPS": "Aeroporto di Trapani"
+    },
+    "airportNone": "Non mi serve",
+    "airportLabel": "aeroporto",
+    "timeLabel": "orario del volo",
+    "price": "{amount, number, ::currency/EUR}",
+    "priceFrom": "da {amount, number, ::currency/EUR}",
+    "estimatedHint": "dipende dall'orario: €50 dalle 22 alle 6",
+    "payDriver": "Si paga direttamente all'autista: non è incluso nel totale né nella caparra.",
+    "summaryTitle": "Navetta richiesta",
+    "timeUnknown": "orario da definire"
+  },
+  "bookingWidget": {
+    "fromPerNight": "Da €{price} a notte",
+    "checkInLabel": "Check-in",
+    "checkOutLabel": "Check-out",
+    "namePlaceholder": "Nome e cognome",
+    "emailPlaceholder": "Indirizzo email",
+    "promoPlaceholder": "Codice promo (facoltativo)",
+    "previewNights": "{nights} notti",
+    "previewTotal": "Totale stimato: €{total}",
+    "previewNightsLine": "{nights, plural, one {# notte} other {# notti}} × {rate, number, ::currency/EUR}",
+    "previewCleaning": "Pulizie finali",
+    "previewAmount": "{amount, number, ::currency/EUR}",
+    "previewTotalLabel": "Totale stimato",
+    "previewNote": "L'importo definitivo, incluso un eventuale codice sconto, te lo conferma l'host insieme ai dati per la caparra. Nessun addebito sul sito.",
+    "submit": "Richiedi la prenotazione",
+    "submitting": "Invio in corso…",
+    "genericError": "Qualcosa è andato storto. Riprova.",
+    "consentPrefix": "Accetto l'",
+    "consentPrivacyLink": "informativa privacy",
+    "consentMiddle": "e le",
+    "consentTermsLink": "condizioni di prenotazione",
+    "promoToggle": "Hai un codice promo?",
+    "datesTaken": "Alcune notti scelte sono già occupate: scegli altre date dal calendario.",
+    "guestsLabel": "Ospiti",
+    "previewDeposit": "Caparra ({percent}%) da versare all'host",
+    "depositNote": "Niente pagamenti sul sito: dopo la richiesta ricevi i dati dell'host per versare la caparra con bonifico o PayPal. Cancellazione gratuita fino a {days} giorni prima del check-in (caparra rimborsata per intero).",
+    "fromPerNightRich": "Da <b>€{price}</b> a notte",
+    "stayLegend": "Date e ospiti",
+    "detailsLegend": "I tuoi dati",
+    "chooseDates": "Scegli le date"
+  },
+  "bookingRequested": {
+    "title": "Richiesta inviata",
+    "body": "L'host verifica le date e ti contatta tramite SiciliaHost con i dati per versare la caparra del 30% con PayPal o bonifico. La prenotazione è confermata quando l'host riceve la caparra: da quel momento vedi anche il suo telefono e WhatsApp. Sul sito non ti viene addebitato nulla."
+  },
+  "guestHub": {
+    "checkInLabel": "Check-in",
+    "checkOutLabel": "Check-out",
+    "wifiTitle": "Wi-Fi",
+    "wifiPasswordLabel": "Password",
+    "houseRulesTitle": "Regole della casa",
+    "contactTitle": "Il tuo host",
+    "localTipsTitle": "Consigli locali",
+    "departureChecklistTitle": "Prima di partire",
+    "eventsDuringStayTitle": "Eventi durante il tuo soggiorno",
+    "checkoutCountdownToday": "Check-out oggi",
+    "checkoutCountdownTomorrow": "Check-out domani",
+    "checkoutCountdownDays": "Check-out tra {days} giorni",
+    "loadingTitle": "Stiamo preparando il tuo Guest Hub…",
+    "errorTitle": "Qualcosa è andato storto",
+    "errorBody": "Riprova più tardi o contatta il tuo host.",
+    "notFoundTitle": "Non troviamo questo Guest Hub",
+    "notFoundBody": "Il link potrebbe essere scaduto o rigenerato. Contatta il tuo host per riceverne uno nuovo.",
+    "arrivalTitle": "Come arrivare",
+    "openInMaps": "Apri in Maps",
+    "mapLabel": "Mappa con la posizione esatta della casa",
+    "mapZoomIn": "Ingrandisci",
+    "mapZoomOut": "Riduci",
+    "hostContactTitle": "Recapiti dell'host",
+    "hostCall": "Chiama"
+  },
+  "errorBoundary": {
+    "title": "Qualcosa è andato storto",
+    "body": "Controlla le date scelte e riprova.",
+    "retry": "Riprova"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "body": "La pagina che cerchi non esiste o potrebbe essere stata spostata.",
+    "backHome": "Torna alla ricerca"
+  },
+  "stays": {
+    "title": "Scegli il tuo soggiorno",
+    "subtitle": "Cerca per zona e date, poi prenota direttamente con noi."
+  },
+  "auth": {
+    "loginTitle": "Accedi",
+    "loginSubmit": "Accedi",
+    "loginNoAccount": "Non hai ancora un account?",
+    "loginRegisterLink": "Registrati",
+    "registerTitle": "Crea il tuo account",
+    "registerSubmit": "Registrati",
+    "registerHaveAccount": "Hai già un account?",
+    "registerLoginLink": "Accedi",
+    "nameLabel": "Nome",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "passwordHint": "Almeno 8 caratteri.",
+    "languageLabel": "Lingua preferita",
+    "forgotPassword": "Password dimenticata?",
+    "resetTitle": "Recupera la password",
+    "resetSubmit": "Invia il link",
+    "resetSent": "Se esiste un account con questa email, ti abbiamo inviato un link per scegliere una nuova password.",
+    "backToLogin": "Torna all'accesso",
+    "submitting": "Un attimo…",
+    "passwordTooShort": "La password deve avere almeno 8 caratteri.",
+    "consentPrefix": "Accetto l'",
+    "consentPrivacyLink": "informativa privacy",
+    "consentMiddle": "e le",
+    "consentTermsLink": "condizioni di prenotazione",
+    "errors": {
+      "invalidCredentials": "Email o password non corrette.",
+      "emailInUse": "Esiste già un account con questa email. Prova ad accedere.",
+      "weakPassword": "La password è troppo debole. Scegline una più lunga.",
+      "invalidEmail": "Controlla l'indirizzo email.",
+      "tooManyRequests": "Troppi tentativi. Riprova tra qualche minuto.",
+      "network": "Problema di connessione. Riprova.",
+      "requiresRecentLogin": "Per sicurezza, accedi di nuovo e riprova.",
+      "generic": "Qualcosa è andato storto. Riprova."
+    },
+    "googleContinue": "Continua con Google",
+    "orDivider": "oppure con la tua email"
+  },
+  "profile": {
+    "greeting": "Ciao, {name}",
+    "loading": "Caricamento…",
+    "currentStayTitle": "Il tuo soggiorno",
+    "currentStayLoading": "Carichiamo il tuo Guest Hub…",
+    "currentStayError": "Non riusciamo a caricare il tuo Guest Hub. Riprova tra poco.",
+    "bookingsTitle": "Le mie prenotazioni",
+    "bookingsLoading": "Carichiamo le tue prenotazioni…",
+    "bookingsError": "Non riusciamo a caricare le prenotazioni. Riprova tra poco.",
+    "bookingsNeedVerify": "Verifica la tua email per vedere le prenotazioni.",
+    "bookingsEmpty": "Non hai ancora prenotazioni con noi.",
+    "bookingsEmptyCta": "Vedi i soggiorni",
+    "openGuestHub": "Apri il Guest Hub",
+    "status": {
+      "pending_payment": "In attesa della caparra",
+      "awaiting_confirmation": "In attesa di conferma",
+      "confirmed": "Confermata",
+      "conflict": "Da verificare",
+      "cancelled": "Annullata"
+    },
+    "verifyTitle": "Verifica la tua email",
+    "verifyBody": "Ti abbiamo inviato un link di conferma. Aprilo per vedere le tue prenotazioni e il tuo soggiorno.",
+    "verifyResend": "Reinvia l'email",
+    "verifyResent": "Email inviata. Controlla anche lo spam.",
+    "verifyDone": "Ho verificato",
+    "verifyStillPending": "Non risulta ancora verificata. Apri il link nell'email e riprova.",
+    "verifyError": "Non siamo riusciti a inviare l'email. Riprova tra poco.",
+    "accountTitle": "Il tuo account",
+    "nameLabel": "Nome",
+    "nameSave": "Salva",
+    "nameSaved": "Nome aggiornato.",
+    "emailLabel": "Email",
+    "emailVerified": "Verificata",
+    "emailNotVerified": "Non verificata",
+    "languageRow": "Lingua",
+    "languageChange": "Cambia",
+    "passwordTitle": "Cambia password",
+    "currentPassword": "Password attuale",
+    "newPassword": "Nuova password",
+    "passwordSave": "Aggiorna password",
+    "passwordSaved": "Password aggiornata.",
+    "signOut": "Esci",
+    "deleteTitle": "Elimina account",
+    "deleteBody": "Eliminiamo il tuo account e il profilo. Le prenotazioni restano nei registri dell'host e non saranno più collegate al tuo accesso.",
+    "deleteOwnsHouses": "Sei ancora proprietario di una o più case. Prima eliminale o cedile a un altro host dal pannello host, poi elimina l'account.",
+    "deleteOpen": "Elimina il mio account",
+    "deleteConfirm": "Elimina definitivamente",
+    "deleteCancel": "Annulla",
+    "deletePasswordLabel": "Conferma con la tua password",
+    "redeemTitle": "Hai prenotato su un'altra piattaforma?",
+    "redeemBody": "Se hai prenotato su Airbnb o Booking.com, inserisci il codice che ti ha mandato l'host: la tua guida al soggiorno (Wi‑Fi, regole, contatti) si apre da qui.",
+    "redeemOpen": "Inserisci il codice",
+    "redeemCodeLabel": "Codice del soggiorno",
+    "redeemSubmit": "Sblocca",
+    "redeemSubmitting": "Un attimo…",
+    "redeemDone": "Fatto: il soggiorno è nelle tue prenotazioni.",
+    "redeemInvalid": "Codice non valido o soggiorno non confermato. Controlla e riprova.",
+    "redeemError": "Qualcosa è andato storto. Riprova.",
+    "deleteGoogleReauth": "Per sicurezza ti chiederemo di confermare l'accesso con Google.",
+    "writeHost": "Scrivi all'host",
+    "messages": {
+      "title": "Messaggi",
+      "body": "Le tue conversazioni con gli host.",
+      "unread": "{count, plural, one {# conversazione con risposte da leggere} other {# conversazioni con risposte da leggere}}",
+      "open": "Apri"
+    }
+  },
+  "legal": {
+    "privacy": {
+      "title": "Informativa sulla privacy",
+      "updated": "Ultimo aggiornamento: novembre 2026",
+      "intro": "Questa informativa descrive come SiciliaHost tratta i dati personali degli utenti che visitano il sito siciliahost.com, inviano una richiesta di prenotazione, propongono un evento o utilizzano il pannello host e le app di gestione, ai sensi dell’art. 13 del Regolamento (UE) 2016/679 (GDPR).",
+      "sections": [
+        {
+          "heading": "Titolare del trattamento",
+          "body": "Il titolare del trattamento è Alessandro Lo Verde, in qualità di locatore che gestisce in proprio le strutture pubblicizzate su questo sito. Per qualsiasi richiesta relativa ai tuoi dati personali puoi scrivere a info@siciliahost.com."
+        },
+        {
+          "heading": "Quali dati raccogliamo e perché",
+          "body": "Quando prenoti un soggiorno raccogliamo nome, cognome, email e i dati della prenotazione (date, struttura, importo) per gestire la prenotazione ed effettuare, quando richiesto dalla legge, la comunicazione dei dati degli ospiti alle autorità di pubblica sicurezza (portale Alloggiati Web). Se crei un account raccogliamo anche la lingua preferita, per personalizzare le comunicazioni. Non raccogliamo dati di pagamento: la caparra la versi direttamente all'host con bonifico o PayPal, fuori da questo sito. Per permetterti di pagarla ti mostriamo i dati di pagamento che l'host ci ha fornito (intestatario, IBAN, link PayPal.me). Se scrivi a un host con la chat del sito conserviamo i messaggi e le date e gli ospiti indicati, per recapitarli all'host e mostrarti la conversazione; l'host vede il tuo nome e, solo con una prenotazione confermata, la tua email. Tu vedi telefono e WhatsApp dell'host solo con una prenotazione confermata."
+        },
+        {
+          "heading": "Base giuridica e conservazione",
+          "body": "Trattiamo i tuoi dati per eseguire il contratto di soggiorno che stipuli con noi e per adempiere agli obblighi di legge in materia di pubblica sicurezza e fiscale. Conserviamo i dati delle prenotazioni per il tempo richiesto dalla normativa fiscale e amministrativa; i dati dell'account restano finché non richiedi la cancellazione."
+        },
+        {
+          "heading": "A chi comunichiamo i tuoi dati",
+          "body": "I tuoi dati sono trattati con l'ausilio di fornitori che agiscono come responsabili del trattamento: Google Firebase (autenticazione, archiviazione dei dati di prenotazione, invio di notifiche) e il nostro fornitore di posta elettronica per le email di conferma. Nome, date e importo della prenotazione sono visibili all'host della struttura che prenoti, che li tratta per gestire il soggiorno e la caparra. Se paghi con PayPal, il pagamento è soggetto all'informativa di PayPal. Non vendiamo né cediamo i tuoi dati a terzi per finalità commerciali."
+        },
+        {
+          "heading": "Trasferimento dei dati fuori dall'Unione Europea",
+          "body": "Alcuni fornitori (Google Firebase) possono trattare i dati anche su server situati fuori dallo Spazio Economico Europeo. In questi casi il trasferimento avviene sulla base delle clausole contrattuali standard approvate dalla Commissione Europea o di altre garanzie equivalenti previste dal GDPR."
+        },
+        {
+          "heading": "I tuoi diritti",
+          "body": "Puoi chiederci in qualsiasi momento di accedere ai tuoi dati, correggerli, cancellarli o limitarne il trattamento, e puoi opporti al trattamento basato sul nostro legittimo interesse. Per esercitare questi diritti scrivi a info@siciliahost.com. Hai inoltre diritto di proporre reclamo al Garante per la protezione dei dati personali (garanteprivacy.it)."
+        },
+        {
+          "heading": "Sicurezza e modifiche a questa informativa",
+          "body": "Adottiamo misure tecniche e organizzative adeguate a proteggere i tuoi dati da accessi non autorizzati. Questa informativa può essere aggiornata; la data in alto indica l'ultima revisione."
+        },
+        {
+          "heading": "Check-in degli ospiti (Alloggiati Web)",
+          "body": "Le schede del check-in, con i dati dei documenti d'identità, e le credenziali Alloggiati Web restano solo sul telefono dell'host che fa il check-in e vengono inviate direttamente alla Polizia di Stato. SiciliaHost non le riceve e non le conserva. Sul nostro server resta solo l'indicazione che il check-in di una prenotazione è stato inviato, con data e numero di ospiti."
+        },
+        {
+          "heading": "Assistente di intelligenza artificiale",
+          "body": "Nel pannello host e nell'app di gestione puoi usare un assistente basato sull'intelligenza artificiale. Quando lo usi trattiamo i messaggi che scrivi o detti e i dati delle tue case che l'assistente consulta per rispondere (prenotazioni con nome dell'ospite e date, disponibilità, scorte), per fornirti il servizio che hai richiesto (art. 6.1.b GDPR); non sono trattati documenti d'identità degli ospiti, credenziali Alloggiati, recapiti o email, né importi, spese e altri dati finanziari, che restano solo sul tuo telefono. I messaggi e questi dati sono comunicati al fornitore del modello di intelligenza artificiale, che agisce come nostro responsabile del trattamento e li usa solo per generare la risposta; se il fornitore tratta dati fuori dallo Spazio economico europeo, il trasferimento avviene con le garanzie previste dal GDPR (per esempio le clausole contrattuali standard). La voce è elaborata dal servizio vocale del tuo browser o dispositivo; a noi arriva solo il testo. Non c'è cronologia: la conversazione è cancellata alla chiusura o con «Nuova chat» e comunque entro 3 giorni; conserviamo soltanto contatori aggregati di utilizzo (numero di messaggi e di token), senza il contenuto dei messaggi, per sicurezza e per il controllo dei costi, e la prova del tuo consenso finché serve a dimostrarlo. Le modifiche ai tuoi dati partono solo dopo la tua conferma esplicita."
+        },
+        {
+          "heading": "App di gestione: diagnostica, notifiche e foto",
+          "body": "Nelle app di gestione usiamo Firebase Crashlytics (Google) per ricevere le segnalazioni di arresto anomalo e i dati diagnostici necessari a correggerli (modello del dispositivo, versione del sistema e dell'app, stato dell'app al momento dell'errore), insieme a un identificativo di installazione; la base giuridica è il nostro legittimo interesse a mantenere l'app stabile e sicura (art. 6.1.f GDPR). Per inviarti le notifiche push (richieste di prenotazione, messaggi, promemoria) conserviamo un token del dispositivo collegato al tuo account, finché serve a recapitarle o finché non elimini l'account. Le foto delle case che carichi dall'app sono salvate su Firebase Storage e mostrate negli annunci. Non usiamo strumenti di statistica sull'uso, né pubblicità o SDK di profilazione. Puoi disattivare le notifiche dalle impostazioni del telefono ed eliminare l'account dall'app: i dati collegati vengono cancellati, salvo quelli che la legge ci obbliga a conservare."
+        }
+      ]
+    },
+    "cookie": {
+      "title": "Informativa sui cookie",
+      "updated": "Ultimo aggiornamento: novembre 2026",
+      "intro": "Questo sito utilizza esclusivamente cookie tecnici e strumenti analoghi di archiviazione locale strettamente necessari al funzionamento della piattaforma. Non usiamo cookie di profilazione, né cookie pubblicitari o di tracciamento statistico di terze parti.",
+      "sections": [
+        {
+          "heading": "Cosa sono i cookie",
+          "body": "I cookie sono piccoli file che i siti salvano sul tuo dispositivo per ricordare informazioni tra una visita e l'altra, come le tue preferenze."
+        },
+        {
+          "heading": "Cookie tecnici che usiamo",
+          "body": "Usiamo un cookie per ricordare la lingua che hai scelto e, se crei un account, un cookie tecnico necessario a mantenere la tua sessione di accesso. Questi cookie sono indispensabili per il funzionamento del sito e non richiedono consenso."
+        },
+        {
+          "heading": "Servizi di terze parti",
+          "body": "Per mostrare l'area in cui si trova una struttura utilizziamo le mappe di OpenStreetMap, soggette alla propria informativa (osmfoundation.org/wiki/Privacy_Policy). Il sito non gestisce pagamenti: se versi la caparra con PayPal, lo fai sul sito di PayPal, con i suoi cookie e la sua informativa."
+        },
+        {
+          "heading": "Cookie di profilazione o marketing",
+          "body": "Questo sito non utilizza cookie di profilazione o di marketing, né propri né di terze parti."
+        },
+        {
+          "heading": "Come gestire i cookie",
+          "body": "Puoi cancellare o bloccare i cookie in qualsiasi momento dalle impostazioni del tuo browser; tieni presente che disabilitare i cookie tecnici potrebbe impedire il funzionamento dell'accesso al tuo account."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Condizioni di prenotazione",
+      "updated": "Ultimo aggiornamento: novembre 2026",
+      "intro": "Queste condizioni regolano le prenotazioni effettuate tramite il sito siciliahost.com, sia per le strutture gestite direttamente da SiciliaHost sia per quelle pubblicate da host verificati sulla piattaforma.",
+      "sections": [
+        {
+          "heading": "Chi siamo",
+          "body": "SiciliaHost è un progetto di Alessandro Lo Verde, con oltre 15 anni di esperienza nell'ospitalità turistica in Sicilia, inclusi 13 anni come host su Airbnb. Il sito presenta case vacanza selezionate e mette in contatto diretto ospiti e host: i pagamenti avvengono direttamente tra l'ospite e l'host, senza che SiciliaHost o altre piattaforme intervengano come intermediari nel pagamento."
+        },
+        {
+          "heading": "Come funziona la prenotazione",
+          "body": "Selezionando le date disponibili e inviando i tuoi dati crei una richiesta di prenotazione, che non comporta alcun addebito. L'host verifica la disponibilità e ti comunica tramite SiciliaHost i dati per versare la caparra con PayPal o bonifico. La prenotazione è confermata quando l'host riceve la caparra; fino ad allora la richiesta non impegna né te né l'host. Prima della conferma comunichi con l'host attraverso il sito; dopo la conferma ti vengono mostrati anche il suo numero di telefono e WhatsApp."
+        },
+        {
+          "heading": "Prezzo, caparra e saldo",
+          "body": "Il prezzo mostrato al momento della prenotazione è quello che pagherai, salvo l'applicazione di un codice sconto valido. Questo sito non gestisce pagamenti: la caparra, pari al 30% del totale, si versa direttamente all'host con bonifico bancario o PayPal, usando i dati indicati nella pagina di pagamento e nell'email. Il saldo si paga direttamente all'host secondo le modalità concordate con lui."
+        },
+        {
+          "heading": "Cancellazione e rimborsi",
+          "body": "Puoi cancellare gratuitamente fino a 15 giorni prima della data di arrivo: in questo caso l'host ti rimborsa per intero la caparra, con lo stesso mezzo usato per versarla. Se cancelli meno di 15 giorni prima dell'arrivo, la caparra resta all'host a copertura della mancata occupazione. Per cancellare scrivi all'host tramite SiciliaHost e a info@siciliahost.com indicando il codice della prenotazione."
+        },
+        {
+          "heading": "Obblighi dell'ospite",
+          "body": "Gli ospiti maggiorenni sono tenuti a rispettare il regolamento della struttura, fornito prima dell'arrivo, e a comunicare i documenti d'identità di tutti gli occupanti, necessari per la comunicazione alle autorità di pubblica sicurezza (Alloggiati Web) come previsto dalla legge italiana."
+        },
+        {
+          "heading": "Diritto di recesso",
+          "body": "Trattandosi di un servizio di alloggio fornito per un periodo determinato, ai sensi dell'art. 59, lettera n, del Codice del Consumo (D.Lgs. 206/2005) non si applica il diritto di recesso di 14 giorni previsto per gli altri acquisti a distanza. Restano valide le condizioni di cancellazione descritte al punto precedente."
+        },
+        {
+          "heading": "Responsabilità",
+          "body": "Ci impegniamo a fornire una descrizione accurata delle strutture. Non rispondiamo per cause di forza maggiore che impediscano il soggiorno; in tali casi verrà proposto un rimborso o una data alternativa."
+        },
+        {
+          "heading": "Legge applicabile e reclami",
+          "body": "Queste condizioni sono regolate dalla legge italiana. Per qualsiasi reclamo puoi scriverci direttamente a info@siciliahost.com; in alternativa, se sei un consumatore residente nell'Unione Europea, puoi ricorrere alla piattaforma europea di risoluzione delle controversie online (ec.europa.eu/consumers/odr)."
+        }
+      ]
+    },
+    "deleteAccount": {
+      "title": "Elimina il tuo account",
+      "updated": "Ultimo aggiornamento: novembre 2026",
+      "intro": "Questa pagina spiega come eliminare il tuo account SiciliaHost (sito e app Cactus Host) e cosa succede ai tuoi dati.",
+      "sections": [
+        {
+          "heading": "Come eliminare l'account da solo",
+          "body": "Accedi al sito siciliahost.com o all'app, apri il tuo Profilo e scegli «Elimina account», poi conferma. L'operazione è immediata e non si può annullare."
+        },
+        {
+          "heading": "Se non riesci ad accedere",
+          "body": "Scrivi a info@siciliahost.com dall'indirizzo email con cui ti sei registrato, indicando «Eliminazione account»: ti rispondiamo e cancelliamo l'account entro 30 giorni."
+        },
+        {
+          "heading": "Quali dati vengono cancellati",
+          "body": "Vengono cancellati l'account di accesso, il profilo, i dati di contatto e di pagamento che avevi inserito come host, le preferenze e i consensi, e il tuo nome dall'elenco dei collaboratori delle case. I token per le notifiche collegati all'account vengono rimossi."
+        },
+        {
+          "heading": "Quali dati possiamo conservare",
+          "body": "Le prenotazioni già effettuate e i dati che la legge ci obbliga a conservare (per esempio per fini fiscali e di pubblica sicurezza) restano per il tempo previsto dalla normativa, poi vengono cancellati."
+        },
+        {
+          "heading": "Se sei proprietario di una casa",
+          "body": "Prima di eliminare l'account devi eliminare le tue case dall'app o dal pannello host (o trasferirle): finché ne possiedi una, l'eliminazione viene rifiutata per non lasciare annunci e prenotazioni senza responsabile."
+        }
+      ]
+    }
+  },
+  "submitEvent": {
+    "pageTitle": "Proponi un evento",
+    "pageIntro": "Hai una serata, un concerto, una sagra o una mostra a Palermo? Compila il modulo: lo controlliamo e, se va bene, lo pubblichiamo.",
+    "titleLabel": "Titolo",
+    "descriptionLabel": "Descrizione",
+    "descriptionHint": "Almeno 20 caratteri: di cosa si tratta, chi partecipa, cosa aspettarsi.",
+    "genresLabel": "Categoria",
+    "genresHint": "Scegline fino a 3.",
+    "venueLabel": "Nome del locale o del luogo",
+    "addressLabel": "Indirizzo",
+    "dateLabel": "Data",
+    "startLabel": "Inizio",
+    "endLabel": "Fine (facoltativa)",
+    "endHint": "Se finisce dopo mezzanotte, indica l'ora: vale per il giorno dopo.",
+    "ticketLabel": "Link a biglietti o informazioni (facoltativo)",
+    "priceLabel": "Prezzo (facoltativo)",
+    "priceHint": "Es. Ingresso libero, 10 €",
+    "posterLabel": "Locandina (facoltativa)",
+    "posterHint": "JPG o PNG, fino a 4 MB.",
+    "organizerLabel": "Il tuo nome o quello dell'organizzatore",
+    "emailLabel": "Email di contatto",
+    "emailHint": "Solo per eventuali chiarimenti, non viene mostrata sul sito.",
+    "consentPrefix": "Ho letto l'",
+    "consentPrivacyLink": "informativa privacy",
+    "consentSuffix": " e confermo di poter condividere questi contenuti, locandina compresa.",
+    "submit": "Invia evento",
+    "submitting": "Invio in corso…",
+    "reviewNote": "Ogni evento viene controllato prima della pubblicazione.",
+    "thanksTitle": "Grazie, evento ricevuto",
+    "thanksBody": "Lo controlliamo e lo pubblichiamo appena possibile. Se servono chiarimenti ti scriviamo.",
+    "posterNotStored": "La locandina non è stata caricata: puoi inviarcela in risposta alla nostra email.",
+    "backToEvents": "Torna agli eventi",
+    "errors": {
+      "generic": "Non siamo riusciti a inviare l'evento. Riprova tra poco.",
+      "title": "Controlla il titolo.",
+      "description": "La descrizione è troppo corta.",
+      "venueName": "Indica il luogo.",
+      "address": "Indica l'indirizzo.",
+      "organizerName": "Indica un nome.",
+      "email": "L'email non sembra valida.",
+      "date": "Controlla data e ora di inizio.",
+      "date_past": "La data deve essere futura.",
+      "date_far": "La data è troppo lontana.",
+      "endTime": "Controlla l'ora di fine.",
+      "genres": "Scegli da 1 a 3 categorie.",
+      "ticketUrl": "Il link deve iniziare con http:// o https://.",
+      "priceInfo": "Il prezzo è troppo lungo.",
+      "poster_too_large": "La locandina supera i 4 MB.",
+      "posterType": "La locandina deve essere JPG o PNG.",
+      "rate_limited": "Troppi invii ravvicinati. Riprova più tardi.",
+      "too_many_pending": "Al momento non possiamo ricevere altri eventi. Riprova più tardi."
+    }
+  },
+  "services": {
+    "kitchen": "Cucina attrezzata",
+    "refrigerator": "Frigorifero",
+    "freezer": "Congelatore",
+    "oven": "Forno",
+    "stove": "Piano cottura",
+    "microwave": "Microonde",
+    "dishwasher": "Lavastoviglie",
+    "coffee_machine": "Macchina del caffè",
+    "moka": "Moka",
+    "kettle": "Bollitore",
+    "toaster": "Tostapane",
+    "cookware": "Pentole e utensili",
+    "dishes_cutlery": "Piatti e posate",
+    "wine_glasses": "Bicchieri da vino",
+    "dining_table": "Tavolo da pranzo",
+    "hair_dryer": "Asciugacapelli",
+    "shower": "Doccia",
+    "bathtub": "Vasca da bagno",
+    "bidet": "Bidet",
+    "towels": "Asciugamani",
+    "toiletries": "Prodotti da bagno",
+    "washing_machine": "Lavatrice",
+    "dryer": "Asciugatrice",
+    "bed_linen": "Lenzuola",
+    "iron": "Ferro da stiro",
+    "clothes_rack": "Stendibiancheria",
+    "wardrobe": "Armadio",
+    "extra_blankets": "Coperte e cuscini extra",
+    "blackout_curtains": "Tende oscuranti",
+    "mosquito_nets": "Zanzariere",
+    "air_conditioning": "Aria condizionata",
+    "heating": "Riscaldamento",
+    "fan": "Ventilatore",
+    "fireplace": "Camino",
+    "tv": "TV",
+    "streaming": "Servizi di streaming",
+    "sound_system": "Impianto audio",
+    "books": "Libri",
+    "board_games": "Giochi da tavolo",
+    "terrace_balcony": "Terrazzo o balcone",
+    "garden": "Giardino",
+    "pool": "Piscina",
+    "bbq": "Barbecue",
+    "outdoor_furniture": "Mobili da esterno",
+    "sea_view": "Vista mare",
+    "mountain_view": "Vista montagna",
+    "beach_gear": "Attrezzatura da spiaggia",
+    "outdoor_shower": "Doccia esterna",
+    "parking": "Parcheggio",
+    "wifi": "Wi-Fi",
+    "workspace": "Spazio per lavorare",
+    "printer": "Stampante",
+    "crib": "Culla",
+    "high_chair": "Seggiolone",
+    "baby_bath": "Vaschetta per il bagnetto",
+    "safety_gates": "Cancelletti di sicurezza",
+    "toys": "Giocattoli",
+    "smoke_detector": "Rilevatore di fumo",
+    "co_detector": "Rilevatore di monossido",
+    "fire_extinguisher": "Estintore",
+    "first_aid_kit": "Kit di primo soccorso",
+    "safe": "Cassaforte"
+  },
+  "serviceCategories": {
+    "kitchen": "Cucina",
+    "bathroom": "Bagno",
+    "bedroom": "Camera e biancheria",
+    "climate": "Clima",
+    "entertainment": "Intrattenimento",
+    "outdoor": "Esterni e vista",
+    "work": "Lavoro e connessione",
+    "family": "Famiglia",
+    "safety": "Sicurezza"
+  },
+  "filters": {
+    "button": "Filtri",
+    "title": "Filtra i risultati",
+    "reset": "Azzera",
+    "priceTitle": "Prezzo a notte",
+    "priceAny": "Qualsiasi",
+    "price0": "Fino a €60",
+    "price1": "€60 – €100",
+    "price2": "€100 – €150",
+    "price3": "Oltre €150",
+    "bedroomsTitle": "Camere da letto",
+    "bedroomsAny": "Qualsiasi",
+    "bedrooms1": "1+",
+    "bedrooms2": "2+",
+    "bedrooms3": "3+",
+    "amenitiesTitle": "Servizi inclusi",
+    "genreTitle": "Categoria",
+    "whenTitle": "Quando",
+    "showStays": "Mostra {count, plural, one {# casa} other {# case}}",
+    "showEvents": "Mostra {count, plural, one {# evento} other {# eventi}}",
+    "noMatch": "Nessuna casa corrisponde ai filtri scelti.",
+    "noMatchAction": "Azzera i filtri",
+    "close": "Chiudi"
+  },
+  "depositPayment": {
+    "loading": "Caricamento…",
+    "invalid": "Questo link non è valido. Usa il link che hai ricevuto per email o prenota di nuovo.",
+    "error": "Non riusciamo a caricare i dati di pagamento. Riprova tra poco.",
+    "backToHome": "Torna alla home",
+    "title": "Versa la caparra all'host",
+    "stay": "{property} · dal {checkIn} al {checkOut}",
+    "depositLabel": "Caparra ({percent}%)",
+    "totalLabel": "Totale del soggiorno",
+    "dueBy": "Da versare entro il {date}. Dopo, le date possono tornare libere.",
+    "intro": "SiciliaHost non incassa nulla: la caparra la versi direttamente all'host, con uno dei metodi qui sotto. Ti abbiamo mandato queste istruzioni anche per email.",
+    "bankTitle": "Bonifico bancario",
+    "holder": "Intestatario",
+    "bankName": "Banca",
+    "amount": "Importo (€)",
+    "reference": "Causale",
+    "copy": "Copia",
+    "copied": "Copiato",
+    "paypalTitle": "PayPal",
+    "paypalButton": "Paga {amount} con PayPal",
+    "paypalNote": "Si apre la pagina PayPal.me dell'host con l'importo già indicato.",
+    "after": "Quando l'host riceve la caparra la prenotazione è confermata e ricevi un'email con il link alla tua pagina ospite. Il saldo si paga direttamente all'host.",
+    "cancellation": "Cancellazione: fino a {days} giorni prima del check-in la caparra ti viene rimborsata per intero dall'host; dopo resta all'host.",
+    "direct": "Il pagamento avviene tra te e l'host: SiciliaHost non conserva i tuoi dati di pagamento.",
+    "confirmedTitle": "Prenotazione confermata",
+    "confirmedBody": "L'host ha ricevuto la caparra. Trovi tutto nell'email di conferma con il link alla tua pagina ospite.",
+    "awaitingHostTitle": "Richiesta in attesa dell'host",
+    "awaitingHostBody": "L'host conferma personalmente le richieste. Se accetta, ricevi un'email con i dati per versare la caparra.",
+    "closedTitle": "Prenotazione non attiva",
+    "closedBody": "Questa prenotazione è stata annullata o è scaduta. Se hai già versato la caparra contatta l'host; altrimenti puoi prenotare di nuovo."
+  },
+  "messages": {
+    "title": "Messaggi",
+    "intro": "Le tue conversazioni con gli host. Rispondono qui; ti avvisiamo anche per email.",
+    "hostTitle": "Messaggi degli ospiti",
+    "hostIntro": "Domande e richieste arrivate dal sito per le tue case. In cima a ogni chat trovi date, ospiti e stato della prenotazione.",
+    "loading": "Caricamento…",
+    "loadError": "Non riusciamo a caricare i messaggi. Ricarica la pagina.",
+    "emptyGuest": "Non hai ancora scritto a nessun host. Dalla pagina di una casa usa «Scrivi all'host».",
+    "emptyHost": "Nessun messaggio dagli ospiti per ora.",
+    "listLabel": "Conversazioni",
+    "threadLabel": "Messaggi della conversazione",
+    "unread": "Da leggere",
+    "pick": "Scegli una conversazione.",
+    "back": "Tutti i messaggi",
+    "you": "Tu",
+    "host": "Host",
+    "today": "Oggi",
+    "yesterday": "Ieri",
+    "draftLabel": "Il tuo messaggio",
+    "draftPlaceholder": "Scrivi un messaggio…",
+    "draftHint": "Ctrl+Invio per inviare. Non scrivere dati di pagamento.",
+    "firstPlaceholder": "Ciao! Vorrei sapere…",
+    "firstHint": "L'host risponde qui sul sito. Non scrivere dati di pagamento o documenti.",
+    "aboutBooking": "Il messaggio riguarda questa prenotazione: date e ospiti sono già indicati.",
+    "send": "Invia",
+    "sending": "Invio…",
+    "requestChip": "{from} → {to}{guests, plural, =0 {} one { · # ospite} other { · # ospiti}}",
+    "errors": {
+      "empty": "Scrivi un messaggio.",
+      "tooLong": "Al massimo 2000 caratteri.",
+      "rate": "Hai inviato troppi messaggi: riprova più tardi.",
+      "send": "Invio non riuscito. Riprova.",
+      "unavailable": "Questa casa non è contattabile in questo momento.",
+      "verify": "Verifica la tua email per scrivere all'host.",
+      "ownProperty": "Questa casa la gestisci tu."
+    },
+    "stay": {
+      "label": "Dettagli del soggiorno",
+      "request": "Richiesta",
+      "noDates": "Date non indicate",
+      "nights": "{count, plural, one {# notte} other {# notti}}",
+      "guests": "{count, plural, one {# ospite} other {# ospiti}}",
+      "amounts": "Totale {total} · caparra {deposit}",
+      "status": {
+        "awaiting_confirmation": "Da confermare",
+        "pending_payment": "Caparra in attesa",
+        "confirmed": "Confermata",
+        "cancelled": "Annullata",
+        "conflict": "In verifica"
+      },
+      "contact": "Recapiti dell'host",
+      "contactOf": "Recapiti di {name}",
+      "call": "Chiama {phone}",
+      "whatsapp": "WhatsApp",
+      "contactAfterConfirm": "Telefono e WhatsApp dell'host compaiono qui quando la prenotazione è confermata."
+    }
+  },
+  "diventaHost": {
+    "badge": "Progetto SiciliaHost • Host Partner",
+    "title": "Accogli con SiciliaHost: l'eccellenza dell'ospitalità in Sicilia",
+    "subtitle": "Un network dedicato ai migliori alloggi e host dell'isola. Offriamo trasparenza, tecnologia avanzata e contatto diretto con gli ospiti.",
+    "existingHostPrompt": "Sei già un host registrato?",
+    "existingHostButton": "Accedi al pannello host",
+    "appTitle": "Gestisci la tua struttura con l'App SiciliaHost",
+    "appSubtitle": "Tutto ciò di cui hai bisogno per gestire prenotazioni, calendari, check-in, schedine alloggiati e messaggi in tempo reale, comodamente dal tuo smartphone.",
+    "appComingSoonBadge": "In arrivo",
+    "googlePlay": "Google Play",
+    "appStore": "App Store",
+    "appNote": "I link per il download su Google Play Store e Apple App Store saranno disponibili a breve.",
+    "criteriaTitle": "Criteri di ammissione e standard di qualità",
+    "criteriaSubtitle": "Per garantire una qualità elevata degli annunci e premiare l'impegno costante degli host, l'accesso a SiciliaHost è riservato a strutture che soddisfano requisiti precisi:",
+    "critSicilyTitle": "Solo strutture in Sicilia",
+    "critSicilyDesc": "Accettiamo al momento soltanto case ubicate in Sicilia.",
+    "critRatingsTitle": "Valutazioni superiori a 8 su Booking e 4 su Airbnb",
+    "critRatingsDesc": "Accettiamo case provenienti da host che hanno almeno una valutazione superiore a 8 su Booking e superiore a 4 su Airbnb. Questa è una scelta fatta per mantenere una qualità alta degli annunci e un impegno costante da parte degli host.",
+    "critHistoryTitle": "Storico verificato su altre piattaforme",
+    "critHistoryDesc": "Gli host non registrati su altre piattaforme al momento non sono ammessi.",
+    "critCinTitle": "CIN obbligatorio per legge",
+    "critCinDesc": "Il Codice Identificativo Nazionale (CIN) è obbligatorio per legge per tutte le strutture ricettive e locazioni turistiche.",
+    "whyTitle": "Perché scegliere SiciliaHost",
+    "why1Title": "Trasparenza e contatto diretto",
+    "why1Desc": "Nessun intermediario invasivo: dialogo chiaro e trasparenza totale tra host e viaggiatore.",
+    "why2Title": "Tecnologia su misura per l'host",
+    "why2Desc": "Sincronizzazione calendari iCal, gestione check-in, supporto schedine alloggiati e pagamenti sicuri.",
+    "why3Title": "Radicati nel territorio",
+    "why3Desc": "Un progetto nato da chi vive l'accoglienza in Sicilia da oltre 15 anni, pensato per valorizzare l'ospitalità autentica.",
+    "ctaTitle": "Soddisfi i requisiti di qualità?",
+    "ctaSubtitle": "Prepara i tuoi annunci: presto potrai collegare la tua struttura direttamente dall'app mobile di SiciliaHost.",
+    "ctaButton": "Accedi al pannello se sei già host"
+  },
+  "eventPage": {
+    "breadcrumbEvents": "Eventi a Palermo",
+    "ended": "Questo evento si è concluso.",
+    "endedLink": "Guarda i prossimi eventi a Palermo",
+    "atAGlance": "In breve",
+    "when": "Quando",
+    "where": "Dove",
+    "price": "Prezzo",
+    "genre": "Genere",
+    "priceUnknown": "Da verificare sul sito dell’organizzatore",
+    "tickets": "Biglietti e info",
+    "photoBy": "Foto:",
+    "viewOnInstagram": "Vedi su Instagram",
+    "addToCalendar": "Aggiungi al calendario",
+    "googleCalendar": "Google Calendar",
+    "icsFile": "Apple, Outlook (.ics)",
+    "share": "Condividi",
+    "copied": "Link copiato",
+    "aboutTitle": "L’evento",
+    "highlightsTitle": "Cosa aspettarsi",
+    "tipsTitle": "Consigli pratici",
+    "performersTitle": "Chi c'è",
+    "programmeTitle": "Programma",
+    "venueTitle": "Il luogo",
+    "gettingThereTitle": "Come arrivare",
+    "sourcesTitle": "Fonti",
+    "sourcesIntro": "Le informazioni vengono da queste pagine: verificale prima di partire.",
+    "openingHours": "Orari",
+    "faqTitle": "Domande frequenti",
+    "fallbackIntro": "{name} è in programma a Palermo, {date}, presso {venue}.",
+    "fallbackOutro": "Prima di andare controlla orari e biglietti sul sito dell’organizzatore: i programmi possono cambiare.",
+    "italianOnly": "La descrizione dettagliata è disponibile in italiano.",
+    "locationTitle": "Dove si trova",
+    "directions": "Indicazioni stradali",
+    "openInMaps": "Apri in Google Maps",
+    "noMap": "Il luogo non è ancora sulla mappa: usa l’indirizzo o apri Google Maps.",
+    "map": "Mappa del luogo dell’evento",
+    "zoomIn": "Ingrandisci",
+    "zoomOut": "Riduci",
+    "stayTitle": "Dormire vicino a {venue}",
+    "stayTitleGeneric": "Dormire a Palermo per l’evento",
+    "stayIntro": "Case vacanza scelte da SiciliaHost vicino all’evento: prenoti direttamente dal proprietario, senza commissioni.",
+    "stayDistance": "a {km} km dall’evento",
+    "staySearch": "Case libere dal {checkIn} al {checkOut}",
+    "relatedTitle": "Altri eventi a Palermo",
+    "allEvents": "Tutti gli eventi a Palermo",
+    "genericVenue": "Palermo",
+    "dateRange": "dal {start} al {end}"
+  }
+}

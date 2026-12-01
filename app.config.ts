@@ -1,0 +1,98 @@
+// Configurazione unica dell'app: le cartelle native (ios/, android/) le rigenera `expo prebuild`
+// e non si committano. Tutto ciò che è nativo si dichiara qui o in plugins/.
+import type { ExpoConfig } from 'expo/config';
+
+// --- Firebase: valori WEB PUBBLICI (gli stessi che siciliahost.com serve a ogni visitatore nel
+// proprio JavaScript). Non sono segreti. Sovrascrivibili da variabile d'ambiente.
+const firebase = {
+  apiKey: process.env.FIREBASE_API_KEY ?? 'AIzaSyC6lDGBPbJoZcXkpvtOR1hphzcAasOUcYM',
+  authDomain: process.env.FIREBASE_AUTH_DOMAIN ?? 'siciliahostmanager.firebaseapp.com',
+  projectId: process.env.FIREBASE_PROJECT_ID ?? 'siciliahostmanager',
+  storageBucket: process.env.FIREBASE_STORAGE_BUCKET ?? 'siciliahostmanager.firebasestorage.app',
+};
+const functionsBaseUrl =
+  process.env.FUNCTIONS_BASE_URL ?? 'https://us-central1-siciliahostmanager.cloudfunctions.net';
+
+// --- Interruttori di Google e Apple (specifica §9). Finché mancano gli id, i pulsanti sono
+// NASCOSTI (src/config.ts, authProviders) e i plugin che richiedono quegli id non si attivano.
+// Per accenderli il titolare scrive qui i valori (o li passa come variabili d'ambiente).
+const googleWebClientId = process.env.GOOGLE_WEB_CLIENT_ID ?? '';
+const googleIosClientId = process.env.GOOGLE_IOS_CLIENT_ID ?? '';
+// Richiede la capability «Sign in with Apple» sull'App ID e il provider Apple in Firebase Auth.
+const appleSignIn = process.env.APPLE_SIGN_IN === '1';
+
+// 123-abc.apps.googleusercontent.com -> com.googleusercontent.apps.123-abc
+const reversedClientId = (clientId: string) => clientId.split('.').reverse().join('.');
+
+// --- Link universali / App Links (specifica §6) ----------------------------------------------
+const SITE_HOSTS = ['siciliahost.com', 'www.siciliahost.com'];
+const SITE_LOCALES = ['it', 'en', 'fr', 'pl'];
+const SITE_PATH_PREFIXES = [
+  '/guest/',
+  ...SITE_LOCALES.flatMap((locale) => [`/${locale}/property/`, `/${locale}/eventi`, `/${locale}/pagamento/`]),
+];
+
+const CALCE = '#FBF5E9';
+
+const plugins: NonNullable<ExpoConfig['plugins']> = [
+  'expo-router',
+  'expo-font',
+  'expo-status-bar',
+  'expo-localization',
+  'expo-web-browser',
+  [
+    'expo-splash-screen',
+    { backgroundColor: CALCE, image: './assets/images/splash-icon.png', imageWidth: 160 },
+  ],
+  // L'APK di debug include il bundle JavaScript: il titolare lo prova sul telefono senza Metro.
+  './plugins/withBundledDebug',
+];
+if (googleIosClientId) {
+  plugins.push([
+    '@react-native-google-signin/google-signin',
+    { iosUrlScheme: reversedClientId(googleIosClientId) },
+  ]);
+}
+if (appleSignIn) plugins.push('expo-apple-authentication');
+
+const config: ExpoConfig = {
+  name: 'SiciliaHost',
+  slug: 'siciliahost',
+  version: '1.0.0',
+  orientation: 'portrait',
+  scheme: 'siciliahost',
+  userInterfaceStyle: 'light',
+  icon: './assets/images/icon.png',
+  ios: {
+    bundleIdentifier: 'com.siciliahost.app',
+    appleTeamId: '4D6QBBJVG5',
+    supportsTablet: false,
+    usesAppleSignIn: appleSignIn,
+    associatedDomains: SITE_HOSTS.map((host) => `applinks:${host}`),
+    infoPlist: { ITSAppUsesNonExemptEncryption: false },
+  },
+  android: {
+    package: 'com.siciliahost.app',
+    adaptiveIcon: { backgroundColor: CALCE, foregroundImage: './assets/images/adaptive-foreground.png' },
+    predictiveBackGestureEnabled: false,
+    intentFilters: [
+      {
+        action: 'VIEW',
+        autoVerify: true,
+        data: SITE_HOSTS.flatMap((host) =>
+          SITE_PATH_PREFIXES.map((pathPrefix) => ({ scheme: 'https', host, pathPrefix }))
+        ),
+        category: ['BROWSABLE', 'DEFAULT'],
+      },
+    ],
+  },
+  plugins,
+  experiments: { typedRoutes: false },
+  extra: {
+    firebase,
+    functionsBaseUrl,
+    auth: { googleWebClientId, googleIosClientId, appleSignIn },
+  },
+};
+
+export default config;

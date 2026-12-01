@@ -1,0 +1,31 @@
+const jestExpoPreset = require('jest-expo/jest-preset');
+
+// Pacchetti pubblicati come ESM/TypeScript: Babel li deve trasformare anche se stanno in node_modules.
+const ESM_PACKAGES = [
+  '(jest-)?react-native',
+  '@react-native(-community|-async-storage|-google-signin)?',
+  'expo(nent)?',
+  '@expo(nent)?',
+  '@expo-google-fonts',
+  'expo-router',
+  'react-native-svg',
+  'standard-navigation',
+  'use-intl',
+  'intl-messageformat',
+  '@formatjs',
+  '@schummar',
+  'firebase',
+  '@firebase',
+];
+
+module.exports = {
+  ...jestExpoPreset,
+  setupFiles: [...(jestExpoPreset.setupFiles ?? []), '<rootDir>/jest.setup.ts'],
+  moduleNameMapper: {
+    ...(jestExpoPreset.moduleNameMapper ?? {}),
+    '^@/assets/(.*)$': '<rootDir>/assets/$1',
+    '^@/(.*)$': '<rootDir>/src/$1',
+  },
+  transformIgnorePatterns: [`node_modules/(?!(${ESM_PACKAGES.join('|')})(/|-|@))`],
+  testMatch: ['<rootDir>/__tests__/**/*.test.[jt]s?(x)'],
+};

@@ -1,0 +1,45 @@
+# dipendenze
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# cartelle native: le rigenera `npx expo prebuild`, non si committano
+/ios
+/android
+.kotlin/
+
+# firme e chiavi
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# SEGRETI del sito e del progetto: non devono mai entrare nel repo
+SECRETS.md
+*adminsdk*.json
+siciliahostservicekey.json
+apphosting.yaml
+firebaseconfig.*
+google-services.json
+GoogleService-Info.plist
+.env
+.env.*
+
+# vari
+.metro-health-check*
+npm-debug.*
+*.orig.*
+*.tsbuildinfo
+coverage/
+graphify-out/
+.DS_Store
+.claude/settings.local.json
+.claude/worktrees/
+ci-artifacts/
