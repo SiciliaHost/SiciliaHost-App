@@ -73,8 +73,8 @@ __tests__/          test (mai dentro src/app: lì ogni file è una rotta)
   anche mentre carica**: lo controlla `__tests__/routes.test.tsx`. Le aree **non modificano quel
   test** (il backend vi è già finto e non risponde mai): scrivono i propri in file nuovi.
   Tutti i segnaposto sono stati sostituiti (fase 3): `src/ui/Placeholder.tsx` non esiste più.
-- Metro non esclude `.claude/` (jest ed ESLint sì): prima di una build Android nel checkout
-  principale conviene che i worktree delle aree, con i loro `node_modules`, siano stati rimossi.
+- Metro esclude `.claude/` (`metro.config.js`, come jest ed ESLint): la build Android nel
+  checkout principale funziona anche con i worktree delle sessioni presenti (provato in fase 3).
 - Domande: alla sessione orchestratrice, mai al titolare.
 
 ## Come si scrive una schermata
