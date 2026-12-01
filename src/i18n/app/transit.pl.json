@@ -1,0 +1,102 @@
+{
+  "title": "Najbliższe odjazdy",
+  "destinationFallback": "Twojego celu",
+  "to": "Do: {name}",
+  "from": {
+    "label": "Start",
+    "gps": "Twoja lokalizacja",
+    "center": "Centrum Palermo (Quattro Canti)",
+    "home": "Twoje mieszkanie",
+    "homeNamed": "{name}",
+    "picked": "Punkt wybrany na mapie",
+    "change": "Zmień punkt startu"
+  },
+  "permission": {
+    "title": "Przystanki w pobliżu",
+    "body": "Aby znaleźć najbliższe przystanki AMAT, musimy wiedzieć, gdzie jesteś. Używamy lokalizacji tylko wtedy, gdy aplikacja jest otwarta: nie zapisujemy jej, a na nasze serwery trafia zaokrąglona do ok. dziesięciu metrów.",
+    "allow": "Użyj mojej lokalizacji",
+    "locating": "Szukam, gdzie jesteś…",
+    "deniedTitle": "Bez lokalizacji",
+    "denied": "Nic nie szkodzi: wybierz, skąd startujesz, a i tak pokażemy najbliższe odjazdy.",
+    "blocked": "Lokalizacja jest zablokowana dla SiciliaHost. Aby z niej skorzystać, włącz ją w Ustawieniach telefonu.",
+    "settings": "Otwórz Ustawienia",
+    "retry": "Spróbuj ponownie",
+    "servicesOff": "Lokalizacja w telefonie jest wyłączona. Włącz ją w Ustawieniach albo wybierz, skąd startujesz.",
+    "timeout": "Nie możemy ustalić Twojej lokalizacji (może jesteś w budynku). Spróbuj ponownie lub wybierz punkt startu.",
+    "unavailable": "Nie możemy odczytać lokalizacji. Spróbuj ponownie lub wybierz punkt startu."
+  },
+  "origin": {
+    "title": "Albo wyrusz z…",
+    "gps": "Mojej lokalizacji",
+    "center": "Centrum Palermo",
+    "home": "Mojego mieszkania",
+    "homeNamed": "Z: {name}",
+    "pick": "Punktu na mapie"
+  },
+  "pick": {
+    "title": "Wybierz punkt startu",
+    "hint": "Dotknij mapy tam, skąd chcesz wyruszyć.",
+    "chosen": "Wybrany punkt",
+    "confirm": "Startuję stąd",
+    "close": "Zamknij",
+    "mapLabel": "Mapa do wyboru punktu startu"
+  },
+  "list": {
+    "title": "Do złapania w pobliżu",
+    "walk": "{minutes} min pieszo · {meters} m",
+    "walkLong": "{minutes, plural, one {# minuta} few {# minuty} many {# minut} other {# minuty}} pieszo, {meters} metrów",
+    "stopName": "Przystanek {name}",
+    "tooEarly": "Za wcześnie, by dojść pieszo",
+    "tram": "Tramwaj",
+    "bus": "Autobus",
+    "line": "{kind} {line}",
+    "toward": "w kierunku {headsign}",
+    "openMap": "Dotknij godziny, aby zobaczyć przystanek i trasę na mapie.",
+    "notice": "Godziny z rozkładu, nie w czasie rzeczywistym: prawdziwy kurs może się spóźnić.",
+    "outside": "Ta lokalizacja jest poza Palermo, a rozkłady AMAT obejmują tylko miasto. Wybierz punkt startu w Palermo.",
+    "loading": "Szukam najbliższych odjazdów…",
+    "train": "Pociąg"
+  },
+  "time": {
+    "now": "teraz",
+    "nowLong": "odjeżdża teraz",
+    "in": "za {minutes} min",
+    "inLong": "{minutes, plural, one {za # minutę} few {za # minuty} many {za # minut} other {za # minuty}}",
+    "at": "o {time}",
+    "departureLabel": "{line} {headsign}, odjazd o {time}, {relative}. Pokazuje przystanek na mapie.",
+    "departureLabelFar": "{line} {headsign}, odjazd o {time}. Pokazuje przystanek na mapie.",
+    "onTime": "planowo",
+    "late": "+{minutes} min",
+    "lateLong": "{minutes, plural, one {# minuta opóźnienia} few {# minuty opóźnienia} many {# minut opóźnienia} other {# minuty opóźnienia}}",
+    "onTimeLong": "planowo"
+  },
+  "fallback": {
+    "expired": "Rozkład AMAT, który mamy, jest nieaktualny, więc go nie pokazujemy.",
+    "empty": "Nie znajdujemy w najbliższych godzinach odjazdów w pobliżu w kierunku: {name}.",
+    "action": "Jak dojechać",
+    "hint": "Otwiera Google Maps z trasą autobusem i tramwajem",
+    "failed": "Google Maps i tak podpowie, jak dojechać komunikacją miejską.",
+    "stale": "Rozkład AMAT, który mamy, ma ponad dwa miesiące: aby nie podawać błędnych informacji, go nie pokazujemy."
+  },
+  "map": {
+    "title": "Przystanek {name}",
+    "close": "Zamknij mapę",
+    "label": "Mapa z przystankiem, trasą i celem",
+    "you": "Ty",
+    "legend": "Linie przerywane to dojście pieszo, w linii prostej.",
+    "stepsTitle": "Trasa",
+    "walkToStop": "Idź pieszo {meters} m (ok. {minutes} min) do przystanku {stop}",
+    "ride": "{line} {headsign}, odjazd o {time}",
+    "getOff": "Wysiądź na przystanku {stop}, przyjazd o {time}",
+    "walkToDestination": "Idź pieszo {meters} m (ok. {minutes} min) do: {destination}",
+    "noArrival": "Na ostatni odcinek do: {destination} użyj „Jak dojechać”."
+  },
+  "missing": {
+    "title": "Nie wiemy, dokąd chcesz jechać",
+    "body": "Otwórz odjazdy z miejsca w Przewodniku: przekaże cel podróży."
+  },
+  "button": {
+    "label": "Autobus i tramwaj: najbliższe odjazdy",
+    "hint": "Pokazuje rozkład AMAT z przystanków w pobliżu do: {name}"
+  }
+}

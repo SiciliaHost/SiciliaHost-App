@@ -3,6 +3,8 @@
 //   <MapView mode="area" center={property.publicArea} radiusM={property.areaRadiusM} />  // scheda casa
 //   <MapView mode="exact" center={coordinates} />                                        // Guest Hub
 //   <MapView mode="pins" pins={pins} activeId={id} onPinPress={setId} />                 // elenco
+//   <MapView mode="route" route={route} />                  // percorso coi mezzi (scorre alla fermata)
+//   <MapView mode="pick" center={c} onPick={setPoint} />    // un tocco sceglie un punto
 import { useEffect, useMemo, useRef } from 'react';
 import { Linking, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
 import { WebView, type WebViewMessageEvent } from 'react-native-webview';
@@ -10,23 +12,39 @@ import { useTranslations } from 'use-intl';
 
 import { colors, radius } from '@/theme';
 
-import { buildMapHtml, type MapContent } from './mapHtml';
+import { buildMapHtml, type LatLng, type MapContent } from './mapHtml';
 
 export const MAP_BASE_URL = 'https://siciliahost.com/';
 
 export type MapViewProps = MapContent & {
   activeId?: string | null;
   onPinPress?: (id: string) => void;
+  /** Solo `mode="pick"`: il punto toccato sulla mappa. */
+  onPick?: (point: LatLng) => void;
   /** Di norma la mappa è 3:2 come sul sito; `style` può cambiare dimensioni. */
   style?: StyleProp<ViewStyle>;
   accessibilityLabel?: string;
 };
 
-function parseMessage(data: string): { type?: unknown; id?: unknown } {
+type Message = { type?: unknown; id?: unknown; lat?: unknown; lng?: unknown };
+
+function parseMessage(data: string): Message {
   try {
-    return (JSON.parse(data) as { type?: unknown; id?: unknown } | null) ?? {};
+    return (JSON.parse(data) as Message | null) ?? {};
   } catch {
     return {};
+  }
+}
+
+// Ciò che, se cambia, obbliga a ricostruire la pagina (l'elemento attivo no).
+function contentKeyOf(props: MapContent): string {
+  switch (props.mode) {
+    case 'pins':
+      return JSON.stringify({ mode: props.mode, pins: props.pins });
+    case 'route':
+      return JSON.stringify({ mode: props.mode, route: props.route });
+    default:
+      return JSON.stringify({ mode: props.mode, center: props.center, radiusM: props.mode === 'area' ? props.radiusM : undefined });
   }
 }
 
@@ -36,11 +54,7 @@ export function MapView(props: MapViewProps) {
   const zoomIn = t('zoomIn');
   const zoomOut = t('zoomOut');
   // La pagina si ricostruisce solo se cambiano i dati della mappa, non l'elemento attivo.
-  const contentKey = JSON.stringify(
-    props.mode === 'pins'
-      ? { mode: props.mode, pins: props.pins }
-      : { mode: props.mode, center: props.center, radiusM: props.mode === 'area' ? props.radiusM : undefined }
-  );
+  const contentKey = contentKeyOf(props);
   const html = useMemo(() => buildMapHtml(JSON.parse(contentKey) as MapContent, { zoomIn, zoomOut }), [contentKey, zoomIn, zoomOut]);
 
   const activeScript = `window.setActivePin && window.setActivePin(${JSON.stringify(props.activeId ?? null)}); true;`;
@@ -51,6 +65,9 @@ export function MapView(props: MapViewProps) {
   const onMessage = (event: WebViewMessageEvent) => {
     const message = parseMessage(event.nativeEvent.data);
     if (message.type === 'pin' && typeof message.id === 'string') props.onPinPress?.(message.id);
+    if (message.type === 'pick' && typeof message.lat === 'number' && typeof message.lng === 'number') {
+      props.onPick?.({ lat: message.lat, lng: message.lng });
+    }
     if (message.type === 'ready') webview.current?.injectJavaScript?.(activeScript);
   };
 

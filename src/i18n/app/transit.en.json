@@ -1,0 +1,102 @@
+{
+  "title": "Next departures",
+  "destinationFallback": "your destination",
+  "to": "To {name}",
+  "from": {
+    "label": "Starting from",
+    "gps": "Your location",
+    "center": "Central Palermo (Quattro Canti)",
+    "home": "Your home",
+    "homeNamed": "{name}",
+    "picked": "The point you picked on the map",
+    "change": "Change starting point"
+  },
+  "permission": {
+    "title": "Stops near you",
+    "body": "To find the nearest AMAT stops we need to know where you are. We use your location only while the app is open: we don’t store it, and it reaches our servers rounded to about ten metres.",
+    "allow": "Use my location",
+    "locating": "Finding where you are…",
+    "deniedTitle": "Without your location",
+    "denied": "No problem: pick where to start and we’ll still show you the next departures.",
+    "blocked": "Location is blocked for SiciliaHost. To use it, turn it on in your phone’s Settings.",
+    "settings": "Open Settings",
+    "retry": "Try again",
+    "servicesOff": "Location services are off on your phone. Turn them on in Settings, or pick where to start.",
+    "timeout": "We can’t find your location (maybe you’re indoors). Try again or pick where to start.",
+    "unavailable": "We can’t read your location. Try again or pick where to start."
+  },
+  "origin": {
+    "title": "Or start from…",
+    "gps": "My location",
+    "center": "Central Palermo",
+    "home": "My home",
+    "homeNamed": "From {name}",
+    "pick": "A point on the map"
+  },
+  "pick": {
+    "title": "Pick a starting point",
+    "hint": "Tap the map where you want to start.",
+    "chosen": "Point picked",
+    "confirm": "Start here",
+    "close": "Close",
+    "mapLabel": "Map to pick the starting point"
+  },
+  "list": {
+    "title": "To catch nearby",
+    "walk": "{minutes} min walk · {meters} m",
+    "walkLong": "{minutes, plural, one {# minute} other {# minutes}} on foot, {meters} metres",
+    "stopName": "Stop {name}",
+    "tooEarly": "Too soon to get there on foot",
+    "tram": "Tram",
+    "bus": "Bus",
+    "line": "{kind} {line}",
+    "toward": "to {headsign}",
+    "openMap": "Tap a time to see the stop and the route on the map.",
+    "notice": "Scheduled times, not real time: the actual run may be late.",
+    "outside": "This location is outside Palermo and AMAT times only cover the city. Pick a starting point in Palermo.",
+    "loading": "Looking for the next departures…",
+    "train": "Train"
+  },
+  "time": {
+    "now": "now",
+    "nowLong": "leaving now",
+    "in": "in {minutes} min",
+    "inLong": "{minutes, plural, one {in # minute} other {in # minutes}}",
+    "at": "at {time}",
+    "departureLabel": "{line} {headsign}, leaves at {time}, {relative}. Shows the stop on the map.",
+    "departureLabelFar": "{line} {headsign}, leaves at {time}. Shows the stop on the map.",
+    "onTime": "on time",
+    "late": "+{minutes} min",
+    "lateLong": "{minutes, plural, one {# minute late} other {# minutes late}}",
+    "onTimeLong": "on time"
+  },
+  "fallback": {
+    "expired": "The AMAT timetable we have is out of date, so we won’t show it.",
+    "empty": "We can’t find nearby departures towards {name} in the next few hours.",
+    "action": "How to get there",
+    "hint": "Opens Google Maps with bus and tram directions",
+    "failed": "Google Maps can still tell you how to get there by public transport.",
+    "stale": "The AMAT timetable we have is more than two months old: to avoid giving you wrong information we don’t show it."
+  },
+  "map": {
+    "title": "Stop {name}",
+    "close": "Close the map",
+    "label": "Map with the stop, the route and the destination",
+    "you": "You",
+    "legend": "Dashed lines are on foot, as the crow flies.",
+    "stepsTitle": "The route",
+    "walkToStop": "Walk {meters} m (about {minutes} min) to the {stop} stop",
+    "ride": "{line} {headsign}, leaves at {time}",
+    "getOff": "Get off at {stop}, arriving at {time}",
+    "walkToDestination": "Walk {meters} m (about {minutes} min) to {destination}",
+    "noArrival": "For the last stretch to {destination} use “How to get there”."
+  },
+  "missing": {
+    "title": "We don’t know where you want to go",
+    "body": "Open departures from a place in the Guide: it brings the destination along."
+  },
+  "button": {
+    "label": "Bus and tram: next departures",
+    "hint": "Shows AMAT times from stops near you towards {name}"
+  }
+}

@@ -5,6 +5,7 @@ import { PIN_BOX } from '@/site/mapPins';
 import { colors } from '@/theme';
 
 import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
+import { PICK_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE } from './routeScript';
 
 export interface LatLng {
   lat: number;
@@ -18,13 +19,42 @@ export interface MapPin extends LatLng {
   accessibilityLabel?: string;
 }
 
+/** Un luogo con il suo nome, sulla mappa del percorso. */
+export interface RoutePlace extends LatLng {
+  name: string;
+}
+
+/** Tutto ciò che serve a disegnare un percorso coi mezzi: fermata, linea, camminate, meta. */
+export interface RouteMapData {
+  /** Dove si parte (posizione o punto scelto). Senza, la mappa parte dalla fermata. */
+  origin?: LatLng;
+  originLabel: string;
+  /** La fermata da evidenziare. */
+  stop: RoutePlace;
+  /** Dove si scende, se la linea porta fino a lì. */
+  toStop?: RoutePlace;
+  destination: RoutePlace;
+  /** [lat, lng] dalla fermata a `toStop`. */
+  path: [number, number][];
+  /** Colore della linea, `#rrggbb` (qualunque altro valore ripiega su Cielo). */
+  color: string;
+  /** false con «riduci movimento»: niente volo né pulsazione, solo la vista finale. */
+  animate: boolean;
+  /** Fonte dei dati (AMAT), accanto all'attribuzione di OpenStreetMap. */
+  attribution?: string;
+}
+
 export type MapContent =
   // Pagina pubblica: SOLO un cerchio sull'area approssimata. Il centro non è la casa: mai un marcatore.
   | { mode: 'area'; center: LatLng; radiusM: number }
   // Guest Hub (prenotazione confermata) o luogo di un evento: il punto esatto.
   | { mode: 'exact'; center: LatLng }
   // Elenco su mappa: una pillola per voce.
-  | { mode: 'pins'; pins: MapPin[] };
+  | { mode: 'pins'; pins: MapPin[] }
+  // Percorso coi mezzi: scorre fino alla fermata, la evidenzia, disegna la linea fino alla meta.
+  | { mode: 'route'; route: RouteMapData }
+  // Scelta di un punto: un tocco sulla mappa lo segna e lo comunica (`onPick` di MapView).
+  | { mode: 'pick'; center: LatLng };
 
 export interface MapLabels {
   zoomIn: string;
@@ -37,15 +67,17 @@ export function serializeConfig(config: object): string {
 }
 
 const PIN_ZOOM = { min: 8, max: 18, initial: 14 } as const;
+const PICK_ZOOM = { min: 10, max: 18, initial: 13 } as const;
 
 function toConfig(content: MapContent, labels: MapLabels) {
   const radiusM = content.mode === 'area' && Number.isFinite(content.radiusM) && content.radiusM > 0 ? content.radiusM : 0;
   return {
     mode: content.mode,
-    center: content.mode === 'pins' ? null : content.center,
+    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.center,
     radiusM,
     pins: content.mode === 'pins' ? content.pins : [],
-    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : PIN_ZOOM,
+    route: content.mode === 'route' ? content.route : null,
+    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
     // Come sul sito: la mappa dell'area è decorativa e un dito non deve restarci intrappolato.
     dragging: content.mode !== 'area',
     tileUrl: TILE_URL,
@@ -58,7 +90,7 @@ function toConfig(content: MapContent, labels: MapLabels) {
   };
 }
 
-const STYLE = `
+const STYLE = `${ROUTE_STYLE}
 html,body,#map{margin:0;padding:0;height:100%;width:100%;background:${colors.calce}}
 .leaflet-container{font-family:-apple-system,Roboto,sans-serif}
 .leaflet-bar a{background:${colors.calcePuro};color:${colors.ombra};display:flex;align-items:center;justify-content:center;width:40px;height:40px}
@@ -116,6 +148,7 @@ const SCRIPT = `
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }
+${ROUTE_SCRIPT}${PICK_SCRIPT}
   send({ type: 'ready' });
 })();
 `;

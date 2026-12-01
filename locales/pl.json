@@ -1,0 +1,5 @@
+{
+  "ios": {
+    "NSLocationWhenInUseUsageDescription": "SiciliaHost używa Twojej lokalizacji tylko wtedy, gdy aplikacja jest otwarta, aby pokazać pobliskie przystanki AMAT i najbliższe odjazdy do celu. Lokalizacja nie jest zapisywana."
+  }
+}

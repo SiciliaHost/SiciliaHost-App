@@ -1,0 +1,102 @@
+{
+  "title": "Prossime partenze",
+  "destinationFallback": "la tua meta",
+  "to": "Verso {name}",
+  "from": {
+    "label": "Partenza",
+    "gps": "La tua posizione",
+    "center": "Centro di Palermo (Quattro Canti)",
+    "home": "La tua casa",
+    "homeNamed": "{name}",
+    "picked": "Il punto scelto sulla mappa",
+    "change": "Cambia partenza"
+  },
+  "permission": {
+    "title": "Le fermate vicino a te",
+    "body": "Per trovare le fermate AMAT più vicine ci serve sapere dove sei. Usiamo la posizione solo mentre l'app è aperta: non la salviamo e ai nostri server arriva arrotondata a circa dieci metri.",
+    "allow": "Usa la mia posizione",
+    "locating": "Cerco dove sei…",
+    "deniedTitle": "Senza la posizione",
+    "denied": "Nessun problema: scegli da dove partire e ti diciamo comunque le prossime partenze.",
+    "blocked": "La posizione è bloccata per SiciliaHost. Per usarla, attivala nelle Impostazioni del telefono.",
+    "settings": "Apri le Impostazioni",
+    "retry": "Riprova",
+    "servicesOff": "La localizzazione del telefono è spenta. Accendila nelle Impostazioni, oppure scegli da dove partire.",
+    "timeout": "Non riesco a trovare la tua posizione (forse sei al chiuso). Riprova o scegli da dove partire.",
+    "unavailable": "Non riesco a leggere la posizione. Riprova o scegli da dove partire."
+  },
+  "origin": {
+    "title": "Oppure parti da…",
+    "gps": "La mia posizione",
+    "center": "Il centro di Palermo",
+    "home": "La mia casa",
+    "homeNamed": "Da {name}",
+    "pick": "Un punto sulla mappa"
+  },
+  "pick": {
+    "title": "Scegli il punto di partenza",
+    "hint": "Tocca la mappa dove vuoi partire.",
+    "chosen": "Punto scelto",
+    "confirm": "Parto da qui",
+    "close": "Chiudi",
+    "mapLabel": "Mappa per scegliere il punto di partenza"
+  },
+  "list": {
+    "title": "Da prendere qui vicino",
+    "walk": "{minutes} min a piedi · {meters} m",
+    "walkLong": "{minutes, plural, one {# minuto} other {# minuti}} a piedi, {meters} metri",
+    "stopName": "Fermata {name}",
+    "tooEarly": "Troppo presto per arrivarci a piedi",
+    "tram": "Tram",
+    "bus": "Bus",
+    "line": "{kind} {line}",
+    "toward": "verso {headsign}",
+    "openMap": "Tocca un orario per vedere fermata e percorso sulla mappa.",
+    "notice": "Orari programmati, non in tempo reale: la corsa vera può avere ritardi.",
+    "outside": "Questa posizione è fuori Palermo e gli orari AMAT coprono solo la città. Scegli un punto di partenza a Palermo.",
+    "loading": "Cerco le prossime partenze…",
+    "train": "Treno"
+  },
+  "time": {
+    "now": "ora",
+    "nowLong": "in partenza adesso",
+    "in": "tra {minutes} min",
+    "inLong": "{minutes, plural, one {tra # minuto} other {tra # minuti}}",
+    "at": "alle {time}",
+    "departureLabel": "{line} {headsign}, parte alle {time}, {relative}. Mostra la fermata sulla mappa.",
+    "departureLabelFar": "{line} {headsign}, parte alle {time}. Mostra la fermata sulla mappa.",
+    "onTime": "in orario",
+    "late": "+{minutes} min",
+    "lateLong": "{minutes, plural, one {# minuto di ritardo} other {# minuti di ritardo}}",
+    "onTimeLong": "in orario"
+  },
+  "fallback": {
+    "expired": "Gli orari AMAT che abbiamo non sono più aggiornati, quindi non te li mostriamo.",
+    "empty": "Non troviamo partenze vicine verso {name} nelle prossime ore.",
+    "action": "Come arrivare",
+    "hint": "Apre Google Maps con le indicazioni in autobus e tram",
+    "failed": "Google Maps ti dice comunque come arrivare con i mezzi pubblici.",
+    "stale": "Gli orari AMAT che abbiamo risalgono a più di due mesi fa: per non darti informazioni sbagliate non li mostriamo."
+  },
+  "map": {
+    "title": "Fermata {name}",
+    "close": "Chiudi la mappa",
+    "label": "Mappa con la fermata, il percorso e la destinazione",
+    "you": "Tu",
+    "legend": "Il tratteggio è a piedi, in linea d’aria.",
+    "stepsTitle": "Il percorso",
+    "walkToStop": "A piedi per {meters} m (circa {minutes} min) fino alla fermata {stop}",
+    "ride": "{line} {headsign}, parte alle {time}",
+    "getOff": "Scendi a {stop}, arrivo alle {time}",
+    "walkToDestination": "A piedi per {meters} m (circa {minutes} min) fino a {destination}",
+    "noArrival": "Per l’ultimo tratto fino a {destination} usa «Come arrivare»."
+  },
+  "missing": {
+    "title": "Non sappiamo dove vuoi andare",
+    "body": "Apri le partenze da un luogo della Guida: ci porta la meta."
+  },
+  "button": {
+    "label": "Bus e tram: prossime partenze",
+    "hint": "Mostra gli orari AMAT dalle fermate vicino a te verso {name}"
+  }
+}

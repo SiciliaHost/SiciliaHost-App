@@ -40,6 +40,22 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
   'expo-status-bar',
   'expo-localization',
   'expo-web-browser',
+  // Posizione «solo mentre usi l'app» (fermate AMAT vicine): niente background, niente movimento.
+  // Il testo di iOS sta in `locales/` nelle quattro lingue; questo è quello di riserva.
+  [
+    'expo-location',
+    {
+      locationWhenInUsePermission:
+        'SiciliaHost uses your location only while the app is open, to show nearby AMAT bus and tram stops and the next departures to your destination. Your location is not stored.',
+      locationAlwaysAndWhenInUsePermission: false,
+      locationAlwaysPermission: false,
+      motionUsagePermission: false,
+      locationFullAccuracyPermission: false,
+      isIosBackgroundLocationEnabled: false,
+      isAndroidBackgroundLocationEnabled: false,
+      isAndroidForegroundServiceEnabled: false,
+    },
+  ],
   [
     'expo-splash-screen',
     { backgroundColor: CALCE, image: './assets/images/splash-icon.png', imageWidth: 160 },
@@ -64,6 +80,8 @@ const config: ExpoConfig = {
   orientation: 'portrait',
   scheme: 'siciliahost',
   userInterfaceStyle: 'light',
+  // Testi dei permessi nelle quattro lingue (solo iOS: Android non ha un testo del permesso).
+  locales: { it: './locales/it.json', en: './locales/en.json', fr: './locales/fr.json', pl: './locales/pl.json' },
   icon: './assets/images/icon.png',
   ios: {
     bundleIdentifier: 'com.siciliahost.app',
