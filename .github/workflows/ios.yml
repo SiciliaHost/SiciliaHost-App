@@ -29,7 +29,8 @@ jobs:
   ios:
     if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ios]')
     runs-on: ${{ inputs.runner || 'macos-26' }}
-    timeout-minutes: 60
+    # Sul runner Intel un giro completo dura circa 55 minuti.
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7

@@ -48,6 +48,10 @@ const ROUTES: [path: string, file: string][] = [
   ['/diventa-host', 'diventa-host'],
 ];
 
+// A cache fredda (CI, worktree appena creato) il primo render compila tutta l'app al volo e
+// supera i 5 secondi predefiniti.
+jest.setTimeout(30_000);
+
 describe('rotte', () => {
   it.each(ROUTES)('%s apre %s', async (path, file) => {
     await renderRouter('./src/app', { initialUrl: path });

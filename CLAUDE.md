@@ -35,6 +35,9 @@ richiesta esplicita del titolare.
 **iOS**: solo in CI (`.github/workflows/ios.yml`, a mano o push su `main`; `[skip ios]` nel
 messaggio dell'ultimo commit lo salta; i minuti macOS costano 10×). Gli screenshot sono
 nell'artefatto `ios-schermate` (`gh run download <id>`): **guardarli**, un giro verde non basta.
+Se il job resta in coda e viene annullato dopo 15 minuti («not acquired by Runner», poca capacità
+sui runner arm64), non è il codice: `gh workflow run ios.yml -f runner=macos-26-intel` (circa 55
+minuti). `macos-15` non va bene: il suo Xcode si ferma alla 26.3 e l'SDK 58 vuole la 26.4.
 
 ## Struttura
 
@@ -122,10 +125,11 @@ const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.
   `node_modules` o `https://docs.expo.dev/versions/v58.0.0/…`. Le schede sono in
   `expo-router/js-tabs`. In `__tests__`, `render`, `renderHook`, `fireEvent` e `renderRouter`
   sono asincroni (`await`).
-- **Intl sul telefono non è quello di Node** (jest ha tutto). `src/i18n/polyfills.ts` aggiunge i
-  plurali e un ripiego di `formatRange` dove mancano. **Non usare** `format.relativeTime`,
-  `format.list`, `Intl.RelativeTimeFormat`, `Intl.ListFormat` senza aver visto su `dev/formati`
-  che esistono (o aggiunto il polyfill).
+- **Intl sul telefono non è quello di Node** (jest ha tutto). Visto su iOS (Hermes) in CI il
+  2026-12-01: `PluralRules` **manca** (polyfill), `formatRange` **manca** (ripiego «inizio – fine»,
+  che non abbrevia: «1 dicembre – 4 dicembre»), `RelativeTimeFormat` e `ListFormat` **assenti**:
+  non usare `format.relativeTime`, `format.list` né i due costruttori senza aggiungere un
+  polyfill. Date con Europe/Rome, prezzi in EUR e `en-CA` funzionano. Su Android non è verificato.
 - `src/i18n/polyfills.ts` e `nativeIntl.ts` dipendono dall'ordine degli import.
 - Firebase: solo `accountAuth()`, `guestHubAuth()`, `functionsClient()` di `@/api` (mai `getAuth`
   diretto: perderebbe la persistenza). Nessun dato del Guest Hub salvato sul telefono.

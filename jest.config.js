@@ -28,4 +28,6 @@ module.exports = {
   },
   transformIgnorePatterns: [`node_modules/(?!(${ESM_PACKAGES.join('|')})(/|-|@))`],
   testMatch: ['<rootDir>/__tests__/**/*.test.[jt]s?(x)'],
+  // I worktree delle aree stanno in .claude/worktrees/: verify nel checkout principale li ignora.
+  modulePathIgnorePatterns: ['<rootDir>/.claude/'],
 };
