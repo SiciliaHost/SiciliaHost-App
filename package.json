@@ -11,9 +11,10 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint . --max-warnings 0",
     "test": "jest --ci",
+    "test:all": "node tools/run-tests.mjs",
     "sync:site": "node tools/sync-from-site.mjs",
     "sync:check": "node tools/sync-from-site.mjs --check",
-    "verify": "npm run typecheck && npm run lint && npm test && npm run sync:check"
+    "verify": "npm run typecheck && npm run lint && npm run test:all && npm run sync:check"
   },
   "dependencies": {
     "@expo-google-fonts/bricolage-grotesque": "^0.4.1",
