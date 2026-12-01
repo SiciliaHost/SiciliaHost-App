@@ -1,1 +1,50 @@
-{}
+{
+  "gone": {
+    "title": "Casa non disponibile",
+    "body": "Questa casa non si può più prenotare. Scegline un'altra."
+  },
+  "house": { "photo": "Foto di {title}" },
+  "availability": {
+    "failed": "Non riusciamo a mostrare le notti occupate. Le ricontrolliamo quando invii la richiesta.",
+    "reload": "Ricarica il calendario"
+  },
+  "calendar": {
+    "blockedLegend": "I giorni barrati sono occupati.",
+    "dayUnavailable": "{date}, non disponibile",
+    "dayCheckIn": "{date}, arrivo",
+    "dayCheckOut": "{date}, partenza",
+    "dayInStay": "{date}, nel soggiorno",
+    "datesEmpty": "Da scegliere",
+    "change": "Cambia le date",
+    "done": "Chiudi il calendario"
+  },
+  "dates": {
+    "past": "La data di arrivo è passata: scegli altre date.",
+    "tooFar": "Questa data è troppo lontana: si prenota fino a circa un anno e mezzo prima.",
+    "tooLong": "Un soggiorno può durare al massimo {nights, plural, one {# notte} other {# notti}}."
+  },
+  "fields": {
+    "nameRequired": "Scrivi nome e cognome.",
+    "emailInvalid": "Scrivi un indirizzo email valido.",
+    "timeInvalid": "Scrivi l'orario come 14:30, oppure lascia il campo vuoto.",
+    "timeLabel": "Orario del volo (facoltativo)",
+    "timePlaceholder": "14:30"
+  },
+  "submit": {
+    "consentHint": "Per inviare la richiesta accetta l'informativa privacy e le condizioni di prenotazione.",
+    "fixFields": "Controlla i campi segnati qui sopra.",
+    "maybeSent": "Se ti è già arrivata un'email da SiciliaHost, la richiesta è passata: non inviarla di nuovo."
+  },
+  "sent": {
+    "checkEmail": "Ti abbiamo mandato per email i dati per versare la caparra: apri il link che trovi nel messaggio.",
+    "stays": "Vai ai miei soggiorni"
+  },
+  "deposit": {
+    "copyField": "Copia {field}",
+    "copiedField": "{field}: copiato",
+    "copyIban": "Copia l'IBAN",
+    "copyFailed": "Non riusciamo a copiare. Tieni premuto sul testo per selezionarlo.",
+    "openFailed": "Non riusciamo ad aprire PayPal. Riprova.",
+    "refreshFailed": "Aggiornamento non riuscito. Trascina in basso per riprovare."
+  }
+}
