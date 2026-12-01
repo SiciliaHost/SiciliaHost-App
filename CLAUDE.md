@@ -1,0 +1,157 @@
+# SiciliaHost — app ospiti (iOS + Android)
+
+App Expo per i viaggiatori di siciliahost.com. Specifica approvata:
+`docs/superpowers/specs/2026-12-01-app-ospiti-design.md`. Piani in `docs/superpowers/plans/`.
+Il backend (Functions, regole, sito) **non si tocca**: nessun deploy fa parte di questo repo.
+Con il titolare si parla in italiano; commit in italiano.
+
+## Comandi
+
+| Comando | Cosa fa |
+|---|---|
+| `npm run verify` | typecheck, ESLint (zero avvisi), jest, `sync-from-site --check`. Da far passare prima di ogni commit |
+| `npm test` / `npx jest __tests__/x.test.ts` | solo i test |
+| `npm run sync:site` | rigenera `src/site/` dal sito (`-- --ref <ref>` per un altro ref) |
+| `node tools/embed-leaflet.mjs` | rigenera `src/ui/map/leafletAssets.ts` dopo un aggiornamento di leaflet |
+| `npx expo install <pacchetto>` | per ogni dipendenza Expo o nativa (mai `npm install` a mano) |
+| `npx expo-doctor` | controlla le versioni |
+
+**Android** (solo nel checkout principale `SiciliaHost-App`, **mai in un worktree**: su Windows
+CMake si rompe oltre 260 caratteri; i worktree eseguono solo `npm run verify`):
+
+```powershell
+$env:ANDROID_HOME="$env:LOCALAPPDATA\Android\Sdk"; npx expo prebuild -p android; cd android; .\gradlew.bat assembleDebug "-PreactNativeArchitectures=arm64-v8a"
+```
+
+APK: `android/app/build/outputs/apk/debug/app-debug.apk`. Contiene il bundle JavaScript
+(`plugins/withBundledDebug.js`): si installa sul telefono senza Metro. **Niente emulatore** salvo
+richiesta esplicita del titolare.
+
+**iOS**: solo in CI (`.github/workflows/ios.yml`, a mano o push su `main`; `[skip ios]` nel
+messaggio dell'ultimo commit lo salta; i minuti macOS costano 10×). Gli screenshot sono
+nell'artefatto `ios-schermate` (`gh run download <id>`): **guardarli**, un giro verde non basta.
+
+## Struttura
+
+```
+app.config.ts       tutta la configurazione nativa (ios/ e android/ sono generate e ignorate da git)
+src/app/            rotte Expo Router (sottili: la logica sta in src/features/<area>/)
+src/features/       explore (A), booking (B), account (C), events (D)
+src/ui/             componenti base e MapView           (importare da '@/ui')
+src/theme/          token di DESIGN.md: unico posto di colori, spazi, font, ombre
+src/api/            client unico del backend            (importare da '@/api')
+src/auth/           useAuth
+src/i18n/           provider, polyfill Intl, app/<area>.<lingua>.json
+src/linking/        link di siciliahost.com -> rotte
+src/site/           GENERATA dal sito: non modificare a mano
+tools/              sync dal sito, Leaflet, script CI
+__tests__/          test (mai dentro src/app: lì ogni file è una rotta)
+```
+
+## Aree della fase 2 e proprietà dei file
+
+| Area | Rotte in `src/app/` | Cartella e testi |
+|---|---|---|
+| A Esplora | `(tabs)/index`, `search`, `zona/[slug]`, `casa/[id]` | `features/explore`, `explore.*.json` |
+| B Prenotazione | `prenota/[id]`, `prenotazione-inviata`, `pagamento/[bookingId]` | `features/booking`, `booking.*.json` |
+| C Account | `accedi`, `registrati`, `(tabs)/soggiorni`, `(tabs)/profilo`, `messaggi/*` | `features/account`, `account.*.json` |
+| D Eventi e Hub | `hub/[bookingId]`, `guest/[code]`, `(tabs)/eventi`, `eventi/*`, `esperienze`, `assistenza`, `privacy`, `termini`, `cookie`, `diventa-host` | `features/events`, `events.*.json` |
+
+- Ogni area lavora nel proprio worktree e ramo `feat/<area>` e tocca **solo** i propri file.
+- `src/ui`, `src/api`, `src/theme`, i layout: solo modifiche piccole, additive e citate nel
+  resoconto finale. `core.*.json` è delle fondamenta.
+- Ogni segnaposto ha il commento «Area X — sostituire». La schermata nuova conserva
+  `testID="route:<file>"` sul contenitore (di norma `<Screen testID=…>`): lo controlla
+  `__tests__/routes.test.tsx`. Se una schermata chiama la rete, in quel test va finto `@/api/…`
+  (o `fetch`). Quando non resta nessun segnaposto si cancella `src/ui/Placeholder.tsx`.
+- Domande: alla sessione orchestratrice, mai al titolare.
+
+## Come si scrive una schermata
+
+```tsx
+import { useTranslations } from 'use-intl';
+import { searchProperties } from '@/api';
+import { Button, ErrorState, Header, LoadingState, Screen, TAB_EDGES } from '@/ui';
+
+const t = useTranslations('searchBar');        // catalogo del sito
+const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.json
+```
+
+- **Testi**: prima il catalogo del sito; le stringhe solo dell'app in `app/<area>.it.json` (più
+  en/fr/pl: ciò che manca ripiega sull'italiano; un test rifiuta chiavi non presenti in italiano).
+  Namespace del sito esclusi: `host`, `zones`, `seo` (`EXCLUDED_NAMESPACES` in
+  `tools/sync-from-site.mjs`; per riaverne uno si toglie da lì e si rifà il sync).
+- I tipi di `use-intl` non conoscono le chiavi: dove TypeScript protesta si tipizza `t` sul posto
+  (vedi `src/ui/Header.tsx`).
+- **Lingua**: `useLanguage()` da `@/i18n` → `{ language, setLanguage, ready }`. Il Profilo chiama
+  `setLanguage` e, se connessi, `updateMyProfile`. Per le email di Firebase impostare
+  `accountAuth().languageCode`.
+- **Testi del backend** (`MultilingualText`): `localizedText(testo, language)` di `@/site/localizedText`.
+- **Backend**: solo funzioni di `@/api` (stessi nomi del sito; `sendMessage` = `sendChatMessage`).
+  Le letture e le callable lanciano `ApiError` (`key`, `code`, `details`); `getPropertyDetail` e
+  `getEventDetail` danno `null` se non esiste. I tre moduli (`submitEventProposal`,
+  `sendHostMessage`, `sendSupportMessage`) non lanciano: `{ ok: false, error }`.
+  `loadGuestHub(code)` lancia `GuestHubNotFoundError` per un codice inesistente.
+- **Errori a schermo**: `<ErrorState error={e} onRetry={…} />`, oppure `t(errorMessageKey(e))`.
+  Mai testo grezzo. Errori di accesso: `authErrorKey` di `@/site/authErrors` (namespace
+  `auth.errors` del sito); `isEmailNotVerifiedError`/`isRecentLoginRequiredError` di
+  `@/site/accountErrors`.
+- **Sessione**: `useAuth()` da `@/auth` → `{ user, loading, emailVerified, signOut, refreshUser }`.
+  Dopo la verifica dell'email chiamare `refreshUser()` prima di qualunque callable (§9-bis).
+  Azioni di accesso: `firebase/auth` con `accountAuth()`.
+- **Pulsanti Google/Apple**: mostrarli solo se `authProviders(Platform.OS)` di `@/config` lo dice.
+  I pacchetti `@react-native-google-signin/google-signin` ed `expo-apple-authentication` sono
+  installati; gli id si mettono in `app.config.ts` (variabili `GOOGLE_WEB_CLIENT_ID`,
+  `GOOGLE_IOS_CLIENT_ID`, `APPLE_SIGN_IN=1`) e il client id web/iOS arriva in `config.auth`.
+- **Mappe**: solo `<MapView mode="area" | "exact" | "pins">`. `area` non mostra mai un punto:
+  per la scheda casa si usa sempre quella (`publicArea` + `areaRadiusM`), anche se arrivano le
+  coordinate esatte. `exact` è per il Guest Hub e il luogo di un evento.
+- **Design**: `src/theme` e `AppText`/`Button`/`Card`/`Input`; un solo pulsante corallo per
+  schermata; JetBrains Mono (`variant="price"|"date"`) solo per prezzi e date; niente
+  recensioni, valutazioni o cuori; niente caratteri al posto delle icone (`Icon`); niente
+  `fontWeight` con i font del tema; testi senza altezze fisse; etichette accessibili ovunque.
+
+## Trappole
+
+- **SDK 58** è recente: prima di usare un'API di Expo/Router controllare i tipi in
+  `node_modules` o `https://docs.expo.dev/versions/v58.0.0/…`. Le schede sono in
+  `expo-router/js-tabs`. In `__tests__`, `render`, `renderHook`, `fireEvent` e `renderRouter`
+  sono asincroni (`await`).
+- **Intl sul telefono non è quello di Node** (jest ha tutto). `src/i18n/polyfills.ts` aggiunge i
+  plurali e un ripiego di `formatRange` dove mancano. **Non usare** `format.relativeTime`,
+  `format.list`, `Intl.RelativeTimeFormat`, `Intl.ListFormat` senza aver visto su `dev/formati`
+  che esistono (o aggiunto il polyfill).
+- `src/i18n/polyfills.ts` e `nativeIntl.ts` dipendono dall'ordine degli import.
+- Firebase: solo `accountAuth()`, `guestHubAuth()`, `functionsClient()` di `@/api` (mai `getAuth`
+  diretto: perderebbe la persistenza). Nessun dato del Guest Hub salvato sul telefono.
+- `react-native-webview`: nel JSX va scritto `<WebView<object>>`.
+- Lo strumento di scrittura trasforma ` ` in un carattere vero: ricontrollare le regex.
+
+## Sync dal sito
+
+`tools/sync-from-site.mjs` legge `../Siciliahost.it` (anche da un worktree; altrimenti
+`SITE_REPO=…`) **solo con `git show <ref>`**, mai dal working tree, e non fa `fetch`. `src/site/`
+non si modifica mai a mano; lo sha è nell'intestazione dei `.ts` e in `src/site/_source.json`.
+`--check` confronta con quello sha (non con l'ultimo `origin/master`); in CI il repo del sito non
+c'è e il controllo avvisa e passa. Per copiare un modulo in più: elenco `MODULES`.
+
+## Segreti
+
+Mai nel repo né nei log: `SECRETS.md`, `*adminsdk*.json`, `siciliahostservicekey.json`,
+`apphosting.yaml`, `firebaseconfig.*`. Nell'app entrano solo i valori web pubblici di Firebase
+(già in `app.config.ts`). Mai dati veri di ospiti in test, fixture o screenshot.
+`../Siciliahost.it`, `../Androidapp`, `../SiciliaHost-iOS` sono di sola lettura.
+
+## Da sapere
+
+- `sendSupportMessage` è pubblicata ma il suo codice (ramo del sito `feat/pagina-assistenza`) non
+  è in `origin/master`: il tipo è scritto in `src/api/forms.ts` e i testi `support.*` non ci sono
+  (l'area D li mette in `events.*.json`).
+- **Elimina account con Apple** (area C): `revokeAccessToken` del JS SDK esiste ma invia sempre
+  `tokenType: ACCESS_TOKEN`, mentre l'accesso nativo Apple restituisce un **codice di
+  autorizzazione**: passarlo a `revokeAccessToken` non basta. Via probabile, da verificare: la
+  REST `https://identitytoolkit.googleapis.com/v2/accounts:revokeToken?key=<apiKey web>` con
+  `{ providerId: 'apple.com', tokenType: 'CODE', token: <codice>, idToken }`.
+- Restano al titolare i passi di §9 della specifica. I link universali funzioneranno quando il
+  sito pubblicherà AASA e `assetlinks.json` (fase 3).
+- `dev/formati` e `dev/mappa` sono le schermate di prova della CI (nessun link ci porta).
