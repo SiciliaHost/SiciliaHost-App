@@ -1,1 +1,30 @@
-{}
+{
+  "search": {
+    "noResultsTitle": "Aucun logement trouvé",
+    "viewLabel": "Affichage des résultats",
+    "activeFilters": "{count, plural, one {# filtre actif} other {# filtres actifs}}",
+    "zoneSuggestions": "Quartiers avec des logements"
+  },
+  "zones": {
+    "browseTitle": "Locations de vacances par quartier",
+    "browseIntro": "Choisissez où séjourner : en ville, au bord de la mer ou sur les collines autour de Palerme.",
+    "housesHeading": "Les logements de ce quartier",
+    "otherZones": "Autres quartiers",
+    "fallbackTitle": "Locations de vacances · {place}",
+    "fallbackIntro": "Les locations de vacances sélectionnées par SiciliaHost dans ce secteur : {place}. Réservez directement auprès du propriétaire, sans commission.",
+    "notFoundTitle": "Quartier introuvable",
+    "notFoundBody": "Il n'y a pas de logement dans ce quartier pour le moment."
+  },
+  "house": {
+    "notFoundTitle": "Logement introuvable",
+    "notFoundBody": "Ce logement n'est plus disponible.",
+    "priceNote": "Prix indicatif : l'hôte vous confirme le montant définitif. Aucun débit dans l'application.",
+    "datesDropped": "Les dates recherchées ne sont pas libres pour ce logement : choisissez-en d'autres.",
+    "services": "Équipements",
+    "servicesCount": "{count, plural, one {# équipement} other {# équipements}}",
+    "cancellationShort": "Annulation gratuite jusqu'à {days} jours avant",
+    "areaPreview": "Zone approximative sur la carte",
+    "photoCount": "Photo {current} sur {total}",
+    "availabilityMissing": "Dates occupées non chargées"
+  }
+}

@@ -1,6 +1,1 @@
-// Area A — sostituire
-import { Placeholder } from '@/ui/Placeholder';
-
-export default function CasaIdScreen() {
-  return <Placeholder route="casa/[id]" titleKey="routes.house" />;
-}
+export { HouseScreen as default } from '@/features/explore/screens/HouseScreen';

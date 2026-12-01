@@ -31,7 +31,7 @@ export function houseSections(property: PropertyDetail): HouseSection[] {
 export type HouseIconName =
   | 'guests' | 'bedrooms' | 'beds' | 'bathrooms' | 'size' | 'pets' | 'car' | 'clock' | 'shield' | 'card' | 'calendar'
   | 'smoking' | 'party' | 'child' | 'moon' | 'id' | 'coins' | 'stairs' | 'elevator' | 'walk' | 'key' | 'sea' | 'building'
-  | 'cart' | 'plane' | 'cross' | 'fork' | 'bus' | 'pin' | 'house' | 'list' | 'van'
+  | 'cart' | 'plane' | 'cross' | 'fork' | 'bus' | 'pin' | 'house'
   | BedType;
 
 export interface Message {

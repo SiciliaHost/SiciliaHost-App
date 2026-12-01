@@ -1,1 +1,30 @@
-{}
+{
+  "search": {
+    "noResultsTitle": "Nessuna casa trovata",
+    "viewLabel": "Come vedere i risultati",
+    "activeFilters": "{count, plural, one {# filtro attivo} other {# filtri attivi}}",
+    "zoneSuggestions": "Zone con case"
+  },
+  "zones": {
+    "browseTitle": "Case vacanza per zona",
+    "browseIntro": "Scegli dove vuoi stare: in città, al mare o sulle colline intorno a Palermo.",
+    "housesHeading": "Le case in questa zona",
+    "otherZones": "Altre zone",
+    "fallbackTitle": "Case vacanza · {place}",
+    "fallbackIntro": "Le case vacanza selezionate da SiciliaHost in questa zona: {place}. Prenoti direttamente dal proprietario, senza commissioni.",
+    "notFoundTitle": "Zona non trovata",
+    "notFoundBody": "In questa zona non ci sono case in questo momento."
+  },
+  "house": {
+    "notFoundTitle": "Casa non trovata",
+    "notFoundBody": "Questa casa non è più disponibile.",
+    "priceNote": "Prezzo indicativo: l'importo definitivo te lo conferma l'host. Nessun addebito nell'app.",
+    "datesDropped": "Le date cercate non sono libere per questa casa: scegline altre.",
+    "services": "Servizi",
+    "servicesCount": "{count, plural, one {# servizio} other {# servizi}}",
+    "cancellationShort": "Cancellazione gratuita fino a {days} giorni prima",
+    "areaPreview": "Area approssimata sulla mappa",
+    "photoCount": "Foto {current} di {total}",
+    "availabilityMissing": "Date occupate non caricate"
+  }
+}
