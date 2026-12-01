@@ -1,1 +1,178 @@
-{}
+{
+  "section": {
+    "title": "Où aller",
+    "description": "Demi-journée ou journée entière : la durée est notre conseil, les horaires sont sur les sites officiels."
+  },
+  "filters": {
+    "label": "Filtrer les excursions",
+    "themeTitle": "Ce que vous cherchez",
+    "commitmentTitle": "Le temps dont vous disposez",
+    "any": "Toutes",
+    "half": "Demi-journée",
+    "full": "Journée entière",
+    "reset": "Réinitialiser les filtres",
+    "themes": {
+      "storia": "Histoire",
+      "mare": "Mer",
+      "natura": "Nature",
+      "ville": "Villas",
+      "borghi": "Villages",
+      "archeologia": "Archéologie"
+    }
+  },
+  "list": {
+    "count": "{count, plural, one {# excursion} other {# excursions}}",
+    "empty": "Aucune excursion ne correspond à ces filtres.",
+    "emptyHint": "Essayez d’en retirer un."
+  },
+  "card": {
+    "roadKm": "{km} km par la route",
+    "commitment": {
+      "half": "Demi-journée",
+      "full": "Journée entière"
+    },
+    "advice": "Notre conseil, pas un horaire"
+  },
+  "detail": {
+    "seeTitle": "À voir",
+    "howToTitle": "Comment y aller",
+    "publicTransit": "En transports en commun",
+    "car": "En voiture",
+    "carDefault": "L’appli Plans calcule le temps de trajet : ouvrez la destination et choisissez l’itinéraire.",
+    "noPublic": "Les sources que nous avons lues n’indiquent pas de transport en commun adapté à une excursion d’une journée : mieux vaut la voiture.",
+    "linesLabel": "Lignes {lines}",
+    "noDuration": "Durées et horaires : sur le site officiel, car ils changent selon la saison.",
+    "itinerariesIn": "Journées qui l’incluent",
+    "beachLink": "Voir la plage",
+    "sources": "Sources",
+    "showDetails": "À voir et comment y aller",
+    "hideDetails": "Masquer les détails",
+    "detailsHint": "À voir, transports, voiture et liens officiels"
+  },
+  "timings": {
+    "cableCar": "Téléphérique Trapani–Erice : {minutes} minutes de trajet",
+    "trailCoastal": "Sentier côtier : environ {minutes} minutes, aller simple",
+    "trailMidCoast": "Sentier de mi-côte : environ {minutes} minutes",
+    "trailHigh": "Sentier haut : environ {minutes} minutes"
+  },
+  "transit": {
+    "modes": {
+      "train": "Train",
+      "bus": "Bus",
+      "cableCar": "Téléphérique"
+    },
+    "notes": {
+      "coastLine": "Arrêt sur la ligne côtière : horaires et avis sur le site de Trenitalia.",
+      "regionalOnly": "Trains régionaux : horaires et avis sur le site de Trenitalia. En novembre 2026, RFI a publié un avis sur la ligne Palerme Centrale–Cefalù.",
+      "check389": "Le service a été suspendu puis rétabli plusieurs fois : vérifiez avant de partir.",
+      "cableCarSeasonal": "Horaires saisonniers, avec des périodes de fermeture : vérifiez les dates.",
+      "busOperators": "Compagnies citées par les sources : {operators}.",
+      "regionBusTables": "Tableaux d’horaires du bassin Palerme–Trapani publiés par la Région : la liste est en cours de mise à jour, consultez aussi le site de la compagnie."
+    }
+  },
+  "links": {
+    "site": "Site officiel",
+    "portal": "Fiche sur italia.it",
+    "timetable": "Horaires et avis",
+    "tickets": "Billets et tarifs",
+    "howToGet": "Comment y aller",
+    "serviceNotice": "Avis sur le service"
+  },
+  "itinerariesTitle": "Des journées déjà pensées",
+  "itinerariesNote": "Ce sont nos propositions, pas des horaires officiels : ouvrez les liens pour vérifier ouvertures et transports.",
+  "legKm": "Entre la première et la dernière étape : environ {km} km à vol d’oiseau",
+  "parts": {
+    "mattina": "Matin",
+    "pomeriggio": "Après-midi",
+    "giornata": "Toute la journée"
+  },
+  "itineraries": {
+    "cefaluIntera": {
+      "title": "Cefalù, toute la journée",
+      "text": "Cathédrale et rocher, déjeuner au village, baignade l’après-midi. Avant de partir, vérifiez le dernier train de retour."
+    },
+    "villeEMare": {
+      "title": "Villas et mer",
+      "text": "Le matin, les villas de Bagheria ; l’après-midi, la mer à Capo Zafferano, sur la même SS 113."
+    },
+    "monrealeBagheria": {
+      "title": "Monreale et Bagheria",
+      "text": "Monreale le matin, Bagheria l’après-midi. Elles sont de part et d’autre de Palerme : en transports en commun, il faut de la patience."
+    },
+    "ovest": {
+      "title": "Zingaro et Ségeste",
+      "text": "La réserve ferme à 16 h : allez-y le matin. Ségeste l’après-midi : vérifiez l’heure de fermeture du parc."
+    },
+    "trapaniErice": {
+      "title": "Erice et Trapani",
+      "text": "Le matin Erice, en téléphérique depuis Trapani ; l’après-midi les salines et le Musée du Sel."
+    },
+    "corleone": {
+      "title": "Corleone et ses gorges",
+      "text": "Une journée pour le village et les Gole del Drago, le long du torrent Frattina."
+    }
+  },
+  "places": {
+    "monreale": {
+      "summary": "La cathédrale et l’ensemble monastique voulus par Guillaume II, classés à l’UNESCO depuis 2015 avec Palerme arabo-normande et Cefalù. Aux portes de Palerme.",
+      "see": {
+        "duomo": "La cathédrale normande",
+        "chiostro": "Le cloître de l’ensemble monastique"
+      },
+      "car": "Aux portes de Palerme : en voiture, c’est l’excursion la plus courte."
+    },
+    "bagheria": {
+      "summary": "La « ville des villas » : demeures nobles et musée d’art à quelques kilomètres de Palerme, avec sa gare depuis 1863.",
+      "see": {
+        "ville": "Les villas nobles",
+        "villaPalagonia": "Villa Palagonia",
+        "villaCattolica": "Villa Cattolica, avec le musée consacré à Renato Guttuso"
+      }
+    },
+    "cefalu": {
+      "summary": "La cathédrale classée à l’UNESCO, le rocher qui domine le centre et la plage de sable du village. À environ 70 km à l’est de Palerme.",
+      "see": {
+        "duomo": "La cathédrale",
+        "rocca": "Le rocher au-dessus du village",
+        "spiaggia": "La plage de sable du village"
+      }
+    },
+    "corleone": {
+      "summary": "Un village de l’intérieur avec deux sites naturels : les Gole del Drago et la Cascata delle Due Rocche.",
+      "see": {
+        "goleDelDrago": "Les Gole del Drago, avec leurs marmites de géants le long du torrent Frattina",
+        "cascata": "La cascade des Due Rocche"
+      }
+    },
+    "erice": {
+      "summary": "Village perché au-dessus de Trapani, avec ses murs cyclopéens et le Château de Vénus. Le téléphérique met environ 10 minutes.",
+      "see": {
+        "mura": "Les murs cyclopéens de la Porta Carmine",
+        "castello": "Le Château de Vénus",
+        "funivia": "Le téléphérique depuis Trapani"
+      }
+    },
+    "segesta": {
+      "summary": "Le temple dorique du Ve siècle av. J.-C. et le théâtre hellénistique avec vue sur le golfe.",
+      "see": {
+        "tempio": "Le temple dorique",
+        "teatro": "Le théâtre hellénistique"
+      }
+    },
+    "trapani-saline": {
+      "summary": "La réserve des Salines de Trapani et Paceco, créée en 1995 et gérée par le WWF, avec le Musée du Sel à Nubia.",
+      "see": {
+        "saline": "Les salines et la réserve",
+        "museoSale": "Le Musée du Sel, à Nubia"
+      }
+    },
+    "zingaro": {
+      "summary": "Une réserve que l’on parcourt à pied par ses sentiers, avec des criques de galets. Ouverte tous les jours de 8 h à 16 h, avec deux entrées : Scopello au sud, San Vito Lo Capo au nord.",
+      "see": {
+        "sentieri": "Sentiers de 7 à 13 km",
+        "cale": "Les criques de galets le long de la côte"
+      },
+      "car": "Depuis Palerme, c’est une journée entière : l’entrée sud est à environ 1 km de Scopello, l’entrée nord à environ 12 km de San Vito Lo Capo."
+    }
+  }
+}

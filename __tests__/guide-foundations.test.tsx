@@ -115,12 +115,12 @@ describe('rotte della Guida', () => {
     await renderRouter('./src/app', { initialUrl: path });
     expect(await screen.findByTestId(`route:${file}`)).toBeOnTheScreen();
   });
-  it('il pulsante della Guida apre il mondo e «Torna alla Guida» riporta all’elenco', async () => {
+  it('il pulsante della Guida apre il mondo e la freccia indietro riporta all’elenco', async () => {
     await renderRouter('./src/app', { initialUrl: '/guida' });
     await screen.findByTestId('route:guida/index');
     await userEvent.press(screen.getByTestId('guide-tile:spiagge'));
     expect(await screen.findByTestId('route:guida/spiagge')).toBeOnTheScreen();
-    await userEvent.press(screen.getByRole('button', { name: /Torna alla Guida|Back to the guide/ }));
+    await userEvent.press(screen.getByRole('button', { name: /^(Indietro|Back)$/ }));
     expect(await screen.findByTestId('route:guida/index')).toBeOnTheScreen();
   });
 });

@@ -1,1 +1,109 @@
-{}
+{
+  "section": {
+    "title": "Plaża po plaży",
+    "description": "Dno, jak dojechać i gdzie sprawdzić rozkłady. Odległości są w linii prostej."
+  },
+  "filters": {
+    "label": "Filtruj plaże",
+    "groundTitle": "Dno i brzeg",
+    "transitTitle": "Jak dojechać",
+    "sabbia": "Piasek",
+    "ciottoli": "Kamyki",
+    "scogli": "Skały",
+    "any": "Wszystkie",
+    "train": "Pociągiem",
+    "bus": "Autobusem",
+    "carOnly": "Tylko samochodem",
+    "reserve": "W rezerwacie",
+    "reset": "Wyczyść filtry"
+  },
+  "list": {
+    "count": "{count, plural, one {# plaża} few {# plaże} many {# plaż} other {# plaży}}",
+    "empty": "Żadna plaża nie spełnia tych filtrów.",
+    "emptyHint": "Spróbuj jeden zdjąć."
+  },
+  "card": {
+    "roadKm": "{km} km drogą",
+    "fullDay": "Potrzeba całego dnia",
+    "reserve": "Rezerwat przyrody"
+  },
+  "detail": {
+    "howToTitle": "Jak dojechać",
+    "publicTransit": "Transportem publicznym",
+    "car": "Samochodem",
+    "carDefault": "Czas jazdy liczy aplikacja Mapy: otwórz cel i wybierz trasę.",
+    "noPublic": "Źródła, które przeczytaliśmy, nie podają tu transportu publicznego: jedzie się samochodem.",
+    "linesLabel": "Linie {lines}",
+    "fullDayNote": "Zaplanuj cały dzień: w linii prostej to około {km} km od Palermo, a droga jest dłuższa. Dokładny czas poda aplikacja Mapy; my go nie szacujemy.",
+    "sources": "Źródła",
+    "hideHowTo": "Ukryj dojazd",
+    "howToHint": "Transport publiczny, samochód i oficjalne linki"
+  },
+  "transit": {
+    "modes": {
+      "train": "Pociąg",
+      "bus": "Autobus",
+      "cableCar": "Kolejka linowa"
+    },
+    "notes": {
+      "coastLine": "Przystanek na linii nadmorskiej: rozkłady i komunikaty na stronie Trenitalia.",
+      "regionalOnly": "Pociągi regionalne: rozkłady i komunikaty na stronie Trenitalia.",
+      "check389": "Kurs był kilka razy zawieszany i przywracany: sprawdź przed wyjazdem.",
+      "cableCarSeasonal": "Godziny sezonowe, z okresami zamknięcia: sprawdź daty.",
+      "busOperators": "Przewoźnicy wymienieni w źródłach: {operators}.",
+      "regionBusTables": "Tabele rozkładów regionu dla basenu Palermo–Trapani: lista jest aktualizowana, sprawdź też stronę przewoźnika."
+    }
+  },
+  "links": {
+    "site": "Strona oficjalna",
+    "portal": "Strona na italia.it",
+    "timetable": "Rozkład i komunikaty",
+    "tickets": "Bilety i ceny",
+    "howToGet": "Jak dojechać",
+    "serviceNotice": "Komunikat o kursowaniu"
+  },
+  "zingaro": {
+    "hours": "Otwarty codziennie od 8:00 do 16:00.",
+    "prices": "Ceny i sposoby płatności: na stronie rezerwatu.",
+    "entrances": "Wejście południowe: około 1 km od wsi Scopello. Wejście północne: około 12 km od San Vito Lo Capo.",
+    "water": "Studnie i poidła mają tylko wodę niezdatną do picia: zabierz własną.",
+    "trailsTitle": "Szlaki",
+    "trailLine": "{km} km · około {hours} godz.{oneWay}",
+    "oneWay": " (w jedną stronę)",
+    "trails": {
+      "costiero": "Szlak nadmorski, od wejścia południowego do północnego",
+      "mezza-costa": "Szlak w połowie zbocza, od wejścia północnego do Casa Forestale",
+      "alto": "Szlak górny, od wejścia południowego do Casa Forestale",
+      "passo-del-lupo": "Szlak Passo del Lupo, od wejścia północnego do Marinelli"
+    }
+  },
+  "places": {
+    "mondello": {
+      "summary": "Najbardziej lubiana zatoka Palermo: drobny biały piasek na około 1,5 km między Monte Pellegrino a Monte Gallo i zabytkowa secesyjna łaźnia na palach.",
+      "car": "Samochodem: zjazd z A29 Tommaso Natale–Mondello albo aleje Parco della Favorita."
+    },
+    "sferracavallo": {
+      "summary": "Nadmorska dzielnica na północ od Mondello. Na północy leży Baia del Corallo, złożona wyłącznie ze skał i naturalnych pochylni; na południu Barcarello."
+    },
+    "barcarello": {
+      "summary": "Na południe od Sferracavallo, brzeg ukształtowany przez nagromadzenie organizmów morskich (rafa), z małym portem."
+    },
+    "isola-delle-femmine": {
+      "summary": "Niski, głównie skalisty brzeg naprzeciw wysepki z wieżą i rezerwatem zarządzanym przez LIPU."
+    },
+    "capo-zafferano": {
+      "summary": "Cypel skalistych zatoczek: Cala dell’Osta, zwana też Tre Piscine lub Cala del Cuore, i Lido del Carabiniere. Za nim stanowisko archeologiczne Solunto.",
+      "car": "Samochodem drogą SS 113, tuż za zjazdem do Bagherii, potem w stronę Aspry i znaków na Mongerbino."
+    },
+    "cefalu": {
+      "summary": "Piaszczysta plaża miasteczka, pod starówką z katedrą z listy UNESCO i skałą, która ją wieńczy. Około 70 km od Palermo."
+    },
+    "zingaro": {
+      "summary": "Żwirowe zatoczki pod skalnymi ścianami, w rezerwacie, który zwiedza się szlakami: znajdziesz je wzdłuż szlaku nadmorskiego.",
+      "car": "Samochodem z A29: zjazd Castellammare del Golfo, potem SS 187 w stronę Trapani i po około 4 km znaki na Scopello."
+    },
+    "san-vito-lo-capo": {
+      "summary": "Trzy kilometry złotego piasku na zachodnim krańcu Sycylii; w Castelluzzo są spokojne zatoczki do kąpieli."
+    }
+  }
+}
