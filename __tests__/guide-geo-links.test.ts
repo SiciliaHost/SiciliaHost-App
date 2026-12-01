@@ -45,3 +45,14 @@ describe('link', () => {
     expect(nativeMapUrl('android', { address: 'Via Roma 1' })).toBe('geo:0,0?q=Via%20Roma%201');
   });
 });
+
+describe('indicazioni con i mezzi pubblici', () => {
+  const { transitUrl } = jest.requireActual('@/features/guide/links') as typeof import('@/features/guide/links');
+  it('Google Maps in modalità mezzi pubblici su Android, con le coordinate se ci sono', () => {
+    expect(transitUrl('android', { coordinates: { lat: 38.1, lng: 13.3 } })).toBe('https://www.google.com/maps/dir/?api=1&destination=38.1%2C13.3&travelmode=transit');
+  });
+  it('Apple Maps con dirflg=r su iOS; senza coordinate cerca il nome o l’indirizzo', () => {
+    expect(transitUrl('ios', { name: 'Stazione Centrale, Palermo' })).toBe('https://maps.apple.com/?daddr=Stazione%20Centrale%2C%20Palermo&dirflg=r');
+    expect(transitUrl('android', { address: 'Via Roma 1' })).toContain('destination=Via%20Roma%201');
+  });
+});

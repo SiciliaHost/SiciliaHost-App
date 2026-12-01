@@ -1,1 +1,55 @@
-{}
+{
+  "emergency": {
+    "title": "Emergenze",
+    "note": "Se sei in pericolo, chiama subito. Prima di comporre, il telefono ti chiede conferma.",
+    "hero": "Chiama il {number}: {name}",
+    "tile": "Chiama il {number}, {name}"
+  },
+  "health": {
+    "title": "Salute",
+    "note": "Per un’emergenza sanitaria chiama il 118: la guardia medica non è un servizio di emergenza."
+  },
+  "guardia": {
+    "title": "Guardia medica (continuità assistenziale)",
+    "active": "In servizio adesso",
+    "inactive": "Non in servizio adesso: riprende alle {time}",
+    "hours": "Feriali: dalle 20:00 alle 8:00. Sabato e prefestivi: dalle 10:00 alle 8:00 del giorno dopo. Festivi: 24 ore su 24.",
+    "holidays": "Il calcolo considera i festivi nazionali, non quelli locali.",
+    "sites": "Elenco delle sedi (PDF)"
+  },
+  "tourist": {
+    "title": "Guardia medica turistica",
+    "inSeason": "Stagione in corso",
+    "offSeason": "Fuori stagione: riprende il 16 giugno",
+    "season": "Ogni estate, dal 16 giugno al 15 settembre, con sedi di giorno e sedi attive 24 ore su 24.",
+    "sites": "Sedi e telefoni della stagione"
+  },
+  "hospitals": {
+    "title": "Pronto soccorso e recapiti sanitari"
+  },
+  "services": {
+    "title": "Servizi"
+  },
+  "pharmacy": {
+    "title": "Farmacie di turno",
+    "note": "I turni del giorno e della notte li pubblica l’Ordine dei Farmacisti di Palermo.",
+    "day": "Turni di giorno",
+    "night": "Turni di notte"
+  },
+  "traffic": {
+    "title": "ZTL e parcheggi"
+  },
+  "ztl": {
+    "title": "ZTL del centro storico",
+    "active": "ZTL attiva adesso, fino alle {time}",
+    "inactive": "ZTL non attiva adesso",
+    "inactiveToday": "ZTL non attiva adesso · riprende oggi alle {time}",
+    "inactiveTomorrow": "ZTL non attiva adesso · riprende domani alle {time}",
+    "inactiveOn": "ZTL non attiva adesso · riprende {day} alle {time}",
+    "portal": "Portale ufficiale ZTL",
+    "caveat": "Festivi e ordinanze possono cambiare gli orari: fa fede il portale."
+  },
+  "blue": {
+    "title": "Strisce blu"
+  }
+}

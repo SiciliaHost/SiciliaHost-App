@@ -1,1 +1,30 @@
-{}
+{
+  "compare": {
+    "title": "Quick comparison",
+    "note": "Times and prices come from official sources. Where a figure is missing, you will find it on the official website: we do not guess."
+  },
+  "time": "Time",
+  "price": "Price",
+  "frequency": "Frequency",
+  "officialSite": "on the official website",
+  "priceFrom": "from",
+  "tickets": "Tickets",
+  "ztlLink": "Arriving by car? See ZTL and parking",
+  "shuttle": {
+    "title": "SiciliaHost shuttle",
+    "note": "The service from your home: we wait for you at the airport.",
+    "calcTitle": "How much at that time?",
+    "timeLabel": "Flight time",
+    "timeHint": "For example 21:30",
+    "timeInvalid": "Write the time like this: 21:30",
+    "weekday": "Weekday",
+    "holiday": "Sunday or public holiday",
+    "standard": "Standard fare, Palermo airport",
+    "night": "Night fare (22:00 to 06:00)",
+    "cta": "Choose a home and add the shuttle",
+    "holidayFare": "Holiday fare (Sundays and national holidays)"
+  },
+  "transit": "Directions by public transport",
+  "transitHint": "Opens your maps app, from your location",
+  "transitTo": "Stazione Centrale, Palermo"
+}

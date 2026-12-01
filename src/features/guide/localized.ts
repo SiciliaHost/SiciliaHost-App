@@ -10,3 +10,6 @@ export function useGuideText() {
   const { language } = useLanguage();
   return (text: GuideText) => pickText(text, language);
 }
+
+/** Scorciatoia per scrivere un testo dei dati in quattro lingue: `gt('it', 'en', 'fr', 'pl')`. */
+export const gt = (it: string, en: string, fr: string, pl: string): GuideText => ({ it, en, fr, pl });

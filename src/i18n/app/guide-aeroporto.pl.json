@@ -1,1 +1,30 @@
-{}
+{
+  "compare": {
+    "title": "Szybkie porównanie",
+    "note": "Czasy i ceny pochodzą z oficjalnych źródeł. Gdy czegoś brakuje, znajdziesz to na oficjalnej stronie: nie zgadujemy."
+  },
+  "time": "Czas",
+  "price": "Cena",
+  "frequency": "Częstotliwość",
+  "officialSite": "na oficjalnej stronie",
+  "priceFrom": "od",
+  "tickets": "Bilety",
+  "ztlLink": "Przyjeżdżasz autem? Zobacz ZTL i parkingi",
+  "shuttle": {
+    "title": "Transfer SiciliaHost",
+    "note": "Usługa z Twojego domu: czekamy na Ciebie na lotnisku.",
+    "calcTitle": "Ile kosztuje o tej godzinie?",
+    "timeLabel": "Godzina lotu",
+    "timeHint": "Na przykład 21:30",
+    "timeInvalid": "Wpisz godzinę tak: 21:30",
+    "weekday": "Dzień powszedni",
+    "holiday": "Niedziela lub święto",
+    "standard": "Taryfa zwykła, lotnisko w Palermo",
+    "night": "Taryfa nocna (od 22:00 do 06:00)",
+    "cta": "Wybierz dom i dodaj transfer",
+    "holidayFare": "Taryfa świąteczna (niedziele i święta państwowe)"
+  },
+  "transit": "Trasa transportem publicznym",
+  "transitHint": "Otwiera aplikację map, z Twojej lokalizacji",
+  "transitTo": "Stazione Centrale, Palermo"
+}
