@@ -104,6 +104,17 @@ open_link diventa-host 16-diventa-host 5
 # Codice inventato: deve mostrare «codice non trovato», non un errore grezzo.
 open_link guest/CODICEFINTO0 17-guest-codice-errato 12
 
+# Guida di Palermo: i sei pulsanti e i sottomondi; le partenze AMAT verso Mondello (senza posizione:
+# la schermata spiega e chiede il permesso solo al tocco).
+open_link guida 18-guida 6
+open_link guida/aeroporto 19-guida-aeroporto 6
+open_link guida/spiagge 20-guida-spiagge 6
+open_link guida/cibo 21-guida-cibo 6
+open_link guida/musei 22-guida-musei 6
+open_link guida/gite 23-guida-gite 6
+open_link guida/numeri 24-guida-numeri 6
+open_link "guida/partenze?name=Mondello&lat=38.2006&lng=13.3221" 25-partenze-amat 10
+
 # Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche
 # che Auth riparte da una sessione già inizializzata.
 xcrun simctl terminate "$UDID" "$BUNDLE"
