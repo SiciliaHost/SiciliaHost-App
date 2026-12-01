@@ -78,5 +78,11 @@
   },
   "host": {
     "openSite": "Apri la pagina sul sito"
+  },
+  "featured": {
+    "title": "In primo piano",
+    "today": "Oggi",
+    "tomorrow": "Domani",
+    "rail": "Eventi in primo piano"
   }
 }
