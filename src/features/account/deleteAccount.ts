@@ -65,7 +65,8 @@ export async function runDeleteAccount(method: ReauthMethod, password: string, d
     await deps.deleteAccount();
   } catch (error) {
     const { key } = toApiError(error);
-    return failed(key === 'owns-properties' ? 'app.account.delete.ownsProperties' : `app.core.errors.${key}`);
+    // «owns-properties» in app.core rimanda già all'app host.
+    return failed(`app.core.errors.${key}`);
   }
   await deps.signOut().catch(() => undefined);
   return { status: 'deleted', appleRevoked };

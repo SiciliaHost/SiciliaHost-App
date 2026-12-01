@@ -105,7 +105,7 @@ describe('runDeleteAccount', () => {
   });
 
   it.each([
-    ['owns-properties', 'app.account.delete.ownsProperties'],
+    ['owns-properties', 'app.core.errors.owns-properties'],
     ['recent-login-required', 'app.core.errors.recent-login-required'],
     ['staff-account', 'app.core.errors.staff-account'],
     ['network', 'app.core.errors.network'],

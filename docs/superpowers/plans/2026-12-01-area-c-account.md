@@ -111,8 +111,8 @@ runDeleteAccount(method, password, deps): Promise<DeleteResult>
 Ordine Apple: autorizzazione → riautenticazione → token fresco → revoca → `deleteMyAccount` → esci.
 La revoca viene prima perché vuole un account ancora vivo; se poi arriva `owns-properties`, resta
 revocato solo il consenso Apple (al prossimo accesso lo richiede di nuovo).
-Errori: `owns-properties` → `app.account.delete.ownsProperties`; `staff-account` e
-`recent-login-required` → `app.core.errors.*`; riautenticazione → `auth.errors.<authErrorKey>`
+Errori della callable → `app.core.errors.<chiave>` (`owns-properties` rimanda già all'app host);
+riautenticazione → `auth.errors.<authErrorKey>`
 (`auth/user-mismatch` → `app.account.delete.userMismatch`); annullamento → `cancelled`.
 
 - [ ] Test `__tests__/account-delete.test.ts`: tutti i rami, l'ordine delle chiamate, revoca fallita
