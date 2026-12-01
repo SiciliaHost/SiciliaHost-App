@@ -297,6 +297,19 @@ Per le schermate lunghe: **scheda casa, Profilo, Guest Hub**.
 - Non è una griglia decorativa di riquadri tutti uguali: l'anteprima deve dire qualcosa. Una sezione
   senza dati si nasconde.
 
+### Named Rules
+**La regola delle eccezioni volute (vale sopra le guide di piattaforma di impeccable).** L'app è
+`adaptive`, quindi impeccable carica le guide iOS e Android; su questi punti **vince questo file**,
+per decisione del titolare e per identità di marca:
+- su iOS e Android **Karla** porta testo, etichette e controlli (non SF Pro né Roboto) e Bricolage
+  i titoli; la dimensione del testo di sistema si rispetta lo stesso;
+- le icone vengono **solo da `Icon`** (non SF Symbols né Material Symbols);
+- la **barra a pillola** sostituisce la barra a schede di sistema su entrambe le piattaforme, e il
+  suo vetro è voluto;
+- i colori sono i token qui sopra (niente colori di sistema, Dynamic Color o tema scuro nella v1).
+Tutto il resto delle guide (aree sicure, bersagli da dito, gesto Indietro, «riduci movimento»,
+controlli di sistema per interruttori e selettori) si segue.
+
 ## Do's and Don'ts
 
 ### Do:
