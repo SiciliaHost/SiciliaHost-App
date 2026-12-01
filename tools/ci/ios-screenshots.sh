@@ -78,6 +78,8 @@ shot 01-esplora
 # La schermata del cancello della fase 1, con il deep link.
 open_link dev/formati 02-formati-deeplink 15
 open_link dev/mappa 03-mappa 20
+open_link dev/hub 03b-hub 8
+open_link dev/barra 03c-barra 8
 open_link eventi 04-eventi 6
 open_link soggiorni 05-soggiorni 6
 open_link profilo 06-profilo 6

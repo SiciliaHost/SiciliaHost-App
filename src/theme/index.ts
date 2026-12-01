@@ -13,10 +13,12 @@ export const colors = {
   calcePuro: '#FFFDF7',
   sole: '#EBA83B',
   soleVelo: 'rgba(235, 168, 59, 0.35)',
+  soleScuro: '#8A5A0B', // il giallo leggibile come testo (avvisi)
   cielo: '#1C63C4',
   corallo: '#C9481F', // l'unico colore che significa «fai questo»: un solo invito per schermata
   coralloFondo: '#A63A18',
   verde: '#2F7A47',
+  verdeVelo: 'rgba(47, 122, 71, 0.14)', // cerchio delle icone nei riquadri
 } as const;
 
 export type ColorName = keyof typeof colors;
