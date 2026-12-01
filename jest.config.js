@@ -29,7 +29,11 @@ module.exports = {
     '^@/(.*)$': '<rootDir>/src/$1',
   },
   transformIgnorePatterns: [`node_modules/(?!(${ESM_PACKAGES.join('|')})(/|-|@))`],
-  testMatch: ['<rootDir>/__tests__/**/*.test.[jt]s?(x)'],
-  // I worktree delle aree stanno in .claude/worktrees/: verify nel checkout principale li ignora.
+  // Con <rootDir> nel glob un worktree sotto .claude/ non trovava nessun test (e jest usciva con 0):
+  // il glob è senza radice e le cartelle da saltare si escludono a parte.
+  testMatch: ['**/__tests__/**/*.test.[jt]s?(x)'],
+  // Nel checkout principale i worktree delle aree (<rootDir>/.claude/worktrees) restano fuori:
+  // altrimenti si eseguirebbero più volte, con le loro versioni dei file.
+  testPathIgnorePatterns: ['/node_modules/', '<rootDir>/.claude/', '<rootDir>/android/', '<rootDir>/ios/'],
   modulePathIgnorePatterns: ['<rootDir>/.claude/'],
 };
