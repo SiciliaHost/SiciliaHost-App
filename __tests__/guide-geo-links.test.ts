@@ -56,3 +56,17 @@ describe('indicazioni con i mezzi pubblici', () => {
     expect(transitUrl('android', { address: 'Via Roma 1' })).toContain('destination=Via%20Roma%201');
   });
 });
+
+describe('zona di «Bus e tram»', () => {
+  const { isInAmatArea, AIRPORT_PMO } = jest.requireActual('@/features/guide/transitZone') as typeof import('@/features/guide/transitZone');
+  it.each([
+    ['Quattro Canti', { lat: 38.1158, lng: 13.3615 }, true],
+    ['Mondello', { lat: 38.1797, lng: 13.3197 }, true],
+    ['Monreale', { lat: 38.0817, lng: 13.2889 }, true],
+    ['Cefalù', { lat: 38.0394, lng: 14.0219 }, false],
+    ['Erice', { lat: 38.0375, lng: 12.5875 }, false],
+    ['Segesta', { lat: 37.9414, lng: 12.8325 }, false],
+    ['aeroporto di Punta Raisi', AIRPORT_PMO, false],
+    ['coordinate non valide', { lat: Number.NaN, lng: 13.3 }, false],
+  ])('%s -> %s', (_name, point, expected) => expect(isInAmatArea(point)).toBe(expected));
+});
