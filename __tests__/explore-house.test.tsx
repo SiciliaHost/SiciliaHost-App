@@ -1,6 +1,11 @@
+import { renderHook } from '@testing-library/react-native';
+import { IntlProvider } from 'use-intl';
+
 // Area A: quali sezioni ha la scheda di una casa, cosa contengono, e le pagine di zona.
 import { capGuests, houseSections, languageNames, quickFacts, ruleGroups, sleepingPlan, stayPreview } from '@/features/explore/house';
-import { findZone, relatedZones } from '@/features/explore/zonePages';
+import { useZoneTexts } from '@/features/explore/useZoneTexts';
+import { findZone, relatedZones, zoneCopy, zoneLabel, zoneText } from '@/features/explore/zonePages';
+import { getMessages } from '@/i18n/messages';
 
 import { makeProperty } from './explore-fixtures';
 
@@ -171,5 +176,82 @@ describe('zone', () => {
   it('le altre zone cominciano dalla stessa città e non comprendono quella aperta', () => {
     const found = findZone(properties, 'palermo-politeama')!;
     expect(relatedZones(found.zones, found.zone).map((z) => z.slug)).toEqual(['palermo', 'palermo-kalsa', 'mondello']);
+  });
+});
+
+describe('testi delle zone: quelli scritti del sito, altrimenti i generici', () => {
+  const generic = { title: (place: string) => `Case vacanza · ${place}`, intro: (place: string) => `Case a ${place}.` };
+  const catalog = (messages: Record<string, string>) => ({
+    has: (key: string) => key in messages,
+    text: (key: string) => messages[key],
+  });
+  const kalsa = { slug: 'palermo-kalsa', parts: ['Palermo', 'Kalsa'], textKey: 'kalsa', propertyIds: ['k'] };
+  const noText = { slug: 'palermo-borgo-nuovo', parts: ['Palermo', 'Borgo Nuovo'], textKey: undefined, propertyIds: ['b'] };
+  const written = {
+    'zones.texts.kalsa.name': 'Kalsa',
+    'zones.texts.kalsa.title': 'Case vacanza alla Kalsa, Palermo',
+    'zones.texts.kalsa.intro': 'Il quartiere arabo sul mare.',
+  };
+
+  it('con il testo scritto usa nome, titolo e introduzione del sito', () => {
+    expect(zoneCopy(kalsa, catalog(written), generic)).toEqual({
+      name: 'Kalsa',
+      title: 'Case vacanza alla Kalsa, Palermo',
+      intro: 'Il quartiere arabo sul mare.',
+    });
+  });
+
+  it('senza il namespace (oggi) ripiega sui generici, col nome del luogo', () => {
+    expect(zoneCopy(kalsa, catalog({}), generic)).toEqual({
+      name: 'Kalsa, Palermo',
+      title: 'Case vacanza · Kalsa, Palermo',
+      intro: 'Case a Kalsa, Palermo.',
+    });
+  });
+
+  it('un testo a metà non si mescola con il generico', () => {
+    const { 'zones.texts.kalsa.intro': _intro, ...partial } = written;
+    expect(zoneCopy(kalsa, catalog(partial), generic).title).toBe('Case vacanza · Kalsa, Palermo');
+  });
+
+  it('una zona senza testo scritto resta generica anche con il namespace', () => {
+    expect(zoneCopy(noText, catalog(written), generic).title).toBe('Case vacanza · Borgo Nuovo, Palermo');
+  });
+
+  it('l’etichetta è il nome scritto o il luogo', () => {
+    expect(zoneLabel(kalsa, catalog(written))).toBe('Kalsa');
+    expect(zoneLabel(kalsa, catalog({}))).toBe('Kalsa, Palermo');
+  });
+
+  it('i titoli di sezione vengono da `zones.<chiave>` se esiste', () => {
+    expect(zoneText(catalog({ 'zones.otherZones': 'Altre zone (sito)' }), 'otherZones', () => 'Altre zone')).toBe('Altre zone (sito)');
+    expect(zoneText(catalog({}), 'otherZones', () => 'Altre zone')).toBe('Altre zone');
+  });
+});
+
+describe('testi delle zone con il catalogo vero', () => {
+  const wrapper = ({ children }: { children: React.ReactNode }) => (
+    <IntlProvider locale="it" messages={getMessages('it')}>
+      {children}
+    </IntlProvider>
+  );
+
+  it('oggi il sito non porta `zones`: l’hook dà i generici; quando arriverà, i suoi', async () => {
+    const zone = { slug: 'palermo-kalsa', parts: ['Palermo', 'Kalsa'], textKey: 'kalsa', propertyIds: ['k'] };
+    const { result } = await renderHook(() => useZoneTexts(), { wrapper });
+    expect(result.current.copy(zone).title).toBe('Case vacanza · Kalsa, Palermo');
+    expect(result.current.text('housesHeading')).toBe('Le case in questa zona');
+
+    const withZones = ({ children }: { children: React.ReactNode }) => (
+      <IntlProvider
+        locale="it"
+        messages={{ ...getMessages('it'), zones: { housesHeading: 'Case qui', texts: { kalsa: { name: 'Kalsa', title: 'Alla Kalsa', intro: 'Intro' } } } } as never}
+      >
+        {children}
+      </IntlProvider>
+    );
+    const later = await renderHook(() => useZoneTexts(), { wrapper: withZones });
+    expect(later.result.current.copy(zone)).toEqual({ name: 'Kalsa', title: 'Alla Kalsa', intro: 'Intro' });
+    expect(later.result.current.text('housesHeading')).toBe('Case qui');
   });
 });

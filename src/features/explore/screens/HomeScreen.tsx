@@ -14,6 +14,7 @@ import { zonesOf } from '../components/CatalogueSearchSheet';
 import { WhyBookHere } from '../components/WhyBookHere';
 import { ZoneLinks } from '../components/ZoneLinks';
 import { useCatalogue } from '../data';
+import { useZoneTexts } from '../useZoneTexts';
 import { useT } from '../i18n';
 import { casaHref, searchHref, zonaHref } from '../links';
 import { hasSearch, parseSearchQuery } from '../params';
@@ -27,7 +28,7 @@ export function HomeScreen() {
   const [searching, setSearching] = useState(false);
   const home = useT('home');
   const explore = useT('app.explore.search');
-  const zonesText = useT('app.explore.zones');
+  const texts = useZoneTexts();
 
   // Un link del sito con una ricerca («/it?zone=…») apre la home: la ricerca si passa ai
   // risultati una volta sola, e la home torna pulita.
@@ -70,8 +71,9 @@ export function HomeScreen() {
           ))}
           <ZoneLinks
             zones={buildZones(properties)}
-            title={zonesText('browseTitle')}
-            intro={zonesText('browseIntro')}
+            title={texts.text('browseTitle')}
+            intro={texts.text('browseIntro')}
+            label={texts.label}
             onPress={(slug) => router.push(zonaHref(slug))}
           />
           <WhyBookHere />

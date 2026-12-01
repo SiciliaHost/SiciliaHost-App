@@ -13,16 +13,18 @@ export interface ZoneLinksProps {
   title: string;
   intro?: string;
   onPress: (slug: string) => void;
+  /** Il nome breve di una zona (di norma `useZoneTexts().label`). */
+  label?: (zone: Zone) => string;
 }
 
-export function ZoneLinks({ zones, title, intro, onPress }: ZoneLinksProps) {
+export function ZoneLinks({ zones, title, intro, onPress, label = (zone) => zonePlace(zone.parts) }: ZoneLinksProps) {
   const t = useT('home');
   if (zones.length === 0) return null;
   return (
     <SectionTitle title={title} intro={intro}>
       <View style={styles.list}>
         {zones.map((zone) => {
-          const name = zonePlace(zone.parts);
+          const name = label(zone);
           const count = t('resultsCount', { count: zone.propertyIds.length });
           return (
             <PressableScale
