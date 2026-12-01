@@ -3,12 +3,11 @@ import { fireEvent, render, screen, userEvent, waitFor } from '@testing-library/
 import type { ReactNode } from 'react';
 import { Alert, Linking } from 'react-native';
 
-import { ApiError, getEventDetail, listEvents, sendSupportMessage, submitEventProposal } from '@/api';
+import { getEventDetail, listEvents, sendSupportMessage, submitEventProposal } from '@/api';
 import { useAuth } from '@/auth';
 import { ProposeEventScreen } from '@/features/events/forms/ProposeEventScreen';
 import { SupportScreen } from '@/features/events/forms/SupportScreen';
 import { EventDetailScreen } from '@/features/events/detail/EventDetailScreen';
-import { EventsScreen } from '@/features/events/list/EventsScreen';
 import { BecomeHostScreen, ExperiencesScreen, LegalScreen } from '@/features/events/info/InfoScreens';
 import { I18nProvider } from '@/i18n';
 
@@ -54,74 +53,6 @@ beforeEach(() => {
   jest.clearAllMocks();
   openURL.mockResolvedValue(undefined);
   auth.mockReturnValue({ user: null, loading: false, emailVerified: false, signOut: jest.fn(), refreshUser: jest.fn() } as never);
-});
-
-describe('elenco eventi', () => {
-  const list = [
-    makeEvent({ id: 'musica', title: { it: 'Concerto sul mare' }, genres: ['musica'], startAt: future(3), endAt: future(3, 23) }),
-    makeEvent({ id: 'mercato', title: { it: 'Mercatino di prova' }, genres: ['mercati'], startAt: future(5), endAt: future(5, 23) }),
-    makeEvent({ id: 'vecchio', title: { it: 'Evento passato' }, startAt: future(-9), endAt: future(-9, 23) }),
-  ];
-
-  it('titolo, filtri e schede; gli eventi finiti non ci sono', async () => {
-    events.mockResolvedValue(list);
-    await render(wrap(<EventsScreen />));
-    expect(await screen.findByText('Concerto sul mare')).toBeOnTheScreen();
-    expect(screen.getByTestId('route:(tabs)/eventi')).toBeOnTheScreen();
-    expect(screen.getByRole('header', { name: 'Eventi a Palermo' })).toBeOnTheScreen();
-    expect(screen.queryByText('Evento passato')).toBeNull();
-    // Solo i generi che hanno eventi.
-    expect(screen.getByRole('button', { name: 'Musica' })).toBeOnTheScreen();
-    expect(screen.queryByRole('button', { name: 'Teatro e spettacolo' })).toBeNull();
-    // Una sola chiamata: i filtri lavorano sul telefono.
-    expect(events).toHaveBeenCalledTimes(1);
-  });
-
-  it('il filtro per genere e quello «azzera»', async () => {
-    events.mockResolvedValue(list);
-    await render(wrap(<EventsScreen />));
-    await screen.findByText('Concerto sul mare');
-    await press('Mercati');
-    expect(screen.queryByText('Concerto sul mare')).toBeNull();
-    expect(screen.getByText('Mercatino di prova')).toBeOnTheScreen();
-    expect(screen.getByRole('button', { name: 'Mercati' })).toBeSelected();
-    await press('Tutti');
-    expect(screen.getByText('Concerto sul mare')).toBeOnTheScreen();
-    expect(events).toHaveBeenCalledTimes(1);
-  });
-
-  it('la ricerca senza risultati offre di azzerare i filtri', async () => {
-    events.mockResolvedValue(list);
-    await render(wrap(<EventsScreen />));
-    await screen.findByText('Concerto sul mare');
-    await userEvent.type(screen.getByLabelText('Cerca eventi'), 'introvabile');
-    expect(await screen.findByText('Nessun evento con questi filtri.')).toBeOnTheScreen();
-    await press('Azzera filtri');
-    expect(await screen.findByText('Concerto sul mare')).toBeOnTheScreen();
-  });
-
-  it('senza eventi invita a proporne uno', async () => {
-    events.mockResolvedValue([]);
-    await render(wrap(<EventsScreen />));
-    await press('Proponilo qui');
-    expect(mockPush).toHaveBeenCalledWith('/eventi/proponi');
-  });
-
-  it('una scheda porta al dettaglio', async () => {
-    events.mockResolvedValue(list);
-    await render(wrap(<EventsScreen />));
-    await userEvent.press(await screen.findByRole('button', { name: /^Concerto sul mare/ }));
-    expect(mockPush).toHaveBeenCalledWith('/eventi/musica');
-  });
-
-  it('errore con «riprova»; durante il caricamento il testID c’è', async () => {
-    events.mockRejectedValueOnce(new ApiError('network')).mockResolvedValueOnce(list);
-    await render(wrap(<EventsScreen />));
-    expect(screen.getByTestId('route:(tabs)/eventi')).toBeOnTheScreen();
-    expect(await screen.findByText('Connessione assente. Controlla la rete e riprova.')).toBeOnTheScreen();
-    await press('Riprova');
-    expect(await screen.findByText('Concerto sul mare')).toBeOnTheScreen();
-  });
 });
 
 describe('dettaglio evento', () => {

@@ -1,6 +1,8 @@
 {
-  "title": "Day trips",
-  "subtitle": "From Palermo, there and back in a day.",
+  "section": {
+    "title": "Where to go",
+    "description": "Half a day or a full day: the time is our suggestion, transport timetables are on the official sites."
+  },
   "filters": {
     "label": "Filter trips",
     "themeTitle": "What you are after",
@@ -24,7 +26,6 @@
     "emptyHint": "Try removing one."
   },
   "card": {
-    "distance": "About {km} km as the crow flies",
     "roadKm": "{km} km by road",
     "commitment": {
       "half": "Half a day",
@@ -42,10 +43,11 @@
     "linesLabel": "Lines {lines}",
     "noDuration": "Journey times and timetables: on the official site, because they change with the season.",
     "itinerariesIn": "Days that include it",
-    "verifiedOn": "Checked on {date}",
     "beachLink": "See the beach",
     "sources": "Sources",
-    "linkFailed": "I can’t open the link on this phone."
+    "showDetails": "What to see and how to get there",
+    "hideDetails": "Hide details",
+    "detailsHint": "What to see, public transport, car and official links"
   },
   "timings": {
     "cableCar": "Trapani–Erice cable car: {minutes}-minute ride",

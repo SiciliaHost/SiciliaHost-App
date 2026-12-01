@@ -1,6 +1,8 @@
 {
-  "title": "Excursions d’une journée",
-  "subtitle": "Au départ de Palerme, aller-retour dans la journée.",
+  "section": {
+    "title": "Où aller",
+    "description": "Demi-journée ou journée entière : la durée est notre conseil, les horaires sont sur les sites officiels."
+  },
   "filters": {
     "label": "Filtrer les excursions",
     "themeTitle": "Ce que vous cherchez",
@@ -24,7 +26,6 @@
     "emptyHint": "Essayez d’en retirer un."
   },
   "card": {
-    "distance": "Environ {km} km à vol d’oiseau",
     "roadKm": "{km} km par la route",
     "commitment": {
       "half": "Demi-journée",
@@ -42,10 +43,11 @@
     "linesLabel": "Lignes {lines}",
     "noDuration": "Durées et horaires : sur le site officiel, car ils changent selon la saison.",
     "itinerariesIn": "Journées qui l’incluent",
-    "verifiedOn": "Données vérifiées le {date}",
     "beachLink": "Voir la plage",
     "sources": "Sources",
-    "linkFailed": "Impossible d’ouvrir le lien sur ce téléphone."
+    "showDetails": "À voir et comment y aller",
+    "hideDetails": "Masquer les détails",
+    "detailsHint": "À voir, transports, voiture et liens officiels"
   },
   "timings": {
     "cableCar": "Téléphérique Trapani–Erice : {minutes} minutes de trajet",

@@ -50,7 +50,7 @@ describe('cataloghi', () => {
     expect(Object.keys(siteIt)).not.toContain('app');
     const app = (getMessages('it') as any).app;
     expect(Object.keys(app).sort()).toEqual([...APP_AREAS].sort());
-    expect(APP_AREAS).toEqual(expect.arrayContaining(['core', 'explore', 'booking', 'account', 'events', 'guideSpiagge', 'guideGite']));
+    expect(APP_AREAS).toEqual(['core', 'explore', 'booking', 'account', 'events', 'guide']);
   });
 
   it.each(APP_AREAS)('%s: ogni chiave di en/fr/pl esiste anche in italiano', (area) => {

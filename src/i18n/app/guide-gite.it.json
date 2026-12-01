@@ -1,6 +1,8 @@
 {
-  "title": "Gite in un giorno",
-  "subtitle": "Da Palermo, andata e ritorno in giornata.",
+  "section": {
+    "title": "Dove andare",
+    "description": "Mezza giornata o giornata intera: il tempo è un nostro consiglio, gli orari dei mezzi stanno sui siti ufficiali."
+  },
   "filters": {
     "label": "Filtra le gite",
     "themeTitle": "Che cosa cerchi",
@@ -24,7 +26,6 @@
     "emptyHint": "Prova a toglierne uno."
   },
   "card": {
-    "distance": "Circa {km} km in linea d’aria",
     "roadKm": "{km} km su strada",
     "commitment": {
       "half": "Mezza giornata",
@@ -42,10 +43,11 @@
     "linesLabel": "Linee {lines}",
     "noDuration": "Durata e orari dei mezzi: li trovi sul sito, perché cambiano di stagione in stagione.",
     "itinerariesIn": "Giornate che la comprendono",
-    "verifiedOn": "Dati controllati il {date}",
     "beachLink": "Vedi la spiaggia",
     "sources": "Fonti",
-    "linkFailed": "Non riesco ad aprire il link su questo telefono."
+    "showDetails": "Cosa vedere e come arrivare",
+    "hideDetails": "Nascondi i dettagli",
+    "detailsHint": "Cosa vedere, mezzi, auto e link ufficiali"
   },
   "timings": {
     "cableCar": "Funivia Trapani–Erice: {minutes} minuti di corsa",

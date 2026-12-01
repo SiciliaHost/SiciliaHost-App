@@ -1,6 +1,8 @@
 {
-  "title": "Beaches",
-  "subtitle": "Where to swim near Palermo and further out.",
+  "section": {
+    "title": "Beach by beach",
+    "description": "Shore, how to get there and where to check times. Distances are as the crow flies."
+  },
   "filters": {
     "label": "Filter beaches",
     "groundTitle": "Shore",
@@ -21,7 +23,6 @@
     "emptyHint": "Try removing one."
   },
   "card": {
-    "distance": "About {km} km as the crow flies",
     "roadKm": "{km} km by road",
     "fullDay": "Needs a full day",
     "reserve": "Nature reserve"
@@ -34,9 +35,9 @@
     "noPublic": "The sources we read list no public transport here: you will need a car.",
     "linesLabel": "Lines {lines}",
     "fullDayNote": "Plan a full day: it is about {km} km from Palermo as the crow flies, and the road is longer. The Maps app gives the exact time; we do not estimate it.",
-    "verifiedOn": "Checked on {date}",
     "sources": "Sources",
-    "linkFailed": "I can’t open the link on this phone."
+    "hideHowTo": "Hide how to get there",
+    "howToHint": "Public transport, car and official links"
   },
   "transit": {
     "modes": {

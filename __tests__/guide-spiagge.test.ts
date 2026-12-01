@@ -1,5 +1,6 @@
 import { IntlMessageFormat } from 'intl-messageformat';
 
+import { distanceKm } from '@/features/guide/geo';
 import {
   BEACHES,
   BEACH_IDS,
@@ -9,12 +10,11 @@ import {
   listBeaches,
   matchesFilters,
   roundKm,
-  straightKm,
-  straightKmFromPalermo,
+    straightKmFromPalermo,
   toggleGround,
   ZINGARO,
-} from '@/features/guide/spiagge';
-import type { SourceRef } from '@/features/guide/spiagge';
+} from '@/features/guide/worlds/spiagge/domain';
+import type { SourceRef } from '@/features/guide/worlds/spiagge/domain';
 import itMsgs from '@/i18n/app/guide-spiagge.it.json';
 import enMsgs from '@/i18n/app/guide-spiagge.en.json';
 import frMsgs from '@/i18n/app/guide-spiagge.fr.json';
@@ -76,7 +76,7 @@ describe('Spiagge — dati', () => {
   });
 
   it('le coordinate stanno nella Sicilia occidentale', () => {
-    for (const { coord } of BEACHES) {
+    for (const { coordinates: coord } of BEACHES) {
       expect(coord.lat).toBeGreaterThan(37.7);
       expect(coord.lat).toBeLessThan(38.4);
       expect(coord.lng).toBeGreaterThan(12.5);
@@ -87,7 +87,7 @@ describe('Spiagge — dati', () => {
   it('Mondello (punto scritto a mano) sta a 6-10 km dal centro di Palermo', () => {
     const mondello = BEACHES.find((b) => b.id === 'mondello')!;
     expect(mondello.coordManual).toBe(true);
-    const km = straightKmFromPalermo(mondello.coord);
+    const km = straightKmFromPalermo(mondello.coordinates);
     expect(km).toBeGreaterThan(6);
     expect(km).toBeLessThan(10);
   });
@@ -95,12 +95,12 @@ describe('Spiagge — dati', () => {
   it('la distanza su strada, quando c\'è, non è minore della linea d\'aria', () => {
     for (const beach of BEACHES) {
       if (!beach.roadKm) continue;
-      expect(beach.roadKm.km).toBeGreaterThanOrEqual(straightKmFromPalermo(beach.coord) - 1);
+      expect(beach.roadKm.km).toBeGreaterThanOrEqual(straightKmFromPalermo(beach.coordinates) - 1);
     }
   });
 
   it('haversine: 1 grado di latitudine ≈ 111 km', () => {
-    expect(straightKm({ lat: 38, lng: 13 }, { lat: 39, lng: 13 })).toBeCloseTo(111.2, 0);
+    expect(distanceKm({ lat: 38, lng: 13 }, { lat: 39, lng: 13 })).toBeCloseTo(111.2, 0);
   });
 
   it('roundKm arrotonda senza far sparire le distanze piccole', () => {
@@ -124,7 +124,7 @@ describe('Spiagge — filtri', () => {
   });
 
   it('è ordinata dalla più vicina a Palermo', () => {
-    const km = listBeaches().map((v) => straightKmFromPalermo(v.beach.coord));
+    const km = listBeaches().map((v) => straightKmFromPalermo(v.beach.coordinates));
     expect(km).toEqual([...km].sort((a, b) => a - b));
     expect(listBeaches()[0].beach.id).toBe('mondello');
   });

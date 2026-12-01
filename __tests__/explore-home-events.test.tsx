@@ -66,6 +66,18 @@ beforeEach(() => {
 });
 
 describe('Home con gli eventi in primo piano', () => {
+  it('la Guida di Palermo sta dopo le prime due case, prima degli eventi, e apre il suo mondo', async () => {
+    await renderRouter('./src/app', { initialUrl: '/' });
+    expect(await screen.findByTestId('home-discover')).toBeOnTheScreen();
+    expect(screen.getByRole('header', { name: 'Discover Palermo' })).toBeOnTheScreen();
+    expect(screen.getByTestId('guide-tiles')).toBeOnTheScreen();
+    const order = ['search-pill', 'property-card:uno', 'property-card:due', 'home-discover', 'home-events', 'property-card:tre'];
+    await screen.findByTestId('home-events');
+    expect(testIdsInOrder(order)).toEqual(order);
+    await userEvent.press(screen.getByTestId('guide-tile:cibo'));
+    await waitFor(() => expect(screen).toHavePathname('/guida/cibo'));
+  });
+
   it('lo slider sta dopo le prime due case e il titolo è in testa alla sezione', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     expect(await screen.findByTestId('home-events')).toBeOnTheScreen();

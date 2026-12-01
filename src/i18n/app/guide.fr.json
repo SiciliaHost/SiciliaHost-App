@@ -1,0 +1,66 @@
+{
+  "title": "Guide de Palerme",
+  "intro": "Tout ce qu'il faut à l'arrivée, de l'aéroport aux numéros utiles.",
+  "tiles": {
+    "aeroporto": {
+      "title": "Depuis l'aéroport",
+      "subtitle": "Bus, train, taxi et navette"
+    },
+    "spiagge": {
+      "title": "Plages",
+      "subtitle": "La mer de Palerme, plage par plage"
+    },
+    "cibo": {
+      "title": "Street food et marchés",
+      "subtitle": "Arancine, panelle, Ballarò"
+    },
+    "musei": {
+      "title": "Musées et monuments",
+      "subtitle": "Palais, églises, chapelles"
+    },
+    "gite": {
+      "title": "Excursions d'une journée",
+      "subtitle": "Cefalù, Monreale, Ségeste"
+    },
+    "numeri": {
+      "title": "Numéros utiles",
+      "subtitle": "112, médecin de garde, pharmacies"
+    }
+  },
+  "common": {
+    "openNow": "Ouvert maintenant",
+    "openUntil": "Ouvert jusqu'à {time}",
+    "openAlways": "Ouvert 24 h sur 24",
+    "closedNow": "Fermé actuellement",
+    "reopensToday": "Fermé · ouvre aujourd'hui à {time}",
+    "reopensTomorrow": "Fermé · ouvre demain à {time}",
+    "reopensOn": "Fermé · ouvre {day} à {time}",
+    "map": "Ouvrir dans Plans",
+    "call": "Appeler",
+    "website": "Site officiel",
+    "fromCenter": "{distance} du centre",
+    "fromHome": "{distance} du logement",
+    "source": "Source",
+    "verifiedOn": "vérifié le {date}",
+    "callTitle": "Appeler {name} ?",
+    "callBody": "Le téléphone s'ouvre avec le numéro {number}.",
+    "callAction": "Appeler",
+    "cancel": "Annuler",
+    "openFailed": "Impossible d'ouvrir le lien sur ce téléphone.",
+    "officialHours": "Horaires sur le site officiel",
+    "comingTitle": "Bientôt disponible",
+    "comingBody": "Nous préparons cette section : elle reviendra bientôt avec des informations vérifiées.",
+    "backToGuide": "Retour au guide",
+    "sources": "Sources et vérifications",
+    "sourcesNote": "Chaque information indique sa source officielle et la date de la dernière vérification. Horaires et prix peuvent changer : en cas de doute, le site officiel fait foi.",
+    "weekday": {
+      "mon": "lundi",
+      "tue": "mardi",
+      "wed": "mercredi",
+      "thu": "jeudi",
+      "fri": "vendredi",
+      "sat": "samedi",
+      "sun": "dimanche"
+    }
+  }
+}

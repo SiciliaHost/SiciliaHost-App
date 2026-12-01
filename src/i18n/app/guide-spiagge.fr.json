@@ -1,6 +1,8 @@
 {
-  "title": "Plages",
-  "subtitle": "Où se baigner près de Palerme et au-delà.",
+  "section": {
+    "title": "Plage par plage",
+    "description": "Fond, comment y aller et où vérifier les horaires. Les distances sont à vol d’oiseau."
+  },
   "filters": {
     "label": "Filtrer les plages",
     "groundTitle": "Fond",
@@ -21,7 +23,6 @@
     "emptyHint": "Essayez d’en retirer un."
   },
   "card": {
-    "distance": "Environ {km} km à vol d’oiseau",
     "roadKm": "{km} km par la route",
     "fullDay": "Prévoir une journée",
     "reserve": "Réserve naturelle"
@@ -34,9 +35,9 @@
     "noPublic": "Les sources que nous avons lues n’indiquent aucun transport en commun : il faut une voiture.",
     "linesLabel": "Lignes {lines}",
     "fullDayNote": "Prévoyez une journée : c’est à environ {km} km de Palerme à vol d’oiseau, et la route est plus longue. L’appli Plans donne le temps exact ; nous ne l’estimons pas.",
-    "verifiedOn": "Données vérifiées le {date}",
     "sources": "Sources",
-    "linkFailed": "Impossible d’ouvrir le lien sur ce téléphone."
+    "hideHowTo": "Masquer comment y aller",
+    "howToHint": "Transports en commun, voiture et liens officiels"
   },
   "transit": {
     "modes": {

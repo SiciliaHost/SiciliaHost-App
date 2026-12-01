@@ -1,0 +1,1 @@
+export { AeroportoScreen } from './AeroportoScreen';

@@ -1,6 +1,8 @@
 {
-  "title": "Plaże",
-  "subtitle": "Gdzie się wykąpać w pobliżu Palermo i dalej.",
+  "section": {
+    "title": "Plaża po plaży",
+    "description": "Dno, jak dojechać i gdzie sprawdzić rozkłady. Odległości są w linii prostej."
+  },
   "filters": {
     "label": "Filtruj plaże",
     "groundTitle": "Dno i brzeg",
@@ -21,7 +23,6 @@
     "emptyHint": "Spróbuj jeden zdjąć."
   },
   "card": {
-    "distance": "Około {km} km w linii prostej",
     "roadKm": "{km} km drogą",
     "fullDay": "Potrzeba całego dnia",
     "reserve": "Rezerwat przyrody"
@@ -34,9 +35,9 @@
     "noPublic": "Źródła, które przeczytaliśmy, nie podają tu transportu publicznego: jedzie się samochodem.",
     "linesLabel": "Linie {lines}",
     "fullDayNote": "Zaplanuj cały dzień: w linii prostej to około {km} km od Palermo, a droga jest dłuższa. Dokładny czas poda aplikacja Mapy; my go nie szacujemy.",
-    "verifiedOn": "Dane sprawdzone {date}",
     "sources": "Źródła",
-    "linkFailed": "Nie mogę otworzyć linku na tym telefonie."
+    "hideHowTo": "Ukryj dojazd",
+    "howToHint": "Transport publiczny, samochód i oficjalne linki"
   },
   "transit": {
     "modes": {

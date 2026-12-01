@@ -1,6 +1,8 @@
 {
-  "title": "Wycieczki jednodniowe",
-  "subtitle": "Z Palermo, tam i z powrotem w jeden dzień.",
+  "section": {
+    "title": "Dokąd pojechać",
+    "description": "Pół dnia lub cały dzień: czas to nasza rada, rozkłady są na stronach oficjalnych."
+  },
   "filters": {
     "label": "Filtruj wycieczki",
     "themeTitle": "Czego szukasz",
@@ -24,7 +26,6 @@
     "emptyHint": "Spróbuj jeden zdjąć."
   },
   "card": {
-    "distance": "Około {km} km w linii prostej",
     "roadKm": "{km} km drogą",
     "commitment": {
       "half": "Pół dnia",
@@ -42,10 +43,11 @@
     "linesLabel": "Linie {lines}",
     "noDuration": "Czas przejazdu i rozkłady: na stronie oficjalnej, bo zmieniają się z sezonem.",
     "itinerariesIn": "Dni, w których się pojawia",
-    "verifiedOn": "Dane sprawdzone {date}",
     "beachLink": "Zobacz plażę",
     "sources": "Źródła",
-    "linkFailed": "Nie mogę otworzyć linku na tym telefonie."
+    "showDetails": "Co zobaczyć i jak dojechać",
+    "hideDetails": "Ukryj szczegóły",
+    "detailsHint": "Co zobaczyć, transport, samochód i oficjalne linki"
   },
   "timings": {
     "cableCar": "Kolejka Trapani–Erice: przejazd {minutes} minut",

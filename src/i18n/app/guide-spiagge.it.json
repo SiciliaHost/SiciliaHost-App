@@ -1,6 +1,8 @@
 {
-  "title": "Spiagge",
-  "subtitle": "Dove fare il bagno vicino a Palermo e oltre.",
+  "section": {
+    "title": "Spiaggia per spiaggia",
+    "description": "Fondo, come arrivare e dove controllare gli orari. Le distanze sono in linea d’aria."
+  },
   "filters": {
     "label": "Filtra le spiagge",
     "groundTitle": "Fondo",
@@ -21,7 +23,6 @@
     "emptyHint": "Prova a toglierne uno."
   },
   "card": {
-    "distance": "Circa {km} km in linea d’aria",
     "roadKm": "{km} km su strada",
     "fullDay": "Ci vuole una giornata",
     "reserve": "Riserva naturale"
@@ -34,9 +35,9 @@
     "noPublic": "Le fonti che abbiamo letto non indicano mezzi pubblici: si va in auto.",
     "linesLabel": "Linee {lines}",
     "fullDayNote": "Qui serve una giornata: in linea d’aria sono circa {km} km da Palermo e la strada è più lunga. Il tempo esatto lo dice l’app Mappe, noi non lo stimiamo.",
-    "verifiedOn": "Dati controllati il {date}",
     "sources": "Fonti",
-    "linkFailed": "Non riesco ad aprire il link su questo telefono."
+    "hideHowTo": "Nascondi come arrivare",
+    "howToHint": "Mezzi pubblici, auto e link ufficiali"
   },
   "transit": {
     "modes": {

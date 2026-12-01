@@ -1,6 +1,7 @@
 import { IntlMessageFormat } from 'intl-messageformat';
 
-import { beachById, straightKm, straightKmFromPalermo, type SourceRef } from '@/features/guide/spiagge';
+import { distanceKm } from '@/features/guide/geo';
+import { beachById, straightKmFromPalermo, type SourceRef } from '@/features/guide/worlds/spiagge/domain';
 import {
   DAY_PARTS,
   ITINERARIES,
@@ -10,7 +11,7 @@ import {
   listTrips,
   resolveItineraries,
   tripById,
-} from '@/features/guide/gite';
+} from '@/features/guide/worlds/gite/domain';
 import itMsgs from '@/i18n/app/guide-gite.it.json';
 import enMsgs from '@/i18n/app/guide-gite.en.json';
 import frMsgs from '@/i18n/app/guide-gite.fr.json';
@@ -83,11 +84,11 @@ describe('Gite — dati', () => {
 
   it('le coordinate stanno nella Sicilia occidentale e la distanza su strada non è minore della linea d\'aria', () => {
     for (const trip of TRIPS) {
-      expect(trip.coord.lat).toBeGreaterThan(37.5);
-      expect(trip.coord.lat).toBeLessThan(38.4);
-      expect(trip.coord.lng).toBeGreaterThan(12.3);
-      expect(trip.coord.lng).toBeLessThan(14.2);
-      if (trip.roadKm) expect(trip.roadKm.km).toBeGreaterThanOrEqual(straightKmFromPalermo(trip.coord) - 1);
+      expect(trip.coordinates.lat).toBeGreaterThan(37.5);
+      expect(trip.coordinates.lat).toBeLessThan(38.4);
+      expect(trip.coordinates.lng).toBeGreaterThan(12.3);
+      expect(trip.coordinates.lng).toBeLessThan(14.2);
+      if (trip.roadKm) expect(trip.roadKm.km).toBeGreaterThanOrEqual(straightKmFromPalermo(trip.coordinates) - 1);
     }
     expect(tripById('trapani-saline')!.coordManual).toBe(true);
   });
@@ -122,7 +123,7 @@ describe('Gite — itinerari e filtri', () => {
     }
     const ovest = resolveItineraries().find((i) => i.id === 'ovest')!;
     expect(ovest.legKm).toBeGreaterThan(0);
-    expect(straightKm({ lat: 38, lng: 13 }, { lat: 38, lng: 13 })).toBe(0);
+    expect(distanceKm({ lat: 38, lng: 13 }, { lat: 38, lng: 13 })).toBe(0);
   });
 
   it('una giornata «intera» è l\'unica tappa, e mattina/pomeriggio vengono in coppia', () => {
@@ -137,7 +138,7 @@ describe('Gite — itinerari e filtri', () => {
     const all = listTrips();
     expect(all).toHaveLength(TRIPS.length);
     expect(all[0].trip.id).toBe('monreale');
-    const km = all.map((v) => straightKmFromPalermo(v.trip.coord));
+    const km = all.map((v) => straightKmFromPalermo(v.trip.coordinates));
     expect(km).toEqual([...km].sort((a, b) => a - b));
   });
 
