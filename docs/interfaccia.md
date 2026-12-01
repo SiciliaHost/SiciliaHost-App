@@ -113,8 +113,10 @@ schermata della scheda, oppure nelle `options` di `(tabs)/_layout.tsx`).
 
 ## Nei test
 
-`react-native-reanimated` è finto (`test-mocks/reanimated.js`: se si usa un'API in più, va aggiunta
-lì), come aptica e sfocatura (`jest.setup.ts`). Un test che monta `Hub` senza il router deve
+`react-native-reanimated` è finto (`test-mocks/reanimated.js`), come aptica e sfocatura
+(`jest.setup.ts`). **Le aree non modificano quei due file**: le API di Reanimated non elencate nei
+finti non fanno nulla invece di rompere; se un test ha bisogno di un comportamento preciso, lo
+finge nel proprio file di test con `jest.mock`. Un test che monta `Hub` senza il router deve
 fingere `useNavigation` e `useFocusEffect` di `expo-router` (vedi `__tests__/hub.test.tsx`).
 
 ## Prove
