@@ -42,6 +42,11 @@ describe('schermata Cibo di strada e mercati', () => {
     expect(statusOf('ballaro').getByText('Di solito animato la mattina')).toBeOnTheScreen();
   });
 
+  it('a Natale Ballarò dice che gli orari possono cambiare', async () => {
+    await render(wrap(<CiboScreen now={new Date('2026-12-25T11:00:00+01:00')} />));
+    expect(statusOf('ballaro').getByText('Giorno di festa: gli orari possono cambiare')).toBeOnTheScreen();
+  });
+
   it('i mercati non ufficiali avvertono che gli orari non sono ufficiali', async () => {
     await render(wrap(<CiboScreen now={TUESDAY} />));
     expect(screen.getAllByText('Orari non ufficiali: sul posto possono cambiare.')).toHaveLength(3);

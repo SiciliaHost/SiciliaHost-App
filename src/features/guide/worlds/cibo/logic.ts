@@ -2,7 +2,7 @@
 import { distanceKm } from '../../geo';
 import { openStatus, romeInstant } from '../../hours';
 import type { LatLng } from '../../model';
-import { addDays } from '../musei/calendar';
+import { addDays, needsTimetableRequest } from '../musei/calendar';
 
 import { DISH_BY_ID, DISHES, FOOD_WALK, MARKET_BY_ID } from './data';
 import type { DayPart, Dish, DishKind, Market } from './types';
@@ -13,12 +13,15 @@ export type MarketStatus =
   /** Orario ufficiale scritto e adesso è fuori. */
   | { state: 'closed'; next: { daysAhead: number; weekday: string; time: string } | null }
   /** La fonte dice solo «di solito»: nessun «aperto ora». */
-  | { state: 'usually'; parts: DayPart[] };
+  | { state: 'usually'; parts: DayPart[] }
+  /** Uno dei cinque giorni di festa per cui il Comune dice di chiedere l'orario: nessun «aperto ora». */
+  | { state: 'holiday' };
 
 export function marketStatus(market: Market, now: Date): MarketStatus {
-  const { weekday } = romeInstant(now);
+  const { weekday, date } = romeInstant(now);
   const fixed = market.hours.fixed;
   if (fixed && (fixed[weekday]?.length ?? 0) > 0) {
+    if (needsTimetableRequest(date)) return { state: 'holiday' };
     const status = openStatus(fixed, now);
     if (status.state === 'open') return { state: 'open', until: status.until ?? '24:00' };
     return { state: 'closed', next: status.next };

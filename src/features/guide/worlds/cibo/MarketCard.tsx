@@ -32,6 +32,8 @@ export function describeMarketStatus(status: MarketStatus, c: GuideTranslate, a:
       return { text: c('openUntil', { time: status.until }), tone: 'open', official: true };
     case 'closed':
       return { text: closedLabel(status.next as never, c), tone: 'closed', official: true };
+    case 'holiday':
+      return { text: a('markets.status.holiday'), tone: 'warn', official: true };
     case 'usually':
       return { text: status.parts.includes('afternoon') ? a('markets.status.usuallyMorningAfternoon') : a('markets.status.usuallyMorning'), tone: 'closed', official: false };
   }

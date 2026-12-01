@@ -27,6 +27,14 @@ describe('mercati', () => {
     expect(marketStatus(ballaro, at('2026-12-05T20:00:00+01:00'))).toMatchObject({ state: 'closed', next: { weekday: 'mon' } });
   });
 
+  it('nei giorni di festa del Comune Ballarò non dice «aperto»', () => {
+    for (const day of ['2026-12-25', '2027-01-01', '2026-08-15']) {
+      expect(marketStatus(MARKET_BY_ID.ballaro, at(`${day}T11:00:00+0${day === '2026-08-15' ? 2 : 1}:00`))).toEqual({ state: 'holiday' });
+    }
+    // Il giorno dopo l'orario è quello normale.
+    expect(marketStatus(MARKET_BY_ID.ballaro, at('2026-12-26T11:00:00+01:00')).state).toBe('open');
+  });
+
   it('di domenica Ballarò è «di solito la mattina», senza ora di chiusura inventata', () => {
     expect(marketStatus(MARKET_BY_ID.ballaro, at('2026-12-06T15:00:00+01:00'))).toEqual({ state: 'usually', parts: ['morning'] });
   });

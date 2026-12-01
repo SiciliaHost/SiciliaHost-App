@@ -72,12 +72,12 @@
   "places": {
     "palazzo-normanni": {
       "summary": "Résidence des rois normands, aujourd'hui siège de l'Assemblée régionale sicilienne. La chapelle Palatine, avec ses mosaïques dorées, est la partie la plus visitée.",
-      "hoursNote": "Les plages horaires sont les heures de dernière entrée. Chaque dimanche, la chapelle Palatine est fermée de 9h30 à 11h00 ; le mardi et le mercredi, les Appartements royaux ne se visitent pas. Fermé le 25 décembre et le 1er janvier. Les fermetures et avis du mois sont sur le site de la Fondation.",
+      "hoursNote": "Les plages horaires sont les heures de dernière entrée. Chaque dimanche, la chapelle Palatine est fermée de 9h30 à 11h00 ; en règle générale, les Appartements royaux ne se visitent pas le mardi et le mercredi. Fermé le 25 décembre et le 1er janvier. Les fermetures et avis du mois sont sur le site de la Fondation.",
       "priceNote": "Plein tarif 19 € du jeudi au lundi et les jours fériés ; mardi et mercredi 15,50 €. Tarifs réduits sur le site."
     },
     "cattedrale": {
       "summary": "La cathédrale de Palerme, où se superposent des styles de différentes époques. La Zone monumentale comprend le trésor, la crypte, les tombeaux royaux et les toits.",
-      "hoursNote": "Les horaires ci-dessus sont ceux de la cathédrale ; le dimanche, on la visite par plages et les offices peuvent limiter l'accès.",
+      "hoursNote": "Horaires de la cathédrale selon la liste de la Ville. Le dimanche, la Ville indique 12h00–13h00 et 16h00–17h30, alors que le site de la Cathédrale écrit 8h00–19h00 : en cas de doute, le site fait foi.",
       "priceNote": "Le billet de la Zone monumentale va de 1 à 18 € selon le parcours et s'achète sur le site de la Cathédrale.",
       "areas": {
         "monumentale": "Zone monumentale : trésor, crypte, tombeaux royaux et toits"

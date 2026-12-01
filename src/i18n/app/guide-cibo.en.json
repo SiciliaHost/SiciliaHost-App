@@ -7,7 +7,8 @@
     "status": {
       "usuallyMorning": "Usually lively in the morning",
       "usuallyMorningAfternoon": "Usually lively in the morning and afternoon",
-      "unofficial": "Unofficial hours: on the spot they may change."
+      "unofficial": "Unofficial hours: on the spot they may change.",
+      "holiday": "Public holiday: hours may change"
     },
     "about": {
       "ballaro": "The oldest of Palermo's markets, in the Albergheria district: fruit, vegetables, spices, meat and fish, plus street food from the stalls. The «abbanniate», the vendors' calls, are part of the place.",

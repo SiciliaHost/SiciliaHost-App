@@ -7,7 +7,8 @@
     "status": {
       "usuallyMorning": "Zwykle tętni życiem rano",
       "usuallyMorningAfternoon": "Zwykle tętni życiem rano i po południu",
-      "unofficial": "Godziny nieoficjalne: na miejscu mogą się zmienić."
+      "unofficial": "Godziny nieoficjalne: na miejscu mogą się zmienić.",
+      "holiday": "Święto: godziny mogą się zmienić"
     },
     "about": {
       "ballaro": "Najstarszy z targów Palermo, w dzielnicy Albergheria: owoce, warzywa, przyprawy, mięso i ryby oraz uliczne jedzenie ze straganów. Okrzyki sprzedawców, «abbanniate», są częścią tego miejsca.",

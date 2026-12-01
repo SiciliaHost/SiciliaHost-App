@@ -7,7 +7,8 @@
     "status": {
       "usuallyMorning": "En général animé le matin",
       "usuallyMorningAfternoon": "En général animé le matin et l'après-midi",
-      "unofficial": "Horaires non officiels : sur place, ils peuvent changer."
+      "unofficial": "Horaires non officiels : sur place, ils peuvent changer.",
+      "holiday": "Jour férié : les horaires peuvent changer"
     },
     "about": {
       "ballaro": "Le plus ancien des marchés de Palerme, dans le quartier de l'Albergheria : fruits, légumes, épices, viande et poisson, et de la street food aux étals. Les «abbanniate», les cris des vendeurs, font partie des lieux.",

@@ -7,7 +7,8 @@
     "status": {
       "usuallyMorning": "Di solito animato la mattina",
       "usuallyMorningAfternoon": "Di solito animato mattina e pomeriggio",
-      "unofficial": "Orari non ufficiali: sul posto possono cambiare."
+      "unofficial": "Orari non ufficiali: sul posto possono cambiare.",
+      "holiday": "Giorno di festa: gli orari possono cambiare"
     },
     "about": {
       "ballaro": "Il più antico dei mercati di Palermo, nel quartiere Albergheria: frutta, verdura, spezie, carne e pesce, e cibo di strada dai banchi. Le «abbanniate», i richiami dei venditori, fanno parte del posto.",
