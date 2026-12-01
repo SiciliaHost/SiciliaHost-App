@@ -114,7 +114,7 @@ describe('spazio sotto la barra', () => {
     await render(inside(<Screen testID="s" contentStyle={{ paddingBottom: 0 }} />));
     expect(paddingOf('screen-content')).toBe(tabBarInset(58, 34) + 12);
     // Il bordo inferiore è della barra: la SafeAreaView non lo somma una seconda volta.
-    expect(screen.getByTestId('s').props.edges).not.toHaveProperty('bottom', 'additive');
+    expect(screen.getByTestId('s').props.edges.bottom).toBe('off');
   });
 
   it('con lo scorrimento lo mette nel contenuto che scorre', async () => {
@@ -128,8 +128,9 @@ describe('spazio sotto la barra', () => {
     expect(paddingOf('screen-content')).toBe(24);
   });
 
-  it('fuori dalle schede non aggiunge nulla', async () => {
-    await render(<Screen />);
+  it('fuori dalle schede non aggiunge nulla e tiene il bordo inferiore', async () => {
+    await render(<Screen testID="s" />);
+    expect(screen.getByTestId('s').props.edges.bottom).toBe('additive');
     expect(paddingOf('screen-content')).toBe(24);
   });
 });
