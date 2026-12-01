@@ -45,5 +45,9 @@
     "summary": "Weather in Palermo: now {temperature} degrees, {sky}. Today low {min}, high {max}.",
     "dayLabel": "{day}: {sky}, low {min}, high {max}",
     "dayNoSky": "{day}: low {min}, high {max}"
+  },
+  "events": {
+    "title": "Featured events",
+    "all": "All events"
   }
 }

@@ -1,12 +1,13 @@
 // La scheda «Esplora»: ricerca a pillola, le case, «Case per zona» e perché prenotare qui. Senza
 // intestazione, come tutte le schede principali: le case stanno nel primo schermo.
 import { useLocalSearchParams, useRootNavigationState, useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { Fragment, useEffect, useState } from 'react';
 
 import { buildZones } from '@/site/zones';
 import { todayInRome } from '@/site/stay';
 import { AppText, EmptyState, ErrorState, LoadingState, Screen, TAB_EDGES } from '@/ui';
 
+import { FeaturedEventsSection } from '../components/FeaturedEventsSection';
 import { PropertyCard } from '../components/PropertyCard';
 import { SearchPill } from '../components/SearchPill';
 import { SearchSheet } from '../components/SearchSheet';
@@ -19,6 +20,10 @@ import { useZoneTexts } from '../useZoneTexts';
 import { useT } from '../i18n';
 import { casaHref, searchHref, zonaHref } from '../links';
 import { hasSearch, parseSearchQuery } from '../params';
+
+// Gli eventi in primo piano stanno dopo le prime due case: il primo schermo è della ricerca e delle
+// case, e sotto la piega l'ospite trova subito cosa succede in città.
+const EVENTS_AFTER = 2;
 
 export function HomeScreen() {
   const router = useRouter();
@@ -68,8 +73,11 @@ export function HomeScreen() {
           <AppText variant="small" color="ombra70">
             {home('resultsCount', { count: properties.length })}
           </AppText>
-          {properties.map((property) => (
-            <PropertyCard key={property.id} property={property} onDate={today} onPress={() => router.push(casaHref(property.id))} />
+          {properties.map((property, index) => (
+            <Fragment key={property.id}>
+              <PropertyCard property={property} onDate={today} onPress={() => router.push(casaHref(property.id))} />
+              {index === EVENTS_AFTER - 1 || (index === properties.length - 1 && properties.length < EVENTS_AFTER) ? <FeaturedEventsSection /> : null}
+            </Fragment>
           ))}
           <ZoneLinks
             zones={buildZones(properties)}

@@ -62,7 +62,9 @@ function testIdsInOrder(wanted: string[]): string[] {
 beforeEach(() => {
   mockWeather.mockReset();
   mockBackend.mockReset();
-  mockBackend.mockImplementation(async () => [makeProperty({ id: 'kalsa', title: { it: 'Casa alla Kalsa', en: 'Kalsa house' }, zone: 'Palermo — Kalsa' })]);
+  mockBackend.mockImplementation(async (path) =>
+    path.startsWith('/listEvents') ? [] : [makeProperty({ id: 'kalsa', title: { it: 'Casa alla Kalsa', en: 'Kalsa house' }, zone: 'Palermo — Kalsa' })]
+  );
 });
 
 describe('Home con il meteo', () => {

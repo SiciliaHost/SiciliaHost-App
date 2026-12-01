@@ -45,5 +45,9 @@
     "summary": "Météo à Palerme : {temperature} degrés actuellement, {sky}. Aujourd'hui minimum {min}, maximum {max}.",
     "dayLabel": "{day} : {sky}, minimum {min}, maximum {max}",
     "dayNoSky": "{day} : minimum {min}, maximum {max}"
+  },
+  "events": {
+    "title": "À la une",
+    "all": "Tous les événements"
   }
 }
