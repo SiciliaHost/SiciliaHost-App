@@ -3,10 +3,12 @@
 import { useLocalSearchParams, useRootNavigationState, useRouter } from 'expo-router';
 import { Fragment, useEffect, useState } from 'react';
 
+import { GuideTiles } from '@/features/guide';
 import { buildZones } from '@/site/zones';
 import { todayInRome } from '@/site/stay';
 import { AppText, EmptyState, ErrorState, LoadingState, Screen, TAB_EDGES } from '@/ui';
 
+import { DiscoverSection } from '../components/DiscoverSection';
 import { FeaturedEventsSection } from '../components/FeaturedEventsSection';
 import { PropertyCard } from '../components/PropertyCard';
 import { SearchPill } from '../components/SearchPill';
@@ -21,8 +23,8 @@ import { useT } from '../i18n';
 import { casaHref, searchHref, zonaHref } from '../links';
 import { hasSearch, parseSearchQuery } from '../params';
 
-// Gli eventi in primo piano stanno dopo le prime due case: il primo schermo è della ricerca e delle
-// case, e sotto la piega l'ospite trova subito cosa succede in città.
+// La Guida di Palermo e gli eventi in primo piano stanno dopo le prime due case: il primo schermo è
+// della ricerca e delle case, e a una scorrita l'ospite trova cosa fare e cosa succede in città.
 const EVENTS_AFTER = 2;
 
 export function HomeScreen() {
@@ -76,7 +78,14 @@ export function HomeScreen() {
           {properties.map((property, index) => (
             <Fragment key={property.id}>
               <PropertyCard property={property} onDate={today} onPress={() => router.push(casaHref(property.id))} />
-              {index === EVENTS_AFTER - 1 || (index === properties.length - 1 && properties.length < EVENTS_AFTER) ? <FeaturedEventsSection /> : null}
+              {index === EVENTS_AFTER - 1 || (index === properties.length - 1 && properties.length < EVENTS_AFTER) ? (
+                <>
+                  <DiscoverSection>
+                    <GuideTiles />
+                  </DiscoverSection>
+                  <FeaturedEventsSection />
+                </>
+              ) : null}
             </Fragment>
           ))}
           <ZoneLinks
