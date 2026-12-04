@@ -4,7 +4,7 @@
 import { ApiError } from '@/api/errors';
 
 import { isPublishedStale } from './logic';
-import type { ArrivalStop, Departure, DepartureOption, DeparturesResponse, FeedInfo, TransitRoute, TransitSource, TransitStop } from './types';
+import type { ArrivalStop, Departure, DepartureOption, DeparturesResponse, FeedInfo, OperatorNotice, TransitRoute, TransitSource, TransitStop } from './types';
 
 type Raw = Record<string, unknown>;
 
@@ -51,7 +51,27 @@ function parseDeparture(raw: unknown): Departure | null {
   const tripId = text(raw.tripId);
   if (time === null || !HH_MM.test(time) || epochMs === null || tripId === null) return null;
   const delayMin = finite(raw.delayMin);
-  return { time, epochMs, tripId, ...(raw.realtime === true && delayMin !== null ? { delayMin, realtime: true } : {}) };
+  return {
+    time,
+    epochMs,
+    tripId,
+    ...(raw.realtime === true && delayMin !== null ? { delayMin, realtime: true } : {}),
+    ...(raw.estimated === true ? { estimated: true } : {}),
+  };
+}
+
+/** Avvisi dell'operatore: testo obbligatorio, link solo https (si apre fuori dall'app). */
+function parseNotices(raw: unknown): OperatorNotice[] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  const notices: OperatorNotice[] = [];
+  for (const item of raw) {
+    if (!isObject(item)) continue;
+    const noticeText = text(item.text);
+    if (noticeText === null) continue;
+    const href = text(item.href);
+    notices.push({ text: noticeText, ...(href && /^https:\/\/[^\s]+$/i.test(href) ? { href } : {}) });
+  }
+  return notices.length > 0 ? notices : undefined;
 }
 
 function parsePath(raw: unknown): [number, number][] {
@@ -67,6 +87,11 @@ function parsePath(raw: unknown): [number, number][] {
   return points.length >= 2 ? points : [];
 }
 
+/** Fonte dell'opzione; una sconosciuta (o assente) vale AMAT, come i backend più vecchi. */
+function parseSource(raw: unknown): TransitSource {
+  return raw === 'trenitalia' || raw === 'here' ? raw : 'amat';
+}
+
 function parseOption(raw: unknown): DepartureOption | null {
   if (!isObject(raw)) return null;
   const stop = parseStop(raw.stop);
@@ -77,13 +102,14 @@ function parseOption(raw: unknown): DepartureOption | null {
     .filter((departure): departure is Departure => departure !== null)
     .sort((a, b) => a.epochMs - b.epochMs);
   return {
-    source: (raw.source === 'trenitalia' ? 'trenitalia' : 'amat') satisfies TransitSource,
+    source: parseSource(raw.source),
     stop,
     route,
     headsign: text(raw.headsign) ?? route.longName,
     departures,
     toStop: parseArrivalStop(raw.toStop),
     path: parsePath(raw.path),
+    ...(parseNotices(raw.attributions) ? { attributions: parseNotices(raw.attributions) } : {}),
   };
 }
 
@@ -105,7 +131,11 @@ function parseFeed(raw: unknown, now: number): FeedInfo | null {
 export function parseDeparturesResponse(raw: unknown, now: number = Date.now()): DeparturesResponse {
   if (!isObject(raw) || !Array.isArray(raw.options)) throw new ApiError('generic');
   const feeds = isObject(raw.feeds)
-    ? { amat: parseFeed(raw.feeds.amat, now) ?? undefined, trenitalia: parseFeed(raw.feeds.trenitalia, now) ?? undefined }
+    ? {
+        amat: parseFeed(raw.feeds.amat, now) ?? undefined,
+        trenitalia: parseFeed(raw.feeds.trenitalia, now) ?? undefined,
+        here: parseFeed(raw.feeds.here, now) ?? undefined,
+      }
     : undefined;
   const feed = parseFeed(raw.feed, now) ?? feeds?.amat;
   if (!feed) throw new ApiError('generic');

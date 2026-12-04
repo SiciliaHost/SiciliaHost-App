@@ -13,7 +13,8 @@ export function isInAmatArea({ lat, lng }: LatLng): boolean {
 
 /**
  * L'aeroporto Falcone-Borsellino (Punta Raisi), per la meta del pulsante nel mondo `aeroporto`.
- * Coordinate pubbliche del punto di riferimento dell'aeroporto (ICAO LICJ), arrotondate: servono solo a
- * indicare la meta alla funzione delle partenze, non a stimare tempi o prezzi.
+ * Il terminal passeggeri (fermata «Aeroporto» delle navette, la stazione è a ~500 m), non il punto di
+ * riferimento ICAO sulla pista: da lì nessuna fermata è raggiungibile a piedi e la funzione delle partenze
+ * non trova percorsi. Serve solo come meta, non per stimare tempi o prezzi.
  */
-export const AIRPORT_PMO: LatLng = { lat: 38.176, lng: 13.091 };
+export const AIRPORT_PMO: LatLng = { lat: 38.1861, lng: 13.1042 };

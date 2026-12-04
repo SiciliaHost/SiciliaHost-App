@@ -56,6 +56,11 @@ export function DepartureCard({ item, onOpen }: DepartureCardProps) {
             <AppText variant="small" color={reachable ? 'ombra70' : 'soleScuro'}>
               {relative ? relativeText(relative, t) : ' '}
             </AppText>
+            {departure.estimated ? (
+              <AppText variant="caption" color="ombra70" testID={`departure-estimated:${departure.tripId}`}>
+                {t('list.estimated')}
+              </AppText>
+            ) : null}
             {delay ? (
               <AppText variant="caption" color={delay.kind === 'late' ? 'coralloFondo' : 'verde'}>
                 {delayText(delay, t)}

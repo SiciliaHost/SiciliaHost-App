@@ -55,7 +55,8 @@
     "notice": "Scheduled times, not real time: the actual run may be late.",
     "outside": "This location is outside Palermo and AMAT times only cover the city. Pick a starting point in Palermo.",
     "loading": "Looking for the next departures…",
-    "train": "Train"
+    "train": "Train",
+    "estimated": "estimated time"
   },
   "time": {
     "now": "now",

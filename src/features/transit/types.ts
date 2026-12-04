@@ -34,6 +34,15 @@ export interface Departure {
   delayMin?: number;
   /** true: l'orario effettivo è noto (ritardo reale). Altrimenti l'orario è solo programmato. */
   realtime?: boolean;
+  /** true: orario stimato dalla frequenza della linea (HERE senza tabella orari): si mostra «circa». */
+  estimated?: boolean;
+}
+
+/** Un avviso dell'operatore (es. Trenitalia) che va mostrato per intero insieme al percorso. */
+export interface OperatorNotice {
+  text: string;
+  /** Solo https. */
+  href?: string;
 }
 
 export interface ArrivalStop extends TransitStop {
@@ -42,7 +51,7 @@ export interface ArrivalStop extends TransitStop {
 }
 
 /** Da dove arriva l'opzione. Senza indicazione è AMAT. */
-export type TransitSource = 'amat' | 'trenitalia';
+export type TransitSource = 'amat' | 'trenitalia' | 'here';
 
 export interface DepartureOption {
   source: TransitSource;
@@ -53,6 +62,8 @@ export interface DepartureOption {
   toStop?: ArrivalStop;
   /** [lat, lng] dalla fermata a `toStop`. */
   path: [number, number][];
+  /** Avvisi dell'operatore da mostrare con il percorso (HERE li chiede). */
+  attributions?: OperatorNotice[];
 }
 
 export interface FeedInfo {
@@ -69,7 +80,7 @@ export interface FeedInfo {
 export interface DeparturesResponse {
   feed: FeedInfo;
   /** Un feed per fonte; senza, vale `feed` per AMAT. */
-  feeds?: { amat?: FeedInfo; trenitalia?: FeedInfo };
+  feeds?: { amat?: FeedInfo; trenitalia?: FeedInfo; here?: FeedInfo };
   options: DepartureOption[];
   /** Le fonti dei dati («AMAT Palermo / Comune di Palermo», …): va mostrata per intero. */
   attribution: string;

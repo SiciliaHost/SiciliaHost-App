@@ -45,9 +45,11 @@ vista finale e anello fermo.
 - Il permesso si chiede solo dopo la spiegazione, quando l'utente apre la funzione.
 - **Regola dei due mesi** (titolare): se `feed.expired`, `feed.stale` o `publishedAt` è più vecchio di due mesi
   di calendario (ora di Roma; si ricalcola anche lato app se `stale` manca) gli orari AMAT non si mostrano.
-- **Fonti** (`option.source`: `amat` | `trenitalia`, `feeds?`): la regola vale per fonte; si mostrano le opzioni delle
-  fonti valide e si ripiega su Google Maps solo se non ne resta nessuna. Un'opzione senza `source` è AMAT; di
-  Trenitalia senza `feeds.trenitalia` non c'è motivo di scartarla. `route.type` può essere `train` (icona treno).
+- **Fonti** (`option.source`: `amat` | `trenitalia` | `here`, `feeds?`): la regola vale per fonte; si mostrano le opzioni delle
+  fonti valide e si ripiega su Google Maps solo se non ne resta nessuna. Un'opzione senza `source` (o con una fonte
+  sconosciuta) è AMAT; di Trenitalia senza `feeds.trenitalia` e di HERE senza `feeds.here` non c'è motivo di scartarla.
+  HERE (orari programmati, niente tempo reale) dà i treni e sostituisce AMAT quando gli orari del Comune sono scaduti:
+  per questo non segue lo stato di AMAT. `route.type` può essere `train` (icona treno).
 - **Tempo reale**: `delayMin` vale solo con `realtime: true`: si mostra «+N min» o «in orario» e «tra X minuti» si
   calcola sull'orario effettivo (programmato + ritardo). `attribution` può contenere più fonti: si mostra intera.
 - Errori della callable: `invalid-argument` = fuori Palermo (si invita a scegliere un altro punto);
