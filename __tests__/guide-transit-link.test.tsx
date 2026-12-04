@@ -51,6 +51,6 @@ describe('mondo aeroporto', () => {
   it('ha «Bus e tram» con meta l’aeroporto', async () => {
     await render(wrap(<AeroportoScreen />));
     await userEvent.press(screen.getByTestId('airport-amat'));
-    expect(mockPush).toHaveBeenCalledWith({ pathname: '/guida/partenze', params: { name: 'Aeroporto di Palermo', lat: '38.176', lng: '13.091' } });
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/guida/partenze', params: { name: 'Aeroporto di Palermo', lat: '38.1861', lng: '13.1042' } });
   });
 });
