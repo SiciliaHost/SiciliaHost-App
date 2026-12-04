@@ -55,7 +55,8 @@
     "notice": "Godziny z rozkładu, nie w czasie rzeczywistym: prawdziwy kurs może się spóźnić.",
     "outside": "Ta lokalizacja jest poza Palermo, a rozkłady AMAT obejmują tylko miasto. Wybierz punkt startu w Palermo.",
     "loading": "Szukam najbliższych odjazdów…",
-    "train": "Pociąg"
+    "train": "Pociąg",
+    "estimated": "czas szacunkowy"
   },
   "time": {
     "now": "teraz",

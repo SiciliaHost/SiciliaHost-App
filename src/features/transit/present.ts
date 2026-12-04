@@ -30,7 +30,7 @@ export function delayText(delay: ShownDeparture['delay'], t: TransitTranslate, l
 /** L'etichetta di un orario per i lettori di schermo (con il ritardo, se è noto). */
 export function departureLabel(option: DepartureOption, departure: Departure, relative: Relative, t: TransitTranslate, delay: ShownDeparture['delay'] = null): string {
   const values = { line: lineName(option, t), headsign: headsignText(option, t), time: departure.time };
-  const when = [relativeText(relative, t, true), delayText(delay, t, true)].filter(Boolean).join(', ');
+  const when = [relativeText(relative, t, true), delayText(delay, t, true), departure.estimated ? t('list.estimated') : ''].filter(Boolean).join(', ');
   return when ? t('time.departureLabel', { ...values, relative: when }) : t('time.departureLabelFar', values);
 }
 

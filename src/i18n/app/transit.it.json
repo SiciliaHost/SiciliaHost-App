@@ -55,7 +55,8 @@
     "notice": "Orari programmati, non in tempo reale: la corsa vera può avere ritardi.",
     "outside": "Questa posizione è fuori Palermo e gli orari AMAT coprono solo la città. Scegli un punto di partenza a Palermo.",
     "loading": "Cerco le prossime partenze…",
-    "train": "Treno"
+    "train": "Treno",
+    "estimated": "orario stimato"
   },
   "time": {
     "now": "ora",

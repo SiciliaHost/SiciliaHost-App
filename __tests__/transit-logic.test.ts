@@ -320,6 +320,20 @@ describe('più fonti e tempo reale', () => {
     expect(usableOptions(bare, NOW).map((o) => o.source)).toEqual(['here']);
   });
 
+  it('legge gli orari stimati e gli avvisi dell’operatore (link solo https)', () => {
+    const raw = rawResponse() as Record<string, unknown>;
+    const option = {
+      ...train(),
+      source: 'here',
+      departures: [{ time: '14:05', epochMs: minutes(5), tripId: 'h1', estimated: true }, { time: '14:20', epochMs: minutes(20), tripId: 'h2', estimated: 'sì' }],
+      attributions: [{ text: 'Trenitalia', href: 'https://www.trenitalia.com' }, { text: 'Altro', href: 'javascript:alert(1)' }, { href: 'https://x.it' }, 'testo'],
+    };
+    const [parsed] = parseDeparturesResponse({ ...raw, options: [option] }, NOW).options;
+    expect(parsed.departures.map((d) => d.estimated)).toEqual([true, undefined]);
+    expect(parsed.attributions).toEqual([{ text: 'Trenitalia', href: 'https://www.trenitalia.com' }, { text: 'Altro' }]);
+    expect(parseDeparturesResponse({ ...raw, options: [{ ...option, attributions: [] }] }, NOW).options[0].attributions).toBeUndefined();
+  });
+
   it('`feeds.amat` basta anche senza `feed`', () => {
     const raw = rawResponse() as Record<string, unknown>;
     const { feed } = raw as { feed: object };

@@ -55,7 +55,8 @@
     "notice": "Horaires théoriques, pas en temps réel : le passage réel peut avoir du retard.",
     "outside": "Cette position est hors de Palerme et les horaires AMAT ne couvrent que la ville. Choisissez un départ à Palerme.",
     "loading": "Recherche des prochains départs…",
-    "train": "Train"
+    "train": "Train",
+    "estimated": "horaire estimé"
   },
   "time": {
     "now": "maintenant",

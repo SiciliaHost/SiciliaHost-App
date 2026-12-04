@@ -34,6 +34,15 @@ export interface Departure {
   delayMin?: number;
   /** true: l'orario effettivo è noto (ritardo reale). Altrimenti l'orario è solo programmato. */
   realtime?: boolean;
+  /** true: orario stimato dalla frequenza della linea (HERE senza tabella orari): si mostra «circa». */
+  estimated?: boolean;
+}
+
+/** Un avviso dell'operatore (es. Trenitalia) che va mostrato per intero insieme al percorso. */
+export interface OperatorNotice {
+  text: string;
+  /** Solo https. */
+  href?: string;
 }
 
 export interface ArrivalStop extends TransitStop {
@@ -53,6 +62,8 @@ export interface DepartureOption {
   toStop?: ArrivalStop;
   /** [lat, lng] dalla fermata a `toStop`. */
   path: [number, number][];
+  /** Avvisi dell'operatore da mostrare con il percorso (HERE li chiede). */
+  attributions?: OperatorNotice[];
 }
 
 export interface FeedInfo {

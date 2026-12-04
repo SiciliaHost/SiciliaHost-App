@@ -2,7 +2,7 @@
 // scelta di un punto di partenza. Sono `Modal` (non rotte): i dati non stanno in un URL e il
 // tasto Indietro di Android le chiude (`onRequestClose`).
 import { useState, type ReactNode } from 'react';
-import { Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
+import { Linking, Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useReducedMotion } from 'react-native-reanimated';
 import { initialWindowMetrics, SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
@@ -90,6 +90,20 @@ export function RouteSheet({ option, departure, destination, route, attribution,
         <AppText variant="small" color="ombra70" testID="transit-attribution-sheet">
           {attribution}
         </AppText>
+        {/* Avvisi dell'operatore (HERE chiede di mostrarli interi con il percorso); il link si apre fuori. */}
+        {option.attributions?.map((notice, index) =>
+          notice.href ? (
+            <Pressable key={index} accessibilityRole="link" onPress={() => void Linking.openURL(notice.href!).catch(() => undefined)} testID={`transit-notice:${index}`}>
+              <AppText variant="small" color="ombra70" style={styles.noticeLink}>
+                {notice.text}
+              </AppText>
+            </Pressable>
+          ) : (
+            <AppText key={index} variant="small" color="ombra70" testID={`transit-notice:${index}`}>
+              {notice.text}
+            </AppText>
+          ),
+        )}
       </ScrollView>
     </Sheet>
   );
@@ -120,6 +134,7 @@ export function PickSheet({ center, onConfirm, onClose }: PickSheetProps) {
 }
 
 const styles = StyleSheet.create({
+  noticeLink: { textDecorationLine: 'underline', minHeight: touch.min },
   sheet: { flex: 1, backgroundColor: colors.calce },
   bar: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingLeft: spacing.gutter, paddingRight: spacing.sm, minHeight: touch.button },
   barTitle: { flex: 1 },

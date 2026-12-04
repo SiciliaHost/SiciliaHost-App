@@ -4,7 +4,7 @@
 import { ApiError } from '@/api/errors';
 
 import { isPublishedStale } from './logic';
-import type { ArrivalStop, Departure, DepartureOption, DeparturesResponse, FeedInfo, TransitRoute, TransitSource, TransitStop } from './types';
+import type { ArrivalStop, Departure, DepartureOption, DeparturesResponse, FeedInfo, OperatorNotice, TransitRoute, TransitSource, TransitStop } from './types';
 
 type Raw = Record<string, unknown>;
 
@@ -51,7 +51,27 @@ function parseDeparture(raw: unknown): Departure | null {
   const tripId = text(raw.tripId);
   if (time === null || !HH_MM.test(time) || epochMs === null || tripId === null) return null;
   const delayMin = finite(raw.delayMin);
-  return { time, epochMs, tripId, ...(raw.realtime === true && delayMin !== null ? { delayMin, realtime: true } : {}) };
+  return {
+    time,
+    epochMs,
+    tripId,
+    ...(raw.realtime === true && delayMin !== null ? { delayMin, realtime: true } : {}),
+    ...(raw.estimated === true ? { estimated: true } : {}),
+  };
+}
+
+/** Avvisi dell'operatore: testo obbligatorio, link solo https (si apre fuori dall'app). */
+function parseNotices(raw: unknown): OperatorNotice[] | undefined {
+  if (!Array.isArray(raw)) return undefined;
+  const notices: OperatorNotice[] = [];
+  for (const item of raw) {
+    if (!isObject(item)) continue;
+    const noticeText = text(item.text);
+    if (noticeText === null) continue;
+    const href = text(item.href);
+    notices.push({ text: noticeText, ...(href && /^https:\/\/[^\s]+$/i.test(href) ? { href } : {}) });
+  }
+  return notices.length > 0 ? notices : undefined;
 }
 
 function parsePath(raw: unknown): [number, number][] {
@@ -89,6 +109,7 @@ function parseOption(raw: unknown): DepartureOption | null {
     departures,
     toStop: parseArrivalStop(raw.toStop),
     path: parsePath(raw.path),
+    ...(parseNotices(raw.attributions) ? { attributions: parseNotices(raw.attributions) } : {}),
   };
 }
 
