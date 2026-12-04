@@ -42,7 +42,7 @@ export interface ArrivalStop extends TransitStop {
 }
 
 /** Da dove arriva l'opzione. Senza indicazione è AMAT. */
-export type TransitSource = 'amat' | 'trenitalia';
+export type TransitSource = 'amat' | 'trenitalia' | 'here';
 
 export interface DepartureOption {
   source: TransitSource;
@@ -69,7 +69,7 @@ export interface FeedInfo {
 export interface DeparturesResponse {
   feed: FeedInfo;
   /** Un feed per fonte; senza, vale `feed` per AMAT. */
-  feeds?: { amat?: FeedInfo; trenitalia?: FeedInfo };
+  feeds?: { amat?: FeedInfo; trenitalia?: FeedInfo; here?: FeedInfo };
   options: DepartureOption[];
   /** Le fonti dei dati («AMAT Palermo / Comune di Palermo», …): va mostrata per intero. */
   attribution: string;

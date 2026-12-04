@@ -306,6 +306,20 @@ describe('più fonti e tempo reale', () => {
     expect(usableOptions(expiredAmat, NOW).map((o) => o.source)).toEqual(['trenitalia']);
   });
 
+  it('HERE sostituisce AMAT scaduto: le sue opzioni restano, quelle AMAT no', () => {
+    const raw = rawResponse() as Record<string, unknown>;
+    const expired = { version: 'amat-old', validFrom: '', validTo: '', expired: true, stale: false };
+    const here = { version: 'here', validFrom: '2026-12-04', validTo: '2026-12-04', expired: false, stale: false, publishedAt: '2026-12-04' };
+    const bus = { ...train(), source: 'here', route: { id: 'h-101', shortName: '101', longName: 'Stazione Centrale - Stadio', type: 'bus', color: 'E30613' }, departures: [{ time: '14:05', epochMs: minutes(5), tripId: 'h1' }] };
+    const response = parseDeparturesResponse({ ...raw, feed: expired, feeds: { amat: expired, here }, options: [...(raw.options as unknown[]), bus], attribution: 'AMAT Palermo / Comune di Palermo · HERE' }, NOW);
+    expect(response.feeds?.here?.version).toBe('here');
+    expect(usableOptions(response, NOW).map((o) => o.source + o.route.shortName)).toEqual(['here101']);
+    // Senza `feeds.here` non c'è motivo di scartarla; una fonte sconosciuta invece vale AMAT.
+    const bare = parseDeparturesResponse({ ...raw, feed: expired, options: [bus, { ...bus, source: 'moovit' }] }, NOW);
+    expect(bare.options.map((o) => o.source)).toEqual(['here', 'amat']);
+    expect(usableOptions(bare, NOW).map((o) => o.source)).toEqual(['here']);
+  });
+
   it('`feeds.amat` basta anche senza `feed`', () => {
     const raw = rawResponse() as Record<string, unknown>;
     const { feed } = raw as { feed: object };

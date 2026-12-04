@@ -67,6 +67,11 @@ function parsePath(raw: unknown): [number, number][] {
   return points.length >= 2 ? points : [];
 }
 
+/** Fonte dell'opzione; una sconosciuta (o assente) vale AMAT, come i backend più vecchi. */
+function parseSource(raw: unknown): TransitSource {
+  return raw === 'trenitalia' || raw === 'here' ? raw : 'amat';
+}
+
 function parseOption(raw: unknown): DepartureOption | null {
   if (!isObject(raw)) return null;
   const stop = parseStop(raw.stop);
@@ -77,7 +82,7 @@ function parseOption(raw: unknown): DepartureOption | null {
     .filter((departure): departure is Departure => departure !== null)
     .sort((a, b) => a.epochMs - b.epochMs);
   return {
-    source: (raw.source === 'trenitalia' ? 'trenitalia' : 'amat') satisfies TransitSource,
+    source: parseSource(raw.source),
     stop,
     route,
     headsign: text(raw.headsign) ?? route.longName,
@@ -105,7 +110,11 @@ function parseFeed(raw: unknown, now: number): FeedInfo | null {
 export function parseDeparturesResponse(raw: unknown, now: number = Date.now()): DeparturesResponse {
   if (!isObject(raw) || !Array.isArray(raw.options)) throw new ApiError('generic');
   const feeds = isObject(raw.feeds)
-    ? { amat: parseFeed(raw.feeds.amat, now) ?? undefined, trenitalia: parseFeed(raw.feeds.trenitalia, now) ?? undefined }
+    ? {
+        amat: parseFeed(raw.feeds.amat, now) ?? undefined,
+        trenitalia: parseFeed(raw.feeds.trenitalia, now) ?? undefined,
+        here: parseFeed(raw.feeds.here, now) ?? undefined,
+      }
     : undefined;
   const feed = parseFeed(raw.feed, now) ?? feeds?.amat;
   if (!feed) throw new ApiError('generic');

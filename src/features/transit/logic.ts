@@ -173,9 +173,13 @@ export function isPublishedStale(publishedAt: string | undefined, now: number): 
 /** Un feed non è utilizzabile se è scaduto o troppo vecchio (anche se il backend non l'ha ancora segnato). */
 export const feedUnusable = (feed: FeedInfo, now: number): boolean => feed.expired || feed.stale || isPublishedStale(feed.publishedAt, now);
 
-/** Il feed di una fonte. Per Trenitalia, senza informazioni, nessun motivo di scartarla. */
+/**
+ * Il feed di una fonte. Per Trenitalia e HERE, senza informazioni, nessun motivo di scartarla: HERE in particolare
+ * sostituisce AMAT quando gli orari del Comune sono scaduti, quindi non deve seguire lo stato di AMAT.
+ */
 export function feedOf(response: DeparturesResponse, source: TransitSource): FeedInfo | null {
   if (source === 'trenitalia') return response.feeds?.trenitalia ?? null;
+  if (source === 'here') return response.feeds?.here ?? null;
   return response.feeds?.amat ?? response.feed;
 }
 
