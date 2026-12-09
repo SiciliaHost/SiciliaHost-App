@@ -39,19 +39,8 @@
       "snow": "Snow",
       "thunder": "Thunderstorm"
     },
-    "range": "Low {min}° · High {max}°",
-    "place": "Palermo · {sky}",
     "attribution": "Data: MET Norway",
     "summary": "Weather in Palermo: now {temperature} degrees, {sky}. Today low {min}, high {max}.",
-    "summaryNow": "Weather in Palermo: now {temperature} degrees, {sky}.",
-    "dayLabel": "{day}: {sky}, low {min}, high {max}",
-    "dayNoSky": "{day}: low {min}, high {max}"
-  },
-  "events": {
-    "title": "Featured events",
-    "all": "All events"
-  },
-  "discover": {
-    "title": "Discover Palermo"
+    "summaryNow": "Weather in Palermo: now {temperature} degrees, {sky}."
   }
 }

@@ -79,6 +79,8 @@ open_link() {
 
 xcrun simctl launch "$UDID" "$BUNDLE"
 sleep 30
+# La home nuova: ricerca con il meteo, megamenù (Eventi e Soggiorni) e le case in due colonne.
+# La barra ha cinque voci: Esplora · Palermo · Eventi · Soggiorni · Profilo.
 alive 01-esplora
 shot 01-esplora
 
@@ -104,9 +106,10 @@ open_link diventa-host 16-diventa-host 5
 # Codice inventato: deve mostrare «codice non trovato», non un errore grezzo.
 open_link guest/CODICEFINTO0 17-guest-codice-errato 12
 
-# Guida di Palermo: i sei pulsanti e i sottomondi; le partenze AMAT verso Mondello (senza posizione:
-# la schermata spiega e chiede il permesso solo al tocco).
-open_link guida 18-guida 6
+# Scheda «Palermo» (la Guida di Palermo nella barra, aperta con il deep link `guida`): i sei
+# pulsanti e i sottomondi; le partenze AMAT verso Mondello (senza posizione: la schermata spiega e
+# chiede il permesso solo al tocco).
+open_link guida 18-palermo 6
 open_link guida/aeroporto 19-guida-aeroporto 6
 open_link guida/spiagge 20-guida-spiagge 6
 open_link guida/cibo 21-guida-cibo 6

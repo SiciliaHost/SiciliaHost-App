@@ -1,31 +1,30 @@
-// La scheda «Esplora»: ricerca a pillola, le case, «Case per zona» e perché prenotare qui. Senza
-// intestazione, come tutte le schede principali: le case stanno nel primo schermo.
+// La scheda «Esplora»: ricerca a pillola con il meteo ridotto a icona e gradi, il megamenù (Eventi e
+// Soggiorni) e le case in colonne. Niente titolo né testi da sito: le case sono il primo schermo. La
+// Guida di Palermo è la scheda «Palermo»; gli eventi in evidenza stanno nella scheda Eventi.
 import { useLocalSearchParams, useRootNavigationState, useRouter } from 'expo-router';
-import { Fragment, useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
+import { useTranslations } from 'use-intl';
 
-import { GuideTiles } from '@/features/guide';
-import { buildZones } from '@/site/zones';
+import { spacing } from '@/theme';
 import { todayInRome } from '@/site/stay';
-import { AppText, EmptyState, ErrorState, LoadingState, Screen, TAB_EDGES } from '@/ui';
+import { EmptyState, ErrorState, Screen, Skeleton, TAB_EDGES } from '@/ui';
 
-import { DiscoverSection } from '../components/DiscoverSection';
-import { FeaturedEventsSection } from '../components/FeaturedEventsSection';
+import { MegaMenu } from '../components/MegaMenu';
 import { PropertyCard } from '../components/PropertyCard';
 import { SearchPill } from '../components/SearchPill';
 import { SearchSheet } from '../components/SearchSheet';
 import { zonesOf } from '../components/CatalogueSearchSheet';
-import { WeatherStrip } from '../components/WeatherStrip';
-import { WhyBookHere } from '../components/WhyBookHere';
-import { ZoneLinks } from '../components/ZoneLinks';
+import { WeatherChip, WeatherCredit } from '../components/WeatherChip';
 import { useCatalogue } from '../data';
-import { useZoneTexts } from '../useZoneTexts';
+import { columnWidth, HOME_GAP, HOME_ROW_GAP, houseColumns } from '../homeLayout';
 import { useT } from '../i18n';
-import { casaHref, searchHref, zonaHref } from '../links';
+import { casaHref, searchHref } from '../links';
 import { hasSearch, parseSearchQuery } from '../params';
+import { useWeather } from '../weather/useWeather';
 
-// La Guida di Palermo e gli eventi in primo piano stanno dopo le prime due case: il primo schermo è
-// della ricerca e delle case, e a una scorrita l'ospite trova cosa fare e cosa succede in città.
-const EVENTS_AFTER = 2;
+// Le case che si vedono mentre carica: due file.
+const SKELETONS = 4;
 
 export function HomeScreen() {
   const router = useRouter();
@@ -34,9 +33,10 @@ export function HomeScreen() {
   const today = todayInRome();
   const catalogue = useCatalogue();
   const [searching, setSearching] = useState(false);
-  const home = useT('home');
   const explore = useT('app.explore.search');
-  const texts = useZoneTexts();
+  const window = useWindowDimensions();
+  const weather = useWeather();
+  const [measured, setMeasured] = useState(0);
 
   // Un link del sito con una ricerca («/it?zone=…») apre la home: la ricerca si passa ai
   // risultati una volta sola, e la home torna pulita.
@@ -58,46 +58,35 @@ export function HomeScreen() {
   }, [incomingHref, ready, router]);
 
   const properties = catalogue.status === 'ready' ? catalogue.data : [];
+  // Colonne dalla larghezza vera del contenitore (anche su un pannello del Fold): una sola con i
+  // caratteri grandi o su uno schermo stretto, mai nomi tagliati.
+  const available = measured || window.width - spacing.gutter * 2;
+  const columns = houseColumns(available, window.fontScale, window.width);
+  const width = columnWidth(available, columns);
 
   return (
     <Screen testID="route:(tabs)/index" edges={TAB_EDGES} scroll>
-      <AppText variant="title" accessibilityRole="header">
-        {home('title')}
-      </AppText>
-      <SearchPill query={{}} onPress={() => setSearching(true)} />
-      <WeatherStrip />
+      <View style={styles.top}>
+        <View style={styles.search}>
+          <SearchPill query={{}} onPress={() => setSearching(true)} />
+        </View>
+        <View style={styles.weather}>
+          <WeatherChip state={weather} />
+        </View>
+      </View>
+      <MegaMenu />
 
-      {catalogue.status === 'loading' ? <LoadingState rows={2} /> : null}
+      <View testID="home-houses" style={styles.grid} onLayout={(event) => setMeasured(Math.floor(event.nativeEvent.layout.width))}>
+        {catalogue.status === 'loading' ? <HouseSkeletons width={width} /> : null}
+        {properties.map((property) => (
+          <View key={property.id} testID={`home-house:${property.id}`} style={{ width }}>
+            <PropertyCard tile property={property} onDate={today} onPress={() => router.push(casaHref(property.id))} />
+          </View>
+        ))}
+      </View>
       {catalogue.status === 'error' ? <ErrorState error={catalogue.error} onRetry={catalogue.retry} /> : null}
       {catalogue.status === 'ready' && properties.length === 0 ? <EmptyState title={explore('noResultsTitle')} /> : null}
-      {properties.length > 0 ? (
-        <>
-          <AppText variant="small" color="ombra70">
-            {home('resultsCount', { count: properties.length })}
-          </AppText>
-          {properties.map((property, index) => (
-            <Fragment key={property.id}>
-              <PropertyCard property={property} onDate={today} onPress={() => router.push(casaHref(property.id))} />
-              {index === EVENTS_AFTER - 1 || (index === properties.length - 1 && properties.length < EVENTS_AFTER) ? (
-                <>
-                  <DiscoverSection>
-                    <GuideTiles />
-                  </DiscoverSection>
-                  <FeaturedEventsSection />
-                </>
-              ) : null}
-            </Fragment>
-          ))}
-          <ZoneLinks
-            zones={buildZones(properties)}
-            title={texts.text('browseTitle')}
-            intro={texts.text('browseIntro')}
-            label={texts.label}
-            onPress={(slug) => router.push(zonaHref(slug))}
-          />
-          <WhyBookHere />
-        </>
-      ) : null}
+      <WeatherCredit state={weather} />
 
       {searching ? (
         <SearchSheet
@@ -114,3 +103,34 @@ export function HomeScreen() {
     </Screen>
   );
 }
+
+function HouseSkeletons({ width }: { width: number }) {
+  const t = useTranslations('app.core.common' as never) as (key: string) => string;
+  return (
+    <>
+      {Array.from({ length: SKELETONS }, (_, index) => (
+        <View
+          key={index}
+          accessible={index === 0}
+          accessibilityRole={index === 0 ? 'progressbar' : undefined}
+          accessibilityLabel={index === 0 ? t('loading') : undefined}
+          importantForAccessibility={index === 0 ? undefined : 'no-hide-descendants'}
+          style={[styles.skeleton, { width }]}
+        >
+          <Skeleton aspectRatio={4 / 3} round={14} />
+          <Skeleton width="70%" height={18} />
+          <Skeleton width="45%" height={14} />
+        </View>
+      ))}
+    </>
+  );
+}
+
+const styles = StyleSheet.create({
+  // Ricerca e meteo sulla stessa riga; con i caratteri grandi il meteo va a capo, a destra.
+  top: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.sm, rowGap: spacing.xs },
+  search: { flexGrow: 1, flexShrink: 1, flexBasis: 200 },
+  weather: { marginLeft: 'auto' },
+  grid: { flexDirection: 'row', flexWrap: 'wrap', columnGap: HOME_GAP, rowGap: HOME_ROW_GAP, marginTop: spacing.sm },
+  skeleton: { gap: spacing.sm },
+});

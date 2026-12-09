@@ -1,5 +1,5 @@
 {
-  "tabs": { "explore": "Explorer", "events": "Événements", "stays": "Séjours", "profile": "Profil" },
+  "tabs": { "explore": "Explorer", "guide": "Palerme", "events": "Événements", "stays": "Séjours", "profile": "Profil" },
   "common": { "retry": "Réessayer", "back": "Retour", "close": "Fermer", "loading": "Chargement" },
   "map": { "label": "Carte", "zoomIn": "Zoom avant", "zoomOut": "Zoom arrière" },
   "errorTitle": "Un problème est survenu",

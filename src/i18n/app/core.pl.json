@@ -1,5 +1,5 @@
 {
-  "tabs": { "explore": "Odkrywaj", "events": "Wydarzenia", "stays": "Pobyty", "profile": "Profil" },
+  "tabs": { "explore": "Odkrywaj", "guide": "Palermo", "events": "Wydarzenia", "stays": "Pobyty", "profile": "Profil" },
   "common": { "retry": "Spróbuj ponownie", "back": "Wstecz", "close": "Zamknij", "loading": "Ładowanie" },
   "map": { "label": "Mapa", "zoomIn": "Przybliż", "zoomOut": "Oddal" },
   "errorTitle": "Coś poszło nie tak",

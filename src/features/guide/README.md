@@ -3,10 +3,10 @@
 Sei sottomondi per i turisti, ognuno una schermata a sé con funzioni sue: **Dall'aeroporto**
 (`aeroporto`), **Spiagge** (`spiagge`), **Cibo di strada e mercati** (`cibo`), **Musei e monumenti**
 (`musei`), **Gite in un giorno** (`gite`), **Numeri utili** (`numeri`). Rotte sottili in
-`src/app/guida/<mondo>.tsx`; l'elenco a tutta pagina è `/guida`. Tutto si importa da
+`src/app/guida/<mondo>.tsx`; l'elenco è la scheda «Palermo» della barra (`src/app/(tabs)/guida.tsx`, `GuideTabScreen`), che sta a `/guida`. Tutto si importa da
 `@/features/guide`.
 
-## Per la home: `GuideTiles`
+## `GuideTiles` (la scheda «Palermo»)
 
 ```tsx
 import { GuideTiles } from '@/features/guide';

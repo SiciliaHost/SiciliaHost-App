@@ -39,19 +39,8 @@
       "snow": "Neige",
       "thunder": "Orage"
     },
-    "range": "Min {min}° · Max {max}°",
-    "place": "Palerme · {sky}",
     "attribution": "Données : MET Norway",
     "summary": "Météo à Palerme : {temperature} degrés actuellement, {sky}. Aujourd'hui minimum {min}, maximum {max}.",
-    "summaryNow": "Météo à Palerme : {temperature} degrés actuellement, {sky}.",
-    "dayLabel": "{day} : {sky}, minimum {min}, maximum {max}",
-    "dayNoSky": "{day} : minimum {min}, maximum {max}"
-  },
-  "events": {
-    "title": "À la une",
-    "all": "Tous les événements"
-  },
-  "discover": {
-    "title": "Découvrir Palerme"
+    "summaryNow": "Météo à Palerme : {temperature} degrés actuellement, {sky}."
   }
 }

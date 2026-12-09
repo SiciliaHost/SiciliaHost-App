@@ -1,6 +1,6 @@
 // I sei pulsanti grandi della Guida di Palermo: ognuno è una tavola disegnata del suo mondo con la
-// fascia del titolo sotto. Il tocco apre `/guida/<mondo>`. Si mette dove serve (la home, la rotta
-// `/guida`): da sola non ha titolo né margini, li decide chi la ospita.
+// fascia del titolo sotto. Il tocco apre `/guida/<mondo>`. Si mette dove serve (la scheda
+// «Palermo», `/guida`): da sola non ha titolo né margini, li decide chi la ospita.
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, useWindowDimensions, View, type StyleProp, type ViewStyle } from 'react-native';

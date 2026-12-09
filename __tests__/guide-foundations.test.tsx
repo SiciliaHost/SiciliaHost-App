@@ -111,17 +111,17 @@ describe('GuideWorld', () => {
 });
 
 describe('rotte della Guida', () => {
-  it.each([['/guida', 'guida/index'], ...GUIDE_WORLD_IDS.map((w) => [`/guida/${w}`, `guida/${w}`])])('%s apre %s', async (path, file) => {
+  it.each([['/guida', '(tabs)/guida'], ...GUIDE_WORLD_IDS.map((w) => [`/guida/${w}`, `guida/${w}`])])('%s apre %s', async (path, file) => {
     await renderRouter('./src/app', { initialUrl: path });
     expect(await screen.findByTestId(`route:${file}`)).toBeOnTheScreen();
   });
   it('il pulsante della Guida apre il mondo e la freccia indietro riporta all’elenco', async () => {
     await renderRouter('./src/app', { initialUrl: '/guida' });
-    await screen.findByTestId('route:guida/index');
+    await screen.findByTestId('route:(tabs)/guida');
     await userEvent.press(screen.getByTestId('guide-tile:spiagge'));
     expect(await screen.findByTestId('route:guida/spiagge')).toBeOnTheScreen();
     await userEvent.press(screen.getByRole('button', { name: /^(Indietro|Back)$/ }));
-    expect(await screen.findByTestId('route:guida/index')).toBeOnTheScreen();
+    expect(await screen.findByTestId('route:(tabs)/guida')).toBeOnTheScreen();
   });
 });
 

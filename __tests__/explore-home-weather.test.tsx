@@ -1,4 +1,5 @@
-// La home con il meteo: la fascia sta sotto la ricerca e sopra le case, e non blocca mai la home.
+// La home con il meteo: un chip accanto alla ricerca (icona e gradi), sopra le case, che non blocca
+// mai la home. L’attribuzione a MET Norway sta in fondo, solo se il meteo c’è.
 import { renderRouter, screen } from 'expo-router/testing-library';
 
 import type { Forecast } from '@/features/explore/weather/forecast';
@@ -68,7 +69,7 @@ beforeEach(() => {
 });
 
 describe('Home con il meteo', () => {
-  it('la fascia sta tra la ricerca e le case', async () => {
+  it('il chip sta dopo la ricerca e prima delle case, con la temperatura', async () => {
     mockWeather.mockResolvedValue(FORECAST);
     await renderRouter('./src/app', { initialUrl: '/' });
     const weather = await screen.findByTestId('weather');
@@ -77,6 +78,19 @@ describe('Home con il meteo', () => {
     expect(order).toEqual(['search-pill', 'weather', 'property-card:kalsa']);
     expect(weather).toBeOnTheScreen();
     expect(card).toBeOnTheScreen();
+    expect(screen.getByText('21°')).toBeOnTheScreen();
+    // Niente scheda: né minime e massime a vista né i giorni dopo.
+    expect(screen.queryByText(/Min 14|Max 22/)).toBeNull();
+    expect(String(weather.props.accessibilityLabel)).toBe('Weather in Palermo: now 21 degrees, Clear. Today low 14, high 22.');
+  });
+
+  it('l’attribuzione è in fondo alla home, dopo le case', async () => {
+    mockWeather.mockResolvedValue(FORECAST);
+    await renderRouter('./src/app', { initialUrl: '/' });
+    await screen.findByTestId('weather');
+    await screen.findByTestId('property-card:kalsa');
+    expect(screen.getByText('Data: MET Norway')).toBeOnTheScreen();
+    expect(testIdsInOrder(['property-card:kalsa', 'weather-credit'])).toEqual(['property-card:kalsa', 'weather-credit']);
   });
 
   it('senza meteo la home mostra comunque le case, senza errori', async () => {
@@ -84,6 +98,7 @@ describe('Home con il meteo', () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
     expect(screen.queryByTestId('weather')).toBeNull();
+    expect(screen.queryByTestId('weather-credit')).toBeNull();
     expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
   });
 

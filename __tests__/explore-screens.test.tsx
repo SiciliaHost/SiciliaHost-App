@@ -83,25 +83,22 @@ const render = (url: string) => renderRouter('./src/app', { initialUrl: url });
 const press = (name: string | RegExp) => userEvent.press(screen.getByRole('button', { name }));
 
 describe('Home', () => {
-  it('mostra le case, il prezzo da «a notte» e le zone', async () => {
+  it('mostra le case con il prezzo da «a notte», senza testi da sito né righe di dettaglio', async () => {
     await render('/');
     expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
     expect(screen.getByTestId('property-card:mondello')).toBeOnTheScreen();
-    expect(screen.getByText('Holiday homes and apartments in Palermo and beyond')).toBeOnTheScreen();
-    expect(screen.getByRole('button', { name: /^Kalsa, 1 home available/ })).toBeOnTheScreen();
     expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
+    // Titolo, «N case», «Case per zona» e «Perché prenotare qui» non sono più nella home.
+    expect(screen.queryByText('Holiday homes and apartments in Palermo and beyond')).toBeNull();
+    expect(screen.queryByRole('header')).toBeNull();
+    expect(screen.queryByRole('button', { name: /^Kalsa, 1 home available/ })).toBeNull();
+    expect(screen.queryByText(/Why book/i)).toBeNull();
   });
 
   it('una casa apre la sua scheda', async () => {
     await render('/');
     await userEvent.press(await screen.findByTestId('property-card:kalsa'));
     await waitFor(() => expect(screen).toHavePathname('/casa/kalsa'));
-  });
-
-  it('una zona apre la sua pagina', async () => {
-    await render('/');
-    await press(/^Mondello, 1 home available/);
-    await waitFor(() => expect(screen).toHavePathname('/zona/mondello'));
   });
 
   it('un link del sito con una ricerca passa ai risultati e lascia la home pulita', async () => {

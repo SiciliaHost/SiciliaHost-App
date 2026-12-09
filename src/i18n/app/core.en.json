@@ -1,5 +1,5 @@
 {
-  "tabs": { "explore": "Explore", "events": "Events", "stays": "Stays", "profile": "Profile" },
+  "tabs": { "explore": "Explore", "guide": "Palermo", "events": "Events", "stays": "Stays", "profile": "Profile" },
   "common": { "retry": "Try again", "back": "Back", "close": "Close", "loading": "Loading" },
   "map": { "label": "Map", "zoomIn": "Zoom in", "zoomOut": "Zoom out" },
   "errorTitle": "Something went wrong",
