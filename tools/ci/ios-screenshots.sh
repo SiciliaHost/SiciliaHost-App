@@ -118,6 +118,9 @@ open_link guida/cibo 21-guida-cibo 6
 open_link guida/musei 22-guida-musei 6
 open_link guida/gite 23-guida-gite 6
 open_link guida/numeri 24-guida-numeri 6
+open_link guida/luoghi 24b-guida-luoghi 10
+open_link guida/percorsi 24c-guida-percorsi 6
+open_link guida/giornata 24d-guida-giornata 6
 open_link "guida/partenze?name=Mondello&lat=38.2006&lng=13.3221" 25-partenze-amat 10
 
 # Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche

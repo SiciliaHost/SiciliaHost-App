@@ -1,9 +1,10 @@
 // La scheda «Palermo»: la Guida di Palermo con i sei pulsanti a tutta pagina. Sta nella barra, quindi
 // senza intestazione (il titolo è nella pagina); `/guida` e `siciliahost://guida` aprono questa scheda,
-// i sei mondi restano `/guida/<mondo>`.
+// i sei mondi restano `/guida/<mondo>`. Sotto, le porte al catalogo, ai percorsi e a «La tua giornata».
 import { AppText, Screen, TAB_EDGES } from '@/ui';
 
 import { useGuideT } from '../useT';
+import { GuideShortcuts } from './GuideShortcuts';
 import { GuideTiles } from './GuideTiles';
 
 export function GuideTabScreen() {
@@ -15,6 +16,7 @@ export function GuideTabScreen() {
       </AppText>
       <AppText color="ombra70">{t('intro')}</AppText>
       <GuideTiles />
+      <GuideShortcuts />
     </Screen>
   );
 }

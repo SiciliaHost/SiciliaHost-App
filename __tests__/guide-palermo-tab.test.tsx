@@ -48,6 +48,18 @@ describe('scheda Palermo', () => {
     expect(screen.getByRole('header', { name: /Palermo/ })).toBeOnTheScreen();
   });
 
+  it.each([
+    ['catalog', 'route:guida/luoghi', '/guida/luoghi'],
+    ['routes', 'route:guida/percorsi', '/guida/percorsi'],
+    ['day', 'route:guida/giornata', '/guida/giornata'],
+  ])('sotto i mondi, la porta «%s» apre la sua pagina', async (key, route, path) => {
+    await renderRouter('./src/app', { initialUrl: '/guida' });
+    await screen.findByTestId('route:(tabs)/guida');
+    await userEvent.press(screen.getByTestId(`guide-shortcut:${key}`));
+    expect(await screen.findByTestId(route)).toBeOnTheScreen();
+    expect(screen).toHavePathname(path);
+  });
+
   it('il link siciliahost://guida apre la scheda, con la barra', async () => {
     expect(rewriteSitePath('siciliahost://guida')).toBe('siciliahost://guida');
     await renderRouter('./src/app', { initialUrl: '/guida' });
