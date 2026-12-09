@@ -214,6 +214,16 @@ describe('Profilo', () => {
     expect(screen.getByTestId('hub-tile:host')).toBeOnTheScreen();
     expect(screen.queryByTestId('hub-tile:account')).toBeNull();
     expect(screen.queryByTestId('hub-tile:messages')).toBeNull();
+    expect(screen.queryByTestId('hub-tile:stays')).toBeNull();
+  });
+
+  it('connessi: «I miei soggiorni» è il primo riquadro e apre la sua rotta', async () => {
+    signIn();
+    await renderIt(<ProfileView testID="route:profile" />);
+    const tile = screen.getByTestId('hub-tile:stays');
+    expect(tile.props.accessibilityLabel).toBe('I miei soggiorni. Prenotazioni e Guest Hub');
+    await userEvent.press(tile);
+    expect(mockPush).toHaveBeenCalledWith('/miei-soggiorni');
   });
 
   it('connessi: nome ed email in cima e Messaggi con le non lette', async () => {

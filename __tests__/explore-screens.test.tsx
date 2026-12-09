@@ -123,7 +123,8 @@ describe('Home', () => {
     await userEvent.press(await screen.findByRole('button', { name: 'Mondello' }));
     await userEvent.press(screen.getByTestId('guests-more'));
     await userEvent.press(screen.getByTestId('guests-more'));
-    await press('Search');
+    // «Search» è anche il pulsante del megamenù: quello del foglio è l'ultimo disegnato.
+    await userEvent.press(screen.getAllByRole('button', { name: 'Search' }).at(-1)!);
     await waitFor(() => expect(screen).toHavePathname('/search'));
     expect(screen).toHaveSearchParams({ zone: 'Mondello', guests: '2' });
   });

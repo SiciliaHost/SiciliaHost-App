@@ -30,11 +30,11 @@ jest.mock('firebase/auth', () => ({
 jest.setTimeout(30_000);
 
 describe('scheda Palermo', () => {
-  it('è la seconda della barra: Esplora · Palermo · Eventi · Soggiorni · Profilo', async () => {
+  it('è la seconda della barra: Esplora · Palermo · Eventi · Cerca · Profilo', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     await screen.findByTestId('route:(tabs)/index');
     const tabs = screen.getAllByRole('tab').map((tab) => tab.props.accessibilityLabel);
-    expect(tabs).toEqual(['Explore', 'Palermo', 'Events', 'Stays', 'Profile']);
+    expect(tabs).toEqual(['Explore', 'Palermo', 'Events', 'Search', 'Profile']);
   });
 
   it('toccarla apre la Guida con i sei pulsanti, selezionata, senza intestazione di sistema', async () => {

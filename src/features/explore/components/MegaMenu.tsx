@@ -1,6 +1,6 @@
-// Il megamenù della home: due pulsanti grandi, Eventi e Soggiorni, con solo icona ed etichetta.
+// Il megamenù della home: due pulsanti grandi, Eventi e Cerca, con solo icona ed etichetta.
 // Stessi riquadri del menu a riquadri della scheda casa e del Guest Hub (`HubTile`), senza anteprima.
-// Portano alle schede omonime della barra.
+// Portano alle schede omonime della barra (Cerca = la ricerca delle case, `/soggiorni`).
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
@@ -11,9 +11,9 @@ import { HubTile, type IconName } from '@/ui';
 import { columnWidth, HOME_GAP, menuColumns } from '../homeLayout';
 import { useT } from '../i18n';
 
-const ENTRIES: { key: 'events' | 'stays'; icon: IconName; href: '/eventi' | '/soggiorni' }[] = [
+const ENTRIES: { key: 'events' | 'search'; icon: IconName; href: '/eventi' | '/soggiorni' }[] = [
   { key: 'events', icon: 'events', href: '/eventi' },
-  { key: 'stays', icon: 'stays', href: '/soggiorni' },
+  { key: 'search', icon: 'search', href: '/soggiorni' },
 ];
 
 export function MegaMenu() {

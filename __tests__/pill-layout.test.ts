@@ -14,7 +14,7 @@ const longest = (language: string) => Math.max(...Object.values(core[language].t
 describe('pillLayout', () => {
   it('le schede sono cinque, in ogni lingua con un titolo', () => {
     for (const language of ['it', 'en', 'fr', 'pl']) {
-      expect(Object.keys(core[language].tabs)).toEqual(['explore', 'guide', 'events', 'stays', 'profile']);
+      expect(Object.keys(core[language].tabs)).toEqual(['explore', 'guide', 'events', 'search', 'profile']);
     }
   });
 
@@ -48,12 +48,13 @@ describe('pillLayout', () => {
     expect(wide.needed).toBeLessThan(wider.needed);
   });
 
-  it('a 360 dp, il telefono Android più comune, l’italiano resta senza etichetta per un soffio (337 contro 336 dp)', () => {
-    const it = pillLayout({ width: 360, fontScale: 1, count: 5, longestLabel: longest('it') });
-    expect(it.needed).toBe(337);
-    expect(it.showLabel).toBe(false);
-    // L'inglese, con titoli più corti, la mostra.
-    expect(pillLayout({ width: 360, fontScale: 1, count: 5, longestLabel: longest('en') }).showLabel).toBe(true);
+  it('a 360 dp, il telefono Android più comune, italiano e inglese mostrano l’etichetta; francese e polacco no', () => {
+    const at360 = (language: string) => pillLayout({ width: 360, fontScale: 1, count: 5, longestLabel: longest(language) });
+    // Dock di 336 dp: servono 322 con «Esplora» (7 caratteri), 344 con «Événements» e «Wydarzenia» (10).
+    expect(at360('it')).toMatchObject({ needed: 322, showLabel: true });
+    expect(at360('en').showLabel).toBe(true);
+    expect(at360('fr')).toMatchObject({ needed: 344, showLabel: false });
+    expect(at360('pl').showLabel).toBe(false);
   });
 
   it('con quattro voci l’etichetta c’era già a 320 e ci resta', () => {

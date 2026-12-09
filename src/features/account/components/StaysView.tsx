@@ -1,11 +1,12 @@
-// (tabs)/soggiorni — scheda principale: niente intestazione, il titolo è la prima riga.
+// «I miei soggiorni»: la rotta `/miei-soggiorni` (`StaysScreen`, con l'intestazione e la freccia, si
+// apre dal Profilo e dai link a una prenotazione). `StaysView` da sola ha il titolo come prima riga.
 import { useRouter } from 'expo-router';
-import { useEffect, useRef, useState, type RefObject } from 'react';
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { RefreshControl, StyleSheet, View } from 'react-native';
 
 import { listMyBookings } from '@/api';
 import { colors, spacing } from '@/theme';
-import { AppText, EmptyState, ErrorState, LoadingState, Screen } from '@/ui';
+import { AppText, EmptyState, ErrorState, Header, LoadingState, Screen } from '@/ui';
 
 import { romeToday } from '../dates';
 import { isHubOpen, splitStays } from '../stays';
@@ -65,7 +66,13 @@ function Stays({ user, reloadRef }: { user: User; reloadRef: RefObject<(() => Pr
   );
 }
 
-export function StaysView({ testID }: { testID: string }) {
+/** La rotta `/miei-soggiorni`: intestazione con la freccia, senza il titolo ripetuto nel contenuto. */
+export function StaysScreen() {
+  const t = useText();
+  return <StaysView testID="route:miei-soggiorni" header={<Header title={t('app.account.stays.title')} />} />;
+}
+
+export function StaysView({ testID, header }: { testID: string; header?: ReactNode }) {
   const t = useText();
   const [refreshing, setRefreshing] = useState(false);
   const reloadRef = useRef<(() => Promise<void>) | null>(null);
@@ -81,14 +88,17 @@ export function StaysView({ testID }: { testID: string }) {
   return (
     <Screen
       testID={testID}
+      header={header}
       scroll
       scrollProps={{
         refreshControl: <RefreshControl refreshing={refreshing} onRefresh={() => void refresh()} tintColor={colors.ombra} colors={[colors.ombra]} />,
       }}
     >
-      <AppText variant="title" accessibilityRole="header">
-        {t('app.account.stays.title')}
-      </AppText>
+      {header ? null : (
+        <AppText variant="title" accessibilityRole="header">
+          {t('app.account.stays.title')}
+        </AppText>
+      )}
       <AccountGate invite={{ title: t('app.account.invite.staysTitle'), body: t('app.account.invite.staysBody') }}>
         {(user) => <Stays key={user.uid} user={user} reloadRef={reloadRef} />}
       </AccountGate>

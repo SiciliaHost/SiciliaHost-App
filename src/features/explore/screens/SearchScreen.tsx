@@ -1,5 +1,7 @@
-// I risultati: la ricerca modificabile, i filtri del sito, e le case in elenco o sulla mappa con
-// i prezzi (solo le aree approssimate: vedi results.ts).
+// La ricerca delle case: la ricerca modificabile, i filtri del sito, e le case in colonne (le stesse
+// della home) o sulla mappa con i prezzi (solo le aree approssimate: vedi results.ts). È la scheda
+// «Cerca» della barra (`SearchView` senza intestazione) e la rotta `/search` (con la freccia indietro).
+import type { ReactNode } from 'react';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -9,12 +11,13 @@ import { useLanguage } from '@/i18n';
 import { activeFilterCount, NO_STAY_FILTERS, type StayFilters } from '@/site/stayFilters';
 import { todayInRome } from '@/site/stay';
 import { colors, radius, spacing, touch } from '@/theme';
-import { AppText, EmptyState, ErrorState, Header, LoadingState, MapView, PressableScale, Screen } from '@/ui';
+import { AppText, EmptyState, ErrorState, Header, MapView, PressableScale, Screen } from '@/ui';
 
 import { CatalogueSearchSheet } from '../components/CatalogueSearchSheet';
 import { Segmented } from '../components/Controls';
 import { Drawing } from '../components/Drawing';
 import { FilterSheet } from '../components/FilterSheet';
+import { HouseGrid } from '../components/HouseGrid';
 import { PropertyCard } from '../components/PropertyCard';
 import { SearchPill } from '../components/SearchPill';
 import { useSearchResults } from '../data';
@@ -25,7 +28,14 @@ import { buildPins, filterProperties, priceDate } from '../results';
 
 type ViewMode = 'list' | 'map';
 
+/** La rotta `/search`: con l'intestazione e la freccia indietro. */
 export function SearchScreen() {
+  const route = useT('app.core.routes');
+  return <SearchView testID="route:search" header={<Header title={route('search')} />} />;
+}
+
+/** `header` assente nella scheda della barra: le schede principali non hanno intestazione. */
+export function SearchView({ testID, header }: { testID: string; header?: ReactNode }) {
   const router = useRouter();
   const params = useLocalSearchParams();
   const { language } = useLanguage();
@@ -40,7 +50,6 @@ export function SearchScreen() {
   const home = useT('home');
   const filterText = useT('filters');
   const card = useT('propertyCard');
-  const route = useT('app.core.routes');
   const a = useT('app.explore.search');
 
   const onDate = priceDate(query, today);
@@ -71,15 +80,15 @@ export function SearchScreen() {
   const open = (property: PublicProperty) =>
     router.push(casaHref(property.id, { checkIn: query.checkIn, checkOut: query.checkOut, guests: query.guests }));
 
-  const cardOf = (property: PublicProperty, compact = false) => (
-    <PropertyCard key={property.id} property={property} guests={query.guests} onDate={onDate} compact={compact} onPress={() => open(property)} />
+  const compactCard = (property: PublicProperty) => (
+    <PropertyCard key={property.id} property={property} guests={query.guests} onDate={onDate} compact onPress={() => open(property)} />
   );
 
   return (
-    <Screen testID="route:search" header={<Header title={route('search')} />} scroll={!showMap}>
+    <Screen testID={testID} header={header} scroll={!showMap}>
       <SearchPill query={query} onPress={() => setSheet('search')} />
 
-      {results.status === 'loading' ? <LoadingState rows={2} /> : null}
+      {results.status === 'loading' ? <HouseGrid loading properties={[]} onDate={onDate} onOpen={open} testID="search-houses" /> : null}
       {results.status === 'error' ? <ErrorState error={results.error} onRetry={results.retry} /> : null}
 
       {all && all.length === 0 ? (
@@ -119,7 +128,7 @@ export function SearchScreen() {
             <EmptyState title={filterText('noMatch')} actionLabel={filterText('noMatchAction')} onAction={() => setFilters(NO_STAY_FILTERS)} />
           ) : null}
 
-          {view === 'list' ? visible.map((property) => cardOf(property)) : null}
+          {view === 'list' ? <HouseGrid properties={visible} guests={query.guests} onDate={onDate} onOpen={open} testID="search-houses" /> : null}
 
           {showMap ? (
             <>
@@ -133,7 +142,7 @@ export function SearchScreen() {
               />
               <View accessibilityLiveRegion="polite" style={styles.below}>
                 {selected ? (
-                  cardOf(selected, true)
+                  compactCard(selected)
                 ) : (
                   <AppText variant="small" color="ombra70">
                     {home('mapPickHint')}

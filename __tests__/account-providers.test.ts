@@ -132,7 +132,7 @@ describe('menu del profilo', () => {
   const state: ProfileMenuState = { signedIn: true, verified: true, email: 'prova@example.com', languageName: 'Italiano', unread: 0 };
 
   it('ha le categorie richieste, nell’ordine', () => {
-    expect(PROFILE_SECTIONS).toEqual(['account', 'language', 'messages', 'info', 'host']);
+    expect(PROFILE_SECTIONS).toEqual(['stays', 'account', 'language', 'messages', 'info', 'host']);
   });
 
   it('da disconnessi restano lingua, informazioni e diventa host', () => {

@@ -27,7 +27,7 @@ export function RequestSentScreen() {
         {checkEmail ? <AppText>{a('checkEmail')}</AppText> : null}
       </FunnelCard>
       <Button label={home('backToHome')} onPress={() => router.replace('/')} />
-      <Button variant="secondary" label={a('stays')} onPress={() => router.push('/soggiorni')} />
+      <Button variant="secondary" label={a('stays')} onPress={() => router.push('/miei-soggiorni')} />
     </Screen>
   );
 }

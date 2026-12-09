@@ -1,4 +1,4 @@
-// La home nuova: ricerca, megamenù (Eventi e Soggiorni), case in colonne e nient'altro. I blocchi
+// La home nuova: ricerca, megamenù (Eventi e Cerca), case in colonne e nient'altro. I blocchi
 // tolti (titolo, Guida, eventi in evidenza, zone, «perché prenotare qui») non ci sono più.
 import { userEvent } from '@testing-library/react-native';
 import { Dimensions, StyleSheet } from 'react-native';
@@ -56,15 +56,15 @@ afterAll(() => Dimensions.set({ window: ORIGINAL }));
 const widthOf = (id: string) => StyleSheet.flatten(screen.getByTestId(`home-house:${id}`).props.style).width as number;
 
 describe('megamenù', () => {
-  it('ha Eventi e Soggiorni come pulsanti con solo icona ed etichetta', async () => {
+  it('ha Eventi e Cerca come pulsanti con solo icona ed etichetta', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     const events = await screen.findByRole('button', { name: 'Events' });
-    const stays = screen.getByRole('button', { name: 'Stays' });
+    const stays = screen.getByRole('button', { name: 'Search' });
     expect(events).toBeOnTheScreen();
     expect(stays).toBeOnTheScreen();
     // Nessuna anteprima né frase: l'etichetta accessibile è il solo titolo.
     expect(events.props.accessibilityLabel).toBe('Events');
-    expect(stays.props.accessibilityLabel).toBe('Stays');
+    expect(stays.props.accessibilityLabel).toBe('Search');
   });
 
   it('sta sotto la ricerca e sopra le case', async () => {
@@ -84,7 +84,7 @@ describe('megamenù', () => {
     expect(order).toEqual(wanted);
   });
 
-  it('Eventi apre la scheda Eventi, Soggiorni la scheda Soggiorni, con la scheda selezionata', async () => {
+  it('Eventi apre la scheda Eventi, Cerca la ricerca delle case, con la scheda selezionata', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     await userEvent.press(await screen.findByTestId('home-menu:events'));
     expect(await screen.findByTestId('route:(tabs)/eventi')).toBeOnTheScreen();
@@ -92,9 +92,9 @@ describe('megamenù', () => {
     expect(screen.getByRole('tab', { name: 'Events' })).toBeSelected();
 
     await userEvent.press(screen.getByRole('tab', { name: 'Explore' }));
-    await userEvent.press(await screen.findByTestId('home-menu:stays'));
+    await userEvent.press(await screen.findByTestId('home-menu:search'));
     expect(await screen.findByTestId('route:(tabs)/soggiorni')).toBeOnTheScreen();
-    expect(screen.getByRole('tab', { name: 'Stays' })).toBeSelected();
+    expect(screen.getByRole('tab', { name: 'Search' })).toBeSelected();
   });
 
   it.each([
@@ -106,7 +106,7 @@ describe('megamenù', () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     const events = await screen.findByTestId('home-menu:events');
     expect(StyleSheet.flatten(events.props.style).width).toBe(expected);
-    expect(StyleSheet.flatten(screen.getByTestId('home-menu:stays').props.style).width).toBe(expected);
+    expect(StyleSheet.flatten(screen.getByTestId('home-menu:search').props.style).width).toBe(expected);
   });
 });
 

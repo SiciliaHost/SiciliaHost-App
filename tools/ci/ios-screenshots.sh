@@ -90,7 +90,9 @@ open_link dev/mappa 03-mappa 20
 open_link dev/hub 03b-hub 8
 open_link dev/barra 03c-barra 8
 open_link eventi 04-eventi 6
-open_link soggiorni 05-soggiorni 6
+# «Cerca» (/soggiorni) è la ricerca delle case; «I miei soggiorni» ha la sua rotta.
+open_link soggiorni 05-cerca 8
+open_link miei-soggiorni 05b-miei-soggiorni 6
 open_link profilo 06-profilo 6
 
 # Fase 3: le schermate delle aree A-D (dati veri del backend pubblico, nessun accesso).

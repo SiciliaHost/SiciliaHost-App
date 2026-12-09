@@ -21,6 +21,7 @@
   },
   "profile": {
     "title": "Profile",
+    "staysPreview": "Bookings and Guest Hub",
     "accountPreview": "Sign out or delete your account",
     "messagesPreview": "Your conversations with hosts",
     "verifyPreview": "Verify your email",

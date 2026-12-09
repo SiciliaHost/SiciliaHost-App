@@ -57,7 +57,7 @@ export function DepositScreen() {
       scrollProps={{ refreshControl: <RefreshControl refreshing={state.refreshing} onRefresh={refresh} tintColor={colors.ombra} /> }}
     >
       {state.refreshFailed ? <Notice tone="info" text={a('refreshFailed')} /> : null}
-      <DepositBody data={state.data} onHome={home} onStays={() => router.push('/soggiorni')} />
+      <DepositBody data={state.data} onHome={home} onStays={() => router.push('/miei-soggiorni')} />
     </Screen>
   );
 }
