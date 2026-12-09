@@ -5,6 +5,7 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 
+import { spacing } from '@/theme';
 import { HubTile, type IconName } from '@/ui';
 
 import { columnWidth, HOME_GAP, menuColumns } from '../homeLayout';
@@ -20,7 +21,7 @@ export function MegaMenu() {
   const t = useT('app.core.tabs');
   const window = useWindowDimensions();
   const [measured, setMeasured] = useState(0);
-  const available = measured || window.width - 40;
+  const available = measured || window.width - spacing.gutter * 2;
   const columns = menuColumns(available, window.fontScale);
   const width = columnWidth(available, columns);
 

@@ -48,6 +48,14 @@ describe('pillLayout', () => {
     expect(wide.needed).toBeLessThan(wider.needed);
   });
 
+  it('a 360 dp, il telefono Android più comune, l’italiano resta senza etichetta per un soffio (337 contro 336 dp)', () => {
+    const it = pillLayout({ width: 360, fontScale: 1, count: 5, longestLabel: longest('it') });
+    expect(it.needed).toBe(337);
+    expect(it.showLabel).toBe(false);
+    // L'inglese, con titoli più corti, la mostra.
+    expect(pillLayout({ width: 360, fontScale: 1, count: 5, longestLabel: longest('en') }).showLabel).toBe(true);
+  });
+
   it('con quattro voci l’etichetta c’era già a 320 e ci resta', () => {
     expect(pillLayout({ width: 320, fontScale: 1, count: 4, longestLabel: 9 }).showLabel).toBe(true);
   });

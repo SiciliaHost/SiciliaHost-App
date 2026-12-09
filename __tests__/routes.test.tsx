@@ -79,10 +79,10 @@ describe('rotte', () => {
     expect(await screen.findByTestId(`route:${file}`)).toBeOnTheScreen();
   });
 
-  it('mostra la barra con le cinque schede, e le schede principali non hanno intestazione', async () => {
+  it('mostra la barra con le quattro schede, e le schede principali non hanno intestazione', async () => {
     await renderRouter('./src/app', { initialUrl: '/' });
     await screen.findByTestId('route:(tabs)/index');
-    for (const label of ['Explore', 'Palermo', 'Events', 'Stays', 'Profile']) expect(screen.getByRole('tab', { name: label })).toBeOnTheScreen();
+    for (const label of ['Explore', 'Events', 'Stays', 'Profile']) expect(screen.getByRole('tab', { name: label })).toBeOnTheScreen();
     expect(screen.queryByRole('button', { name: 'Back' })).toBeNull();
   });
 

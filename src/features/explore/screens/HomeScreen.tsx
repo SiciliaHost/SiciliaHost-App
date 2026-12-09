@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useTranslations } from 'use-intl';
 
-import { spacing } from '@/theme';
+import { radius, spacing } from '@/theme';
 import { todayInRome } from '@/site/stay';
 import { EmptyState, ErrorState, Screen, Skeleton, TAB_EDGES } from '@/ui';
 
@@ -117,7 +117,7 @@ function HouseSkeletons({ width }: { width: number }) {
           importantForAccessibility={index === 0 ? undefined : 'no-hide-descendants'}
           style={[styles.skeleton, { width }]}
         >
-          <Skeleton aspectRatio={4 / 3} round={14} />
+          <Skeleton aspectRatio={4 / 3} round={radius.soft} />
           <Skeleton width="70%" height={18} />
           <Skeleton width="45%" height={14} />
         </View>
