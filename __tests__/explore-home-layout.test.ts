@@ -52,6 +52,14 @@ describe('colonne del megamenù', () => {
   });
 });
 
+describe('megamenù su una finestra larga', () => {
+  it('quattro pulsanti in una fila su un tablet, due per fila sul telefono', () => {
+    expect(menuColumns(808, 1, 840)).toBe(4);
+    expect(menuColumns(808, 1, 390)).toBe(2);
+    expect(menuColumns(808, 2, 840)).toBe(3); // testo grande: meno colonne
+  });
+});
+
 describe('larghezza di una colonna', () => {
   it('somma colonne e spazi senza superare lo spazio utile', () => {
     for (const columns of [1, 2, 3, 4]) {

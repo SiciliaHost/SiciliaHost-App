@@ -1,6 +1,6 @@
-// La scheda «Esplora»: ricerca a pillola con il meteo ridotto a icona e gradi, il megamenù (Eventi e
-// Cerca) e le case in colonne. Niente titolo né testi da sito: le case sono il primo schermo. La
-// Guida di Palermo è la scheda «Palermo»; gli eventi in evidenza stanno nella scheda Eventi.
+// La scheda «Esplora»: ricerca a pillola con il meteo ridotto a icona e gradi, il megamenù (Cerca,
+// Eventi, Palermo, Profilo), due slider gemelli (eventi in primo piano, Esplora Palermo) e le case
+// in colonne. Niente titolo né testi da sito. La Guida completa è la scheda «Palermo».
 import { useLocalSearchParams, useRootNavigationState, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -9,6 +9,8 @@ import { spacing } from '@/theme';
 import { todayInRome } from '@/site/stay';
 import { EmptyState, ErrorState, Screen, TAB_EDGES } from '@/ui';
 
+import { DiscoverSection } from '../components/DiscoverSection';
+import { FeaturedEventsSection } from '../components/FeaturedEventsSection';
 import { HouseGrid } from '../components/HouseGrid';
 import { MegaMenu } from '../components/MegaMenu';
 import { SearchPill } from '../components/SearchPill';
@@ -63,6 +65,8 @@ export function HomeScreen() {
         </View>
       </View>
       <MegaMenu />
+      <FeaturedEventsSection />
+      <DiscoverSection />
 
       <HouseGrid
         loading={catalogue.status === 'loading'}

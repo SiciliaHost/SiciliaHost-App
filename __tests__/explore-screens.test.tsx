@@ -90,7 +90,8 @@ describe('Home', () => {
     expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
     // Titolo, «N case», «Case per zona» e «Perché prenotare qui» non sono più nella home.
     expect(screen.queryByText('Holiday homes and apartments in Palermo and beyond')).toBeNull();
-    expect(screen.queryByRole('header')).toBeNull();
+    // Le sole intestazioni sono quelle degli slider (eventi, Esplora Palermo): niente titolo di pagina.
+    expect(screen.queryByRole('header', { name: /Holiday homes/ })).toBeNull();
     expect(screen.queryByRole('button', { name: /^Kalsa, 1 home available/ })).toBeNull();
     expect(screen.queryByText(/Why book/i)).toBeNull();
   });

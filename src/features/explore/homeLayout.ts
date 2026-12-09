@@ -27,8 +27,9 @@ export function houseColumns(available: number, fontScale: number, windowWidth: 
   return tileColumns(available, fontScale, HOUSE_MIN_WIDTH, windowWidth >= WIDE_WINDOW ? MAX_COLUMNS_WIDE : MAX_COLUMNS);
 }
 
-export function menuColumns(available: number, fontScale: number): number {
-  return tileColumns(available, fontScale, MENU_MIN_WIDTH, MAX_COLUMNS);
+/** Quattro pulsanti: 2 × 2 sul telefono, una sola fila su tablet e Fold aperto. */
+export function menuColumns(available: number, fontScale: number, windowWidth: number = 0): number {
+  return tileColumns(available, fontScale, MENU_MIN_WIDTH, windowWidth >= WIDE_WINDOW ? MAX_COLUMNS_WIDE : MAX_COLUMNS);
 }
 
 export function columnWidth(available: number, columns: number, gap: number = HOME_GAP): number {
