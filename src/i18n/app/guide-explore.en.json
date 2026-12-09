@@ -1,0 +1,200 @@
+{
+  "catalog": {
+    "title": "Places in Palermo",
+    "lead": "Monuments, churches, palaces, museums, markets, gardens and districts, with photos, a map and visit times.",
+    "links": {
+      "routes": "Suggested routes"
+    },
+    "explore": {
+      "title": "Search and filter"
+    },
+    "search": {
+      "label": "Search a place or a district",
+      "placeholder": "For example “Martorana” or “Kalsa”"
+    },
+    "filters": {
+      "category": "Category",
+      "theme": "Theme",
+      "anyTheme": "Any theme",
+      "openNow": "Open now",
+      "reset": "Clear filters"
+    },
+    "view": {
+      "label": "View",
+      "list": "List",
+      "map": "Map"
+    },
+    "count": "{count, plural, one {# place} other {# places}}",
+    "more": "Show {count} more",
+    "empty": "No place matches your search.",
+    "map": {
+      "label": "Map of the places in Palermo",
+      "hint": "Tap a place on the map to see its card."
+    },
+    "photoNote": "Photos from Wikimedia Commons under free licences; author and licence are on each place’s page.",
+    "card": {
+      "hint": "Opens the place page",
+      "visit": "about {duration}",
+      "openNow": "Open now"
+    },
+    "photo": {
+      "alt": "Photo of {name}",
+      "missing": "No photo for {name}",
+      "by": "Photo by {author}",
+      "commons": "Wikimedia Commons",
+      "licenseHint": "Opens the licence text in the browser",
+      "commonsHint": "Opens the file page on Wikimedia Commons"
+    },
+    "detail": {
+      "notFound": "Place not found",
+      "notFoundBody": "This place is not in the catalogue.",
+      "backToCatalog": "All places",
+      "hoursOfficial": "Opening hours and prices on the official website.",
+      "hoursUnknown": "Opening hours not verified: check on site.",
+      "visit": "Suggested visit time: about {duration}",
+      "visitNote": "This is our estimate, not a figure from the source.",
+      "nearby": "Nearby",
+      "nearbyNote": "Catalogue places within a kilometre and a half.",
+      "away": "{distance} as the crow flies · about {minutes} min on foot",
+      "inRoutes": "In the routes",
+      "wikipedia": "Wikipedia article",
+      "wikipediaHint": "Opens the Wikipedia page in the browser",
+      "coordinates": "Coordinates: {source}"
+    },
+    "cat": {
+      "all": "All",
+      "monument": "Monuments",
+      "church": "Churches and oratories",
+      "palace": "Palaces and villas",
+      "museum": "Museums",
+      "market": "Markets",
+      "food": "Street food",
+      "district": "Districts",
+      "garden": "Gardens and parks",
+      "landmark": "Notable places"
+    },
+    "tag": {
+      "arabNorman": "Arab-Norman",
+      "baroque": "Baroque",
+      "liberty": "Art Nouveau",
+      "gothic": "Gothic",
+      "unesco": "UNESCO",
+      "mosaics": "Mosaics",
+      "oratory": "Oratory",
+      "stucco": "Stucco work",
+      "macabre": "Macabre",
+      "archaeology": "Archaeology",
+      "art": "Art",
+      "history": "History",
+      "science": "Science",
+      "puppets": "Puppets",
+      "streetfood": "Street food",
+      "market": "Market",
+      "sea": "Sea",
+      "seafront": "Seafront",
+      "panorama": "Views",
+      "nature": "Nature",
+      "garden": "Gardens",
+      "shade": "In the shade",
+      "center": "Old town",
+      "kids": "With children",
+      "evening": "In the evening",
+      "morning": "In the morning"
+    }
+  },
+  "routes": {
+    "title": "Suggested routes",
+    "lead": "Nine itineraries in stops, with estimated walking times and a route map.",
+    "menu": {
+      "meta": "{stops} stops · {duration}",
+      "estimate": "Times are estimates: the straight-line distance plus 30%, at an easy pace, plus the suggested stay at each place. Check opening hours and days before you go.",
+      "photos": "Photos from Wikimedia Commons under free licences; author and licence are on each place’s page.",
+      "dayTitle": "Your day",
+      "dayBody": "Pick your interests, pace and timing: we build a tailored route, ordered by proximity and opening hours. It stays on your phone only.",
+      "dayAction": "Build your day",
+      "places": "All places"
+    },
+    "notFound": "Route not found",
+    "notFoundBody": "This route does not exist.",
+    "backToRoutes": "All routes",
+    "summary": {
+      "label": "{stops} stops, {walk} walking, {total} in total",
+      "stops": "stops",
+      "walk": "on foot",
+      "total": "in total"
+    },
+    "map": {
+      "label": "Route map with numbered stops",
+      "note": "The dotted line joins the stops in order, as the crow flies: it is not the street route."
+    },
+    "leg": {
+      "walk": "On foot about {minutes} min · {distance} as the crow flies",
+      "long": "Too far to walk (about {minutes} min, {distance} as the crow flies): better take transport."
+    },
+    "stop": {
+      "hint": "Opens the place page",
+      "lunch": "Street-food lunch",
+      "stay": "Suggested stay: about {duration}",
+      "openNow": "Open now",
+      "closedNow": "Closed now",
+      "openAtArrival": "Open when you arrive",
+      "closedAtArrival": "Closed when you arrive: check the hours"
+    }
+  },
+  "day": {
+    "title": "Your day",
+    "lead": "Three questions and we build a tailored route, ordered by proximity and opening hours.",
+    "progress": "Step {current} of {total}",
+    "interests": {
+      "title": "What are you interested in?",
+      "hint": "Pick one or more.",
+      "arabNorman": "Arab-Norman",
+      "baroque": "Baroque",
+      "liberty": "Art Nouveau",
+      "churches": "Churches and oratories",
+      "museums": "Museums and art",
+      "history": "Monuments and history",
+      "gardens": "Gardens and nature",
+      "panorama": "Sea and views",
+      "markets": "Markets"
+    },
+    "pace": {
+      "title": "What pace do you want?",
+      "hint": "It changes how many stops and how much walking.",
+      "relaxed": "Relaxed",
+      "balanced": "Balanced",
+      "intense": "Intense",
+      "relaxedNote": "Up to 4 stops, longer stays, short walks between them.",
+      "balancedNote": "Up to 6 stops, suggested stays.",
+      "intenseNote": "Up to 9 stops, shorter stays, longer walks."
+    },
+    "start": {
+      "title": "What time do you start?"
+    },
+    "duration": {
+      "title": "How long do you have?"
+    },
+    "lunch": {
+      "title": "Lunch",
+      "hint": "If your day covers lunchtime, we add a stop at a market or a historic street-food place.",
+      "label": "Street-food lunch"
+    },
+    "back": "Back",
+    "next": "Next",
+    "compose": "Build my day",
+    "result": {
+      "title": "Your route for today",
+      "saved": "Saved on this phone only: no account, no server.",
+      "hours": "Opening hours are checked against verified data for your arrival time; places without verified hours are marked to be checked.",
+      "change": "Change my answers",
+      "delete": "Delete the saved route",
+      "deleteHint": "Removes it from this phone",
+      "routes": "See the suggested routes"
+    },
+    "warnings": {
+      "noMatches": "No place matches these choices: try other interests.",
+      "fewStops": "Few stops fit these times and this pace: try a longer duration or another start time.",
+      "noLunch": "We could not find a lunch stop that fits your times: eat wherever suits you along the route."
+    }
+  }
+}

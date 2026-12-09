@@ -40,7 +40,7 @@ function parseMessage(data: string): Message {
 function contentKeyOf(props: MapContent): string {
   switch (props.mode) {
     case 'pins':
-      return JSON.stringify({ mode: props.mode, pins: props.pins });
+      return JSON.stringify({ mode: props.mode, pins: props.pins, path: props.path });
     case 'route':
       return JSON.stringify({ mode: props.mode, route: props.route });
     default:
