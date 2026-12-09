@@ -6,7 +6,7 @@ import { StyleSheet, View } from 'react-native';
 import { useFormatter } from 'use-intl';
 
 import { colors, radius, spacing } from '@/theme';
-import { AppText, Button, Icon } from '@/ui';
+import { AppText, Button, Icon, RoundAction } from '@/ui';
 
 import { PlaceCard } from '../../components/PlaceCard';
 import { SourceNote } from '../../components/SourceNote';
@@ -95,7 +95,12 @@ export function MuseumCard({ place, now }: MuseumCardProps) {
   const testID = `museum:${place.id}`;
 
   return (
-    <PlaceCard place={toGuidePlace(place)} now={now} testID={testID}>
+    <PlaceCard
+      place={toGuidePlace(place)}
+      now={now}
+      testID={testID}
+      extraActions={place.ticketUrl ? <RoundAction icon="ticket" label={c('tickets')} hint={c('ticketsHint')} onPress={() => openLink(place.ticketUrl!)} testID={`${testID}-tickets`} /> : null}
+    >
       {place.unesco || free ? (
         <View style={styles.tags}>
           {place.unesco ? <Tag label={a('badge.unesco')} /> : null}
@@ -150,8 +155,6 @@ export function MuseumCard({ place, now }: MuseumCardProps) {
         testID={`${testID}-week-toggle`}
       />
       {showWeek ? <WeekTable schedule={place.schedule} now={now} testID={`${testID}-week`} /> : null}
-
-      {place.ticketUrl ? <Button variant="secondary" label={a('actions.tickets')} onPress={() => openLink(place.ticketUrl!)} testID={`${testID}-tickets`} /> : null}
 
       {place.moreSources?.map((more) => (
         <SourceNote key={more.source} source={more.source} verifiedAt={more.verifiedAt} />

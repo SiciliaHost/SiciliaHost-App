@@ -61,6 +61,11 @@
       "fri": "venerdì",
       "sat": "sabato",
       "sun": "domenica"
-    }
+    },
+    "mapHint": "Apre l'app Mappe con le indicazioni per arrivare a {name}",
+    "callHint": "Chiede conferma, poi apre il telefono",
+    "websiteHint": "Apre il sito ufficiale nel browser",
+    "tickets": "Biglietti ufficiali",
+    "ticketsHint": "Apre la biglietteria ufficiale nel browser"
   }
 }

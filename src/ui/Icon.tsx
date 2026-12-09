@@ -10,7 +10,7 @@ export const ICON_NAMES = [
   'explore', 'stays', 'experiences', 'events', 'messages', 'profile', 'back', 'close', 'search',
   'info', 'wifi', 'pin', 'calendar', 'rules', 'key', 'bed', 'users', 'globe', 'shield', 'help',
   'logout', 'phone', 'tips', 'clock', 'photos', 'price', 'home', 'bus', 'train',
-  'check', 'forward',
+  'check', 'forward', 'directions', 'ticket',
 ] as const;
 
 export type IconName = (typeof ICON_NAMES)[number];
@@ -127,6 +127,8 @@ export function Icon({ name, size = 24, color = colors.ombra }: IconProps) {
     price: draw('M16.500 6.500a6.500 6.500 0 1 0 0 11M4.500 10h8M4.500 14h8', [18.500, 12]),
     home: draw('M4 11.5 12 4l8 7.5M6 10v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-9', [12, 14.500]),
     train: draw('M7 3.500h10a2 2 0 0 1 2 2V15a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5.500a2 2 0 0 1 2-2ZM5 10.500h14M8 21l2-3M16 21l-2-3', [8.500, 14]),
+    directions: draw('M12 3.500 20.500 12 12 20.500 3.500 12 12 3.500ZM9.500 15v-3a1.500 1.500 0 0 1 1.500-1.500h3.500M13 8l2.500 2.500L13 13', [12, 3.500]),
+    ticket: draw('M4 8a1.500 1.500 0 0 0 0 8v1.500h16V16a1.500 1.500 0 0 0 0-8V6.500H4V8ZM14.500 6.500v2M14.500 11v2M14.500 15.500v2', [8.500, 12]),
     bus: draw('M6 4.500h12a1 1 0 0 1 1 1V17H5V5.500a1 1 0 0 1 1-1ZM5 11.500h14M7.500 17v2.500M16.500 17v2.500', [8.500, 14.300]),
   };
   return (

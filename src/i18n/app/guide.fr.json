@@ -61,6 +61,11 @@
       "fri": "vendredi",
       "sat": "samedi",
       "sun": "dimanche"
-    }
+    },
+    "mapHint": "Ouvre l'application Plans avec l'itinéraire vers {name}",
+    "callHint": "Demande confirmation, puis ouvre le téléphone",
+    "websiteHint": "Ouvre le site officiel dans le navigateur",
+    "tickets": "Billets officiels",
+    "ticketsHint": "Ouvre la billetterie officielle dans le navigateur"
   }
 }

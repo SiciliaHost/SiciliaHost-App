@@ -61,6 +61,11 @@
       "fri": "Friday",
       "sat": "Saturday",
       "sun": "Sunday"
-    }
+    },
+    "mapHint": "Opens the Maps app with directions to {name}",
+    "callHint": "Asks for confirmation, then opens the phone",
+    "websiteHint": "Opens the official website in the browser",
+    "tickets": "Official tickets",
+    "ticketsHint": "Opens the official ticket office in the browser"
   }
 }

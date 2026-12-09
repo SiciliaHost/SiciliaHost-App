@@ -49,6 +49,9 @@ export function NumeriScreen() {
   mai dalle pagine pubbliche), prezzo, indicazioni, e i pulsanti «Apri in Mappe», «Chiama» (con
   conferma), «Sito ufficiale» (solo https), più `source`/`verifiedAt`. `children` per il resto del mondo.
   Nessun pulsante corallo: l'invito corallo di una schermata resta uno, scelto da chi compone il mondo.
+  Le azioni sono **cerchi con la sola icona** (`RoundAction`/`RoundActionRow` di `@/ui`, 48 pt, nome e suggerimento accessibili,
+  il nome si legge sotto la riga a pressione lunga; la riga va a capo con i caratteri grandi). Altre azioni del mondo: `extraActions`
+  (per esempio `<RoundAction icon="ticket" …/>`), mai un `Button` largo accanto alla riga.
 - **Bus e tram** (prossime partenze AMAT): `PlaceCard` mostra da sé il pulsante `TransitButton` quando il luogo è a Palermo o
   nei dintorni serviti (`isInAmatArea`: riquadro prudente, Mondello e Monreale dentro; Cefalù, Erice, Segesta fuori, `transit={false}`
   per spegnerlo). Per le mete lontane resta il link «mezzi pubblici» (`openTransit`). Nel mondo `aeroporto` la meta è `AIRPORT_PMO`.
