@@ -25,6 +25,10 @@ import spiaggeEn from './guide-spiagge.en.json';
 import spiaggeFr from './guide-spiagge.fr.json';
 import spiaggeIt from './guide-spiagge.it.json';
 import spiaggePl from './guide-spiagge.pl.json';
+import exploreEn from './guide-explore.en.json';
+import exploreFr from './guide-explore.fr.json';
+import exploreIt from './guide-explore.it.json';
+import explorePl from './guide-explore.pl.json';
 import guideEn from './guide.en.json';
 import guideFr from './guide.fr.json';
 import guideIt from './guide.it.json';
@@ -33,8 +37,8 @@ import guidePl from './guide.pl.json';
 import type { AppLanguage } from '../languages';
 
 export const guideCatalogs: Record<AppLanguage, object> = {
-  it: { ...guideIt, worlds: { aeroporto: aeroportoIt, spiagge: spiaggeIt, cibo: ciboIt, musei: museiIt, gite: giteIt, numeri: numeriIt } },
-  en: { ...guideEn, worlds: { aeroporto: aeroportoEn, spiagge: spiaggeEn, cibo: ciboEn, musei: museiEn, gite: giteEn, numeri: numeriEn } },
-  fr: { ...guideFr, worlds: { aeroporto: aeroportoFr, spiagge: spiaggeFr, cibo: ciboFr, musei: museiFr, gite: giteFr, numeri: numeriFr } },
-  pl: { ...guidePl, worlds: { aeroporto: aeroportoPl, spiagge: spiaggePl, cibo: ciboPl, musei: museiPl, gite: gitePl, numeri: numeriPl } },
+  it: { ...guideIt, ...exploreIt, worlds: { aeroporto: aeroportoIt, spiagge: spiaggeIt, cibo: ciboIt, musei: museiIt, gite: giteIt, numeri: numeriIt } },
+  en: { ...guideEn, ...exploreEn, worlds: { aeroporto: aeroportoEn, spiagge: spiaggeEn, cibo: ciboEn, musei: museiEn, gite: giteEn, numeri: numeriEn } },
+  fr: { ...guideFr, ...exploreFr, worlds: { aeroporto: aeroportoFr, spiagge: spiaggeFr, cibo: ciboFr, musei: museiFr, gite: giteFr, numeri: numeriFr } },
+  pl: { ...guidePl, ...explorePl, worlds: { aeroporto: aeroportoPl, spiagge: spiaggePl, cibo: ciboPl, musei: museiPl, gite: gitePl, numeri: numeriPl } },
 };

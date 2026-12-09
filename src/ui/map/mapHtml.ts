@@ -49,8 +49,8 @@ export type MapContent =
   | { mode: 'area'; center: LatLng; radiusM: number }
   // Guest Hub (prenotazione confermata) o luogo di un evento: il punto esatto.
   | { mode: 'exact'; center: LatLng }
-  // Elenco su mappa: una pillola per voce.
-  | { mode: 'pins'; pins: MapPin[] }
+  // Elenco su mappa: una pillola per voce. Con `path` una linea tratteggiata le unisce nell'ordine dato (un percorso a tappe).
+  | { mode: 'pins'; pins: MapPin[]; path?: [number, number][] }
   // Percorso coi mezzi: scorre fino alla fermata, la evidenzia, disegna la linea fino alla meta.
   | { mode: 'route'; route: RouteMapData }
   // Scelta di un punto: un tocco sulla mappa lo segna e lo comunica (`onPick` di MapView).
@@ -76,6 +76,7 @@ function toConfig(content: MapContent, labels: MapLabels) {
     center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.center,
     radiusM,
     pins: content.mode === 'pins' ? content.pins : [],
+    path: content.mode === 'pins' ? content.path ?? [] : [],
     route: content.mode === 'route' ? content.route : null,
     zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
     // Come sul sito: la mappa dell'area è decorativa e un dito non deve restarci intrappolato.
@@ -145,6 +146,7 @@ const SCRIPT = `
   };
   if (CONFIG.mode === 'pins') {
     map.on('zoomend', stack);
+    if (CONFIG.path.length > 1) L.polyline(CONFIG.path, { color: CONFIG.colors.cielo, weight: 3, opacity: 0.85, dashArray: '2 8', lineCap: 'round', interactive: false }).addTo(map);
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }

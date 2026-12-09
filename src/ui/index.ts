@@ -6,6 +6,7 @@ export { Skeleton, LoadingState, type SkeletonProps } from './Skeleton';
 export { EmptyState, ErrorState, type EmptyStateProps, type ErrorStateProps } from './StateView';
 export { Header, type HeaderProps } from './Header';
 export { Screen, TAB_EDGES, type ScreenProps } from './Screen';
+export { RoundAction, RoundActionRow, type RoundActionProps, type RoundActionRowProps } from './RoundAction';
 export { Icon, ICON_NAMES, type IconName, type IconProps } from './Icon';
 export { Logo } from './Logo';
 export { MapView, MAP_BASE_URL, type MapViewProps } from './map/MapView';

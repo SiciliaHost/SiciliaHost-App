@@ -8,7 +8,7 @@ import { StyleSheet, View } from 'react-native';
 import { useLanguage } from '@/i18n';
 import { TransitButton } from '@/features/transit';
 import { spacing } from '@/theme';
-import { AppText, Button, Card, Icon } from '@/ui';
+import { AppText, Card, Icon, RoundAction, RoundActionRow } from '@/ui';
 
 import { distanceLabel, PALERMO_CENTER } from '../geo';
 import { useGuideText } from '../localized';
@@ -26,12 +26,14 @@ export interface PlaceCardProps {
   now?: Date;
   /** false: niente «Bus e tram» (di norma compare solo se il luogo è a Palermo o nei dintorni serviti da AMAT). */
   transit?: boolean;
+  /** Altre azioni del mondo, sulla stessa riga delle solite: `RoundAction` (per esempio i biglietti). */
+  extraActions?: ReactNode;
   /** Altro contenuto del mondo sotto i dati (per esempio un menu o una nota). */
   children?: ReactNode;
   testID?: string;
 }
 
-export function PlaceCard({ place, origin = PALERMO_CENTER, now, transit = true, children, testID }: PlaceCardProps) {
+export function PlaceCard({ place, origin = PALERMO_CENTER, now, transit = true, extraActions, children, testID }: PlaceCardProps) {
   const t = useGuideT('common');
   const { language } = useLanguage();
   const l = useGuideText();
@@ -79,14 +81,21 @@ export function PlaceCard({ place, origin = PALERMO_CENTER, now, transit = true,
 
       {children}
 
-      <View style={styles.actions}>
-        <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name: place.name, coordinates: place.coordinates, address: place.address })} />
-        {place.phone ? <Button variant="secondary" label={t('call')} icon={<Icon name="phone" size={20} />} onPress={() => call(place.phone!, place.name)} /> : null}
+      <RoundActionRow testID={`${testID ?? 'place'}-actions`}>
+        <RoundAction
+          icon="directions"
+          label={t('map')}
+          hint={t('mapHint', { name: place.name })}
+          onPress={() => openMap({ name: place.name, coordinates: place.coordinates, address: place.address })}
+          testID={`${testID ?? 'place'}-map`}
+        />
         {transit && isInAmatArea(place.coordinates) ? (
-          <TransitButton testID={`${testID ?? 'place'}-transit`} destination={{ name: place.name, lat: place.coordinates.lat, lng: place.coordinates.lng }} />
+          <TransitButton round testID={`${testID ?? 'place'}-transit`} destination={{ name: place.name, lat: place.coordinates.lat, lng: place.coordinates.lng }} />
         ) : null}
-        {place.officialUrl ? <Button variant="link" label={t('website')} onPress={() => openLink(place.officialUrl!)} /> : null}
-      </View>
+        {place.officialUrl ? <RoundAction icon="globe" label={t('website')} hint={t('websiteHint')} onPress={() => openLink(place.officialUrl!)} testID={`${testID ?? 'place'}-website`} /> : null}
+        {place.phone ? <RoundAction icon="phone" label={t('call')} hint={t('callHint')} onPress={() => call(place.phone!, place.name)} testID={`${testID ?? 'place'}-call`} /> : null}
+        {extraActions}
+      </RoundActionRow>
 
       <SourceNote source={place.source} verifiedAt={place.verifiedAt} />
     </Card>
@@ -98,5 +107,4 @@ const styles = StyleSheet.create({
   heading: { gap: 2 },
   row: { flexDirection: 'row', alignItems: 'flex-start', gap: spacing.sm },
   grow: { flex: 1 },
-  actions: { gap: spacing.sm },
 });

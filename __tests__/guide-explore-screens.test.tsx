@@ -1,0 +1,159 @@
+// Schermate di esplorazione: catalogo dei luoghi, scheda del luogo, menu dei percorsi, percorso, «La tua giornata».
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { render, screen, userEvent, within } from '@testing-library/react-native';
+import type { ReactNode } from 'react';
+
+import { CatalogScreen, CATALOG, catalogPlace, PlaceDetailScreen } from '@/features/guide/catalog';
+import { DayScreen, ROUTES, RouteScreen, RoutesMenuScreen } from '@/features/guide/routes';
+import { menuColumns } from '@/features/guide/routes/RoutesMenuScreen';
+import { MY_DAY_KEY } from '@/features/guide/routes/storage';
+import { I18nProvider } from '@/i18n';
+
+jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
+jest.setTimeout(30_000);
+
+const wrap = (ui: ReactNode, language = 'it') => <I18nProvider deviceTags={[language]}>{ui}</I18nProvider>;
+const TUESDAY = new Date('2026-12-01T12:00:00+01:00');
+
+beforeEach(async () => {
+  await AsyncStorage.clear();
+});
+
+describe('catalogo dei luoghi', () => {
+  it('mantiene il testID di rotta, mostra i luoghi e li conta', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/luoghi')).toBeOnTheScreen();
+    expect(screen.getByTestId('catalog-count')).toHaveTextContent(`${CATALOG.length} luoghi`);
+    expect(screen.getAllByTestId(/^place-row:/).filter((node) => !String(node.props.testID).endsWith('-open'))).toHaveLength(20);
+    expect(screen.getByTestId('catalog-more')).toBeOnTheScreen();
+  });
+
+  it('la ricerca restringe l’elenco e, senza risultati, offre di azzerare', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    await userEvent.type(screen.getByTestId('catalog-search'), 'fontana pretoria');
+    expect(screen.getByTestId('place-row:fontana-pretoria')).toBeOnTheScreen();
+    expect(screen.queryByTestId('place-row:quattro-canti')).toBeNull();
+    await userEvent.clear(screen.getByTestId('catalog-search'));
+    await userEvent.type(screen.getByTestId('catalog-search'), 'qwxyz');
+    expect(screen.getByTestId('catalog-empty')).toBeOnTheScreen();
+  });
+
+  it('si apre già su una categoria e la mostra', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} initialCategory="garden" />));
+    const gardens = CATALOG.filter((p) => p.category === 'garden').length;
+    expect(screen.getByTestId('catalog-count')).toHaveTextContent(`${gardens} luoghi`);
+    expect(screen.queryByTestId('place-row:cattedrale')).toBeNull();
+  });
+
+  it('funziona anche in inglese', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />, 'en'));
+    expect(screen.getByTestId('catalog-count')).toHaveTextContent(`${CATALOG.length} places`);
+  });
+});
+
+describe('scheda del luogo', () => {
+  it('mostra la foto con autore e licenza sotto, e la fonte', async () => {
+    const place = catalogPlace('fontana-pretoria')!;
+    await render(wrap(<PlaceDetailScreen id="fontana-pretoria" now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/luogo/[id]')).toBeOnTheScreen();
+    expect(screen.getByTestId('place-photo')).toBeOnTheScreen();
+    const credit = within(screen.getByTestId('place-photo-credit'));
+    expect(credit.getByTestId('place-photo-credit-author')).toHaveTextContent(`Foto di ${place.photo!.author}`);
+    expect(credit.getByText(place.photo!.license)).toBeOnTheScreen();
+  });
+
+  it('senza foto mostra un segnaposto e nessun credito', async () => {
+    const without = CATALOG.find((p) => !p.photo)!;
+    await render(wrap(<PlaceDetailScreen id={without.id} now={TUESDAY} />));
+    expect(screen.getByTestId('place-photo-placeholder')).toBeOnTheScreen();
+    expect(screen.queryByTestId('place-photo-credit')).toBeNull();
+  });
+
+  it('dove gli orari non sono verificati lo dice, non li inventa', async () => {
+    await render(wrap(<PlaceDetailScreen id="fontana-pretoria" now={TUESDAY} />));
+    expect(screen.getByTestId('place-hours-unknown')).toBeOnTheScreen();
+  });
+
+  it('elenca i percorsi in cui compare e i luoghi vicini', async () => {
+    await render(wrap(<PlaceDetailScreen id="quattro-canti" now={TUESDAY} />));
+    expect(screen.getByTestId('place-route:barocco')).toBeOnTheScreen();
+    expect(screen.getByTestId('place-nearby')).toBeOnTheScreen();
+  });
+
+  it('un id sconosciuto mantiene il testID di rotta e non si rompe', async () => {
+    await render(wrap(<PlaceDetailScreen id="non-esiste" now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/luogo/[id]')).toBeOnTheScreen();
+  });
+});
+
+describe('menu dei percorsi', () => {
+  it('ha nove grandi pulsanti e il pulsante della propria giornata', async () => {
+    await render(wrap(<RoutesMenuScreen />));
+    expect(screen.getByTestId('route:guida/percorsi')).toBeOnTheScreen();
+    for (const route of ROUTES) expect(screen.getByTestId(`route-tile:${route.id}`)).toBeOnTheScreen();
+    expect(screen.getAllByTestId(/^route-tile:/)).toHaveLength(9);
+    expect(screen.getByTestId('routes-day-cta')).toBeOnTheScreen();
+  });
+
+  it('ogni pulsante ha un’etichetta con titolo, tappe e durata', async () => {
+    await render(wrap(<RoutesMenuScreen />));
+    expect(screen.getByTestId('route-tile:barocco').props.accessibilityLabel).toMatch(/Il Barocco in centro\. \d+ tappe/);
+  });
+
+  it('con caratteri grandi scende a due colonne, poi a una', () => {
+    expect([menuColumns(1), menuColumns(1.3), menuColumns(1.5), menuColumns(1.8), menuColumns(2)]).toEqual([3, 3, 2, 2, 1]);
+  });
+});
+
+describe('percorso', () => {
+  it('mostra le tappe in ordine con i tempi a piedi stimati e i link alle schede', async () => {
+    await render(wrap(<RouteScreen id="barocco" now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/percorsi/[id]')).toBeOnTheScreen();
+    expect(screen.getByTestId('route-summary')).toBeOnTheScreen();
+    const stops = screen.getAllByTestId(/^stop:/).map((node) => node.props.testID);
+    expect(stops[0]).toBe('stop:quattro-canti');
+    expect(stops).toHaveLength(6);
+    expect(screen.getByTestId('leg:1')).toBeOnTheScreen();
+  });
+
+  it('un percorso sconosciuto mantiene il testID di rotta', async () => {
+    await render(wrap(<RouteScreen id="non-esiste" now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/percorsi/[id]')).toBeOnTheScreen();
+  });
+
+  it('«Il mare» segnala la tratta lunga e offre i mezzi', async () => {
+    await render(wrap(<RouteScreen id="mare" now={TUESDAY} />));
+    expect(screen.getByTestId('leg:3')).toBeOnTheScreen();
+    expect(screen.getByTestId('leg:3-transit')).toBeOnTheScreen();
+  });
+});
+
+describe('«La tua giornata»', () => {
+  it('guida per passi, compone il percorso e lo salva solo sul telefono', async () => {
+    await render(wrap(<DayScreen now={TUESDAY} />));
+    expect(screen.getByTestId('route:guida/giornata')).toBeOnTheScreen();
+    expect(screen.getByTestId('day-step:interests')).toBeOnTheScreen();
+    await userEvent.press(screen.getByTestId('day-interest:arabNorman'));
+    await userEvent.press(screen.getByTestId('day-next'));
+    expect(screen.getByTestId('day-step:pace')).toBeOnTheScreen();
+    await userEvent.press(screen.getByTestId('day-next'));
+    expect(screen.getByTestId('day-step:when')).toBeOnTheScreen();
+    expect(screen.getByTestId('day-lunch')).toBeOnTheScreen();
+    await userEvent.press(screen.getByTestId('day-compose'));
+    expect(screen.getByTestId('day-result')).toBeOnTheScreen();
+    expect(screen.getAllByTestId(/^stop:/).length).toBeGreaterThan(1);
+    expect(await AsyncStorage.getItem(MY_DAY_KEY)).toContain('"arabNorman"');
+  });
+
+  it('riapre la giornata salvata e permette di cancellarla', async () => {
+    await render(wrap(<DayScreen now={TUESDAY} />));
+    await userEvent.press(screen.getByTestId('day-interest:baroque'));
+    for (let i = 0; i < 2; i += 1) await userEvent.press(screen.getByTestId('day-next'));
+    await userEvent.press(screen.getByTestId('day-compose'));
+    await screen.unmount();
+    await render(wrap(<DayScreen now={TUESDAY} />));
+    expect(await screen.findByTestId('day-result')).toBeOnTheScreen();
+    await userEvent.press(screen.getByTestId('day-delete'));
+    expect(await AsyncStorage.getItem(MY_DAY_KEY)).toBeNull();
+  });
+});

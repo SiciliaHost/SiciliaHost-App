@@ -49,6 +49,9 @@ export function NumeriScreen() {
   mai dalle pagine pubbliche), prezzo, indicazioni, e i pulsanti «Apri in Mappe», «Chiama» (con
   conferma), «Sito ufficiale» (solo https), più `source`/`verifiedAt`. `children` per il resto del mondo.
   Nessun pulsante corallo: l'invito corallo di una schermata resta uno, scelto da chi compone il mondo.
+  Le azioni sono **cerchi con la sola icona** (`RoundAction`/`RoundActionRow` di `@/ui`, 48 pt, nome e suggerimento accessibili,
+  il nome si legge sotto la riga a pressione lunga; la riga va a capo con i caratteri grandi). Altre azioni del mondo: `extraActions`
+  (per esempio `<RoundAction icon="ticket" …/>`), mai un `Button` largo accanto alla riga.
 - **Bus e tram** (prossime partenze AMAT): `PlaceCard` mostra da sé il pulsante `TransitButton` quando il luogo è a Palermo o
   nei dintorni serviti (`isInAmatArea`: riquadro prudente, Mondello e Monreale dentro; Cefalù, Erice, Segesta fuori, `transit={false}`
   per spegnerlo). Per le mete lontane resta il link «mezzi pubblici» (`openTransit`). Nel mondo `aeroporto` la meta è `AIRPORT_PMO`.
@@ -121,3 +124,36 @@ funzioni pure in `status.ts`/`shuttle.ts` (con test), schermata in `<Mondo>Scree
   `t.rich('palermoRates', { m: … })` con la cifra in mono). Non si usa `estimatedHint` (ha «€50» scritto dentro).
 - Test per mondo: ogni `source`/`officialUrl` passa `safeWebUrl` (solo https), ogni `verifiedAt` è `AAAA-MM-GG`, ogni testo ha
   le quattro lingue, ogni numero passa `telUrl`, la chiamata non parte prima della conferma.
+
+## Esplora: luoghi, percorsi e «La tua giornata»
+
+Tre schermate fuori dai mondi, raggiungibili da `/guida/luoghi`, `/guida/percorsi` e `/guida/giornata` (la scheda di un
+luogo è `/guida/luogo/[id]`, il percorso `/guida/percorsi/[id]`). La home della Guida deve solo linkarle.
+
+- **Catalogo** (`catalog/`): un modello (`CatalogPlace`) per monumenti, chiese, palazzi, musei, mercati, cibo, quartieri,
+  giardini e luoghi notevoli. `catalog.generated.json` si genera, non si scrive a mano.
+  `data.ts` lo completa con i dati pratici dei mondi che li hanno già (`ref: 'musei' | 'cibo' | 'spiagge'`): orari,
+  prezzi e coordinate restano nel mondo, la scheda del luogo riusa `MuseumCard`/`MarketCard`. **Orari solo se
+  verificati**: per gli altri luoghi la scheda dice «Orari non verificati» o rimanda al sito ufficiale.
+- **Come si rigenera** (`tools/guide-catalog/`, serve la rete, si lancia a mano e il risultato si committa):
+  1. `seed.mjs` — elenco curato (id, voce di it.wikipedia, categoria, quartiere, etichette, minuti di visita). Per
+     togliere una foto sbagliata: `noPhoto: 'motivo'`.
+  2. `node tools/guide-catalog/resolve.mjs [id…]` — da Wikipedia a Wikidata (coordinate P625, sito P856, immagini P18,
+     categoria Commons) e da Commons la **licenza di ogni file**, letta dall'API (`commons.mjs`): solo pubblico dominio,
+     CC0, CC BY, CC BY-SA, mai NC/ND; per CC BY e CC BY-SA serve l'autore; JPEG ≥ 900×500, mai mappe/stemmi. Scrive
+     `resolved.json` (con data di verifica). Wikimedia limita le richieste anonime (429): lo script attende e riprova.
+  3. `texts.mjs` — una frase per luogo in quattro lingue, solo fatti controllabili sulla voce.
+  4. `node tools/guide-catalog/build.mjs` — compone il JSON; si ferma se manca coordinata, testo o licenza.
+  User-Agent generico (`CityGuideDataBuilder/1.0`): nessun dato del progetto o di persone esce verso Wikimedia.
+- **Foto**: miniature da 500 px nelle liste, 960 px nella scheda, con `cache: 'force-cache'` e un segnaposto; autore,
+  licenza (link) e pagina di Commons stanno **sotto** la foto, mai sopra. Un luogo senza foto usabile mostra il segnaposto.
+- **Percorsi** (`routes/data.ts`): nove, scritti a mano come id di luoghi del catalogo. Tempi a piedi stimati
+  (`catalog/walking.ts`: linea d'aria × 1,3 a 75 m/min, dichiarati «stimati»); oltre 40 minuti la tratta è segnalata e
+  offre «Bus e tram». Le note di tappa non portano orari o prezzi.
+- **La tua giornata** (`routes/wizard.ts`, `DayScreen.tsx`): interessi → ritmo → partenza/durata/pranzo. Algoritmo
+  greedy per vicinanza (un luogo con più interessi vale 6 minuti di cammino), con orari di apertura verificati
+  (`isOpenAt`) all'arrivo e alla fine della sosta; mercati del mattino non dopo le 13:30; pranzo di cibo di strada in
+  una sola tappa fra le 12:00 e le 14:30; fuori da 6 km dal centro solo il mare, e solo con «panorama». Il risultato si
+  mostra come un percorso suggerito e si salva **solo sul telefono** (`guide.myDay.v1`, AsyncStorage).
+- Prove: `guide-catalog-data` (integrità, licenze, coordinate dentro Palermo), `guide-catalog-logic`,
+  `guide-routes-wizard`, `guide-explore-screens`, `map-path`.

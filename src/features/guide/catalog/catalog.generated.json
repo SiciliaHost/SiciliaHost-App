@@ -1,0 +1,3126 @@
+[
+  {
+    "id": "palazzo-normanni",
+    "name": "Palazzo dei Normanni e Cappella Palatina",
+    "category": "palace",
+    "zone": "Albergheria",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "mosaics"
+    ],
+    "visitMinutes": 90,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11128,
+      "lng": 13.35341
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1473825",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_dei_Normanni",
+    "wikidata": "https://www.wikidata.org/wiki/Q1473825",
+    "summary": {
+      "it": "Antica residenza dei sovrani normanni, oggi sede dell’Assemblea regionale siciliana; ospita la Cappella Palatina.",
+      "en": "Ancient residence of the Norman kings, now the seat of the Sicilian Regional Assembly; it houses the Palatine Chapel.",
+      "fr": "Ancienne résidence des rois normands, aujourd’hui siège de l’Assemblée régionale sicilienne ; elle abrite la chapelle Palatine.",
+      "pl": "Dawna rezydencja królów normańskich, dziś siedziba Zgromadzenia Regionalnego Sycylii; mieści Kaplicę Palatyńską."
+    },
+    "photo": {
+      "file": "Palais des Normands.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palais_des_Normands.jpg/960px-Palais_des_Normands.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palais_des_Normands.jpg/500px-Palais_des_Normands.jpg",
+      "width": 3376,
+      "height": 2532,
+      "author": "Jules Vaulont",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_des_Normands.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cattedrale",
+    "name": "Cattedrale di Palermo",
+    "category": "church",
+    "zone": "Cassaro",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "panorama"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11444,
+      "lng": 13.35611
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1478407",
+    "wikipedia": "https://it.wikipedia.org/wiki/Cattedrale_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1478407",
+    "summary": {
+      "it": "Principale luogo di culto cattolico della città e sede dell’arcivescovo, con parti di epoche molto diverse.",
+      "en": "The city’s main Catholic place of worship and seat of the archbishop, with parts from very different eras.",
+      "fr": "Principal lieu de culte catholique de la ville et siège de l’archevêque, avec des parties de périodes très différentes.",
+      "pl": "Główne miejsce kultu katolickiego w mieście i siedziba arcybiskupa, z częściami z bardzo różnych epok."
+    },
+    "photo": {
+      "file": "Palermo Cathedral BW 2025-04-29 11-57-44.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg/960px-Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg/500px-Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg",
+      "width": 8995,
+      "height": 4276,
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "monreale-duomo",
+    "name": "Duomo di Monreale",
+    "category": "church",
+    "zone": "Monreale",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "mosaics"
+    ],
+    "visitMinutes": 90,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.08186,
+      "lng": 13.29207
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1303856",
+    "wikipedia": "https://it.wikipedia.org/wiki/Duomo_di_Monreale",
+    "wikidata": "https://www.wikidata.org/wiki/Q1303856",
+    "summary": {
+      "it": "Costruito dal 1172 per volere di Guglielmo II, è la cattedrale di Monreale, sopra la città.",
+      "en": "Begun in 1172 at the wish of William II, it is the cathedral of Monreale, above the city.",
+      "fr": "Commencée en 1172 à la demande de Guillaume II, c’est la cathédrale de Monreale, au-dessus de la ville.",
+      "pl": "Rozpoczęta w 1172 roku z woli Wilhelma II, to katedra w Monreale, powyżej miasta."
+    },
+    "photo": {
+      "file": "Monreale Cathedral 009 6388.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monreale_Cathedral_009_6388.jpg/960px-Monreale_Cathedral_009_6388.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monreale_Cathedral_009_6388.jpg/500px-Monreale_Cathedral_009_6388.jpg",
+      "width": 7971,
+      "height": 6233,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monreale_Cathedral_009_6388.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "teatro-massimo",
+    "name": "Teatro Massimo",
+    "category": "monument",
+    "zone": "Politeama",
+    "tags": [
+      "evening"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.12028,
+      "lng": 13.35722
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q261439",
+    "wikipedia": "https://it.wikipedia.org/wiki/Teatro_Massimo_Vittorio_Emanuele",
+    "wikidata": "https://www.wikidata.org/wiki/Q261439",
+    "summary": {
+      "it": "Il più grande edificio teatrale lirico d’Italia, tra i più grandi d’Europa.",
+      "en": "The largest opera house building in Italy and one of the largest in Europe.",
+      "fr": "Le plus grand bâtiment d’opéra d’Italie et l’un des plus grands d’Europe.",
+      "pl": "Największy budynek opery w Włoszech i jeden z największych w Europie."
+    },
+    "photo": {
+      "file": "Il Teatro Massimo di Palermo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Il_Teatro_Massimo_di_Palermo.jpg/960px-Il_Teatro_Massimo_di_Palermo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Il_Teatro_Massimo_di_Palermo.jpg/500px-Il_Teatro_Massimo_di_Palermo.jpg",
+      "width": 5184,
+      "height": 3456,
+      "author": "Vitoparisi92",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_Teatro_Massimo_di_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "abatellis",
+    "name": "Palazzo Abatellis",
+    "category": "museum",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque"
+    ],
+    "visitMinutes": 75,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11667,
+      "lng": 13.37111
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1255652",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Abatellis",
+    "wikidata": "https://www.wikidata.org/wiki/Q1255652",
+    "summary": {
+      "it": "Palazzo nobiliare di via Alloro, nella Kalsa, oggi museo d’arte.",
+      "en": "Noble palace on via Alloro, in the Kalsa, now an art museum.",
+      "fr": "Palais noble de la via Alloro, dans la Kalsa, aujourd’hui musée d’art.",
+      "pl": "Szlachecki pałac przy via Alloro w dzielnicy Kalsa, dziś muzeum sztuki."
+    },
+    "photo": {
+      "file": "Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palermo-Palazzo-Abatellis-bjs2007-01.jpg/960px-Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palermo-Palazzo-Abatellis-bjs2007-01.jpg/500px-Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "salinas",
+    "name": "Museo archeologico Salinas",
+    "category": "museum",
+    "zone": "Centro storico",
+    "tags": [
+      "archaeology",
+      "kids"
+    ],
+    "visitMinutes": 75,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.12095,
+      "lng": 13.36007
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1954237",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_archeologico_regionale_Antonino_Salinas",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954237",
+    "summary": {
+      "it": "Una delle collezioni archeologiche più ricche d’Italia, con testimonianze dalla preistoria in poi.",
+      "en": "One of Italy’s richest archaeological collections, with finds from prehistory onwards.",
+      "fr": "L’une des collections archéologiques les plus riches d’Italie, avec des témoignages depuis la préhistoire.",
+      "pl": "Jedna z najbogatszych kolekcji archeologicznych Włoch, z zabytkami od prehistorii."
+    },
+    "photo": {
+      "file": "Museoarcheosalinas.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museoarcheosalinas.JPG/960px-Museoarcheosalinas.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museoarcheosalinas.JPG/500px-Museoarcheosalinas.JPG",
+      "width": 1600,
+      "height": 1200,
+      "author": "HowRapid",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museoarcheosalinas.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "martorana",
+    "name": "La Martorana",
+    "category": "church",
+    "zone": "Quattro Canti",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "mosaics"
+    ],
+    "visitMinutes": 30,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11478,
+      "lng": 13.36287
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1644597",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_della_Martorana",
+    "wikidata": "https://www.wikidata.org/wiki/Q1644597",
+    "summary": {
+      "it": "Chiesa di Santa Maria dell’Ammiraglio, nota come Martorana, nel centro storico.",
+      "en": "The church of Santa Maria dell’Ammiraglio, known as the Martorana, in the historic centre.",
+      "fr": "L’église Santa Maria dell’Ammiraglio, connue sous le nom de Martorana, dans le centre historique.",
+      "pl": "Kościół Santa Maria dell’Ammiraglio, zwany Martoraną, w historycznym centrum."
+    },
+    "photo": {
+      "file": "Palermo-Martorana-bjs.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Palermo-Martorana-bjs.jpg/960px-Palermo-Martorana-bjs.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Palermo-Martorana-bjs.jpg/500px-Palermo-Martorana-bjs.jpg",
+      "width": 1536,
+      "height": 1028,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Martorana-bjs.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-cataldo",
+    "name": "San Cataldo",
+    "category": "church",
+    "zone": "Quattro Canti",
+    "tags": [
+      "arabNorman",
+      "unesco"
+    ],
+    "visitMinutes": 20,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11472,
+      "lng": 13.3625
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2066497",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2066497",
+    "summary": {
+      "it": "Chiesa del XII secolo vicino a piazza Bellini.",
+      "en": "Twelfth-century church close to piazza Bellini.",
+      "fr": "Église du XIIe siècle près de la piazza Bellini.",
+      "pl": "Dwunastowieczny kościół w pobliżu piazza Bellini."
+    },
+    "photo": {
+      "file": "Palermo-San-Cataldo-bjs-1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palermo-San-Cataldo-bjs-1.jpg/960px-Palermo-San-Cataldo-bjs-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palermo-San-Cataldo-bjs-1.jpg/500px-Palermo-San-Cataldo-bjs-1.jpg",
+      "width": 1536,
+      "height": 1028,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Cataldo-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-giovanni-eremiti",
+    "name": "San Giovanni degli Eremiti",
+    "category": "church",
+    "zone": "Albergheria",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "garden",
+      "kids"
+    ],
+    "visitMinutes": 45,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.10972,
+      "lng": 13.35472
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q745359",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti",
+    "wikidata": "https://www.wikidata.org/wiki/Q745359",
+    "summary": {
+      "it": "Chiesa arabo-normanna, monumento nazionale, con un piccolo giardino.",
+      "en": "Arab-Norman church, a national monument, with a small garden.",
+      "fr": "Église arabo-normande, monument national, avec un petit jardin.",
+      "pl": "Kościół arabsko-normański, pomnik narodowy, z niewielkim ogrodem."
+    },
+    "photo": {
+      "file": "San giovanni degli eremiti.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/San_giovanni_degli_eremiti.jpg/960px-San_giovanni_degli_eremiti.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/San_giovanni_degli_eremiti.jpg/500px-San_giovanni_degli_eremiti.jpg",
+      "width": 3870,
+      "height": 2566,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 2.5",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_giovanni_degli_eremiti.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "catacombe-cappuccini",
+    "name": "Catacombe dei Cappuccini",
+    "category": "museum",
+    "zone": "Cappuccini",
+    "tags": [
+      "macabre"
+    ],
+    "visitMinutes": 45,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11167,
+      "lng": 13.33917
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1728834",
+    "wikipedia": "https://it.wikipedia.org/wiki/Convento_e_Catacombe_dei_Cappuccini_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1728834",
+    "summary": {
+      "it": "Le famose catacombe nel sotterraneo del convento dei Cappuccini.",
+      "en": "The famous catacombs beneath the Capuchin convent.",
+      "fr": "Les célèbres catacombes sous le couvent des Capucins.",
+      "pl": "Słynne katakumby pod klasztorem kapucynów."
+    },
+    "photo": null,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "quattro-canti",
+    "name": "Quattro Canti",
+    "category": "monument",
+    "zone": "Quattro Canti",
+    "tags": [
+      "baroque",
+      "center",
+      "evening"
+    ],
+    "visitMinutes": 15,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11568,
+      "lng": 13.36149
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1665695",
+    "wikipedia": "https://it.wikipedia.org/wiki/Quattro_Canti_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1665695",
+    "summary": {
+      "it": "Piazza ottagonale all’incrocio dei due assi principali: via Maqueda e il Cassaro.",
+      "en": "Octagonal square at the crossing of the two main axes: via Maqueda and the Cassaro.",
+      "fr": "Place octogonale au croisement des deux axes principaux : via Maqueda et le Cassaro.",
+      "pl": "Ośmiokątny plac na skrzyżowaniu dwóch głównych osi: via Maqueda i Cassaro."
+    },
+    "photo": {
+      "file": "Palermo 0613 2013.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Palermo_0613_2013.jpg/960px-Palermo_0613_2013.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Palermo_0613_2013.jpg/500px-Palermo_0613_2013.jpg",
+      "width": 7243,
+      "height": 4737,
+      "author": "Bengt Nyman",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_0613_2013.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "zisa",
+    "name": "Castello della Zisa",
+    "category": "palace",
+    "zone": "Zisa",
+    "tags": [
+      "arabNorman",
+      "unesco",
+      "kids"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11578,
+      "lng": 13.3411
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1000054",
+    "wikipedia": "https://it.wikipedia.org/wiki/La_Zisa",
+    "wikidata": "https://www.wikidata.org/wiki/Q1000054",
+    "summary": {
+      "it": "Palazzo arabo-normanno nel parco reale normanno, fuori dalle antiche mura.",
+      "en": "Arab-Norman palace in the Norman royal park, outside the old city walls.",
+      "fr": "Palais arabo-normand dans le parc royal normand, hors des anciennes murailles.",
+      "pl": "Pałac arabsko-normański w normańskim parku królewskim, poza dawnymi murami miasta."
+    },
+    "photo": {
+      "file": "La Zisa (Palermo)-msu-1093.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/La_Zisa_%28Palermo%29-msu-1093.jpg/960px-La_Zisa_%28Palermo%29-msu-1093.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/La_Zisa_%28Palermo%29-msu-1093.jpg/500px-La_Zisa_%28Palermo%29-msu-1093.jpg",
+      "width": 6000,
+      "height": 4000,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Zisa_(Palermo)-msu-1093.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "orto-botanico",
+    "name": "Orto botanico",
+    "category": "garden",
+    "zone": "Kalsa",
+    "tags": [
+      "kids",
+      "garden",
+      "shade"
+    ],
+    "visitMinutes": 75,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.1125,
+      "lng": 13.3725
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q894656",
+    "wikipedia": "https://it.wikipedia.org/wiki/Orto_botanico_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q894656",
+    "officialUrl": "https://www.ortobotanico.unipa.it/",
+    "summary": {
+      "it": "Istituzione museale e scientifica dell’Università, accanto a Villa Giulia.",
+      "en": "A university museum and science institution, next to Villa Giulia.",
+      "fr": "Institution muséale et scientifique de l’Université, à côté de la Villa Giulia.",
+      "pl": "Uniwersytecka instytucja muzealna i naukowa, obok Villa Giulia."
+    },
+    "photo": {
+      "file": "Orto botanico palermo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Orto_botanico_palermo.jpg/960px-Orto_botanico_palermo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Orto_botanico_palermo.jpg/500px-Orto_botanico_palermo.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orto_botanico_palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "steri",
+    "name": "Palazzo Steri-Chiaramonte",
+    "category": "palace",
+    "zone": "Kalsa",
+    "tags": [
+      "gothic",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11765,
+      "lng": 13.37012
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2047529",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Chiaramonte-Steri",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047529",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=111",
+    "summary": {
+      "it": "Palazzo fortificato in piazza Marina: residenza reale, poi sede dell’Inquisizione spagnola in Sicilia.",
+      "en": "Fortified palace on piazza Marina: a royal residence, later seat of the Spanish Inquisition in Sicily.",
+      "fr": "Palais fortifié de la piazza Marina : résidence royale, puis siège de l’Inquisition espagnole en Sicile.",
+      "pl": "Warowny pałac przy piazza Marina: rezydencja królewska, później siedziba hiszpańskiej inkwizycji na Sycylii."
+    },
+    "photo": {
+      "file": "Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg/960px-Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg/500px-Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "gam",
+    "name": "Galleria d'arte moderna",
+    "category": "museum",
+    "zone": "Politeama",
+    "tags": [
+      "art"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11516,
+      "lng": 13.3657
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1492337",
+    "wikipedia": "https://it.wikipedia.org/wiki/Galleria_d'arte_moderna_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1492337",
+    "summary": {
+      "it": "Museo civico d’arte moderna in via Sant’Anna, nella Kalsa.",
+      "en": "Municipal modern art museum on via Sant’Anna, in the Kalsa.",
+      "fr": "Musée municipal d’art moderne de la via Sant’Anna, dans la Kalsa.",
+      "pl": "Miejskie muzeum sztuki nowoczesnej przy via Sant’Anna w dzielnicy Kalsa."
+    },
+    "photo": {
+      "file": "Galleria D'arte Moderna Via Sant'Anna 28 Palermo msu2017-0532.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg/960px-Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg/500px-Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg",
+      "width": 3168,
+      "height": 4752,
+      "author": "User:Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "marionette",
+    "name": "Museo internazionale delle marionette",
+    "category": "museum",
+    "zone": "Kalsa",
+    "tags": [
+      "kids",
+      "puppets"
+    ],
+    "visitMinutes": 60,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.11855,
+      "lng": 13.37071
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1954250",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_internazionale_delle_marionette_Antonio_Pasqualino",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954250",
+    "officialUrl": "https://www.museodellemarionette.it/",
+    "summary": {
+      "it": "Museo di tradizioni popolari nato attorno a una collezione di pupi siciliani, burattini e marionette.",
+      "en": "Folk-traditions museum built around a collection of Sicilian rod puppets, hand puppets and marionettes.",
+      "fr": "Musée des traditions populaires né d’une collection de pupi siciliens, marionnettes et burattini.",
+      "pl": "Muzeum tradycji ludowych wyrosłe z kolekcji sycylijskich pupi, kukiełek i marionetek."
+    },
+    "photo": {
+      "file": "Museo delle Marionette.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museo_delle_Marionette.jpg/960px-Museo_delle_Marionette.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museo_delle_Marionette.jpg/500px-Museo_delle_Marionette.jpg",
+      "width": 5152,
+      "height": 3864,
+      "author": "Stendhal55",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_delle_Marionette.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "ponte-ammiraglio",
+    "name": "Ponte dell'Ammiraglio",
+    "category": "monument",
+    "zone": "Brancaccio",
+    "tags": [
+      "arabNorman",
+      "unesco"
+    ],
+    "visitMinutes": 15,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.105,
+      "lng": 13.375
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1262976",
+    "wikipedia": "https://it.wikipedia.org/wiki/Ponte_dell'Ammiraglio",
+    "wikidata": "https://www.wikidata.org/wiki/Q1262976",
+    "summary": {
+      "it": "Ponte arabo-normanno a dodici arcate, patrimonio UNESCO dal 2015.",
+      "en": "Arab-Norman bridge with twelve arches, a UNESCO site since 2015.",
+      "fr": "Pont arabo-normand à douze arches, inscrit à l’UNESCO depuis 2015.",
+      "pl": "Arabsko-normański most o dwunastu arkadach, wpisany na listę UNESCO w 2015 roku."
+    },
+    "photo": {
+      "file": "Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Palermo-Ponte-Ammiraglio-bjs2007-01.jpg/960px-Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Palermo-Ponte-Ammiraglio-bjs2007-01.jpg/500px-Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "width": 1500,
+      "height": 1000,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzina-cinese",
+    "name": "Palazzina Cinese",
+    "category": "palace",
+    "zone": "Parco della Favorita",
+    "tags": [
+      "garden",
+      "kids"
+    ],
+    "visitMinutes": 45,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.16655,
+      "lng": 13.33037
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2047508",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzina_Cinese",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047508",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=273",
+    "summary": {
+      "it": "Antica dimora reale dei Borbone, al margine del Parco della Favorita.",
+      "en": "Former royal residence of the Bourbons, at the edge of the Favorita park.",
+      "fr": "Ancienne demeure royale des Bourbons, en bordure du parc de la Favorita.",
+      "pl": "Dawna rezydencja królewska Burbonów, na skraju parku Favorita."
+    },
+    "photo": {
+      "file": "Palazzina cinese 0001.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Palazzina_cinese_0001.JPG/960px-Palazzina_cinese_0001.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Palazzina_cinese_0001.JPG/500px-Palazzina_cinese_0001.JPG",
+      "width": 3008,
+      "height": 2000,
+      "author": "tato grasso",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzina_cinese_0001.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "santa-cita",
+    "name": "Oratorio di Santa Cita",
+    "category": "church",
+    "zone": "Centro storico",
+    "tags": [
+      "baroque",
+      "oratory",
+      "stucco"
+    ],
+    "visitMinutes": 30,
+    "ref": "musei",
+    "coordinates": {
+      "lat": 38.12089,
+      "lng": 13.36377
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1562597",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_del_Rosario_di_Santa_Cita",
+    "wikidata": "https://www.wikidata.org/wiki/Q1562597",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=61",
+    "summary": {
+      "it": "Oratorio nel centro storico, in via Valverde, accanto alla chiesa di Santa Cita.",
+      "en": "Oratory in the historic centre, on via Valverde, next to the church of Santa Cita.",
+      "fr": "Oratoire du centre historique, via Valverde, à côté de l’église Santa Cita.",
+      "pl": "Oratorium w historycznym centrum, przy via Valverde, obok kościoła Santa Cita."
+    },
+    "photo": null,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "ballaro",
+    "name": "Mercato di Ballarò",
+    "category": "market",
+    "zone": "Albergheria",
+    "tags": [
+      "streetfood",
+      "market",
+      "morning"
+    ],
+    "visitMinutes": 60,
+    "ref": "cibo",
+    "coordinates": {
+      "lat": 38.1124,
+      "lng": 13.36008
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3633390",
+    "wikipedia": "https://it.wikipedia.org/wiki/Ballar%C3%B2_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3633390",
+    "summary": {
+      "it": "Mercato storico di Palermo, con Vucciria, Il Capo e Lattarini.",
+      "en": "A historic Palermo market, along with Vucciria, Il Capo and Lattarini.",
+      "fr": "Marché historique de Palerme, avec la Vucciria, Il Capo et Lattarini.",
+      "pl": "Historyczny targ Palermo, obok Vucciria, Il Capo i Lattarini."
+    },
+    "photo": {
+      "file": "Ballarò, gente en el mercado, Palermo, Sicilia, Italia, 2015.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG/960px-Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG/500px-Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG",
+      "width": 4000,
+      "height": 3000,
+      "author": "Benjamín Núñez González",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballar%C3%B2,_gente_en_el_mercado,_Palermo,_Sicilia,_Italia,_2015.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "vucciria",
+    "name": "Mercato della Vucciria",
+    "category": "market",
+    "zone": "Castellammare",
+    "tags": [
+      "streetfood",
+      "market",
+      "evening"
+    ],
+    "visitMinutes": 45,
+    "ref": "cibo",
+    "coordinates": {
+      "lat": 38.1174,
+      "lng": 13.36374
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q4016587",
+    "wikipedia": "https://it.wikipedia.org/wiki/Vucciria",
+    "wikidata": "https://www.wikidata.org/wiki/Q4016587",
+    "summary": {
+      "it": "Mercato storico tra via Roma, la Cala e il Cassaro, intorno alla piazza del Garraffello.",
+      "en": "Historic market between via Roma, the Cala and the Cassaro, around piazza Garraffello.",
+      "fr": "Marché historique entre la via Roma, la Cala et le Cassaro, autour de la piazza Garraffello.",
+      "pl": "Historyczny targ między via Roma, Calą i Cassaro, wokół piazza Garraffello."
+    },
+    "photo": {
+      "file": "Mercato Vucciria, Castellammare, Palermo, Sicily, Italy - panoramio (1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/960px-Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/500px-Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg",
+      "width": 4134,
+      "height": 2756,
+      "author": "trolvag",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercato_Vucciria,_Castellammare,_Palermo,_Sicily,_Italy_-_panoramio_(1).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "capo",
+    "name": "Mercato del Capo",
+    "category": "market",
+    "zone": "Capo",
+    "tags": [
+      "streetfood",
+      "market",
+      "morning"
+    ],
+    "visitMinutes": 45,
+    "ref": "cibo",
+    "coordinates": {
+      "lat": 38.11923,
+      "lng": 13.35374
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3792595",
+    "wikipedia": "https://it.wikipedia.org/wiki/Il_Capo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3792595",
+    "summary": {
+      "it": "Antico quartiere del centro storico: con lo stesso nome si indica anche il suo mercato.",
+      "en": "An old quarter of the historic centre; the name also means its market.",
+      "fr": "Ancien quartier du centre historique ; le même nom désigne aussi son marché.",
+      "pl": "Dawna dzielnica historycznego centrum; ta sama nazwa oznacza także jej targ."
+    },
+    "photo": {
+      "file": "Palermo Mercato Il Capo (40733448244).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Palermo_Mercato_Il_Capo_%2840733448244%29.jpg/960px-Palermo_Mercato_Il_Capo_%2840733448244%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Palermo_Mercato_Il_Capo_%2840733448244%29.jpg/500px-Palermo_Mercato_Il_Capo_%2840733448244%29.jpg",
+      "width": 4512,
+      "height": 3008,
+      "author": "Jorge Franganillo from Barcelona, Spain",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Mercato_Il_Capo_(40733448244).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "borgo-vecchio",
+    "name": "Mercato di Borgo Vecchio",
+    "category": "market",
+    "zone": "Borgo Vecchio",
+    "tags": [
+      "streetfood",
+      "market"
+    ],
+    "visitMinutes": 40,
+    "ref": "cibo",
+    "coordinates": {
+      "lat": 38.12816,
+      "lng": 13.35856
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3642553",
+    "wikipedia": "https://it.wikipedia.org/wiki/Borgo_Vecchio_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3642553",
+    "summary": {
+      "it": "Quartiere nella parte centrale della città, con il suo mercato.",
+      "en": "A district in the central part of the city, with its own market.",
+      "fr": "Quartier du centre de la ville, avec son marché.",
+      "pl": "Dzielnica w centralnej części miasta, z własnym targiem."
+    },
+    "photo": null,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "mondello",
+    "name": "Mondello",
+    "category": "landmark",
+    "zone": "Mondello",
+    "tags": [
+      "sea",
+      "kids"
+    ],
+    "visitMinutes": 180,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.19979,
+      "lng": 13.32679
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1082173",
+    "wikipedia": "https://it.wikipedia.org/wiki/Mondello",
+    "wikidata": "https://www.wikidata.org/wiki/Q1082173",
+    "summary": {
+      "it": "Località turistica di mare e frazione di Palermo.",
+      "en": "Seaside resort and a district of Palermo.",
+      "fr": "Station balnéaire et quartier de Palerme.",
+      "pl": "Nadmorski kurort i dzielnica Palermo."
+    },
+    "photo": {
+      "file": "Il golfo di Mondello.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Il_golfo_di_Mondello.jpg/960px-Il_golfo_di_Mondello.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Il_golfo_di_Mondello.jpg/500px-Il_golfo_di_Mondello.jpg",
+      "width": 2738,
+      "height": 1740,
+      "author": "Andrea Calcagno from PALERMO, Italia",
+      "license": "CC BY-SA 2.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_golfo_di_Mondello.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "sferracavallo",
+    "name": "Sferracavallo",
+    "category": "landmark",
+    "zone": "Sferracavallo",
+    "tags": [
+      "sea",
+      "evening",
+      "streetfood"
+    ],
+    "visitMinutes": 120,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.19944,
+      "lng": 13.27889
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2276096",
+    "wikipedia": "https://it.wikipedia.org/wiki/Sferracavallo",
+    "wikidata": "https://www.wikidata.org/wiki/Q2276096",
+    "summary": {
+      "it": "Borgata di mare di Palermo, in parte nella riserva naturale di Capo Gallo.",
+      "en": "Seaside village of Palermo, partly inside the Capo Gallo nature reserve.",
+      "fr": "Village balnéaire de Palerme, en partie dans la réserve naturelle de Capo Gallo.",
+      "pl": "Nadmorska osada Palermo, częściowo w rezerwacie przyrody Capo Gallo."
+    },
+    "photo": {
+      "file": "Sferracavallo (41117610721).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/960px-Sferracavallo_%2841117610721%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/500px-Sferracavallo_%2841117610721%29.jpg",
+      "width": 4428,
+      "height": 2952,
+      "author": "Jorge Franganillo from Barcelona, Spain",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sferracavallo_(41117610721).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "fontana-pretoria",
+    "name": "Fontana Pretoria",
+    "category": "monument",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "center",
+      "evening"
+    ],
+    "visitMinutes": 15,
+    "coordinates": {
+      "lat": 38.11556,
+      "lng": 13.36194
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1435817",
+    "wikipedia": "https://it.wikipedia.org/wiki/Fontana_Pretoria",
+    "wikidata": "https://www.wikidata.org/wiki/Q1435817",
+    "summary": {
+      "it": "Fontana del 1554 di Francesco Camilliani, arrivata da Firenze, in piazza Pretoria.",
+      "en": "Fountain made in 1554 by Francesco Camilliani, brought from Florence, on piazza Pretoria.",
+      "fr": "Fontaine réalisée en 1554 par Francesco Camilliani, venue de Florence, sur la piazza Pretoria.",
+      "pl": "Fontanna z 1554 roku autorstwa Francesca Camillianiego, sprowadzona z Florencji, na piazza Pretoria."
+    },
+    "photo": {
+      "file": "Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palermo-Piazza-Pretoria-bjs2007-02.jpg/960px-Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palermo-Piazza-Pretoria-bjs2007-02.jpg/500px-Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "porta-nuova",
+    "name": "Porta Nuova",
+    "category": "monument",
+    "zone": "Albergheria",
+    "tags": [
+      "center",
+      "history"
+    ],
+    "visitMinutes": 10,
+    "coordinates": {
+      "lat": 38.11214,
+      "lng": 13.35278
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q657847",
+    "wikipedia": "https://it.wikipedia.org/wiki/Porta_Nuova_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q657847",
+    "summary": {
+      "it": "Per secoli il principale accesso alla città da terra, accanto al Palazzo dei Normanni.",
+      "en": "For centuries the main way into the city by land, next to the Palazzo dei Normanni.",
+      "fr": "Pendant des siècles la principale entrée de la ville par terre, à côté du Palazzo dei Normanni.",
+      "pl": "Przez wieki główne wejście do miasta od strony lądu, obok Palazzo dei Normanni."
+    },
+    "photo": {
+      "file": "Palermo-Porta-Nuova-bjs-1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Palermo-Porta-Nuova-bjs-1.jpg/960px-Palermo-Porta-Nuova-bjs-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Palermo-Porta-Nuova-bjs-1.jpg/500px-Palermo-Porta-Nuova-bjs-1.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Porta-Nuova-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "porta-felice",
+    "name": "Porta Felice",
+    "category": "monument",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "evening",
+      "seafront"
+    ],
+    "visitMinutes": 10,
+    "coordinates": {
+      "lat": 38.11967,
+      "lng": 13.37125
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1574291",
+    "wikipedia": "https://it.wikipedia.org/wiki/Porta_Felice",
+    "wikidata": "https://www.wikidata.org/wiki/Q1574291",
+    "summary": {
+      "it": "Una delle porte della città: l’ingresso dal mare al Cassaro.",
+      "en": "One of the city gates: the entrance from the sea to the Cassaro.",
+      "fr": "L’une des portes de la ville : l’entrée du Cassaro côté mer.",
+      "pl": "Jedna z bram miasta: wejście od strony morza na Cassaro."
+    },
+    "photo": {
+      "file": "Harvey Porta Felice.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Harvey_Porta_Felice.jpg/960px-Harvey_Porta_Felice.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Harvey_Porta_Felice.jpg/500px-Harvey_Porta_Felice.jpg",
+      "width": 3872,
+      "height": 2592,
+      "author": "Harvey Barrison",
+      "license": "CC BY-SA 2.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvey_Porta_Felice.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "castello-a-mare",
+    "name": "Castello a Mare",
+    "category": "monument",
+    "zone": "Cala",
+    "tags": [
+      "history",
+      "seafront"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.12573,
+      "lng": 13.3632
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1048829",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castello_a_Mare_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1048829",
+    "summary": {
+      "it": "Antica fortezza presso la Cala, nel parco archeologico del Castellammare.",
+      "en": "Old fortress near the Cala, in the Castellammare archaeological park.",
+      "fr": "Ancienne forteresse près de la Cala, dans le parc archéologique du Castellammare.",
+      "pl": "Dawna twierdza w pobliżu Cala, w parku archeologicznym Castellammare."
+    },
+    "photo": {
+      "file": "Castello a mare di Palermo fronte corpo fabbrica principale 06 nov 2016.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg/960px-Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg/500px-Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg",
+      "width": 3264,
+      "height": 2448,
+      "author": "Miceli vincenzo",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "cuba",
+    "name": "La Cuba",
+    "category": "palace",
+    "zone": "Cuba",
+    "tags": [
+      "arabNorman",
+      "garden"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.10778,
+      "lng": 13.3425
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q532823",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_della_Cuba",
+    "wikidata": "https://www.wikidata.org/wiki/Q532823",
+    "summary": {
+      "it": "Padiglione normanno di delizie, nel quartiere Cuba-Calatafimi.",
+      "en": "Norman pleasure pavilion, in the Cuba-Calatafimi district.",
+      "fr": "Pavillon de plaisance normand, dans le quartier Cuba-Calatafimi.",
+      "pl": "Normańska altana rozkoszy w dzielnicy Cuba-Calatafimi."
+    },
+    "photo": {
+      "file": "Palermo Cuba01.jpeg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palermo_Cuba01.jpeg/960px-Palermo_Cuba01.jpeg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palermo_Cuba01.jpeg/500px-Palermo_Cuba01.jpeg",
+      "width": 3008,
+      "height": 2000,
+      "author": "Sebastian Fischer",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Cuba01.jpeg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "teatro-politeama",
+    "name": "Teatro Politeama Garibaldi",
+    "category": "monument",
+    "zone": "Politeama",
+    "tags": [
+      "evening",
+      "center"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.125,
+      "lng": 13.35667
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1478356",
+    "wikipedia": "https://it.wikipedia.org/wiki/Teatro_Politeama_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1478356",
+    "officialUrl": "https://orchestrasinfonicasiciliana.it/it/fondazione-oss/il-politeama-garibaldi",
+    "summary": {
+      "it": "Teatro in piazza Ruggero Settimo, sede dell’Orchestra Sinfonica Siciliana.",
+      "en": "Theatre on piazza Ruggero Settimo, home of the Sicilian Symphony Orchestra.",
+      "fr": "Théâtre de la piazza Ruggero Settimo, siège de l’Orchestre symphonique sicilien.",
+      "pl": "Teatr przy piazza Ruggero Settimo, siedziba Sycylijskiej Orkiestry Symfonicznej."
+    },
+    "photo": {
+      "file": "Palermo Teatro Politeama BW 2012-10-09 16-44-27.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg/960px-Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg/500px-Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg",
+      "width": 3682,
+      "height": 2455,
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "albergo-povere",
+    "name": "Real Albergo dei Poveri",
+    "category": "palace",
+    "zone": "Albergheria",
+    "tags": [
+      "baroque",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.1095,
+      "lng": 13.34591
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3607965",
+    "wikipedia": "https://it.wikipedia.org/wiki/Albergo_dei_Poveri_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3607965",
+    "summary": {
+      "it": "Grande edificio storico in corso Calatafimi 217.",
+      "en": "Large historic building at corso Calatafimi 217.",
+      "fr": "Grand édifice historique au 217 corso Calatafimi.",
+      "pl": "Duży zabytkowy budynek przy corso Calatafimi 217."
+    },
+    "photo": {
+      "file": "Reale albergo delle povere (Palermo - c.so Calatafimi).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG/960px-Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG/500px-Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG",
+      "width": 2016,
+      "height": 3024,
+      "author": "Pequod76",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reale_albergo_delle_povere_(Palermo_-_c.so_Calatafimi).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "foro-italico",
+    "name": "Foro Italico",
+    "category": "landmark",
+    "zone": "Kalsa",
+    "tags": [
+      "seafront",
+      "evening",
+      "kids",
+      "sea"
+    ],
+    "visitMinutes": 60,
+    "coordinates": {
+      "lat": 38.11806,
+      "lng": 13.37389
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q604483",
+    "wikipedia": "https://it.wikipedia.org/wiki/Foro_Italico_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q604483",
+    "summary": {
+      "it": "Ampia area verde sul lungomare, dalla Cala a Villa Giulia.",
+      "en": "A wide green seafront area, from the Cala to Villa Giulia.",
+      "fr": "Vaste espace vert en bord de mer, de la Cala à la Villa Giulia.",
+      "pl": "Rozległy zielony teren nad morzem, od Cala do Villa Giulia."
+    },
+    "photo": {
+      "file": "Foro Italico 10.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foro_Italico_10.jpg/960px-Foro_Italico_10.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foro_Italico_10.jpg/500px-Foro_Italico_10.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Italico_10.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "la-cala",
+    "name": "La Cala",
+    "category": "landmark",
+    "zone": "Cala",
+    "tags": [
+      "seafront",
+      "evening",
+      "sea"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11971,
+      "lng": 13.3678
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3820689",
+    "wikipedia": "https://it.wikipedia.org/wiki/La_Cala_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3820689",
+    "summary": {
+      "it": "L’antico porto di Palermo, tra via Francesco Crispi e il Foro Italico.",
+      "en": "Palermo’s oldest harbour, between via Francesco Crispi and the Foro Italico.",
+      "fr": "Le plus ancien port de Palerme, entre la via Francesco Crispi et le Foro Italico.",
+      "pl": "Najstarszy port Palermo, między via Francesco Crispi a Foro Italico."
+    },
+    "photo": {
+      "file": "La cala dall'alto.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/La_cala_dall%27alto.jpg/960px-La_cala_dall%27alto.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/La_cala_dall%27alto.jpg/500px-La_cala_dall%27alto.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Civa61",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_cala_dall%27alto.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "monte-pellegrino",
+    "name": "Monte Pellegrino",
+    "category": "landmark",
+    "zone": "Monte Pellegrino",
+    "tags": [
+      "panorama",
+      "nature"
+    ],
+    "visitMinutes": 120,
+    "coordinates": {
+      "lat": 38.17,
+      "lng": 13.35139
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q731916",
+    "wikipedia": "https://it.wikipedia.org/wiki/Monte_Pellegrino",
+    "wikidata": "https://www.wikidata.org/wiki/Q731916",
+    "summary": {
+      "it": "Promontorio calcareo alto 606 metri che si protende sul Tirreno.",
+      "en": "A limestone headland 606 metres high jutting into the Tyrrhenian Sea.",
+      "fr": "Promontoire calcaire de 606 mètres s’avançant dans la mer Tyrrhénienne.",
+      "pl": "Wapienny przylądek o wysokości 606 m wcinający się w Morze Tyrreńskie."
+    },
+    "photo": {
+      "file": "Monte pellegrino.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Monte_pellegrino.jpg/960px-Monte_pellegrino.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Monte_pellegrino.jpg/500px-Monte_pellegrino.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_pellegrino.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "santuario-santa-rosalia",
+    "name": "Santuario di Santa Rosalia",
+    "category": "church",
+    "zone": "Monte Pellegrino",
+    "tags": [
+      "panorama",
+      "nature",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "coordinates": {
+      "lat": 38.16817,
+      "lng": 13.35121
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3950110",
+    "wikipedia": "https://it.wikipedia.org/wiki/Santuario_di_Santa_Rosalia",
+    "wikidata": "https://www.wikidata.org/wiki/Q3950110",
+    "officialUrl": "https://santuariosantarosalia.it/",
+    "summary": {
+      "it": "Santuario del Seicento dedicato alla santa patrona, oggi meta di pellegrinaggio e di escursioni.",
+      "en": "Seventeenth-century shrine to the city’s patron saint, now a destination for pilgrims and walkers.",
+      "fr": "Sanctuaire du XVIIe siècle dédié à la sainte patronne de la ville, but de pèlerins et de promeneurs.",
+      "pl": "Siedemnastowieczne sanktuarium poświęcone patronce miasta, dziś cel pielgrzymek i wycieczek."
+    },
+    "photo": {
+      "file": "Santuario Santa Rosalia (Palermo).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santuario_Santa_Rosalia_%28Palermo%29.JPG/960px-Santuario_Santa_Rosalia_%28Palermo%29.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santuario_Santa_Rosalia_%28Palermo%29.JPG/500px-Santuario_Santa_Rosalia_%28Palermo%29.JPG",
+      "width": 1536,
+      "height": 2048,
+      "author": "Giuseppe ME",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santuario_Santa_Rosalia_(Palermo).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "castello-utveggio",
+    "name": "Castello Utveggio",
+    "category": "landmark",
+    "zone": "Monte Pellegrino",
+    "tags": [
+      "panorama"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.15188,
+      "lng": 13.35564
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3662388",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castello_Utveggio",
+    "wikidata": "https://www.wikidata.org/wiki/Q3662388",
+    "summary": {
+      "it": "Edificio neogotico rosa pallido a 346 metri, con vista sulla città.",
+      "en": "Pale-pink neo-Gothic building at 346 metres, overlooking the city.",
+      "fr": "Édifice néogothique rose pâle à 346 mètres, avec vue sur la ville.",
+      "pl": "Neogotycki budynek w bladoróżowym kolorze na wysokości 346 m, z widokiem na miasto."
+    },
+    "photo": {
+      "file": "Castello Utveggio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Castello_Utveggio.jpg/960px-Castello_Utveggio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Castello_Utveggio.jpg/500px-Castello_Utveggio.jpg",
+      "width": 2112,
+      "height": 2816,
+      "author": "Hszeee at Italian Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castello_Utveggio.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "piazza-marina",
+    "name": "Piazza Marina",
+    "category": "landmark",
+    "zone": "Kalsa",
+    "tags": [
+      "evening",
+      "garden",
+      "center",
+      "kids"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11722,
+      "lng": 13.36833
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1595905",
+    "wikipedia": "https://it.wikipedia.org/wiki/Piazza_Marina",
+    "wikidata": "https://www.wikidata.org/wiki/Q1595905",
+    "summary": {
+      "it": "Piazza della Kalsa con al centro il giardino Garibaldi.",
+      "en": "A square in the Kalsa with the Garibaldi garden at its centre.",
+      "fr": "Place de la Kalsa avec le jardin Garibaldi en son centre.",
+      "pl": "Plac w Kalsie z ogrodem Garibaldiego pośrodku."
+    },
+    "photo": {
+      "file": "Piazza Marina - Palermo - Italy 2015.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Piazza_Marina_-_Palermo_-_Italy_2015.JPG/960px-Piazza_Marina_-_Palermo_-_Italy_2015.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Piazza_Marina_-_Palermo_-_Italy_2015.JPG/500px-Piazza_Marina_-_Palermo_-_Italy_2015.JPG",
+      "width": 3072,
+      "height": 2048,
+      "author": "José Luiz",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Marina_-_Palermo_-_Italy_2015.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-mirto",
+    "name": "Palazzo Mirto",
+    "category": "palace",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "history"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.1165,
+      "lng": 13.36815
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3890489",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Mirto",
+    "wikidata": "https://www.wikidata.org/wiki/Q3890489",
+    "summary": {
+      "it": "Palazzo storico di Palermo, oggi casa-museo.",
+      "en": "Historic palace in Palermo, now a house museum.",
+      "fr": "Palais historique de Palerme, aujourd’hui maison-musée.",
+      "pl": "Zabytkowy pałac w Palermo, dziś dom-muzeum."
+    },
+    "photo": null,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-butera",
+    "name": "Palazzo Butera",
+    "category": "palace",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "art",
+      "seafront"
+    ],
+    "visitMinutes": 60,
+    "coordinates": {
+      "lat": 38.11838,
+      "lng": 13.3715
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3889743",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Butera",
+    "wikidata": "https://www.wikidata.org/wiki/Q3889743",
+    "officialUrl": "https://palazzobutera.it/it",
+    "summary": {
+      "it": "Complesso monumentale nella Kalsa, con affaccio sul Foro Italico e sulla Passeggiata delle Cattive.",
+      "en": "A monumental complex in the Kalsa, facing the Foro Italico and the Passeggiata delle Cattive.",
+      "fr": "Ensemble monumental de la Kalsa, face au Foro Italico et à la Passeggiata delle Cattive.",
+      "pl": "Monumentalny kompleks w Kalsie, z widokiem na Foro Italico i Passeggiata delle Cattive."
+    },
+    "photo": {
+      "file": "Palermo - Palazzo Butera - 2026-09-03 10-50-04 001.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg/960px-Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg/500px-Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg",
+      "width": 4000,
+      "height": 1844,
+      "author": "Effems",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-conte-federico",
+    "name": "Palazzo Conte Federico",
+    "category": "palace",
+    "zone": "Albergheria",
+    "tags": [
+      "history",
+      "arabNorman"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.11238,
+      "lng": 13.35864
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q22263733",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Conte_Federico",
+    "wikidata": "https://www.wikidata.org/wiki/Q22263733",
+    "summary": {
+      "it": "Palazzo seicentesco di Palermo.",
+      "en": "Seventeenth-century palace in Palermo.",
+      "fr": "Palais du XVIIe siècle à Palerme.",
+      "pl": "Siedemnastowieczny pałac w Palermo."
+    },
+    "photo": {
+      "file": "Palazzo Conte Federico 02.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Palazzo_Conte_Federico_02.jpg/960px-Palazzo_Conte_Federico_02.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Palazzo_Conte_Federico_02.jpg/500px-Palazzo_Conte_Federico_02.jpg",
+      "width": 4032,
+      "height": 3024,
+      "author": "Davide Mauro",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Conte_Federico_02.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-delle-aquile",
+    "name": "Palazzo delle Aquile",
+    "category": "palace",
+    "zone": "Quattro Canti",
+    "tags": [
+      "center",
+      "baroque"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.115,
+      "lng": 13.36222
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q588036",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Pretorio_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q588036",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=81",
+    "summary": {
+      "it": "Sede di rappresentanza del Comune, in piazza Pretoria, vicino ai Quattro Canti.",
+      "en": "The city hall’s ceremonial seat, on piazza Pretoria, near the Quattro Canti.",
+      "fr": "Siège de représentation de la mairie, piazza Pretoria, près des Quattro Canti.",
+      "pl": "Reprezentacyjna siedziba urzędu miejskiego przy piazza Pretoria, blisko Quattro Canti."
+    },
+    "photo": {
+      "file": "Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Palermo-Palazzo-Pretorio-bjs2007-01.jpg/960px-Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Palermo-Palazzo-Pretorio-bjs2007-01.jpg/500px-Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-sclafani",
+    "name": "Palazzo Sclafani",
+    "category": "palace",
+    "zone": "Albergheria",
+    "tags": [
+      "gothic",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11246,
+      "lng": 13.35678
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2047617",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Sclafani",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047617",
+    "summary": {
+      "it": "Edificio storico sul Piano di Palazzo, vicino al Palazzo dei Normanni.",
+      "en": "Historic building on the Piano di Palazzo, near the Palazzo dei Normanni.",
+      "fr": "Édifice historique sur le Piano di Palazzo, près du Palazzo dei Normanni.",
+      "pl": "Zabytkowy budynek na Piano di Palazzo, blisko Palazzo dei Normanni."
+    },
+    "photo": {
+      "file": "Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palermo-Palazzo-Sclafani-bjs-01.jpg/960px-Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palermo-Palazzo-Sclafani-bjs-01.jpg/500px-Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-ajutamicristo",
+    "name": "Palazzo Ajutamicristo",
+    "category": "palace",
+    "zone": "Kalsa",
+    "tags": [
+      "history",
+      "gothic"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11317,
+      "lng": 13.3677
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1370003",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Ajutamicristo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1370003",
+    "summary": {
+      "it": "Palazzo nobiliare del XV secolo con prospetto su via Garibaldi.",
+      "en": "Fifteenth-century noble palace with its front on via Garibaldi.",
+      "fr": "Palais noble du XVe siècle donnant sur la via Garibaldi.",
+      "pl": "Szlachecki pałac z XV wieku z fasadą od via Garibaldi."
+    },
+    "photo": {
+      "file": "Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg/960px-Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg/500px-Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-gangi",
+    "name": "Palazzo Valguarnera-Gangi",
+    "category": "palace",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.1148,
+      "lng": 13.36563
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q937001",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Valguarnera-Gangi",
+    "wikidata": "https://www.wikidata.org/wiki/Q937001",
+    "summary": {
+      "it": "Palazzo settecentesco vicino alla Galleria d’arte moderna di Sant’Anna.",
+      "en": "Eighteenth-century palace near the Sant’Anna modern art gallery.",
+      "fr": "Palais du XVIIIe siècle près de la galerie d’art moderne Sant’Anna.",
+      "pl": "Osiemnastowieczny pałac w pobliżu Galerii Sztuki Nowoczesnej Sant’Anna."
+    },
+    "photo": {
+      "file": "Piazza Croce dei Vespri Palazzo Valguarnera Gangi Palermo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg/960px-Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg/500px-Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg",
+      "width": 7000,
+      "height": 5247,
+      "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved., Please if you think that any changes should be required, please inform the author., Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villino-florio",
+    "name": "Villino Florio",
+    "category": "palace",
+    "zone": "Libertà",
+    "tags": [
+      "liberty"
+    ],
+    "visitMinutes": 15,
+    "coordinates": {
+      "lat": 38.11961,
+      "lng": 13.34358
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q4012961",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villino_Florio",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012961",
+    "summary": {
+      "it": "Edificio monumentale vicino alla Zisa, in viale Regina Margherita, oggi sede di rappresentanza della Regione.",
+      "en": "Monumental building near the Zisa, on viale Regina Margherita, now a ceremonial seat of the Region.",
+      "fr": "Édifice monumental près de la Zisa, viale Regina Margherita, aujourd’hui siège de représentation de la Région.",
+      "pl": "Monumentalny budynek niedaleko Zisy, przy viale Regina Margherita, dziś reprezentacyjna siedziba Regionu."
+    },
+    "photo": {
+      "file": "Villino Florio.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Villino_Florio.jpg/960px-Villino_Florio.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Villino_Florio.jpg/500px-Villino_Florio.jpg",
+      "width": 6080,
+      "height": 3904,
+      "author": "GiuseppeT",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villino_Florio.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-igiea",
+    "name": "Villa Igiea",
+    "category": "palace",
+    "zone": "Acquasanta",
+    "tags": [
+      "liberty",
+      "seafront"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.14536,
+      "lng": 13.37017
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q4012095",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Igiea",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012095",
+    "summary": {
+      "it": "Storico hotel di lusso sul mare, nella borgata dell’Acquasanta, sotto il Monte Pellegrino.",
+      "en": "Historic luxury hotel by the sea, in the Acquasanta district, beneath Monte Pellegrino.",
+      "fr": "Hôtel de luxe historique en bord de mer, dans le quartier de l’Acquasanta, sous le Monte Pellegrino.",
+      "pl": "Zabytkowy luksusowy hotel nad morzem, w dzielnicy Acquasanta, pod Monte Pellegrino."
+    },
+    "photo": {
+      "file": "Villa Igiea a Palermo lato giardino.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Villa_Igiea_a_Palermo_lato_giardino.jpg/960px-Villa_Igiea_a_Palermo_lato_giardino.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Villa_Igiea_a_Palermo_lato_giardino.jpg/500px-Villa_Igiea_a_Palermo_lato_giardino.jpg",
+      "width": 10000,
+      "height": 5199,
+      "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved., Please if you think that any changes should be required, please inform the author., Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Igiea_a_Palermo_lato_giardino.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-malfitano",
+    "name": "Villa Malfitano Whitaker",
+    "category": "palace",
+    "zone": "Libertà",
+    "tags": [
+      "garden",
+      "history"
+    ],
+    "visitMinutes": 60,
+    "coordinates": {
+      "lat": 38.1233,
+      "lng": 13.3414
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q4012242",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Malfitano",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012242",
+    "summary": {
+      "it": "Dimora in via Dante 167, sede della Fondazione Giuseppe Whitaker.",
+      "en": "House at via Dante 167, home of the Giuseppe Whitaker Foundation.",
+      "fr": "Demeure au 167 via Dante, siège de la Fondation Giuseppe Whitaker.",
+      "pl": "Rezydencja przy via Dante 167, siedziba Fundacji Giuseppe Whitakera."
+    },
+    "photo": {
+      "file": "Villa malfitano7.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Villa_malfitano7.jpg/960px-Villa_malfitano7.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Villa_malfitano7.jpg/500px-Villa_malfitano7.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_malfitano7.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-niscemi",
+    "name": "Villa Niscemi",
+    "category": "palace",
+    "zone": "Parco della Favorita",
+    "tags": [
+      "garden",
+      "baroque"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.16388,
+      "lng": 13.33227
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q16621503",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Niscemi",
+    "wikidata": "https://www.wikidata.org/wiki/Q16621503",
+    "summary": {
+      "it": "Villa storica nella Piana dei Colli, accanto al Parco della Favorita.",
+      "en": "Historic villa in the Piana dei Colli, next to the Favorita park.",
+      "fr": "Villa historique de la Piana dei Colli, à côté du parc de la Favorita.",
+      "pl": "Zabytkowa willa w Piana dei Colli, obok parku Favorita."
+    },
+    "photo": {
+      "file": "2012-11-03 Villa Niscemi Palermo 2560x1920.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg/960px-2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg/500px-2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg",
+      "width": 2560,
+      "height": 1920,
+      "author": "Robitabu",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-whitaker",
+    "name": "Villa Whitaker",
+    "category": "palace",
+    "zone": "Libertà",
+    "tags": [
+      "history"
+    ],
+    "visitMinutes": 15,
+    "coordinates": {
+      "lat": 38.12199,
+      "lng": 13.36261
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q99620507",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Whitaker",
+    "wikidata": "https://www.wikidata.org/wiki/Q99620507",
+    "summary": {
+      "it": "Dimora storica in via Cavour 6, oggi sede della Prefettura.",
+      "en": "Historic house at via Cavour 6, now the seat of the Prefecture.",
+      "fr": "Demeure historique au 6 via Cavour, aujourd’hui siège de la Préfecture.",
+      "pl": "Zabytkowa rezydencja przy via Cavour 6, dziś siedziba prefektury."
+    },
+    "photo": {
+      "file": "Villa Whitaker (Palermo).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Villa_Whitaker_%28Palermo%29.jpg/960px-Villa_Whitaker_%28Palermo%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Villa_Whitaker_%28Palermo%29.jpg/500px-Villa_Whitaker_%28Palermo%29.jpg",
+      "width": 3000,
+      "height": 2000,
+      "author": "Sicilarch",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Whitaker_(Palermo).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "grand-hotel-des-palmes",
+    "name": "Grand Hotel et des Palmes",
+    "category": "palace",
+    "zone": "Politeama",
+    "tags": [
+      "history"
+    ],
+    "visitMinutes": 15,
+    "coordinates": {
+      "lat": 38.12389,
+      "lng": 13.35922
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3775066",
+    "wikipedia": "https://it.wikipedia.org/wiki/Grand_Hotel_et_des_Palmes",
+    "wikidata": "https://www.wikidata.org/wiki/Q3775066",
+    "officialUrl": "https://www.grandhotel-et-des-palmes.com/",
+    "summary": {
+      "it": "Storico albergo di via Roma 398, tra i Locali storici d’Italia.",
+      "en": "Historic hotel at via Roma 398, one of the Locali storici d’Italia.",
+      "fr": "Hôtel historique au 398 via Roma, parmi les Locali storici d’Italia.",
+      "pl": "Zabytkowy hotel przy via Roma 398, wśród Locali storici d’Italia."
+    },
+    "photo": {
+      "file": "Grand Hotel et des Palmes (Palermo) - Façade.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg/960px-Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg/500px-Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg",
+      "width": 4000,
+      "height": 3000,
+      "author": "HaguardDuNord",
+      "license": "CC BY 4.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Hotel_et_des_Palmes_(Palermo)_-_Fa%C3%A7ade.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "palazzo-comitini",
+    "name": "Palazzo Comitini",
+    "category": "palace",
+    "zone": "Quattro Canti",
+    "tags": [
+      "baroque",
+      "center"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11265,
+      "lng": 13.36308
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2047539",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Comitini",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047539",
+    "summary": {
+      "it": "Palazzo del 1766-1781, sede della Città metropolitana e del Consiglio comunale.",
+      "en": "Palace built in 1766–1781, seat of the Metropolitan City and the city council.",
+      "fr": "Palais construit en 1766-1781, siège de la Ville métropolitaine et du conseil municipal.",
+      "pl": "Pałac z lat 1766–1781, siedziba Miasta Metropolitalnego i rady miejskiej."
+    },
+    "photo": {
+      "file": "Palazzo Gravina di Comitini.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Palazzo_Gravina_di_Comitini.JPG/960px-Palazzo_Gravina_di_Comitini.JPG",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Palazzo_Gravina_di_Comitini.JPG/500px-Palazzo_Gravina_di_Comitini.JPG",
+      "width": 960,
+      "height": 1280,
+      "author": "Balarm",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Gravina_di_Comitini.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "tonnara-florio",
+    "name": "Tonnara Florio dell'Arenella",
+    "category": "palace",
+    "zone": "Arenella",
+    "tags": [
+      "seafront",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.15116,
+      "lng": 13.37448
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3993143",
+    "wikipedia": "https://it.wikipedia.org/wiki/Tonnara_Florio",
+    "wikidata": "https://www.wikidata.org/wiki/Q3993143",
+    "officialUrl": "https://casa-florio.business.site/",
+    "summary": {
+      "it": "Ex tonnara dei Florio all’Arenella, con la Palazzina dei Quattro Pizzi.",
+      "en": "Former Florio tuna fishery at the Arenella, with the Palazzina dei Quattro Pizzi.",
+      "fr": "Ancienne madrague des Florio à l’Arenella, avec la Palazzina dei Quattro Pizzi.",
+      "pl": "Dawna tonnara rodziny Florio na Arenelli, z Palazzina dei Quattro Pizzi."
+    },
+    "photo": {
+      "file": "Tonnara Florio Arenella.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tonnara_Florio_Arenella.jpg/960px-Tonnara_Florio_Arenella.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tonnara_Florio_Arenella.jpg/500px-Tonnara_Florio_Arenella.jpg",
+      "width": 5152,
+      "height": 3864,
+      "author": "Stendhal55",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonnara_Florio_Arenella.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "gesu-casa-professa",
+    "name": "Chiesa del Gesù (Casa Professa)",
+    "category": "church",
+    "zone": "Albergheria",
+    "tags": [
+      "baroque",
+      "stucco"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11292,
+      "lng": 13.36166
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q654981",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Ges%C3%B9_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q654981",
+    "summary": {
+      "it": "Una delle chiese più importanti del tardo manierismo e del barocco in Sicilia.",
+      "en": "One of the most important churches of late Mannerism and Baroque in Sicily.",
+      "fr": "L’une des églises les plus importantes du maniérisme tardif et du baroque en Sicile.",
+      "pl": "Jeden z najważniejszych kościołów późnego manieryzmu i baroku na Sycylii."
+    },
+    "photo": {
+      "file": "Chiesa del Gesù di Casa Professa.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg/960px-Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg/500px-Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg",
+      "width": 5817,
+      "height": 3675,
+      "author": "Julian Lupyan",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-domenico",
+    "name": "Chiesa di San Domenico",
+    "category": "church",
+    "zone": "Castellammare",
+    "tags": [
+      "baroque",
+      "evening",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11902,
+      "lng": 13.36338
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1772789",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1772789",
+    "summary": {
+      "it": "Dopo la Cattedrale, il secondo edificio religioso più importante della città, in piazza San Domenico.",
+      "en": "After the Cathedral, the city’s second most important religious building, on piazza San Domenico.",
+      "fr": "Après la cathédrale, le deuxième édifice religieux de la ville, piazza San Domenico.",
+      "pl": "Po katedrze drugi najważniejszy budynek sakralny miasta, przy piazza San Domenico."
+    },
+    "photo": {
+      "file": "Palermo-San-Domenico-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/960px-Palermo-San-Domenico-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/500px-Palermo-San-Domenico-bjs2007-01.jpg",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Domenico-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "santa-caterina",
+    "name": "Chiesa di Santa Caterina d'Alessandria",
+    "category": "church",
+    "zone": "Quattro Canti",
+    "tags": [
+      "baroque",
+      "center"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11558,
+      "lng": 13.3626
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2222817",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Caterina_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2222817",
+    "officialUrl": "https://www.monasterosantacaterina.com/",
+    "summary": {
+      "it": "Chiesa di Santa Caterina delle Donne, unita a un monastero domenicano del Trecento.",
+      "en": "Church of Santa Caterina delle Donne, joined to a fourteenth-century Dominican monastery.",
+      "fr": "Église Santa Caterina delle Donne, unie à un monastère dominicain du XIVe siècle.",
+      "pl": "Kościół Santa Caterina delle Donne, połączony z czternastowiecznym klasztorem dominikańskim."
+    },
+    "photo": {
+      "file": "Santa Caterina (Palermo).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santa_Caterina_%28Palermo%29.JPG/960px-Santa_Caterina_%28Palermo%29.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santa_Caterina_%28Palermo%29.JPG/500px-Santa_Caterina_%28Palermo%29.JPG",
+      "width": 1536,
+      "height": 2048,
+      "author": "Giuseppe ME",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Caterina_(Palermo).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-francesco-assisi",
+    "name": "Chiesa di San Francesco d'Assisi",
+    "category": "church",
+    "zone": "Kalsa",
+    "tags": [
+      "gothic",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11667,
+      "lng": 13.36667
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2219507",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Francesco_d'Assisi_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2219507",
+    "summary": {
+      "it": "Basilica minore nel centro storico, vicino al corso Vittorio Emanuele.",
+      "en": "A minor basilica in the historic centre, near corso Vittorio Emanuele.",
+      "fr": "Basilique mineure du centre historique, près du corso Vittorio Emanuele.",
+      "pl": "Bazylika mniejsza w historycznym centrum, blisko corso Vittorio Emanuele."
+    },
+    "photo": {
+      "file": "Crèsia di San Franciscu d'Assisi 2.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg/960px-Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg/500px-Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "CarlesVA",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "santa-maria-catena",
+    "name": "Santa Maria della Catena",
+    "category": "church",
+    "zone": "Cala",
+    "tags": [
+      "seafront",
+      "history"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11917,
+      "lng": 13.36944
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q632192",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_della_Catena_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q632192",
+    "summary": {
+      "it": "Chiesa gotico-catalana vicino alla Cala.",
+      "en": "Gothic-Catalan church near the Cala.",
+      "fr": "Église gothique-catalane près de la Cala.",
+      "pl": "Gotycko-kataloński kościół w pobliżu Cala."
+    },
+    "photo": {
+      "file": "Palermo-12.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Palermo-12.jpg/960px-Palermo-12.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Palermo-12.jpg/500px-Palermo-12.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Pedrassani",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-12.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "spasimo",
+    "name": "Lo Spasimo",
+    "category": "church",
+    "zone": "Kalsa",
+    "tags": [
+      "gothic",
+      "evening",
+      "history"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11417,
+      "lng": 13.37194
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q494404",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dello_Spasimo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q494404",
+    "summary": {
+      "it": "Chiesa incompiuta nella Kalsa, una delle parti più antiche della città.",
+      "en": "Unfinished church in the Kalsa, one of the oldest parts of the city.",
+      "fr": "Église inachevée dans la Kalsa, l’une des plus anciennes parties de la ville.",
+      "pl": "Niedokończony kościół w Kalsie, jednej z najstarszych części miasta."
+    },
+    "photo": {
+      "file": "Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg/960px-Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg/500px-Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-giovanni-lebbrosi",
+    "name": "San Giovanni dei Lebbrosi",
+    "category": "church",
+    "zone": "Brancaccio",
+    "tags": [
+      "arabNorman"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.10361,
+      "lng": 13.38028
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q594603",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_dei_Lebbrosi",
+    "wikidata": "https://www.wikidata.org/wiki/Q594603",
+    "summary": {
+      "it": "Chiesa romanica siculo-normanna nel quartiere Settecannoli.",
+      "en": "Romanesque Sicilian-Norman church in the Settecannoli district.",
+      "fr": "Église romane sicilo-normande dans le quartier Settecannoli.",
+      "pl": "Romański sycylijsko-normański kościół w dzielnicy Settecannoli."
+    },
+    "photo": {
+      "file": "Palermo SanGiovanniLebbrosi 0877.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palermo_SanGiovanniLebbrosi_0877.jpg/960px-Palermo_SanGiovanniLebbrosi_0877.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palermo_SanGiovanniLebbrosi_0877.jpg/500px-Palermo_SanGiovanniLebbrosi_0877.jpg",
+      "width": 3951,
+      "height": 2969,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_SanGiovanniLebbrosi_0877.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "santo-spirito",
+    "name": "Chiesa di Santo Spirito (Vespri)",
+    "category": "church",
+    "zone": "Sant'Orsola",
+    "tags": [
+      "history",
+      "arabNorman"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.0997,
+      "lng": 13.3629
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1569194",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Santo_Spirito_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1569194",
+    "summary": {
+      "it": "Chiesa normanna detta «del Vespro», già abbazia cistercense, dentro il cimitero di Sant’Orsola.",
+      "en": "Norman church known as «of the Vespers», once a Cistercian abbey, inside the Sant’Orsola cemetery.",
+      "fr": "Église normande dite « des Vêpres », ancienne abbaye cistercienne, dans le cimetière de Sant’Orsola.",
+      "pl": "Normański kościół zwany «Nieszporów», dawne opactwo cystersów, na cmentarzu Sant’Orsola."
+    },
+    "photo": {
+      "file": "Vespro22.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vespro22.jpg/960px-Vespro22.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vespro22.jpg/500px-Vespro22.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vespro22.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-giuseppe-teatini",
+    "name": "San Giuseppe dei Teatini",
+    "category": "church",
+    "zone": "Quattro Canti",
+    "tags": [
+      "baroque",
+      "center"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11521,
+      "lng": 13.36154
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q649685",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giuseppe_dei_Teatini",
+    "wikidata": "https://www.wikidata.org/wiki/Q649685",
+    "summary": {
+      "it": "Chiesa dei Padri Teatini che si affaccia sul Cassaro, nel centro storico.",
+      "en": "Church of the Theatine Fathers on the Cassaro, in the historic centre.",
+      "fr": "Église des Pères théatins sur le Cassaro, dans le centre historique.",
+      "pl": "Kościół teatynów przy Cassaro, w historycznym centrum."
+    },
+    "photo": {
+      "file": "Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg/960px-Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg/500px-Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "immacolata-capo",
+    "name": "Immacolata Concezione al Capo",
+    "category": "church",
+    "zone": "Capo",
+    "tags": [
+      "baroque",
+      "stucco"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11827,
+      "lng": 13.35414
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1659891",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_dell'Immacolata_Concezione_al_Capo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1659891",
+    "summary": {
+      "it": "Chiesa barocca nel quartiere Capo, vicino a Porta Carini.",
+      "en": "Baroque church in the Capo district, near Porta Carini.",
+      "fr": "Église baroque du quartier Capo, près de la Porta Carini.",
+      "pl": "Barokowy kościół w dzielnicy Capo, blisko Porta Carini."
+    },
+    "photo": {
+      "file": "Chiesa dell'Immacolata Concezione al Capo (Palermo) - Facciata.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG/960px-Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG/500px-Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG",
+      "width": 3216,
+      "height": 4288,
+      "author": "Fabio P.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_dell%27Immacolata_Concezione_al_Capo_(Palermo)_-_Facciata.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "carmine-maggiore",
+    "name": "Chiesa del Carmine Maggiore",
+    "category": "church",
+    "zone": "Albergheria",
+    "tags": [
+      "baroque",
+      "market"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11097,
+      "lng": 13.36138
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1043808",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Carmine_Maggiore",
+    "wikidata": "https://www.wikidata.org/wiki/Q1043808",
+    "officialUrl": "https://www.guardiedeltempio.com/chiesa-carmine-maggiore",
+    "summary": {
+      "it": "Chiesa e convento dei Carmelitani nel quartiere Albergheria.",
+      "en": "Church and convent of the Carmelites in the Albergheria district.",
+      "fr": "Église et couvent des Carmes dans le quartier Albergheria.",
+      "pl": "Kościół i klasztor karmelitów w dzielnicy Albergheria."
+    },
+    "photo": {
+      "file": "Crèsia di lu Càrminu - cùpula.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg/960px-Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg/500px-Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg",
+      "width": 1944,
+      "height": 2592,
+      "author": "CarlesVA",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "san-matteo",
+    "name": "San Matteo al Cassaro",
+    "category": "church",
+    "zone": "Cassaro",
+    "tags": [
+      "baroque"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11646,
+      "lng": 13.36257
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2219805",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_al_Cassaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q2219805",
+    "officialUrl": "https://www.guardiedeltempio.com/chiesa-san-matteo",
+    "summary": {
+      "it": "Chiesa che si affaccia sul Cassaro, oggi via Vittorio Emanuele.",
+      "en": "Church on the Cassaro, today’s via Vittorio Emanuele.",
+      "fr": "Église donnant sur le Cassaro, aujourd’hui via Vittorio Emanuele.",
+      "pl": "Kościół przy Cassaro, dzisiejszej via Vittorio Emanuele."
+    },
+    "photo": {
+      "file": "Chiesa di San Matteo al Cassaro (Palermo) - Facciata1.JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG/960px-Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG/500px-Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG",
+      "width": 3216,
+      "height": 4288,
+      "author": "Fabio P.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Matteo_al_Cassaro_(Palermo)_-_Facciata1.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "oratorio-san-domenico",
+    "name": "Oratorio del Rosario in San Domenico",
+    "category": "church",
+    "zone": "Castellammare",
+    "tags": [
+      "baroque",
+      "oratory",
+      "stucco"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11959,
+      "lng": 13.36393
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2791477",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_del_Rosario_di_San_Domenico",
+    "wikidata": "https://www.wikidata.org/wiki/Q2791477",
+    "summary": {
+      "it": "Oratorio del Rosario in via dei Bambinai, vicino alla Vucciria.",
+      "en": "Oratory of the Rosary on via dei Bambinai, near the Vucciria.",
+      "fr": "Oratoire du Rosaire, via dei Bambinai, près de la Vucciria.",
+      "pl": "Oratorium Różańca przy via dei Bambinai, blisko Vucciria."
+    },
+    "photo": {
+      "file": "Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Palermo-Oratorio-del-Rosario-bjs-01.jpg/960px-Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Palermo-Oratorio-del-Rosario-bjs-01.jpg/500px-Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "oratorio-san-lorenzo",
+    "name": "Oratorio di San Lorenzo",
+    "category": "church",
+    "zone": "Kalsa",
+    "tags": [
+      "baroque",
+      "oratory",
+      "stucco"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.11669,
+      "lng": 13.36643
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2028366",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_di_San_Lorenzo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2028366",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=63",
+    "summary": {
+      "it": "Oratorio del centro storico, tra quelli sorti fra fine Cinquecento e Seicento.",
+      "en": "Oratory in the historic centre, among those built between the late sixteenth and the seventeenth century.",
+      "fr": "Oratoire du centre historique, parmi ceux construits entre la fin du XVIe et le XVIIe siècle.",
+      "pl": "Oratorium w historycznym centrum, jedno z powstałych między końcem XVI a XVII wiekiem."
+    },
+    "photo": null,
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "chiesa-sant-agostino",
+    "name": "Chiesa di Sant'Agostino",
+    "category": "church",
+    "zone": "Capo",
+    "tags": [
+      "baroque",
+      "market"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11811,
+      "lng": 13.35758
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2223820",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agostino_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2223820",
+    "summary": {
+      "it": "Chiesa nel quartiere del Capo.",
+      "en": "Church in the Capo district.",
+      "fr": "Église du quartier du Capo.",
+      "pl": "Kościół w dzielnicy Capo."
+    },
+    "photo": {
+      "file": "Palermo-San-Agostino-bjs.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Palermo-San-Agostino-bjs.jpg/960px-Palermo-San-Agostino-bjs.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Palermo-San-Agostino-bjs.jpg/500px-Palermo-San-Agostino-bjs.jpg",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Agostino-bjs.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "museo-pitre",
+    "name": "Museo etnografico Pitrè",
+    "category": "museum",
+    "zone": "Parco della Favorita",
+    "tags": [
+      "history",
+      "kids",
+      "puppets"
+    ],
+    "visitMinutes": 60,
+    "coordinates": {
+      "lat": 38.16683,
+      "lng": 13.33038
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q122476",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_etnografico_siciliano_Giuseppe_Pitr%C3%A8",
+    "wikidata": "https://www.wikidata.org/wiki/Q122476",
+    "summary": {
+      "it": "Museo etnografico fondato nel 1909 dallo studioso Giuseppe Pitrè, di proprietà del Comune.",
+      "en": "Ethnographic museum founded in 1909 by the scholar Giuseppe Pitrè, owned by the city.",
+      "fr": "Musée ethnographique fondé en 1909 par l’érudit Giuseppe Pitrè, propriété de la ville.",
+      "pl": "Muzeum etnograficzne założone w 1909 roku przez badacza Giuseppe Pitrè, własność miasta."
+    },
+    "photo": {
+      "file": "Palermo23.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Palermo23.jpg/960px-Palermo23.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Palermo23.jpg/500px-Palermo23.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo23.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "museo-diocesano",
+    "name": "Museo diocesano",
+    "category": "museum",
+    "zone": "Cassaro",
+    "tags": [
+      "art",
+      "baroque"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.11374,
+      "lng": 13.35561
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q518412",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_diocesano_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q518412",
+    "summary": {
+      "it": "Museo ecclesiastico negli ambienti del Palazzo Arcivescovile.",
+      "en": "Church museum in rooms of the Archbishop’s Palace.",
+      "fr": "Musée ecclésiastique dans des salles du palais archiépiscopal.",
+      "pl": "Muzeum kościelne w salach Pałacu Arcybiskupiego."
+    },
+    "photo": {
+      "file": "Giacomo serpotta, allegoria della clemenza (palermo, museo diocesano).JPG",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG/960px-Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG/500px-Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG",
+      "width": 1408,
+      "height": 2067,
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giacomo_serpotta,_allegoria_della_clemenza_(palermo,_museo_diocesano).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "museo-gemmellaro",
+    "name": "Museo geologico Gemmellaro",
+    "category": "museum",
+    "zone": "Albergheria",
+    "tags": [
+      "kids",
+      "science"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.10882,
+      "lng": 13.35927
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1954246",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_di_paleontologia_e_geologia_Gaetano_Giorgio_Gemmellaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954246",
+    "summary": {
+      "it": "Museo di paleontologia e geologia dell’Università.",
+      "en": "The university’s palaeontology and geology museum.",
+      "fr": "Musée de paléontologie et de géologie de l’Université.",
+      "pl": "Uniwersyteckie muzeum paleontologii i geologii."
+    },
+    "photo": {
+      "file": "Museo Gemmellaro 1c.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Museo_Gemmellaro_1c.jpg/960px-Museo_Gemmellaro_1c.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Museo_Gemmellaro_1c.jpg/500px-Museo_Gemmellaro_1c.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Kalima",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Gemmellaro_1c.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-giulia",
+    "name": "Villa Giulia",
+    "category": "garden",
+    "zone": "Kalsa",
+    "tags": [
+      "kids",
+      "garden",
+      "shade"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.11349,
+      "lng": 13.37561
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1291579",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Giulia_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1291579",
+    "summary": {
+      "it": "Giardino pubblico tra via Lincoln e il Foro Italico, accanto all’Orto botanico.",
+      "en": "Public garden between via Lincoln and the Foro Italico, next to the Botanical Garden.",
+      "fr": "Jardin public entre la via Lincoln et le Foro Italico, à côté du Jardin botanique.",
+      "pl": "Park publiczny między via Lincoln a Foro Italico, obok Ogrodu Botanicznego."
+    },
+    "photo": {
+      "file": "Palermo-Villa-Giulia-bjs-1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Palermo-Villa-Giulia-bjs-1.jpg/960px-Palermo-Villa-Giulia-bjs-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Palermo-Villa-Giulia-bjs-1.jpg/500px-Palermo-Villa-Giulia-bjs-1.jpg",
+      "width": 1232,
+      "height": 1840,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Villa-Giulia-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "giardino-inglese",
+    "name": "Giardino Inglese",
+    "category": "garden",
+    "zone": "Libertà",
+    "tags": [
+      "garden",
+      "shade",
+      "kids"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.1325,
+      "lng": 13.35167
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1522771",
+    "wikipedia": "https://it.wikipedia.org/wiki/Giardino_inglese_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1522771",
+    "summary": {
+      "it": "Parco pubblico progettato nel 1851 da Giovan Battista Filippo Basile.",
+      "en": "Public park designed in 1851 by Giovan Battista Filippo Basile.",
+      "fr": "Parc public conçu en 1851 par Giovan Battista Filippo Basile.",
+      "pl": "Park publiczny zaprojektowany w 1851 roku przez Giovana Battistę Filippa Basile."
+    },
+    "photo": {
+      "file": "Fountain in Giardino Inglese, Palermo, Sicily, Italy (9456347445).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg/960px-Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg/500px-Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "l0da_ralta",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_in_Giardino_Inglese,_Palermo,_Sicily,_Italy_(9456347445).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-bonanno",
+    "name": "Villa Bonanno",
+    "category": "garden",
+    "zone": "Albergheria",
+    "tags": [
+      "garden",
+      "center",
+      "kids"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11241,
+      "lng": 13.35524
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q16621302",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Bonanno",
+    "wikidata": "https://www.wikidata.org/wiki/Q16621302",
+    "summary": {
+      "it": "Giardino pubblico nel quartiere del Palazzo Reale.",
+      "en": "Public garden in the Palazzo Reale district.",
+      "fr": "Jardin public du quartier du Palazzo Reale.",
+      "pl": "Park publiczny w dzielnicy Palazzo Reale."
+    },
+    "photo": {
+      "file": "676 - Palermo, Piazza della Vittoria.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/676_-_Palermo%2C_Piazza_della_Vittoria.jpg/960px-676_-_Palermo%2C_Piazza_della_Vittoria.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/676_-_Palermo%2C_Piazza_della_Vittoria.jpg/500px-676_-_Palermo%2C_Piazza_della_Vittoria.jpg",
+      "width": 3264,
+      "height": 2448,
+      "author": "Magister_Ludi (Demian Germain)",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:676_-_Palermo,_Piazza_della_Vittoria.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "giardino-garibaldi",
+    "name": "Giardino Garibaldi",
+    "category": "garden",
+    "zone": "Kalsa",
+    "tags": [
+      "garden",
+      "kids",
+      "shade"
+    ],
+    "visitMinutes": 20,
+    "coordinates": {
+      "lat": 38.11778,
+      "lng": 13.36917
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1522769",
+    "wikipedia": "https://it.wikipedia.org/wiki/Giardino_Garibaldi",
+    "wikidata": "https://www.wikidata.org/wiki/Q1522769",
+    "summary": {
+      "it": "Giardino pubblico al centro di piazza Marina, progettato da Giovan Battista Filippo Basile.",
+      "en": "Public garden at the centre of piazza Marina, designed by Giovan Battista Filippo Basile.",
+      "fr": "Jardin public au centre de la piazza Marina, conçu par Giovan Battista Filippo Basile.",
+      "pl": "Park publiczny pośrodku piazza Marina, zaprojektowany przez Giovana Battistę Filippa Basile."
+    },
+    "photo": {
+      "file": "Ficus pzza marina-65 2 4-Edit.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ficus_pzza_marina-65_2_4-Edit.jpg/960px-Ficus_pzza_marina-65_2_4-Edit.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ficus_pzza_marina-65_2_4-Edit.jpg/500px-Ficus_pzza_marina-65_2_4-Edit.jpg",
+      "width": 1280,
+      "height": 853,
+      "author": "Carlocolumba",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_pzza_marina-65_2_4-Edit.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "parco-favorita",
+    "name": "Parco della Favorita",
+    "category": "garden",
+    "zone": "Parco della Favorita",
+    "tags": [
+      "garden",
+      "nature",
+      "kids"
+    ],
+    "visitMinutes": 120,
+    "coordinates": {
+      "lat": 38.16222,
+      "lng": 13.33778
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q775878",
+    "wikipedia": "https://it.wikipedia.org/wiki/Parco_della_Favorita",
+    "wikidata": "https://www.wikidata.org/wiki/Q775878",
+    "summary": {
+      "it": "Parco cittadino ai piedi del Monte Pellegrino, nato a fine Settecento come tenuta reale.",
+      "en": "City park at the foot of Monte Pellegrino, created in the late eighteenth century as a royal estate.",
+      "fr": "Parc urbain au pied du Monte Pellegrino, créé à la fin du XVIIIe siècle comme domaine royal.",
+      "pl": "Park miejski u stóp Monte Pellegrino, powstały pod koniec XVIII wieku jako posiadłość królewska."
+    },
+    "photo": {
+      "file": "Palermo37.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Palermo37.jpg/960px-Palermo37.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Palermo37.jpg/500px-Palermo37.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo37.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "parco-orleans",
+    "name": "Parco d'Orléans",
+    "category": "garden",
+    "zone": "Albergheria",
+    "tags": [
+      "garden",
+      "kids"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.10914,
+      "lng": 13.3522
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2052051",
+    "wikipedia": "https://it.wikipedia.org/wiki/Parco_d'Orl%C3%A9ans",
+    "wikidata": "https://www.wikidata.org/wiki/Q2052051",
+    "summary": {
+      "it": "Giardino zoologico urbano accanto al palazzo d’Orléans, unico parco ornitologico d’Italia.",
+      "en": "Urban zoo garden next to Palazzo d’Orléans, the only ornithological park in Italy.",
+      "fr": "Jardin zoologique urbain à côté du palais d’Orléans, seul parc ornithologique d’Italie.",
+      "pl": "Miejski ogród zoologiczny obok Palazzo d’Orléans, jedyny park ornitologiczny we Włoszech."
+    },
+    "photo": {
+      "file": "Parco d'orleans.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Parco_d%27orleans.jpg/960px-Parco_d%27orleans.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Parco_d%27orleans.jpg/500px-Parco_d%27orleans.jpg",
+      "width": 2048,
+      "height": 1536,
+      "author": "Civa61",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parco_d%27orleans.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "villa-trabia",
+    "name": "Villa Trabia",
+    "category": "garden",
+    "zone": "Libertà",
+    "tags": [
+      "garden",
+      "shade"
+    ],
+    "visitMinutes": 30,
+    "coordinates": {
+      "lat": 38.13,
+      "lng": 13.34722
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q4012601",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Trabia",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012601",
+    "summary": {
+      "it": "Villa storica con un piccolo parco seicentesco e un edificio settecentesco.",
+      "en": "Historic villa with a small seventeenth-century park and an eighteenth-century building.",
+      "fr": "Villa historique avec un petit parc du XVIIe siècle et un bâtiment du XVIIIe.",
+      "pl": "Zabytkowa willa z niewielkim siedemnastowiecznym parkiem i osiemnastowiecznym budynkiem."
+    },
+    "photo": {
+      "file": "Villa trabia.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Villa_trabia.jpg/960px-Villa_trabia.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Villa_trabia.jpg/500px-Villa_trabia.jpg",
+      "width": 1944,
+      "height": 2592,
+      "author": "Dedda71 (Dedda71)",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_trabia.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "kalsa",
+    "name": "La Kalsa",
+    "category": "district",
+    "zone": "Kalsa",
+    "tags": [
+      "arabNorman",
+      "baroque",
+      "evening",
+      "center"
+    ],
+    "visitMinutes": 120,
+    "coordinates": {
+      "lat": 38.11611,
+      "lng": 13.36889
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2282338",
+    "wikipedia": "https://it.wikipedia.org/wiki/Tribunali_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2282338",
+    "summary": {
+      "it": "Uno dei quattro rioni storici del centro, detto anche Tribunali.",
+      "en": "One of the four historic districts of the centre, also called Tribunali.",
+      "fr": "L’un des quatre quartiers historiques du centre, aussi appelé Tribunali.",
+      "pl": "Jedna z czterech historycznych dzielnic centrum, zwana też Tribunali."
+    },
+    "photo": {
+      "file": "Palermo, Piazza Marina.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Palermo%2C_Piazza_Marina.jpg/960px-Palermo%2C_Piazza_Marina.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Palermo%2C_Piazza_Marina.jpg/500px-Palermo%2C_Piazza_Marina.jpg",
+      "width": 4000,
+      "height": 3000,
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo,_Piazza_Marina.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "albergheria",
+    "name": "Albergheria",
+    "category": "district",
+    "zone": "Albergheria",
+    "tags": [
+      "market",
+      "arabNorman",
+      "streetfood"
+    ],
+    "visitMinutes": 120,
+    "coordinates": {
+      "lat": 38.11192,
+      "lng": 13.35952
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3890750",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Reale_(quartiere)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3890750",
+    "summary": {
+      "it": "Quartiere storico attorno al Palazzo Reale, sede del mercato di Ballarò.",
+      "en": "Historic district around the Palazzo Reale, home of the Ballarò market.",
+      "fr": "Quartier historique autour du Palazzo Reale, où se tient le marché de Ballarò.",
+      "pl": "Historyczna dzielnica wokół Palazzo Reale, z targiem Ballarò."
+    },
+    "photo": {
+      "file": "Chiesa di San Giovanni degli Eremiti - Palermo.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg/960px-Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg/500px-Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg",
+      "width": 4256,
+      "height": 2832,
+      "author": "Ciambra",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "castellammare",
+    "name": "Castellammare (Loggia)",
+    "category": "district",
+    "zone": "Castellammare",
+    "tags": [
+      "evening",
+      "market",
+      "seafront"
+    ],
+    "visitMinutes": 90,
+    "coordinates": {
+      "lat": 38.12017,
+      "lng": 13.36401
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q3662233",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castellammare_o_Loggia",
+    "wikidata": "https://www.wikidata.org/wiki/Q3662233",
+    "summary": {
+      "it": "Il rione storico detto anche Loggia, tra la Cala e la Vucciria.",
+      "en": "The historic district also called Loggia, between the Cala and the Vucciria.",
+      "fr": "Le quartier historique aussi appelé Loggia, entre la Cala et la Vucciria.",
+      "pl": "Historyczna dzielnica zwana też Loggia, między Cala a Vucciria."
+    },
+    "photo": {
+      "file": "Palermo-San-Domenico-bjs2007-01.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/960px-Palermo-San-Domenico-bjs2007-01.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/500px-Palermo-San-Domenico-bjs2007-01.jpg",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Domenico-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  },
+  {
+    "id": "focacceria-san-francesco",
+    "name": "Antica Focacceria San Francesco",
+    "category": "food",
+    "zone": "Kalsa",
+    "tags": [
+      "streetfood",
+      "evening",
+      "kids"
+    ],
+    "visitMinutes": 45,
+    "coordinates": {
+      "lat": 38.11642,
+      "lng": 13.36613
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q100276066",
+    "wikipedia": "https://it.wikipedia.org/wiki/Antica_focacceria_San_Francesco",
+    "wikidata": "https://www.wikidata.org/wiki/Q100276066",
+    "summary": {
+      "it": "Locale storico della Kalsa, noto per il pani câ mèusa.",
+      "en": "Historic eatery in the Kalsa, known for pani câ mèusa.",
+      "fr": "Établissement historique de la Kalsa, réputé pour le pani câ mèusa.",
+      "pl": "Zabytkowy lokal w Kalsie, znany z pani câ mèusa."
+    },
+    "photo": {
+      "file": "Antica Focacceria S Francesco-msu-1299.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Antica_Focacceria_S_Francesco-msu-1299.jpg/960px-Antica_Focacceria_S_Francesco-msu-1299.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Antica_Focacceria_S_Francesco-msu-1299.jpg/500px-Antica_Focacceria_S_Francesco-msu-1299.jpg",
+      "width": 5496,
+      "height": 4000,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antica_Focacceria_S_Francesco-msu-1299.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "checkedAt": "2026-12-09"
+  }
+]

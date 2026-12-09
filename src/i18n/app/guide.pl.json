@@ -61,6 +61,11 @@
       "fri": "piątek",
       "sat": "sobota",
       "sun": "niedziela"
-    }
+    },
+    "mapHint": "Otwiera aplikację Mapy z trasą do: {name}",
+    "callHint": "Prosi o potwierdzenie, potem otwiera telefon",
+    "websiteHint": "Otwiera oficjalną stronę w przeglądarce",
+    "tickets": "Oficjalne bilety",
+    "ticketsHint": "Otwiera oficjalną kasę biletową w przeglądarce"
   }
 }

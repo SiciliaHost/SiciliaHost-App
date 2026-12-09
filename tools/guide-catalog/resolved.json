@@ -1,0 +1,2778 @@
+{
+  "palazzo-normanni": {
+    "id": "palazzo-normanni",
+    "qid": "Q1473825",
+    "label": "Palazzo dei Normanni",
+    "description": "edificio storico di Palermo, oggi sede dell'Assemblea Regionale Siciliana",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_dei_Normanni",
+    "wikidata": "https://www.wikidata.org/wiki/Q1473825",
+    "coordinates": {
+      "lat": 38.11128,
+      "lng": 13.35341
+    },
+    "inception": null,
+    "commonsCategory": "Palazzo dei Normanni (Palermo)",
+    "photo": {
+      "file": "Palais des Normands.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palais_des_Normands.jpg/500px-Palais_des_Normands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Palais_des_Normands.jpg/960px-Palais_des_Normands.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3376,
+      "height": 2532,
+      "author": "Jules Vaulont",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palais_des_Normands.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palais des Normands.jpg"
+    ],
+    "photoRejected": []
+  },
+  "quattro-canti": {
+    "id": "quattro-canti",
+    "qid": "Q1665695",
+    "label": "Quattro Canti",
+    "description": "piazza di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Quattro_Canti_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1665695",
+    "coordinates": {
+      "lat": 38.11568,
+      "lng": 13.36149
+    },
+    "inception": null,
+    "commonsCategory": "Quattro canti (Palermo)",
+    "photo": {
+      "file": "Palermo 0613 2013.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Palermo_0613_2013.jpg/500px-Palermo_0613_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Palermo_0613_2013.jpg/960px-Palermo_0613_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7243,
+      "height": 4737,
+      "author": "Bengt Nyman",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_0613_2013.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palermo 0613 2013.jpg"
+    ],
+    "photoRejected": []
+  },
+  "cattedrale": {
+    "id": "cattedrale",
+    "qid": "Q1478407",
+    "label": "Cattedrale di Palermo",
+    "description": "cattedrale italiana",
+    "wikipedia": "https://it.wikipedia.org/wiki/Cattedrale_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1478407",
+    "coordinates": {
+      "lat": 38.11444,
+      "lng": 13.35611
+    },
+    "inception": "+1185-00-00T00:00:00Z",
+    "commonsCategory": "Cathedral (Palermo)",
+    "photo": {
+      "file": "Palermo Cathedral BW 2025-04-29 11-57-44.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg/500px-Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg/960px-Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 8995,
+      "height": 4276,
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_BW_2025-04-29_11-57-44.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palermo Cathedral BW 2025-04-29 11-57-44.jpg"
+    ],
+    "photoRejected": []
+  },
+  "monreale-duomo": {
+    "id": "monreale-duomo",
+    "qid": "Q1303856",
+    "label": "Duomo di Monreale",
+    "description": "luogo di culto cattolico di Monreale",
+    "wikipedia": "https://it.wikipedia.org/wiki/Duomo_di_Monreale",
+    "wikidata": "https://www.wikidata.org/wiki/Q1303856",
+    "coordinates": {
+      "lat": 38.08186,
+      "lng": 13.29207
+    },
+    "inception": "+1172-00-00T00:00:00Z",
+    "commonsCategory": "Cathedral (Monreale)",
+    "photo": {
+      "file": "Monreale Cathedral 009 6388.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monreale_Cathedral_009_6388.jpg/500px-Monreale_Cathedral_009_6388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Monreale_Cathedral_009_6388.jpg/960px-Monreale_Cathedral_009_6388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7971,
+      "height": 6233,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monreale_Cathedral_009_6388.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Monreale Cathedral 009 6388.jpg"
+    ],
+    "photoRejected": []
+  },
+  "teatro-massimo": {
+    "id": "teatro-massimo",
+    "qid": "Q261439",
+    "label": "Teatro Massimo Vittorio Emanuele",
+    "description": "teatro lirico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Teatro_Massimo_Vittorio_Emanuele",
+    "wikidata": "https://www.wikidata.org/wiki/Q261439",
+    "coordinates": {
+      "lat": 38.12028,
+      "lng": 13.35722
+    },
+    "inception": "+1897-01-01T00:00:00Z",
+    "commonsCategory": "Teatro Massimo (Palermo)",
+    "photo": {
+      "file": "Il Teatro Massimo di Palermo.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Il_Teatro_Massimo_di_Palermo.jpg/500px-Il_Teatro_Massimo_di_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Il_Teatro_Massimo_di_Palermo.jpg/960px-Il_Teatro_Massimo_di_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5184,
+      "height": 3456,
+      "author": "Vitoparisi92",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_Teatro_Massimo_di_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Il Teatro Massimo di Palermo.jpg"
+    ],
+    "photoRejected": []
+  },
+  "abatellis": {
+    "id": "abatellis",
+    "qid": "Q1255652",
+    "label": "Palazzo Abatellis",
+    "description": "museo italiano a Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Abatellis",
+    "wikidata": "https://www.wikidata.org/wiki/Q1255652",
+    "coordinates": {
+      "lat": 38.11667,
+      "lng": 13.37111
+    },
+    "inception": "+1495-00-00T00:00:00Z",
+    "commonsCategory": "Palazzo Abatellis",
+    "photo": {
+      "file": "Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palermo-Palazzo-Abatellis-bjs2007-01.jpg/500px-Palermo-Palazzo-Abatellis-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Palermo-Palazzo-Abatellis-bjs2007-01.jpg/960px-Palermo-Palazzo-Abatellis-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Abatellis-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palermo-Palazzo-Abatellis-bjs2007-01.jpg"
+    ],
+    "photoRejected": []
+  },
+  "salinas": {
+    "id": "salinas",
+    "qid": "Q1954237",
+    "label": "Museo archeologico regionale Antonino Salinas",
+    "description": "museo archeologico a Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_archeologico_regionale_Antonino_Salinas",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954237",
+    "coordinates": {
+      "lat": 38.12095,
+      "lng": 13.36007
+    },
+    "inception": "+1866-00-00T00:00:00Z",
+    "commonsCategory": "Museo archeologico regionale (Palermo)",
+    "photo": {
+      "file": "Museoarcheosalinas.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museoarcheosalinas.JPG/500px-Museoarcheosalinas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Museoarcheosalinas.JPG/960px-Museoarcheosalinas.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1600,
+      "height": 1200,
+      "author": "HowRapid",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museoarcheosalinas.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Museoarcheosalinas.JPG"
+    ],
+    "photoRejected": []
+  },
+  "martorana": {
+    "id": "martorana",
+    "qid": "Q1644597",
+    "label": "chiesa della Martorana",
+    "description": "chiesa cattolica italo-albanese di rito bizantino a Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_della_Martorana",
+    "wikidata": "https://www.wikidata.org/wiki/Q1644597",
+    "coordinates": {
+      "lat": 38.11478,
+      "lng": 13.36287
+    },
+    "inception": "+1143-00-00T00:00:00Z",
+    "commonsCategory": "Chiesa della Martorana (Palermo)",
+    "photo": {
+      "file": "Palermo-Martorana-bjs.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Palermo-Martorana-bjs.jpg/500px-Palermo-Martorana-bjs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Palermo-Martorana-bjs.jpg/960px-Palermo-Martorana-bjs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1028,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Martorana-bjs.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palermo-Martorana-bjs.jpg"
+    ],
+    "photoRejected": []
+  },
+  "san-cataldo": {
+    "id": "san-cataldo",
+    "qid": "Q2066497",
+    "label": "chiesa di San Cataldo",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Cataldo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2066497",
+    "coordinates": {
+      "lat": 38.11472,
+      "lng": 13.3625
+    },
+    "inception": "+1154-00-00T00:00:00Z",
+    "commonsCategory": "San Cataldo (Palermo)",
+    "photo": {
+      "file": "Palermo-San-Cataldo-bjs-1.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palermo-San-Cataldo-bjs-1.jpg/500px-Palermo-San-Cataldo-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Palermo-San-Cataldo-bjs-1.jpg/960px-Palermo-San-Cataldo-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1028,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Cataldo-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Palermo-San-Cataldo-bjs-1.jpg"
+    ],
+    "photoRejected": []
+  },
+  "san-giovanni-eremiti": {
+    "id": "san-giovanni-eremiti",
+    "qid": "Q745359",
+    "label": "chiesa di San Giovanni degli Eremiti",
+    "description": "chiesa situata a Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_degli_Eremiti",
+    "wikidata": "https://www.wikidata.org/wiki/Q745359",
+    "coordinates": {
+      "lat": 38.10972,
+      "lng": 13.35472
+    },
+    "inception": "+1136-00-00T00:00:00Z",
+    "commonsCategory": "San Giovanni degli Eremiti (Palermo)",
+    "photo": {
+      "file": "San giovanni degli eremiti.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/San_giovanni_degli_eremiti.jpg/500px-San_giovanni_degli_eremiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/San_giovanni_degli_eremiti.jpg/960px-San_giovanni_degli_eremiti.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3870,
+      "height": 2566,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 2.5",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_giovanni_degli_eremiti.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:San giovanni degli eremiti.jpg"
+    ],
+    "photoRejected": []
+  },
+  "catacombe-cappuccini": {
+    "id": "catacombe-cappuccini",
+    "qid": "Q1728834",
+    "label": "catacombe dei Cappuccini",
+    "description": "cimitero di catacombe della chiesa dei monaci Cappuccini",
+    "wikipedia": "https://it.wikipedia.org/wiki/Convento_e_Catacombe_dei_Cappuccini_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1728834",
+    "coordinates": {
+      "lat": 38.11167,
+      "lng": 13.33917
+    },
+    "inception": "+1599-00-00T00:00:00Z",
+    "commonsCategory": "Capuchin catacombs (Palermo)",
+    "photo": {
+      "file": "Professionalists' Corridor.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Professionalists%27_Corridor.jpg/500px-Professionalists%27_Corridor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Professionalists%27_Corridor.jpg/960px-Professionalists%27_Corridor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1671,
+      "height": 1186,
+      "author": "Sibeaster",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Professionalists%27_Corridor.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoCandidatesRejected": [],
+    "checkedAt": "2026-12-09",
+    "officialUrl": null,
+    "p18": [
+      "File:Professionalists' Corridor.jpg"
+    ],
+    "photoRejected": []
+  },
+  "zisa": {
+    "id": "zisa",
+    "qid": "Q1000054",
+    "label": "La Zisa",
+    "description": "edificio storico di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/La_Zisa",
+    "wikidata": "https://www.wikidata.org/wiki/Q1000054",
+    "coordinates": {
+      "lat": 38.11578,
+      "lng": 13.3411
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "La Zisa (Palermo)",
+    "p18": [
+      "File:La Zisa (Palermo)-msu-1093.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "La Zisa (Palermo)-msu-1093.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/La_Zisa_%28Palermo%29-msu-1093.jpg/500px-La_Zisa_%28Palermo%29-msu-1093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/La_Zisa_%28Palermo%29-msu-1093.jpg/960px-La_Zisa_%28Palermo%29-msu-1093.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6000,
+      "height": 4000,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Zisa_(Palermo)-msu-1093.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "orto-botanico": {
+    "id": "orto-botanico",
+    "qid": "Q894656",
+    "label": "Orto botanico di Palermo",
+    "description": "orto botanico in Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Orto_botanico_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q894656",
+    "coordinates": {
+      "lat": 38.1125,
+      "lng": 13.3725
+    },
+    "inception": "+1789-00-00T00:00:00Z",
+    "officialUrl": "https://www.ortobotanico.unipa.it/",
+    "commonsCategory": null,
+    "p18": [
+      "File:Orto botanico palermo.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Orto botanico palermo.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Orto_botanico_palermo.jpg/500px-Orto_botanico_palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Orto_botanico_palermo.jpg/960px-Orto_botanico_palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orto_botanico_palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "steri": {
+    "id": "steri",
+    "qid": "Q2047529",
+    "label": "Palazzo Chiaramonte",
+    "description": "palazzo storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Chiaramonte-Steri",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047529",
+    "coordinates": {
+      "lat": 38.11765,
+      "lng": 13.37012
+    },
+    "inception": null,
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=111",
+    "commonsCategory": "Palazzo Chiaramonte-Steri (Palermo)",
+    "p18": [
+      "File:Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg/500px-Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg/960px-Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Chiaramonte-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "gam": {
+    "id": "gam",
+    "qid": "Q1492337",
+    "label": "Galleria d'arte moderna Sant'Anna",
+    "description": "museo di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Galleria_d'arte_moderna_di_Palermo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1492337",
+    "coordinates": {
+      "lat": 38.11516,
+      "lng": 13.3657
+    },
+    "inception": "+1910-01-01T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Galleria d'Arte Moderna (Palermo)",
+    "p18": [
+      "File:Galleria D'arte Moderna Via Sant'Anna 28 Palermo msu2017-0532.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Galleria D'arte Moderna Via Sant'Anna 28 Palermo msu2017-0532.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg/500px-Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg/960px-Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3168,
+      "height": 4752,
+      "author": "User:Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galleria_D%27arte_Moderna_Via_Sant%27Anna_28_Palermo_msu2017-0532.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "marionette": {
+    "id": "marionette",
+    "qid": "Q1954250",
+    "label": "Museo internazionale delle marionette Antonio Pasqualino",
+    "description": "museo italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_internazionale_delle_marionette_Antonio_Pasqualino",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954250",
+    "coordinates": {
+      "lat": 38.11855,
+      "lng": 13.37071
+    },
+    "inception": "+1975-00-00T00:00:00Z",
+    "officialUrl": "https://www.museodellemarionette.it/",
+    "commonsCategory": "Museo internazionale delle marionette Antonio Pasqualino",
+    "p18": [
+      "File:Museo delle Marionette.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Museo delle Marionette.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museo_delle_Marionette.jpg/500px-Museo_delle_Marionette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Museo_delle_Marionette.jpg/960px-Museo_delle_Marionette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5152,
+      "height": 3864,
+      "author": "Stendhal55",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_delle_Marionette.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "ponte-ammiraglio": {
+    "id": "ponte-ammiraglio",
+    "qid": "Q1262976",
+    "label": "ponte dell'Ammiraglio",
+    "description": "ponte di epoca normanna a Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Ponte_dell'Ammiraglio",
+    "wikidata": "https://www.wikidata.org/wiki/Q1262976",
+    "coordinates": {
+      "lat": 38.105,
+      "lng": 13.375
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Ponte dell'Ammiraglio (Palermo)",
+    "p18": [
+      "File:Palermo-Ponte-Ammiraglio-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Palermo-Ponte-Ammiraglio-bjs2007-01.jpg/500px-Palermo-Ponte-Ammiraglio-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Palermo-Ponte-Ammiraglio-bjs2007-01.jpg/960px-Palermo-Ponte-Ammiraglio-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1500,
+      "height": 1000,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Ponte-Ammiraglio-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzina-cinese": {
+    "id": "palazzina-cinese",
+    "qid": "Q2047508",
+    "label": "Palazzina Cinese",
+    "description": "edificio storico di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzina_Cinese",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047508",
+    "coordinates": {
+      "lat": 38.16655,
+      "lng": 13.33037
+    },
+    "inception": "+1806-00-00T00:00:00Z",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=273",
+    "commonsCategory": "Palazzina cinese (Palermo)",
+    "p18": [
+      "File:Palazzina cinese 0001.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palazzina cinese 0001.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Palazzina_cinese_0001.JPG/500px-Palazzina_cinese_0001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Palazzina_cinese_0001.JPG/960px-Palazzina_cinese_0001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "author": "tato grasso",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzina_cinese_0001.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "santa-cita": {
+    "id": "santa-cita",
+    "qid": "Q1562597",
+    "label": "oratorio del Rosario di Santa Cita",
+    "description": "chiesa sconsacrata di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_del_Rosario_di_Santa_Cita",
+    "wikidata": "https://www.wikidata.org/wiki/Q1562597",
+    "coordinates": {
+      "lat": 38.12089,
+      "lng": 13.36377
+    },
+    "inception": null,
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=61",
+    "commonsCategory": "Oratorio del Rosario di Santa Cita (Palermo)",
+    "p18": [
+      "File:Oratorio di Santa Cita.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Silizien. 2, Palermo 1905 (139963958).jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Silizien._2%2C_Palermo_1905_%28139963958%29.jpg/500px-Silizien._2%2C_Palermo_1905_%28139963958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Silizien._2%2C_Palermo_1905_%28139963958%29.jpg/960px-Silizien._2%2C_Palermo_1905_%28139963958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2660,
+      "height": 3956,
+      "author": "Max Georg Zimmermann",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Silizien._2,_Palermo_1905_(139963958).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": [
+      "File:Oratorio di Santa Cita.JPG [Public domain]"
+    ]
+  },
+  "ballaro": {
+    "id": "ballaro",
+    "qid": "Q3633390",
+    "label": "Ballarò",
+    "description": "mercato storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Ballar%C3%B2_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3633390",
+    "coordinates": {
+      "lat": 38.1124,
+      "lng": 13.36008
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Ballarò",
+    "p18": [
+      "File:Ballarò, gente en el mercado, Palermo, Sicilia, Italia, 2015.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Ballarò, gente en el mercado, Palermo, Sicilia, Italia, 2015.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG/500px-Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG/960px-Ballar%C3%B2%2C_gente_en_el_mercado%2C_Palermo%2C_Sicilia%2C_Italia%2C_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "author": "Benjamín Núñez González",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ballar%C3%B2,_gente_en_el_mercado,_Palermo,_Sicilia,_Italia,_2015.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "vucciria": {
+    "id": "vucciria",
+    "qid": "Q4016587",
+    "label": "Vucciria",
+    "description": "Noto mercato storico palermitano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Vucciria",
+    "wikidata": "https://www.wikidata.org/wiki/Q4016587",
+    "coordinates": {
+      "lat": 38.1174,
+      "lng": 13.36374
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Vucciria",
+    "p18": [
+      "File:Mercato Vucciria, Castellammare, Palermo, Sicily, Italy - panoramio (1).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Mercato Vucciria, Castellammare, Palermo, Sicily, Italy - panoramio (1).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/500px-Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/960px-Mercato_Vucciria%2C_Castellammare%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4134,
+      "height": 2756,
+      "author": "trolvag",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercato_Vucciria,_Castellammare,_Palermo,_Sicily,_Italy_-_panoramio_(1).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "capo": {
+    "id": "capo",
+    "qid": "Q3792595",
+    "label": "Il Capo",
+    "description": "Circoscrizione di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Il_Capo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3792595",
+    "coordinates": null,
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": null,
+    "p18": [
+      "File:Palermo Mercato Il Capo (40733448244).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo Mercato Il Capo (40733448244).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Palermo_Mercato_Il_Capo_%2840733448244%29.jpg/500px-Palermo_Mercato_Il_Capo_%2840733448244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Palermo_Mercato_Il_Capo_%2840733448244%29.jpg/960px-Palermo_Mercato_Il_Capo_%2840733448244%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4512,
+      "height": 3008,
+      "author": "Jorge Franganillo from Barcelona, Spain",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Mercato_Il_Capo_(40733448244).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "borgo-vecchio": {
+    "id": "borgo-vecchio",
+    "qid": "Q3642553",
+    "label": "Borgo Vecchio - Principe di Scordia",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Borgo_Vecchio_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3642553",
+    "coordinates": {
+      "lat": 38.12816,
+      "lng": 13.35856
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": null,
+    "p18": [],
+    "checkedAt": "2026-12-09",
+    "photo": null,
+    "photoRejected": []
+  },
+  "mondello": {
+    "id": "mondello",
+    "qid": "Q1082173",
+    "label": "Mondello",
+    "description": "frazione del comune italiano di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Mondello",
+    "wikidata": "https://www.wikidata.org/wiki/Q1082173",
+    "coordinates": {
+      "lat": 38.19979,
+      "lng": 13.32679
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Mondello",
+    "p18": [
+      "File:Il golfo di Mondello.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Il golfo di Mondello.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Il_golfo_di_Mondello.jpg/500px-Il_golfo_di_Mondello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Il_golfo_di_Mondello.jpg/960px-Il_golfo_di_Mondello.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2738,
+      "height": 1740,
+      "author": "Andrea Calcagno from PALERMO, Italia",
+      "license": "CC BY-SA 2.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Il_golfo_di_Mondello.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "sferracavallo": {
+    "id": "sferracavallo",
+    "qid": "Q2276096",
+    "label": "Sferracavallo",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Sferracavallo",
+    "wikidata": "https://www.wikidata.org/wiki/Q2276096",
+    "coordinates": {
+      "lat": 38.19944,
+      "lng": 13.27889
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Sferracavallo",
+    "p18": [
+      "File:Sferracavallo (41117610721).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Sferracavallo (41117610721).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/500px-Sferracavallo_%2841117610721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/960px-Sferracavallo_%2841117610721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4428,
+      "height": 2952,
+      "author": "Jorge Franganillo from Barcelona, Spain",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sferracavallo_(41117610721).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "fontana-pretoria": {
+    "id": "fontana-pretoria",
+    "qid": "Q1435817",
+    "label": "fontana Pretoria",
+    "description": "fontana di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Fontana_Pretoria",
+    "wikidata": "https://www.wikidata.org/wiki/Q1435817",
+    "coordinates": {
+      "lat": 38.11556,
+      "lng": 13.36194
+    },
+    "inception": "+1554-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Fontana pretoria (Palermo)",
+    "p18": [
+      "File:Palermo-Piazza-Pretoria-bjs2007-02.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palermo-Piazza-Pretoria-bjs2007-02.jpg/500px-Palermo-Piazza-Pretoria-bjs2007-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Palermo-Piazza-Pretoria-bjs2007-02.jpg/960px-Palermo-Piazza-Pretoria-bjs2007-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Piazza-Pretoria-bjs2007-02.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "porta-nuova": {
+    "id": "porta-nuova",
+    "qid": "Q657847",
+    "label": "Porta Nuova",
+    "description": "porta cittadina di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Porta_Nuova_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q657847",
+    "coordinates": {
+      "lat": 38.11214,
+      "lng": 13.35278
+    },
+    "inception": "+1669-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Porta Nuova (Palermo)",
+    "p18": [
+      "File:Palermo-Porta-Nuova-bjs-1.jpg",
+      "File:2009-03-22 03-29 Sizilien 096 Palermo, Porta Nuova (3411624019).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Porta-Nuova-bjs-1.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Palermo-Porta-Nuova-bjs-1.jpg/500px-Palermo-Porta-Nuova-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Palermo-Porta-Nuova-bjs-1.jpg/960px-Palermo-Porta-Nuova-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Porta-Nuova-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "porta-felice": {
+    "id": "porta-felice",
+    "qid": "Q1574291",
+    "label": "Porta Felice",
+    "description": "porta cittadina di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Porta_Felice",
+    "wikidata": "https://www.wikidata.org/wiki/Q1574291",
+    "coordinates": {
+      "lat": 38.11967,
+      "lng": 13.37125
+    },
+    "inception": "+1637-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Porta Felice (Palermo)",
+    "p18": [
+      "File:Harvey Porta Felice.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Harvey Porta Felice.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Harvey_Porta_Felice.jpg/500px-Harvey_Porta_Felice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Harvey_Porta_Felice.jpg/960px-Harvey_Porta_Felice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3872,
+      "height": 2592,
+      "author": "Harvey Barrison",
+      "license": "CC BY-SA 2.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harvey_Porta_Felice.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "castello-a-mare": {
+    "id": "castello-a-mare",
+    "qid": "Q1048829",
+    "label": "Castello a Mare",
+    "description": "castello di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castello_a_Mare_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1048829",
+    "coordinates": {
+      "lat": 38.12573,
+      "lng": 13.3632
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Castello a Mare in Palermo",
+    "p18": [
+      "File:Castello a mare di Palermo fronte corpo fabbrica principale 06 nov 2016.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Castello a mare di Palermo fronte corpo fabbrica principale 06 nov 2016.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg/500px-Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg/960px-Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "author": "Miceli vincenzo",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castello_a_mare_di_Palermo_fronte_corpo_fabbrica_principale_06_nov_2016.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "cuba": {
+    "id": "cuba",
+    "qid": "Q532823",
+    "label": "Palazzo della Cuba",
+    "description": "palazzo storico di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_della_Cuba",
+    "wikidata": "https://www.wikidata.org/wiki/Q532823",
+    "coordinates": {
+      "lat": 38.10778,
+      "lng": 13.3425
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "La Cuba (Palermo)",
+    "p18": [
+      "File:Palermo Cuba01.jpeg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo Cuba01.jpeg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palermo_Cuba01.jpeg/500px-Palermo_Cuba01.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Palermo_Cuba01.jpeg/960px-Palermo_Cuba01.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3008,
+      "height": 2000,
+      "author": "Sebastian Fischer",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Cuba01.jpeg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "teatro-politeama": {
+    "id": "teatro-politeama",
+    "qid": "Q1478356",
+    "label": "teatro Politeama Garibaldi",
+    "description": "teatro di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Teatro_Politeama_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1478356",
+    "coordinates": {
+      "lat": 38.125,
+      "lng": 13.35667
+    },
+    "inception": "+1874-00-00T00:00:00Z",
+    "officialUrl": "https://orchestrasinfonicasiciliana.it/it/fondazione-oss/il-politeama-garibaldi",
+    "commonsCategory": "Teatro Politeama (Palermo)",
+    "p18": [
+      "File:Palermo Teatro Politeama BW 2012-10-09 16-44-27.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo Teatro Politeama BW 2012-10-09 16-44-27.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg/500px-Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg/960px-Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3682,
+      "height": 2455,
+      "author": "Berthold Werner",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_Teatro_Politeama_BW_2012-10-09_16-44-27.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "albergo-povere": {
+    "id": "albergo-povere",
+    "qid": "Q3607965",
+    "label": "Albergo dei Poveri",
+    "description": "edificio di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Albergo_dei_Poveri_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3607965",
+    "coordinates": {
+      "lat": 38.1095,
+      "lng": 13.34591
+    },
+    "inception": "+1772-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Albergo delle Povere (Palermo)",
+    "p18": [
+      "File:Reale albergo delle povere (Palermo - c.so Calatafimi).JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Reale albergo delle povere (Palermo - c.so Calatafimi).JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG/500px-Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG/960px-Reale_albergo_delle_povere_%28Palermo_-_c.so_Calatafimi%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2016,
+      "height": 3024,
+      "author": "Pequod76",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reale_albergo_delle_povere_(Palermo_-_c.so_Calatafimi).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "foro-italico": {
+    "id": "foro-italico",
+    "qid": "Q604483",
+    "label": "Foro Italico",
+    "description": "parco di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Foro_Italico_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q604483",
+    "coordinates": {
+      "lat": 38.11806,
+      "lng": 13.37389
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Foro Italico (Palermo)",
+    "p18": [
+      "File:Foro Italico 10.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Foro Italico 10.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foro_Italico_10.jpg/500px-Foro_Italico_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foro_Italico_10.jpg/960px-Foro_Italico_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Italico_10.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "la-cala": {
+    "id": "la-cala",
+    "qid": "Q3820689",
+    "label": "La Cala",
+    "description": "Old Harbour in Palermo, Sicily",
+    "wikipedia": "https://it.wikipedia.org/wiki/La_Cala_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3820689",
+    "coordinates": {
+      "lat": 38.11971,
+      "lng": 13.3678
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Harbour (Palermo) - La Cala",
+    "p18": [
+      "File:La cala dall'alto.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "La cala dall'alto.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/La_cala_dall%27alto.jpg/500px-La_cala_dall%27alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/La_cala_dall%27alto.jpg/960px-La_cala_dall%27alto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Civa61",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_cala_dall%27alto.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "monte-pellegrino": {
+    "id": "monte-pellegrino",
+    "qid": "Q731916",
+    "label": "Monte Pellegrino",
+    "description": "monte vicino a Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Monte_Pellegrino",
+    "wikidata": "https://www.wikidata.org/wiki/Q731916",
+    "coordinates": {
+      "lat": 38.17,
+      "lng": 13.35139
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Monte Pellegrino (Palermo)",
+    "p18": [
+      "File:Monte pellegrino.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Monte pellegrino.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Monte_pellegrino.jpg/500px-Monte_pellegrino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Monte_pellegrino.jpg/960px-Monte_pellegrino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monte_pellegrino.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "santuario-santa-rosalia": {
+    "id": "santuario-santa-rosalia",
+    "qid": "Q3950110",
+    "label": "santuario di Santa Rosalia",
+    "description": "santuario del Monte Pellegrino, Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Santuario_di_Santa_Rosalia",
+    "wikidata": "https://www.wikidata.org/wiki/Q3950110",
+    "coordinates": {
+      "lat": 38.16817,
+      "lng": 13.35121
+    },
+    "inception": "+1700-00-00T00:00:00Z",
+    "officialUrl": "https://santuariosantarosalia.it/",
+    "commonsCategory": "Sanctuary of Saint Rosalia (Palermo)",
+    "p18": [
+      "File:Santuario Santa Rosalia (Palermo).JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Santuario Santa Rosalia (Palermo).JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santuario_Santa_Rosalia_%28Palermo%29.JPG/500px-Santuario_Santa_Rosalia_%28Palermo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Santuario_Santa_Rosalia_%28Palermo%29.JPG/960px-Santuario_Santa_Rosalia_%28Palermo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 2048,
+      "author": "Giuseppe ME",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santuario_Santa_Rosalia_(Palermo).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "castello-utveggio": {
+    "id": "castello-utveggio",
+    "qid": "Q3662388",
+    "label": "Castello Utveggio",
+    "description": "castello di Palermo, Italia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castello_Utveggio",
+    "wikidata": "https://www.wikidata.org/wiki/Q3662388",
+    "coordinates": {
+      "lat": 38.15188,
+      "lng": 13.35564
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Castello Utveggio",
+    "p18": [
+      "File:Castello Utveggio.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Castello Utveggio.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Castello_Utveggio.jpg/500px-Castello_Utveggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Castello_Utveggio.jpg/960px-Castello_Utveggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2112,
+      "height": 2816,
+      "author": "Hszeee at Italian Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castello_Utveggio.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "piazza-marina": {
+    "id": "piazza-marina",
+    "qid": "Q1595905",
+    "label": "piazza Marina",
+    "description": "square",
+    "wikipedia": "https://it.wikipedia.org/wiki/Piazza_Marina",
+    "wikidata": "https://www.wikidata.org/wiki/Q1595905",
+    "coordinates": {
+      "lat": 38.11722,
+      "lng": 13.36833
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Piazza Marina (Palermo)",
+    "p18": [
+      "File:Piazza Marina - Palermo - Italy 2015.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Piazza Marina - Palermo - Italy 2015.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Piazza_Marina_-_Palermo_-_Italy_2015.JPG/500px-Piazza_Marina_-_Palermo_-_Italy_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Piazza_Marina_-_Palermo_-_Italy_2015.JPG/960px-Piazza_Marina_-_Palermo_-_Italy_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3072,
+      "height": 2048,
+      "author": "José Luiz",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Marina_-_Palermo_-_Italy_2015.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-mirto": {
+    "id": "palazzo-mirto",
+    "qid": "Q3890489",
+    "label": "Palazzo Mirto",
+    "description": "palazzo storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Mirto",
+    "wikidata": "https://www.wikidata.org/wiki/Q3890489",
+    "coordinates": {
+      "lat": 38.1165,
+      "lng": 13.36815
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Mirto (Palermo)",
+    "p18": [
+      "File:Palermo-AP-p1070637.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photoRejected": [
+      "File:Palermo-AP-p1070637.jpg [FAL]"
+    ]
+  },
+  "palazzo-butera": {
+    "id": "palazzo-butera",
+    "qid": "Q3889743",
+    "label": "Palazzo Butera",
+    "description": "building in Palermo, Italy",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Butera",
+    "wikidata": "https://www.wikidata.org/wiki/Q3889743",
+    "coordinates": {
+      "lat": 38.11838,
+      "lng": 13.3715
+    },
+    "inception": null,
+    "officialUrl": "https://palazzobutera.it/it",
+    "commonsCategory": "Palazzo Butera (Palermo)",
+    "p18": [
+      "File:Palermo - Palazzo Butera - 2026-09-03 10-50-04 001.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo - Palazzo Butera - 2026-09-03 10-50-04 001.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg/500px-Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg/960px-Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 1844,
+      "author": "Effems",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_-_Palazzo_Butera_-_2026-09-03_10-50-04_001.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-conte-federico": {
+    "id": "palazzo-conte-federico",
+    "qid": "Q22263733",
+    "label": "Palazzo Conte Federico",
+    "description": "palazzo di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Conte_Federico",
+    "wikidata": "https://www.wikidata.org/wiki/Q22263733",
+    "coordinates": {
+      "lat": 38.11238,
+      "lng": 13.35864
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Conte Federico",
+    "p18": [
+      "File:Palazzo Conte Federico 02.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palazzo Conte Federico 02.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Palazzo_Conte_Federico_02.jpg/500px-Palazzo_Conte_Federico_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Palazzo_Conte_Federico_02.jpg/960px-Palazzo_Conte_Federico_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4032,
+      "height": 3024,
+      "author": "Davide Mauro",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Conte_Federico_02.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-delle-aquile": {
+    "id": "palazzo-delle-aquile",
+    "qid": "Q588036",
+    "label": "palazzo Pretorio",
+    "description": "edificio di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Pretorio_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q588036",
+    "coordinates": {
+      "lat": 38.115,
+      "lng": 13.36222
+    },
+    "inception": "+1875-00-00T00:00:00Z",
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=20&id=81",
+    "commonsCategory": "Palazzo Pretorio (Palermo)",
+    "p18": [
+      "File:Palermo-Palazzo-Pretorio-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Palermo-Palazzo-Pretorio-bjs2007-01.jpg/500px-Palermo-Palazzo-Pretorio-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Palermo-Palazzo-Pretorio-bjs2007-01.jpg/960px-Palermo-Palazzo-Pretorio-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Pretorio-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-sclafani": {
+    "id": "palazzo-sclafani",
+    "qid": "Q2047617",
+    "label": "Palazzo Sclafani",
+    "description": "palazzo storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Sclafani",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047617",
+    "coordinates": {
+      "lat": 38.11246,
+      "lng": 13.35678
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Sclafani (Palermo)",
+    "p18": [
+      "File:Palermo-Palazzo-Sclafani-bjs-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palermo-Palazzo-Sclafani-bjs-01.jpg/500px-Palermo-Palazzo-Sclafani-bjs-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Palermo-Palazzo-Sclafani-bjs-01.jpg/960px-Palermo-Palazzo-Sclafani-bjs-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Sclafani-bjs-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-ajutamicristo": {
+    "id": "palazzo-ajutamicristo",
+    "qid": "Q1370003",
+    "label": "Palazzo Ajutamicristo",
+    "description": "building",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Ajutamicristo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1370003",
+    "coordinates": {
+      "lat": 38.11317,
+      "lng": 13.3677
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Aiutamicristo (Palermo)",
+    "p18": [
+      "File:Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg/500px-Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg/960px-Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Palazzo-Aiutamicristo-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-gangi": {
+    "id": "palazzo-gangi",
+    "qid": "Q937001",
+    "label": "Palazzo Valguarnera-Gangi",
+    "description": "palazzo storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Valguarnera-Gangi",
+    "wikidata": "https://www.wikidata.org/wiki/Q937001",
+    "coordinates": {
+      "lat": 38.1148,
+      "lng": 13.36563
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Gangi (Palermo)",
+    "p18": [
+      "File:Palazzo Gangi.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Piazza Croce dei Vespri Palazzo Valguarnera Gangi Palermo.jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg/500px-Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg/960px-Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 7000,
+      "height": 5247,
+      "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved., Please if you think that any changes should be required, please inform the author., Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Croce_dei_Vespri_Palazzo_Valguarnera_Gangi_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": [
+      "File:Palazzo Gangi.jpg [Public domain]"
+    ]
+  },
+  "villino-florio": {
+    "id": "villino-florio",
+    "qid": "Q4012961",
+    "label": "Villino Florio",
+    "description": "palazzo storico di Palermo, oggi adibito a Museo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villino_Florio",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012961",
+    "coordinates": {
+      "lat": 38.11961,
+      "lng": 13.34358
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villino Florio (Palermo)",
+    "p18": [
+      "File:Villino Florio.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Villino Florio.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Villino_Florio.jpg/500px-Villino_Florio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Villino_Florio.jpg/960px-Villino_Florio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 6080,
+      "height": 3904,
+      "author": "GiuseppeT",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villino_Florio.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-igiea": {
+    "id": "villa-igiea",
+    "qid": "Q4012095",
+    "label": "Villa Igiea",
+    "description": "edificio di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Igiea",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012095",
+    "coordinates": {
+      "lat": 38.14536,
+      "lng": 13.37017
+    },
+    "inception": "+1899-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Villa Igiea (Palermo)",
+    "p18": [
+      "File:Villa Igiea a Palermo lato giardino.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Villa Igiea a Palermo lato giardino.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Villa_Igiea_a_Palermo_lato_giardino.jpg/500px-Villa_Igiea_a_Palermo_lato_giardino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Villa_Igiea_a_Palermo_lato_giardino.jpg/960px-Villa_Igiea_a_Palermo_lato_giardino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 10000,
+      "height": 5199,
+      "author": "This Photo was taken by Wolfgang Moroder. Feel free to use my photos, but please mention me as the author and send me a message. This image is not in the public domain. Please respect the copyright protection. It may only be used according to the rules mentioned here. This specifically excludes use in social media, if applicable terms of the licenses listed here are not appropriate. Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved., Please if you think that any changes should be required, please inform the author., Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Igiea_a_Palermo_lato_giardino.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-malfitano": {
+    "id": "villa-malfitano",
+    "qid": "Q4012242",
+    "label": "Villa Malfitano Whitaker",
+    "description": "villa storica di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Malfitano",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012242",
+    "coordinates": {
+      "lat": 38.1233,
+      "lng": 13.3414
+    },
+    "inception": "+1889-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Villa Malfitano (Palermo)",
+    "p18": [
+      "File:Villa malfitano7.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Villa malfitano7.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Villa_malfitano7.jpg/500px-Villa_malfitano7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Villa_malfitano7.jpg/960px-Villa_malfitano7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "Dedda71",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_malfitano7.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-niscemi": {
+    "id": "villa-niscemi",
+    "qid": "Q16621503",
+    "label": "villa Niscemi",
+    "description": "dimora e villa storica di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Niscemi",
+    "wikidata": "https://www.wikidata.org/wiki/Q16621503",
+    "coordinates": {
+      "lat": 38.16388,
+      "lng": 13.33227
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villa Niscemi",
+    "p18": [
+      "File:2012-11-03 Villa Niscemi Palermo 2560x1920.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "2012-11-03 Villa Niscemi Palermo 2560x1920.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg/500px-2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg/960px-2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2560,
+      "height": 1920,
+      "author": "Robitabu",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-11-03_Villa_Niscemi_Palermo_2560x1920.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-whitaker": {
+    "id": "villa-whitaker",
+    "qid": "Q99620507",
+    "label": "Villa Whitaker",
+    "description": "villa in Italy",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Whitaker",
+    "wikidata": "https://www.wikidata.org/wiki/Q99620507",
+    "coordinates": {
+      "lat": 38.12199,
+      "lng": 13.36261
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villa Whitaker (Palermo)",
+    "p18": [
+      "File:Villa Whitaker (Palermo).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Villa Whitaker (Palermo).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Villa_Whitaker_%28Palermo%29.jpg/500px-Villa_Whitaker_%28Palermo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Villa_Whitaker_%28Palermo%29.jpg/960px-Villa_Whitaker_%28Palermo%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3000,
+      "height": 2000,
+      "author": "Sicilarch",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_Whitaker_(Palermo).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "grand-hotel-des-palmes": {
+    "id": "grand-hotel-des-palmes",
+    "qid": "Q3775066",
+    "label": "Grand Hotel et des Palmes",
+    "description": "albergo italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Grand_Hotel_et_des_Palmes",
+    "wikidata": "https://www.wikidata.org/wiki/Q3775066",
+    "coordinates": {
+      "lat": 38.12389,
+      "lng": 13.35922
+    },
+    "inception": null,
+    "officialUrl": "https://www.grandhotel-et-des-palmes.com/",
+    "commonsCategory": "Grand Hotel et des Palmes (Palermo)",
+    "p18": [
+      "File:Grand Hotel et des Palmes (Palermo) - Façade.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Grand Hotel et des Palmes (Palermo) - Façade.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg/500px-Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg/960px-Grand_Hotel_et_des_Palmes_%28Palermo%29_-_Fa%C3%A7ade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "author": "HaguardDuNord",
+      "license": "CC BY 4.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Hotel_et_des_Palmes_(Palermo)_-_Fa%C3%A7ade.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "palazzo-comitini": {
+    "id": "palazzo-comitini",
+    "qid": "Q2047539",
+    "label": "Palazzo Comitini",
+    "description": "building in Palermo, Italy",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Comitini",
+    "wikidata": "https://www.wikidata.org/wiki/Q2047539",
+    "coordinates": {
+      "lat": 38.11265,
+      "lng": 13.36308
+    },
+    "inception": "+1781-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Palazzo Comitini (Palermo)",
+    "p18": [
+      "File:Palazzo Gravina di Comitini.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palazzo Gravina di Comitini.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Palazzo_Gravina_di_Comitini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Palazzo_Gravina_di_Comitini.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "width": 960,
+      "height": 1280,
+      "author": "Balarm",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Gravina_di_Comitini.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "tonnara-florio": {
+    "id": "tonnara-florio",
+    "qid": "Q3993143",
+    "label": "Tonnara Florio",
+    "description": "edificio di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Tonnara_Florio",
+    "wikidata": "https://www.wikidata.org/wiki/Q3993143",
+    "coordinates": {
+      "lat": 38.15116,
+      "lng": 13.37448
+    },
+    "inception": null,
+    "officialUrl": "https://casa-florio.business.site/",
+    "commonsCategory": "Tonnara Florio (Arenella)",
+    "p18": [],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Tonnara Florio Arenella.jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tonnara_Florio_Arenella.jpg/500px-Tonnara_Florio_Arenella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Tonnara_Florio_Arenella.jpg/960px-Tonnara_Florio_Arenella.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5152,
+      "height": 3864,
+      "author": "Stendhal55",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tonnara_Florio_Arenella.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "gesu-casa-professa": {
+    "id": "gesu-casa-professa",
+    "qid": "Q654981",
+    "label": "chiesa del Gesù",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Ges%C3%B9_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q654981",
+    "coordinates": {
+      "lat": 38.11292,
+      "lng": 13.36166
+    },
+    "inception": "+1636-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Chiesa del Gesù (Palermo)",
+    "p18": [
+      "File:Chiesa del Gesù di Casa Professa.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Chiesa del Gesù di Casa Professa.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg/500px-Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg/960px-Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5817,
+      "height": 3675,
+      "author": "Julian Lupyan",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_del_Ges%C3%B9_di_Casa_Professa.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "san-domenico": {
+    "id": "san-domenico",
+    "qid": "Q1772789",
+    "label": "chiesa di San Domenico",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Domenico_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1772789",
+    "coordinates": {
+      "lat": 38.11902,
+      "lng": 13.36338
+    },
+    "inception": "+1458-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "San Domenico (Palermo)",
+    "p18": [
+      "File:Palermo-San-Domenico-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-San-Domenico-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/500px-Palermo-San-Domenico-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/960px-Palermo-San-Domenico-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Domenico-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "santa-caterina": {
+    "id": "santa-caterina",
+    "qid": "Q2222817",
+    "label": "chiesa di Santa Caterina",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Caterina_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2222817",
+    "coordinates": {
+      "lat": 38.11558,
+      "lng": 13.3626
+    },
+    "inception": "+1566-00-00T00:00:00Z",
+    "officialUrl": "https://www.monasterosantacaterina.com/",
+    "commonsCategory": "Santa Caterina (Palermo)",
+    "p18": [
+      "File:Santa Caterina (Palermo).JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Santa Caterina (Palermo).JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santa_Caterina_%28Palermo%29.JPG/500px-Santa_Caterina_%28Palermo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Santa_Caterina_%28Palermo%29.JPG/960px-Santa_Caterina_%28Palermo%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 2048,
+      "author": "Giuseppe ME",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Caterina_(Palermo).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "san-francesco-assisi": {
+    "id": "san-francesco-assisi",
+    "qid": "Q2219507",
+    "label": "chiesa di San Francesco d'Assisi",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Francesco_d'Assisi_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2219507",
+    "coordinates": {
+      "lat": 38.11667,
+      "lng": 13.36667
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "San Francesco d'Assisi (Palermo)",
+    "p18": [
+      "File:Crèsia di San Franciscu d'Assisi 2.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Crèsia di San Franciscu d'Assisi 2.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg/500px-Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg/960px-Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "CarlesVA",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8sia_di_San_Franciscu_d%27Assisi_2.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "santa-maria-catena": {
+    "id": "santa-maria-catena",
+    "qid": "Q632192",
+    "label": "chiesa di Santa Maria della Catena",
+    "description": "church",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_della_Catena_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q632192",
+    "coordinates": {
+      "lat": 38.11917,
+      "lng": 13.36944
+    },
+    "inception": "+1490-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Santa Maria della Catena (Palermo)",
+    "p18": [
+      "File:Palermo-12.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-12.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Palermo-12.jpg/500px-Palermo-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Palermo-12.jpg/960px-Palermo-12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Pedrassani",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-12.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "spasimo": {
+    "id": "spasimo",
+    "qid": "Q494404",
+    "label": "chiesa di Santa Maria dello Spasimo",
+    "description": "edificio di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dello_Spasimo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q494404",
+    "coordinates": {
+      "lat": 38.11417,
+      "lng": 13.37194
+    },
+    "inception": "+1509-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Santa Maria dello Spasimo (Palermo)",
+    "p18": [
+      "File:Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg/500px-Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg/960px-Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Santa-Maria-dello-Spasimo-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "san-giovanni-lebbrosi": {
+    "id": "san-giovanni-lebbrosi",
+    "qid": "Q594603",
+    "label": "chiesa di San Giovanni dei Lebbrosi",
+    "description": "church",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giovanni_dei_Lebbrosi",
+    "wikidata": "https://www.wikidata.org/wiki/Q594603",
+    "coordinates": {
+      "lat": 38.10361,
+      "lng": 13.38028
+    },
+    "inception": "+1001-01-17T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "San Giovanni dei lebbrosi (Palermo)",
+    "p18": [
+      "File:Palermo SanGiovanniLebbrosi 0877.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo SanGiovanniLebbrosi 0877.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palermo_SanGiovanniLebbrosi_0877.jpg/500px-Palermo_SanGiovanniLebbrosi_0877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Palermo_SanGiovanniLebbrosi_0877.jpg/960px-Palermo_SanGiovanniLebbrosi_0877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3951,
+      "height": 2969,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo_SanGiovanniLebbrosi_0877.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "santo-spirito": {
+    "id": "santo-spirito",
+    "qid": "Q1569194",
+    "label": "chiesa del Santo Spirito",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Santo_Spirito_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1569194",
+    "coordinates": {
+      "lat": 38.0997,
+      "lng": 13.3629
+    },
+    "inception": "+1101-01-17T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Santo Spirito (Palermo)",
+    "p18": [
+      "File:Vespro22.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Vespro22.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vespro22.jpg/500px-Vespro22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Vespro22.jpg/960px-Vespro22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vespro22.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "san-giuseppe-teatini": {
+    "id": "san-giuseppe-teatini",
+    "qid": "Q649685",
+    "label": "chiesa di San Giuseppe dei Teatini",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Giuseppe_dei_Teatini",
+    "wikidata": "https://www.wikidata.org/wiki/Q649685",
+    "coordinates": {
+      "lat": 38.11521,
+      "lng": 13.36154
+    },
+    "inception": "+1677-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "San Giuseppe dei Teatini (Palermo)",
+    "p18": [
+      "File:Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg/500px-Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg/960px-Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1536,
+      "height": 1024,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Giuseppe-dei-Teatini-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "immacolata-capo": {
+    "id": "immacolata-capo",
+    "qid": "Q1659891",
+    "label": "chiesa dell'Immacolata Concezione al Capo",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_dell'Immacolata_Concezione_al_Capo",
+    "wikidata": "https://www.wikidata.org/wiki/Q1659891",
+    "coordinates": {
+      "lat": 38.11827,
+      "lng": 13.35414
+    },
+    "inception": "+1740-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Immacolata Concezione al Capo (Palermo)",
+    "p18": [
+      "File:Chiesa dell'Immacolata Concezione al Capo (Palermo) - Facciata.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Chiesa dell'Immacolata Concezione al Capo (Palermo) - Facciata.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG/500px-Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG/960px-Chiesa_dell%27Immacolata_Concezione_al_Capo_%28Palermo%29_-_Facciata.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 4288,
+      "author": "Fabio P.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_dell%27Immacolata_Concezione_al_Capo_(Palermo)_-_Facciata.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "carmine-maggiore": {
+    "id": "carmine-maggiore",
+    "qid": "Q1043808",
+    "label": "chiesa del Carmine Maggiore",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_del_Carmine_Maggiore",
+    "wikidata": "https://www.wikidata.org/wiki/Q1043808",
+    "coordinates": {
+      "lat": 38.11097,
+      "lng": 13.36138
+    },
+    "inception": "+1627-00-00T00:00:00Z",
+    "officialUrl": "https://www.guardiedeltempio.com/chiesa-carmine-maggiore",
+    "commonsCategory": "Carmine (Palermo)",
+    "p18": [
+      "File:Crèsia di lu Càrminu - cùpula.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Crèsia di lu Càrminu - cùpula.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg/500px-Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg/960px-Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1944,
+      "height": 2592,
+      "author": "CarlesVA",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8sia_di_lu_C%C3%A0rminu_-_c%C3%B9pula.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "san-matteo": {
+    "id": "san-matteo",
+    "qid": "Q2219805",
+    "label": "chiesa di San Matteo al Cassaro",
+    "description": "chiesa di Palermo, in Sicilia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_al_Cassaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q2219805",
+    "coordinates": {
+      "lat": 38.11646,
+      "lng": 13.36257
+    },
+    "inception": "+1647-00-00T00:00:00Z",
+    "officialUrl": "https://www.guardiedeltempio.com/chiesa-san-matteo",
+    "commonsCategory": "Chiesa di San Matteo al Cassaro",
+    "p18": [
+      "File:Chiesa di San Matteo al Cassaro (Palermo) - Facciata1.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Chiesa di San Matteo al Cassaro (Palermo) - Facciata1.JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG/500px-Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG/960px-Chiesa_di_San_Matteo_al_Cassaro_%28Palermo%29_-_Facciata1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3216,
+      "height": 4288,
+      "author": "Fabio P.",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Matteo_al_Cassaro_(Palermo)_-_Facciata1.JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "oratorio-san-domenico": {
+    "id": "oratorio-san-domenico",
+    "qid": "Q2791477",
+    "label": "oratorio del Rosario di San Domenico",
+    "description": "church building in Palermo, Italy",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_del_Rosario_di_San_Domenico",
+    "wikidata": "https://www.wikidata.org/wiki/Q2791477",
+    "coordinates": {
+      "lat": 38.11959,
+      "lng": 13.36393
+    },
+    "inception": "+1574-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Oratorio del Rosario (Palermo)",
+    "p18": [
+      "File:Palermo-Oratorio-del-Rosario-bjs-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Palermo-Oratorio-del-Rosario-bjs-01.jpg/500px-Palermo-Oratorio-del-Rosario-bjs-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Palermo-Oratorio-del-Rosario-bjs-01.jpg/960px-Palermo-Oratorio-del-Rosario-bjs-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Oratorio-del-Rosario-bjs-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "oratorio-san-lorenzo": {
+    "id": "oratorio-san-lorenzo",
+    "qid": "Q2028366",
+    "label": "oratorio di San Lorenzo",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Oratorio_di_San_Lorenzo_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2028366",
+    "coordinates": {
+      "lat": 38.11669,
+      "lng": 13.36643
+    },
+    "inception": null,
+    "officialUrl": "https://turismo.comune.palermo.it/palermo-welcome-luogo-dettaglio.php?tp=68&det=16&id=63",
+    "commonsCategory": "Oratorio di San Lorenzo (Palermo)",
+    "p18": [
+      "File:Oratorio di San Lorenzo.JPG"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": null,
+    "photoRejected": [
+      "File:Oratorio di San Lorenzo.JPG [Public domain]"
+    ]
+  },
+  "chiesa-sant-agostino": {
+    "id": "chiesa-sant-agostino",
+    "qid": "Q2223820",
+    "label": "chiesa di Sant'Agostino",
+    "description": "edificio religioso di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Chiesa_di_Sant'Agostino_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2223820",
+    "coordinates": {
+      "lat": 38.11811,
+      "lng": 13.35758
+    },
+    "inception": "+1275-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Sant'Agostino (Palermo)",
+    "p18": [
+      "File:Palermo-San-Agostino-bjs.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-San-Agostino-bjs.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Palermo-San-Agostino-bjs.jpg/500px-Palermo-San-Agostino-bjs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Palermo-San-Agostino-bjs.jpg/960px-Palermo-San-Agostino-bjs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1024,
+      "height": 1536,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Agostino-bjs.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "museo-pitre": {
+    "id": "museo-pitre",
+    "qid": "Q122476",
+    "label": "Museo etnografico siciliano Giuseppe Pitrè",
+    "description": "museo di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_etnografico_siciliano_Giuseppe_Pitr%C3%A8",
+    "wikidata": "https://www.wikidata.org/wiki/Q122476",
+    "coordinates": {
+      "lat": 38.16683,
+      "lng": 13.33038
+    },
+    "inception": "+1909-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Museo etnografico siciliano Giuseppe Pitrè (Palermo)",
+    "p18": [
+      "File:Palermo23.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo23.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Palermo23.jpg/500px-Palermo23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Palermo23.jpg/960px-Palermo23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo23.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "museo-diocesano": {
+    "id": "museo-diocesano",
+    "qid": "Q518412",
+    "label": "Museo diocesano di Palermo",
+    "description": "museo di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_diocesano_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q518412",
+    "coordinates": {
+      "lat": 38.11374,
+      "lng": 13.35561
+    },
+    "inception": "+1927-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Museo Diocesano (Palermo)",
+    "p18": [
+      "File:Guglielmo Borremans - Nativity scene.png",
+      "File:Giacomo serpotta, allegoria della clemenza (palermo, museo diocesano).JPG",
+      "File:Giacomo serpotta, allegoria della fede (palermo, museo diocesano).JPG",
+      "File:Oliva Rosalia001rid.jpg",
+      "File:Santa Rosalia intercede per Palermo - La Barbera.jpg",
+      "File:Pietro Novelli Our Lady of Carmel and Saints.JPG",
+      "File:Pietro Novelli - Our Lady of Mount Carmel - WGA16596.jpg",
+      "File:Gevaert Edizione Randazzo N. 0978 - Palermo - Via Matteo Bonello. Fronte.jpg",
+      "File:Gevaert Edizione Randazzo N. 0978 - Palermo - Via Matteo Bonello. Verso de la cartolina postale italiana.jpg",
+      "File:Museo Diocesano - panoramio.jpg",
+      "File:Museo Diocesano di Palermo.jpg",
+      "File:Cathedral - panoramio - Gabriele Giuseppini (3).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Giacomo serpotta, allegoria della clemenza (palermo, museo diocesano).JPG",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG/500px-Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG/960px-Giacomo_serpotta%2C_allegoria_della_clemenza_%28palermo%2C_museo_diocesano%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1408,
+      "height": 2067,
+      "author": "Sailko",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giacomo_serpotta,_allegoria_della_clemenza_(palermo,_museo_diocesano).JPG",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": [
+      "File:Guglielmo Borremans - Nativity scene.png [Public domain]",
+      "File:Pietro Novelli Our Lady of Carmel and Saints.JPG [Public domain]",
+      "File:Pietro Novelli - Our Lady of Mount Carmel - WGA16596.jpg [Public domain]"
+    ]
+  },
+  "museo-gemmellaro": {
+    "id": "museo-gemmellaro",
+    "qid": "Q1954246",
+    "label": "Museo di paleontologia e geologia Gaetano Giorgio Gemmellaro",
+    "description": "museo italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Museo_di_paleontologia_e_geologia_Gaetano_Giorgio_Gemmellaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q1954246",
+    "coordinates": {
+      "lat": 38.10882,
+      "lng": 13.35927
+    },
+    "inception": "+1866-01-01T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Museo Geologico Gemmellaro",
+    "p18": [
+      "File:Elephant skeleton in Museo Gemellaro, Palermo.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Museo Gemmellaro 1c.jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Museo_Gemmellaro_1c.jpg/500px-Museo_Gemmellaro_1c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Museo_Gemmellaro_1c.jpg/960px-Museo_Gemmellaro_1c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Kalima",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Gemmellaro_1c.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": [
+      "File:Elephant skeleton in Museo Gemellaro, Palermo.jpg [CC BY-SA 3.0]"
+    ]
+  },
+  "villa-giulia": {
+    "id": "villa-giulia",
+    "qid": "Q1291579",
+    "label": "villa Giulia",
+    "description": "giardino pubblico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Giulia_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1291579",
+    "coordinates": {
+      "lat": 38.11349,
+      "lng": 13.37561
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villa Giulia (Palermo)",
+    "p18": [
+      "File:Palermo-Villa-Giulia-bjs-1.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-Villa-Giulia-bjs-1.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Palermo-Villa-Giulia-bjs-1.jpg/500px-Palermo-Villa-Giulia-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Palermo-Villa-Giulia-bjs-1.jpg/960px-Palermo-Villa-Giulia-bjs-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1232,
+      "height": 1840,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-Villa-Giulia-bjs-1.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "giardino-inglese": {
+    "id": "giardino-inglese",
+    "qid": "Q1522771",
+    "label": "giardino Inglese",
+    "description": "giardino pubblico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Giardino_inglese_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q1522771",
+    "coordinates": {
+      "lat": 38.1325,
+      "lng": 13.35167
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Giardino Inglese (Palermo)",
+    "p18": [
+      "File:Fountain in Giardino Inglese, Palermo, Sicily, Italy (9456347445).jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Fountain in Giardino Inglese, Palermo, Sicily, Italy (9456347445).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg/500px-Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg/960px-Fountain_in_Giardino_Inglese%2C_Palermo%2C_Sicily%2C_Italy_%289456347445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "l0da_ralta",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fountain_in_Giardino_Inglese,_Palermo,_Sicily,_Italy_(9456347445).jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-bonanno": {
+    "id": "villa-bonanno",
+    "qid": "Q16621302",
+    "label": "Villa Bonanno",
+    "description": "City park in Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Bonanno",
+    "wikidata": "https://www.wikidata.org/wiki/Q16621302",
+    "coordinates": {
+      "lat": 38.11241,
+      "lng": 13.35524
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villa Bonanno (Palermo)",
+    "p18": [
+      "File:676 - Palermo, Piazza della Vittoria.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "676 - Palermo, Piazza della Vittoria.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/676_-_Palermo%2C_Piazza_della_Vittoria.jpg/500px-676_-_Palermo%2C_Piazza_della_Vittoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/676_-_Palermo%2C_Piazza_della_Vittoria.jpg/960px-676_-_Palermo%2C_Piazza_della_Vittoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3264,
+      "height": 2448,
+      "author": "Magister_Ludi (Demian Germain)",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:676_-_Palermo,_Piazza_della_Vittoria.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "giardino-garibaldi": {
+    "id": "giardino-garibaldi",
+    "qid": "Q1522769",
+    "label": "giardino Garibaldi",
+    "description": "giardino pubblico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Giardino_Garibaldi",
+    "wikidata": "https://www.wikidata.org/wiki/Q1522769",
+    "coordinates": {
+      "lat": 38.11778,
+      "lng": 13.36917
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Giardino Garibaldi (Palermo)",
+    "p18": [
+      "File:Ficus pzza marina-65 2 4-Edit.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Ficus pzza marina-65 2 4-Edit.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ficus_pzza_marina-65_2_4-Edit.jpg/500px-Ficus_pzza_marina-65_2_4-Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ficus_pzza_marina-65_2_4-Edit.jpg/960px-Ficus_pzza_marina-65_2_4-Edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1280,
+      "height": 853,
+      "author": "Carlocolumba",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ficus_pzza_marina-65_2_4-Edit.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "parco-favorita": {
+    "id": "parco-favorita",
+    "qid": "Q775878",
+    "label": "parco della Favorita",
+    "description": "parco di Palermo, già villa reale",
+    "wikipedia": "https://it.wikipedia.org/wiki/Parco_della_Favorita",
+    "wikidata": "https://www.wikidata.org/wiki/Q775878",
+    "coordinates": {
+      "lat": 38.16222,
+      "lng": 13.33778
+    },
+    "inception": "+1799-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Parco della Favorita",
+    "p18": [
+      "File:Palermo37.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo37.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Palermo37.jpg/500px-Palermo37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Palermo37.jpg/960px-Palermo37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Enzian44",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo37.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "parco-orleans": {
+    "id": "parco-orleans",
+    "qid": "Q2052051",
+    "label": "parco d'Orleans",
+    "description": "",
+    "wikipedia": "https://it.wikipedia.org/wiki/Parco_d'Orl%C3%A9ans",
+    "wikidata": "https://www.wikidata.org/wiki/Q2052051",
+    "coordinates": {
+      "lat": 38.10914,
+      "lng": 13.3522
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Parco d'Orléans (Palermo)",
+    "p18": [
+      "File:Parco d'orleans.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Parco d'orleans.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Parco_d%27orleans.jpg/500px-Parco_d%27orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Parco_d%27orleans.jpg/960px-Parco_d%27orleans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2048,
+      "height": 1536,
+      "author": "Civa61",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parco_d%27orleans.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "villa-trabia": {
+    "id": "villa-trabia",
+    "qid": "Q4012601",
+    "label": "villa Trabia",
+    "description": "biblioteca comunale e villa storica di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Villa_Trabia",
+    "wikidata": "https://www.wikidata.org/wiki/Q4012601",
+    "coordinates": {
+      "lat": 38.13,
+      "lng": 13.34722
+    },
+    "inception": null,
+    "officialUrl": null,
+    "commonsCategory": "Villa Trabia alle Terre Rosse (Palermo)",
+    "p18": [
+      "File:Villa trabia.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Villa trabia.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Villa_trabia.jpg/500px-Villa_trabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Villa_trabia.jpg/960px-Villa_trabia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1944,
+      "height": 2592,
+      "author": "Dedda71 (Dedda71)",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_trabia.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "kalsa": {
+    "id": "kalsa",
+    "qid": "Q2282338",
+    "label": "Tribunali (Palermo)",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Tribunali_(Palermo)",
+    "wikidata": "https://www.wikidata.org/wiki/Q2282338",
+    "coordinates": {
+      "lat": 38.11611,
+      "lng": 13.36889
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Kalsa",
+    "p18": [
+      "File:Palermo, Piazza Marina.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo, Piazza Marina.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Palermo%2C_Piazza_Marina.jpg/500px-Palermo%2C_Piazza_Marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Palermo%2C_Piazza_Marina.jpg/960px-Palermo%2C_Piazza_Marina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "author": "Palickap",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo,_Piazza_Marina.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "albergheria": {
+    "id": "albergheria",
+    "qid": "Q3890750",
+    "label": "Palazzo Reale o Albergaria",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Palazzo_Reale_(quartiere)",
+    "wikidata": "https://www.wikidata.org/wiki/Q3890750",
+    "coordinates": {
+      "lat": 38.11192,
+      "lng": 13.35952
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Albergaria (Palermo)",
+    "p18": [
+      "File:Chiesa di San Giovanni degli Eremiti - Palermo.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Chiesa di San Giovanni degli Eremiti - Palermo.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg/500px-Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg/960px-Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4256,
+      "height": 2832,
+      "author": "Ciambra",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giovanni_degli_Eremiti_-_Palermo.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "castellammare": {
+    "id": "castellammare",
+    "qid": "Q3662233",
+    "label": "Castellammare o Loggia",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Castellammare_o_Loggia",
+    "wikidata": "https://www.wikidata.org/wiki/Q3662233",
+    "coordinates": {
+      "lat": 38.12017,
+      "lng": 13.36401
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Castellammare, Palermo",
+    "p18": [
+      "File:Palermo-San-Domenico-bjs2007-01.jpg"
+    ],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Palermo-San-Domenico-bjs2007-01.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/500px-Palermo-San-Domenico-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Palermo-San-Domenico-bjs2007-01.jpg/960px-Palermo-San-Domenico-bjs2007-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1800,
+      "height": 1200,
+      "author": "Bjs",
+      "license": "CC0",
+      "licenseKind": "cc0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palermo-San-Domenico-bjs2007-01.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  },
+  "focacceria-san-francesco": {
+    "id": "focacceria-san-francesco",
+    "qid": "Q100276066",
+    "label": "Antica Focacceria San Francesco",
+    "description": "Locale storico di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Antica_focacceria_San_Francesco",
+    "wikidata": "https://www.wikidata.org/wiki/Q100276066",
+    "coordinates": {
+      "lat": 38.11642,
+      "lng": 13.36613
+    },
+    "inception": "+1834-00-00T00:00:00Z",
+    "officialUrl": null,
+    "commonsCategory": "Antica Focacceria San Francesco (Palermo)",
+    "p18": [],
+    "checkedAt": "2026-12-09",
+    "photo": {
+      "file": "Antica Focacceria S Francesco-msu-1299.jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Antica_Focacceria_S_Francesco-msu-1299.jpg/500px-Antica_Focacceria_S_Francesco-msu-1299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Antica_Focacceria_S_Francesco-msu-1299.jpg/960px-Antica_Focacceria_S_Francesco-msu-1299.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5496,
+      "height": 4000,
+      "author": "Matthias Süßen",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Antica_Focacceria_S_Francesco-msu-1299.jpg",
+      "checkedAt": "2026-12-09"
+    },
+    "photoRejected": []
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "catalog": {
+    "title": "Luoghi di Palermo",
+    "lead": "Monumenti, chiese, palazzi, musei, mercati, giardini e quartieri, con foto, mappa e tempi di visita.",
+    "links": {
+      "routes": "Percorsi suggeriti"
+    },
+    "explore": {
+      "title": "Cerca e filtra"
+    },
+    "search": {
+      "label": "Cerca un luogo o un quartiere",
+      "placeholder": "Per esempio «Martorana» o «Kalsa»"
+    },
+    "filters": {
+      "category": "Categoria",
+      "theme": "Tema",
+      "anyTheme": "Ogni tema",
+      "openNow": "Aperti ora",
+      "reset": "Azzera i filtri"
+    },
+    "view": {
+      "label": "Vista",
+      "list": "Elenco",
+      "map": "Mappa"
+    },
+    "count": "{count, plural, one {# luogo} other {# luoghi}}",
+    "more": "Mostra altri {count}",
+    "empty": "Nessun luogo corrisponde alla ricerca.",
+    "map": {
+      "label": "Mappa dei luoghi di Palermo",
+      "hint": "Tocca un luogo sulla mappa per vederne la scheda."
+    },
+    "photoNote": "Foto da Wikimedia Commons con licenza libera; autore e licenza stanno nella scheda di ogni luogo.",
+    "card": {
+      "hint": "Apre la scheda del luogo",
+      "visit": "circa {duration}",
+      "openNow": "Aperto ora"
+    },
+    "photo": {
+      "alt": "Foto di {name}",
+      "missing": "Nessuna foto per {name}",
+      "by": "Foto di {author}",
+      "commons": "Wikimedia Commons",
+      "licenseHint": "Apre il testo della licenza nel browser",
+      "commonsHint": "Apre la pagina del file su Wikimedia Commons"
+    },
+    "detail": {
+      "notFound": "Luogo non trovato",
+      "notFoundBody": "Questo luogo non è nel catalogo.",
+      "backToCatalog": "Tutti i luoghi",
+      "hoursOfficial": "Orari e prezzi sul sito ufficiale.",
+      "hoursUnknown": "Orari non verificati: chiedi sul posto.",
+      "visit": "Tempo di visita consigliato: circa {duration}",
+      "visitNote": "È una nostra stima, non un dato della fonte.",
+      "nearby": "Qui vicino",
+      "nearbyNote": "I luoghi del catalogo entro un chilometro e mezzo.",
+      "away": "{distance} in linea d’aria · a piedi circa {minutes} min",
+      "inRoutes": "Nei percorsi",
+      "wikipedia": "Voce su Wikipedia",
+      "wikipediaHint": "Apre la pagina di Wikipedia nel browser",
+      "coordinates": "Coordinate: {source}"
+    },
+    "cat": {
+      "all": "Tutti",
+      "monument": "Monumenti",
+      "church": "Chiese e oratori",
+      "palace": "Palazzi e ville",
+      "museum": "Musei",
+      "market": "Mercati",
+      "food": "Cibo di strada",
+      "district": "Quartieri",
+      "garden": "Giardini e parchi",
+      "landmark": "Luoghi notevoli"
+    },
+    "tag": {
+      "arabNorman": "Arabo-normanno",
+      "baroque": "Barocco",
+      "liberty": "Liberty",
+      "gothic": "Gotico",
+      "unesco": "UNESCO",
+      "mosaics": "Mosaici",
+      "oratory": "Oratorio",
+      "stucco": "Stucchi",
+      "macabre": "Macabro",
+      "archaeology": "Archeologia",
+      "art": "Arte",
+      "history": "Storia",
+      "science": "Scienza",
+      "puppets": "Pupi e marionette",
+      "streetfood": "Cibo di strada",
+      "market": "Mercato",
+      "sea": "Mare",
+      "seafront": "Lungomare",
+      "panorama": "Panorama",
+      "nature": "Natura",
+      "garden": "Giardini",
+      "shade": "All’ombra",
+      "center": "Centro storico",
+      "kids": "Con i bambini",
+      "evening": "La sera",
+      "morning": "La mattina"
+    }
+  },
+  "routes": {
+    "title": "Percorsi suggeriti",
+    "lead": "Nove itinerari a tappe, con tempi a piedi stimati e mappa del tragitto.",
+    "menu": {
+      "meta": "{stops} tappe · {duration}",
+      "estimate": "I tempi sono stime: la distanza in linea d’aria aumentata del 30%, a passo tranquillo, più la sosta consigliata in ogni luogo. Orari e giorni di apertura vanno controllati prima di partire.",
+      "photos": "Foto da Wikimedia Commons con licenza libera; autore e licenza sono nella scheda di ogni luogo.",
+      "dayTitle": "La tua giornata",
+      "dayBody": "Scegli interessi, ritmo e orario: componiamo un percorso su misura, ordinato per vicinanza e orari di apertura. Resta solo sul tuo telefono.",
+      "dayAction": "Componi la tua giornata",
+      "places": "Tutti i luoghi"
+    },
+    "notFound": "Percorso non trovato",
+    "notFoundBody": "Questo percorso non esiste.",
+    "backToRoutes": "Tutti i percorsi",
+    "summary": {
+      "label": "{stops} tappe, {walk} a piedi, {total} in tutto",
+      "stops": "tappe",
+      "walk": "a piedi",
+      "total": "in tutto"
+    },
+    "map": {
+      "label": "Mappa del percorso con le tappe numerate",
+      "note": "La linea tratteggiata unisce le tappe in ordine, in linea d’aria: non è il tragitto sulle strade."
+    },
+    "leg": {
+      "walk": "A piedi circa {minutes} min · {distance} in linea d’aria",
+      "long": "Troppo lontano per andare a piedi (circa {minutes} min, {distance} in linea d’aria): meglio un mezzo."
+    },
+    "stop": {
+      "hint": "Apre la scheda del luogo",
+      "lunch": "Pranzo di cibo di strada",
+      "stay": "Sosta consigliata: circa {duration}",
+      "openNow": "Aperto ora",
+      "closedNow": "Chiuso ora",
+      "openAtArrival": "Aperto quando arrivi",
+      "closedAtArrival": "Chiuso quando arrivi: controlla l’orario"
+    }
+  },
+  "day": {
+    "title": "La tua giornata",
+    "lead": "Tre domande e componiamo un percorso su misura, ordinato per vicinanza e orari di apertura.",
+    "progress": "Passo {current} di {total}",
+    "interests": {
+      "title": "Che cosa ti interessa?",
+      "hint": "Scegline uno o più.",
+      "arabNorman": "Arabo-normanno",
+      "baroque": "Barocco",
+      "liberty": "Liberty",
+      "churches": "Chiese e oratori",
+      "museums": "Musei e arte",
+      "history": "Monumenti e storia",
+      "gardens": "Giardini e natura",
+      "panorama": "Mare e panorami",
+      "markets": "Mercati"
+    },
+    "pace": {
+      "title": "Che ritmo vuoi?",
+      "hint": "Cambia quante tappe e quanto cammino.",
+      "relaxed": "Tranquillo",
+      "balanced": "Normale",
+      "intense": "Intenso",
+      "relaxedNote": "Fino a 4 tappe, soste più lunghe, tratte brevi.",
+      "balancedNote": "Fino a 6 tappe, soste consigliate.",
+      "intenseNote": "Fino a 9 tappe, soste più brevi, tratte più lunghe."
+    },
+    "start": {
+      "title": "A che ora parti?"
+    },
+    "duration": {
+      "title": "Quanto tempo hai?"
+    },
+    "lunch": {
+      "title": "Pranzo",
+      "hint": "Se la giornata copre l’ora di pranzo, mettiamo una sosta in un mercato o in un locale storico di cibo di strada.",
+      "label": "Pranzo di cibo di strada"
+    },
+    "back": "Indietro",
+    "next": "Avanti",
+    "compose": "Componi la mia giornata",
+    "result": {
+      "title": "Il tuo percorso di oggi",
+      "saved": "Salvato solo su questo telefono: niente account, niente server.",
+      "hours": "Gli orari di apertura sono controllati sui dati verificati per l’ora di arrivo; i luoghi senza orari verificati sono segnati come da controllare.",
+      "change": "Cambia le risposte",
+      "delete": "Elimina il percorso salvato",
+      "deleteHint": "Lo cancella da questo telefono",
+      "routes": "Vedi i percorsi suggeriti"
+    },
+    "warnings": {
+      "noMatches": "Nessun luogo corrisponde a queste scelte: prova con altri interessi.",
+      "fewStops": "Con questi orari e questo ritmo entrano poche tappe: prova una durata più lunga o un altro orario.",
+      "noLunch": "Non abbiamo trovato una sosta pranzo adatta all’orario: mangia dove capita lungo il percorso."
+    }
+  }
+}

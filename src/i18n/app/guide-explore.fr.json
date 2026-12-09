@@ -1,0 +1,200 @@
+{
+  "catalog": {
+    "title": "Lieux de Palerme",
+    "lead": "Monuments, églises, palais, musées, marchés, jardins et quartiers, avec photos, carte et durées de visite.",
+    "links": {
+      "routes": "Parcours suggérés"
+    },
+    "explore": {
+      "title": "Rechercher et filtrer"
+    },
+    "search": {
+      "label": "Chercher un lieu ou un quartier",
+      "placeholder": "Par exemple « Martorana » ou « Kalsa »"
+    },
+    "filters": {
+      "category": "Catégorie",
+      "theme": "Thème",
+      "anyTheme": "Tous les thèmes",
+      "openNow": "Ouverts maintenant",
+      "reset": "Effacer les filtres"
+    },
+    "view": {
+      "label": "Affichage",
+      "list": "Liste",
+      "map": "Carte"
+    },
+    "count": "{count, plural, one {# lieu} other {# lieux}}",
+    "more": "Afficher {count} de plus",
+    "empty": "Aucun lieu ne correspond à la recherche.",
+    "map": {
+      "label": "Carte des lieux de Palerme",
+      "hint": "Touchez un lieu sur la carte pour voir sa fiche."
+    },
+    "photoNote": "Photos de Wikimedia Commons sous licence libre ; auteur et licence figurent sur la fiche de chaque lieu.",
+    "card": {
+      "hint": "Ouvre la fiche du lieu",
+      "visit": "environ {duration}",
+      "openNow": "Ouvert maintenant"
+    },
+    "photo": {
+      "alt": "Photo de {name}",
+      "missing": "Pas de photo pour {name}",
+      "by": "Photo : {author}",
+      "commons": "Wikimedia Commons",
+      "licenseHint": "Ouvre le texte de la licence dans le navigateur",
+      "commonsHint": "Ouvre la page du fichier sur Wikimedia Commons"
+    },
+    "detail": {
+      "notFound": "Lieu introuvable",
+      "notFoundBody": "Ce lieu n’est pas dans le catalogue.",
+      "backToCatalog": "Tous les lieux",
+      "hoursOfficial": "Horaires et tarifs sur le site officiel.",
+      "hoursUnknown": "Horaires non vérifiés : renseignez-vous sur place.",
+      "visit": "Durée de visite conseillée : environ {duration}",
+      "visitNote": "C’est notre estimation, pas une donnée de la source.",
+      "nearby": "À proximité",
+      "nearbyNote": "Les lieux du catalogue à moins d’un kilomètre et demi.",
+      "away": "{distance} à vol d’oiseau · environ {minutes} min à pied",
+      "inRoutes": "Dans les parcours",
+      "wikipedia": "Article Wikipédia",
+      "wikipediaHint": "Ouvre la page Wikipédia dans le navigateur",
+      "coordinates": "Coordonnées : {source}"
+    },
+    "cat": {
+      "all": "Tous",
+      "monument": "Monuments",
+      "church": "Églises et oratoires",
+      "palace": "Palais et villas",
+      "museum": "Musées",
+      "market": "Marchés",
+      "food": "Street food",
+      "district": "Quartiers",
+      "garden": "Jardins et parcs",
+      "landmark": "Lieux remarquables"
+    },
+    "tag": {
+      "arabNorman": "Arabo-normand",
+      "baroque": "Baroque",
+      "liberty": "Art nouveau",
+      "gothic": "Gothique",
+      "unesco": "UNESCO",
+      "mosaics": "Mosaïques",
+      "oratory": "Oratoire",
+      "stucco": "Stucs",
+      "macabre": "Macabre",
+      "archaeology": "Archéologie",
+      "art": "Art",
+      "history": "Histoire",
+      "science": "Science",
+      "puppets": "Marionnettes",
+      "streetfood": "Street food",
+      "market": "Marché",
+      "sea": "Mer",
+      "seafront": "Front de mer",
+      "panorama": "Panorama",
+      "nature": "Nature",
+      "garden": "Jardins",
+      "shade": "À l’ombre",
+      "center": "Centre historique",
+      "kids": "Avec des enfants",
+      "evening": "Le soir",
+      "morning": "Le matin"
+    }
+  },
+  "routes": {
+    "title": "Parcours suggérés",
+    "lead": "Neuf itinéraires par étapes, avec temps de marche estimés et carte du trajet.",
+    "menu": {
+      "meta": "{stops} étapes · {duration}",
+      "estimate": "Les durées sont des estimations : la distance à vol d’oiseau majorée de 30 %, à allure tranquille, plus la visite conseillée à chaque lieu. Vérifiez les horaires et jours d’ouverture avant de partir.",
+      "photos": "Photos de Wikimedia Commons sous licence libre ; auteur et licence figurent sur la fiche de chaque lieu.",
+      "dayTitle": "Votre journée",
+      "dayBody": "Choisissez vos centres d’intérêt, votre rythme et vos horaires : nous composons un parcours sur mesure, ordonné par proximité et horaires d’ouverture. Il reste uniquement sur votre téléphone.",
+      "dayAction": "Composer votre journée",
+      "places": "Tous les lieux"
+    },
+    "notFound": "Parcours introuvable",
+    "notFoundBody": "Ce parcours n’existe pas.",
+    "backToRoutes": "Tous les parcours",
+    "summary": {
+      "label": "{stops} étapes, {walk} à pied, {total} au total",
+      "stops": "étapes",
+      "walk": "à pied",
+      "total": "au total"
+    },
+    "map": {
+      "label": "Carte du parcours avec les étapes numérotées",
+      "note": "La ligne pointillée relie les étapes dans l’ordre, à vol d’oiseau : ce n’est pas le trajet par les rues."
+    },
+    "leg": {
+      "walk": "À pied environ {minutes} min · {distance} à vol d’oiseau",
+      "long": "Trop loin pour y aller à pied (environ {minutes} min, {distance} à vol d’oiseau) : mieux vaut un transport."
+    },
+    "stop": {
+      "hint": "Ouvre la fiche du lieu",
+      "lunch": "Déjeuner de street food",
+      "stay": "Visite conseillée : environ {duration}",
+      "openNow": "Ouvert maintenant",
+      "closedNow": "Fermé maintenant",
+      "openAtArrival": "Ouvert à votre arrivée",
+      "closedAtArrival": "Fermé à votre arrivée : vérifiez les horaires"
+    }
+  },
+  "day": {
+    "title": "Votre journée",
+    "lead": "Trois questions et nous composons un parcours sur mesure, ordonné par proximité et horaires d’ouverture.",
+    "progress": "Étape {current} sur {total}",
+    "interests": {
+      "title": "Qu’est-ce qui vous intéresse ?",
+      "hint": "Choisissez-en un ou plusieurs.",
+      "arabNorman": "Arabo-normand",
+      "baroque": "Baroque",
+      "liberty": "Art nouveau",
+      "churches": "Églises et oratoires",
+      "museums": "Musées et art",
+      "history": "Monuments et histoire",
+      "gardens": "Jardins et nature",
+      "panorama": "Mer et panoramas",
+      "markets": "Marchés"
+    },
+    "pace": {
+      "title": "Quel rythme voulez-vous ?",
+      "hint": "Cela change le nombre d’étapes et la marche.",
+      "relaxed": "Tranquille",
+      "balanced": "Équilibré",
+      "intense": "Intense",
+      "relaxedNote": "Jusqu’à 4 étapes, visites plus longues, trajets courts.",
+      "balancedNote": "Jusqu’à 6 étapes, visites conseillées.",
+      "intenseNote": "Jusqu’à 9 étapes, visites plus courtes, trajets plus longs."
+    },
+    "start": {
+      "title": "À quelle heure partez-vous ?"
+    },
+    "duration": {
+      "title": "De combien de temps disposez-vous ?"
+    },
+    "lunch": {
+      "title": "Déjeuner",
+      "hint": "Si votre journée couvre l’heure du déjeuner, nous ajoutons une pause dans un marché ou un lieu historique de street food.",
+      "label": "Déjeuner de street food"
+    },
+    "back": "Retour",
+    "next": "Suivant",
+    "compose": "Composer ma journée",
+    "result": {
+      "title": "Votre parcours du jour",
+      "saved": "Enregistré uniquement sur ce téléphone : ni compte, ni serveur.",
+      "hours": "Les horaires sont vérifiés sur des données contrôlées pour l’heure d’arrivée ; les lieux sans horaires vérifiés sont signalés à contrôler.",
+      "change": "Modifier mes réponses",
+      "delete": "Supprimer le parcours enregistré",
+      "deleteHint": "Le supprime de ce téléphone",
+      "routes": "Voir les parcours suggérés"
+    },
+    "warnings": {
+      "noMatches": "Aucun lieu ne correspond à ces choix : essayez d’autres centres d’intérêt.",
+      "fewStops": "Peu d’étapes tiennent avec ces horaires et ce rythme : essayez une durée plus longue ou une autre heure.",
+      "noLunch": "Nous n’avons pas trouvé de pause déjeuner adaptée à vos horaires : mangez où cela vous convient sur le parcours."
+    }
+  }
+}
