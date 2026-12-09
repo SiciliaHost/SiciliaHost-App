@@ -1,4 +1,4 @@
-// Barra a schede: Esplora · Eventi · Soggiorni · Profilo, nella pillola flottante di
+// Barra a schede: Esplora · Palermo · Eventi · Cerca · Profilo, nella pillola flottante di
 // src/ui/tabbar. Le schede principali non hanno intestazione. Per un numero da leggere:
 // options.tabBarBadge sulla scheda.
 import { Tabs } from 'expo-router/js-tabs';
@@ -11,8 +11,12 @@ import { TabBarInsetProvider } from '@/ui/tabbar/TabBarInset';
 
 const TABS: { name: string; key: string; icon: IconName }[] = [
   { name: 'index', key: 'explore', icon: 'explore' },
+  // La Guida di Palermo: il file è `guida` per tenere `/guida` e `siciliahost://guida`.
+  { name: 'guida', key: 'guide', icon: 'map' },
   { name: 'eventi', key: 'events', icon: 'events' },
-  { name: 'soggiorni', key: 'stays', icon: 'stays' },
+  // La ricerca delle case: il file resta `soggiorni` (l'indirizzo `/soggiorni`). I soggiorni
+  // dell'utente sono in `/miei-soggiorni`, dal Profilo.
+  { name: 'soggiorni', key: 'search', icon: 'search' },
   { name: 'profilo', key: 'profile', icon: 'profile' },
 ];
 

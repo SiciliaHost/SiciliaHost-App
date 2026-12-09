@@ -227,7 +227,7 @@ describe('prenotazione inviata', () => {
     await userEvent.press(button('Torna alla home'));
     expect(mockRouter.replace).toHaveBeenCalledWith('/');
     await userEvent.press(button('Vai ai miei soggiorni'));
-    expect(mockRouter.push).toHaveBeenCalledWith('/soggiorni');
+    expect(mockRouter.push).toHaveBeenCalledWith('/miei-soggiorni');
   });
 
   it('caparra senza link: rimanda all’email', async () => {

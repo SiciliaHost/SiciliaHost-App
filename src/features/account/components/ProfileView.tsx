@@ -81,13 +81,14 @@ export function ProfileView({ testID }: { testID: string }) {
   };
 
   const titles: Record<ProfileSectionId, string> = {
+    stays: t('app.account.stays.title'),
     account: t('profile.accountTitle'),
     language: t('profile.languageRow'),
     messages: t('messages.title'),
     info: t('app.account.profile.info'),
     host: t('app.account.profile.becomeHost'),
   };
-  const icons = { account: 'profile', language: 'globe', messages: 'messages', info: 'help', host: 'home' } as const;
+  const icons = { stays: 'stays', account: 'profile', language: 'globe', messages: 'messages', info: 'help', host: 'home' } as const;
 
   const sections: HubSection<ProfileSectionId>[] = PROFILE_SECTIONS.map((id) => ({
     key: id,
@@ -114,6 +115,8 @@ export function ProfileView({ testID }: { testID: string }) {
           return <MessagesInbox onLoaded={() => void unread.reload()} />;
         case 'info':
           return <InfoSection />;
+        // «I miei soggiorni» e «Diventa host» sono rotte: il riquadro apre quelle, non una sezione.
+        case 'stays':
         case 'host':
           return null;
       }
@@ -128,8 +131,9 @@ export function ProfileView({ testID }: { testID: string }) {
       // Uscito l'utente, una sezione che richiede l'account non resta aperta in memoria.
       open={user || open === 'language' || open === 'info' ? open : null}
       onOpenChange={(key) => {
-        // «Diventa host» è una rotta dell'area D: il riquadro apre quella, non una sezione.
+        // «Diventa host» è una rotta dell'area D e «I miei soggiorni» ha la sua: il riquadro apre quelle.
         if (key === 'host') router.push('/diventa-host');
+        else if (key === 'stays') router.push('/miei-soggiorni');
         else {
           setOpen(key);
           if (key === null) void unread.reload();

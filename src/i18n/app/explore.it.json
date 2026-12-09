@@ -39,19 +39,16 @@
       "snow": "Neve",
       "thunder": "Temporale"
     },
-    "range": "Min {min}° · Max {max}°",
-    "place": "Palermo · {sky}",
     "attribution": "Dati: MET Norway",
     "summary": "Meteo a Palermo: adesso {temperature} gradi, {sky}. Oggi minima {min}, massima {max}.",
-    "summaryNow": "Meteo a Palermo: adesso {temperature} gradi, {sky}.",
-    "dayLabel": "{day}: {sky}, minima {min}, massima {max}",
-    "dayNoSky": "{day}: minima {min}, massima {max}"
+    "summaryNow": "Meteo a Palermo: adesso {temperature} gradi, {sky}."
   },
   "events": {
     "title": "In primo piano",
     "all": "Tutti gli eventi"
   },
   "discover": {
-    "title": "Scopri Palermo"
+    "title": "Esplora Palermo",
+    "all": "Tutta la guida"
   }
 }

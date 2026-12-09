@@ -2,7 +2,7 @@
 // Modulo puro: le parole arrivano da `text(chiave completa)`.
 import type { HubPreview } from '@/ui/hub/hubLogic';
 
-export const PROFILE_SECTIONS = ['account', 'language', 'messages', 'info', 'host'] as const;
+export const PROFILE_SECTIONS = ['stays', 'account', 'language', 'messages', 'info', 'host'] as const;
 export type ProfileSectionId = (typeof PROFILE_SECTIONS)[number];
 
 export interface ProfileMenuState {
@@ -16,13 +16,15 @@ export interface ProfileMenuState {
 
 export type ProfileText = (key: string, values?: Record<string, string | number>) => string;
 
-/** Senza accesso Account e Messaggi non hanno niente da mostrare: l'invito ad accedere è in cima. */
+/** Senza accesso Soggiorni, Account e Messaggi non hanno niente da mostrare: l'invito ad accedere è in cima. */
 export const profileSectionVisible = (id: ProfileSectionId, signedIn: boolean): boolean =>
-  signedIn || (id !== 'account' && id !== 'messages');
+  signedIn || (id !== 'stays' && id !== 'account' && id !== 'messages');
 
 export function profilePreview(id: ProfileSectionId, state: ProfileMenuState, text: ProfileText): HubPreview {
   const key = (name: string) => `app.account.profile.${name}`;
   switch (id) {
+    case 'stays':
+      return { lines: [text(key('staysPreview'))] };
     case 'account':
       return {
         lines: [state.email ?? '', text(key('accountPreview'))].filter(Boolean),

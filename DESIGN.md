@@ -270,12 +270,15 @@ La struttura è quella dell'app host; i colori sono questi.
 ### Barra a schede (pillola)
 - Galleggia in basso al centro sopra il contenuto; vetro (sfocatura su iOS), altrimenti calce puro
   quasi opaco; filetto, ombra `lift`.
-- **Solo icone.** La voce attiva si allarga e mostra l'etichetta; le altre restano compatte.
+- **Solo icone.** La voce attiva si allarga e mostra l'etichetta; le altre restano compatte. Cinque
+  voci (Esplora · Palermo · Eventi · Cerca · Profilo): `pillLayout` (`src/ui/tabbar`) decide se
+  l'etichetta ci sta. Su un telefono stretto (320 dp) o con i caratteri grandi la voce attiva resta
+  solo icona, per tutte le voci insieme; mai un'etichetta accorciata.
 - Un solo indicatore **Ombra** (testo e icona in calce) scivola con una molla da una voce all'altra;
   l'icona scelta fa un piccolo rimbalzo; aptica leggera. Mai corallo.
 - Con «riduci movimento»: nessuna molla né rimbalzo.
 - Ogni voce è una scheda per i lettori di schermo (`tab`), con la sua etichetta sempre presente. Con
-  caratteri grandi l'etichetta attiva si accorcia con l'ellissi, le altre voci non si spostano fuori.
+  caratteri grandi l'etichetta (al più 1,2×) non spinge fuori le altre voci.
 - Si nasconde quando c'è la tastiera.
 
 ### Schede principali

@@ -20,9 +20,11 @@ export interface PropertyCardProps {
   onPress: () => void;
   /** Riga compatta con la foto a sinistra (sotto la mappa dei risultati). */
   compact?: boolean;
+  /** Scheda da griglia (home): foto, nome e prezzo «da», niente righe di dettaglio. */
+  tile?: boolean;
 }
 
-export function PropertyCard({ property, guests, onDate, onPress, compact = false }: PropertyCardProps) {
+export function PropertyCard({ property, guests, onDate, onPress, compact = false, tile = false }: PropertyCardProps) {
   const { language } = useLanguage();
   const t = useT('propertyCard');
   const facts = useT('propertyPage.facts');
@@ -42,7 +44,7 @@ export function PropertyCard({ property, guests, onDate, onPress, compact = fals
       accessibilityLabel={[title, ...details, t('priceFromPerNight', { price: price.price })].join(', ')}
       onPress={onPress}
       scaleTo={0.98}
-      style={compact ? styles.row : styles.card}
+      style={compact ? styles.row : tile ? styles.tile : styles.card}
     >
       {property.photos[0] ? (
         <Image source={{ uri: property.photos[0] }} style={compact ? styles.thumb : styles.photo} accessibilityIgnoresInvertColors />
@@ -53,9 +55,11 @@ export function PropertyCard({ property, guests, onDate, onPress, compact = fals
         <AppText variant="cardTitle" numberOfLines={compact ? 2 : undefined}>
           {title}
         </AppText>
-        <AppText variant="small" color="ombra70">
-          {details.join(' · ')}
-        </AppText>
+        {tile ? null : (
+          <AppText variant="small" color="ombra70">
+            {details.join(' · ')}
+          </AppText>
+        )}
         <FromPrice {...price} />
       </View>
     </PressableScale>
@@ -64,6 +68,7 @@ export function PropertyCard({ property, guests, onDate, onPress, compact = fals
 
 const styles = StyleSheet.create({
   card: { gap: spacing.md },
+  tile: { gap: spacing.sm },
   row: {
     flexDirection: 'row',
     gap: spacing.md,

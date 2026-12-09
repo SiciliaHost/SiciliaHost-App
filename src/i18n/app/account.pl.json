@@ -21,6 +21,7 @@
   },
   "profile": {
     "title": "Profil",
+    "staysPreview": "Rezerwacje i Guest Hub",
     "accountPreview": "Wyloguj się lub usuń konto",
     "messagesPreview": "Rozmowy z gospodarzami",
     "verifyPreview": "Potwierdź adres e-mail",
