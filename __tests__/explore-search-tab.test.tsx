@@ -1,5 +1,4 @@
-// La scheda «Cerca» (`/soggiorni`): la ricerca delle case di SiciliaHost, con le case nella stessa
-// griglia della home. La rotta `/search` e i suoi link continuano a funzionare, con la freccia indietro.
+// La scheda «Soggiorni» (`/soggiorni`): le case di SiciliaHost, in colonne, con la ricerca. La rotta `/search` e i suoi link continuano a funzionare, con la freccia indietro.
 import { userEvent } from '@testing-library/react-native';
 import { Dimensions, StyleSheet } from 'react-native';
 import { renderRouter, screen, waitFor } from 'expo-router/testing-library';
@@ -50,10 +49,10 @@ beforeEach(() => {
 });
 afterAll(() => Dimensions.set({ window: ORIGINAL }));
 
-const widthOf = (id: string) => StyleSheet.flatten(screen.getByTestId(`home-house:${id}`).props.style).width as number;
+const widthOf = (id: string) => StyleSheet.flatten(screen.getByTestId(`house-tile:${id}`).props.style).width as number;
 
-describe('scheda Cerca', () => {
-  it('è la ricerca: pillola, filtri, e le case nella stessa griglia a due colonne della home', async () => {
+describe('scheda Soggiorni', () => {
+  it('pillola di ricerca, filtri, e tutte le case in due colonne, senza dover cercare', async () => {
     await renderRouter('./src/app', { initialUrl: '/soggiorni' });
     expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
     expect(screen.getByTestId('route:(tabs)/soggiorni')).toBeOnTheScreen();
@@ -63,7 +62,7 @@ describe('scheda Cerca', () => {
     expect(widthOf('mondello')).toBe(169);
     // Scheda principale: nessuna intestazione né freccia.
     expect(screen.queryByRole('button', { name: 'Back' })).toBeNull();
-    expect(screen.getByRole('tab', { name: 'Search' })).toBeSelected();
+    expect(screen.getByRole('tab', { name: 'Stays' })).toBeSelected();
   });
 
   it('una colonna su un telefono stretto', async () => {
@@ -71,6 +70,23 @@ describe('scheda Cerca', () => {
     await renderRouter('./src/app', { initialUrl: '/soggiorni' });
     await screen.findByTestId('property-card:kalsa');
     expect(widthOf('kalsa')).toBe(280);
+  });
+
+  it.each([
+    [437, 2, 397], // caratteri molto grandi: una colonna anche su un pannello largo
+    [437, 1, 192], // un pannello del Fold a testo normale: due
+  ])('a %i dp con testo %sx le case sono larghe %i', async (width, fontScale, expected) => {
+    Dimensions.set({ window: { ...ORIGINAL, width, height: 800, fontScale } });
+    await renderRouter('./src/app', { initialUrl: '/soggiorni' });
+    await screen.findByTestId('property-card:kalsa');
+    expect(widthOf('kalsa')).toBe(expected);
+  });
+
+  it('la scheda della casa è compatta: nome e prezzo, senza la riga della zona', async () => {
+    await renderRouter('./src/app', { initialUrl: '/soggiorni' });
+    await screen.findByTestId('property-card:kalsa');
+    expect(screen.getByText('Kalsa house')).toBeOnTheScreen();
+    expect(screen.queryByText(/Palermo — Kalsa/)).toBeNull();
   });
 
   it('la ricerca da qui cambia i parametri della scheda stessa e filtra', async () => {

@@ -1,6 +1,7 @@
 // L'API pubblica della Guida di Palermo verso la home e verso i mondi. Contratto e istruzioni:
 // README.md di questa cartella.
 export { GuideTiles, type GuideTilesProps } from './components/GuideTiles';
+export { GuideShortcuts } from './components/GuideShortcuts';
 export { GuideWorld, GuideSection, useWorldStyle, type GuideWorldProps, type GuideSectionProps } from './components/GuideWorld';
 export { PlaceCard, type PlaceCardProps } from './components/PlaceCard';
 export { StatusLine, statusLabel } from './components/StatusLine';

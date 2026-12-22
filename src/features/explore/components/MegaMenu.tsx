@@ -1,7 +1,7 @@
-// Il megamenù della home: quattro pulsanti grandi (Cerca, Eventi, Palermo, Profilo), ognuno una
+// Il megamenù della home: quattro pulsanti grandi (Palermo, Eventi, Soggiorni, Profilo), ognuno una
 // tavola disegnata (`MenuArt`) con la fascia del titolo sotto: la stessa costruzione dei pulsanti
 // della Guida (`GuideTiles`), ma più bassa, perché i quattro stiano sopra la piega con la ricerca e
-// lo slider. Portano alle schede omonime della barra (Cerca = la ricerca delle case, `/soggiorni`);
+// lo slider. Portano alle schede omonime della barra (Soggiorni = le case, `/soggiorni`);
 // sono le stesse etichette della barra, così la scorciatoia si riconosce.
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
@@ -15,9 +15,9 @@ import { useT } from '../i18n';
 import { MENU_ART_FIELD, MenuArt, type MenuEntry } from './MenuArt';
 
 const ENTRIES: { key: MenuEntry; href: '/soggiorni' | '/eventi' | '/guida' | '/profilo' }[] = [
-  { key: 'search', href: '/soggiorni' },
-  { key: 'events', href: '/eventi' },
   { key: 'guide', href: '/guida' },
+  { key: 'events', href: '/eventi' },
+  { key: 'stays', href: '/soggiorni' },
   { key: 'profile', href: '/profilo' },
 ];
 

@@ -82,24 +82,16 @@ beforeEach(() => {
 const render = (url: string) => renderRouter('./src/app', { initialUrl: url });
 const press = (name: string | RegExp) => userEvent.press(screen.getByRole('button', { name }));
 
-describe('Home', () => {
-  it('mostra le case con il prezzo da «a notte», senza testi da sito né righe di dettaglio', async () => {
-    await render('/');
+describe('Home e Soggiorni', () => {
+  it('Soggiorni mostra le case con il prezzo da «a notte», senza testi da sito né righe di dettaglio', async () => {
+    await render('/soggiorni');
     expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
     expect(screen.getByTestId('property-card:mondello')).toBeOnTheScreen();
-    expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
-    // Titolo, «N case», «Case per zona» e «Perché prenotare qui» non sono più nella home.
+    expect(screen.getByTestId('route:(tabs)/soggiorni')).toBeOnTheScreen();
     expect(screen.queryByText('Holiday homes and apartments in Palermo and beyond')).toBeNull();
-    // Le sole intestazioni sono quelle degli slider (eventi, Esplora Palermo): niente titolo di pagina.
     expect(screen.queryByRole('header', { name: /Holiday homes/ })).toBeNull();
     expect(screen.queryByRole('button', { name: /^Kalsa, 1 home available/ })).toBeNull();
     expect(screen.queryByText(/Why book/i)).toBeNull();
-  });
-
-  it('una casa apre la sua scheda', async () => {
-    await render('/');
-    await userEvent.press(await screen.findByTestId('property-card:kalsa'));
-    await waitFor(() => expect(screen).toHavePathname('/casa/kalsa'));
   });
 
   it('un link del sito con una ricerca passa ai risultati e lascia la home pulita', async () => {
@@ -110,7 +102,7 @@ describe('Home', () => {
 
   it('senza rete mostra un errore tradotto con «Riprova»', async () => {
     failing = true;
-    await render('/');
+    await render('/soggiorni');
     expect(await screen.findByText('No connection. Check your network and try again.')).toBeOnTheScreen();
     expect(screen.queryByText(/Network request failed/)).toBeNull();
     failing = false;
@@ -119,15 +111,14 @@ describe('Home', () => {
   });
 
   it('la ricerca a pillola porta ai risultati con zona e ospiti scelti', async () => {
-    await render('/');
+    await render('/soggiorni');
     await userEvent.press(await screen.findByTestId('search-pill'));
     await userEvent.press(await screen.findByRole('button', { name: 'Mondello' }));
     await userEvent.press(screen.getByTestId('guests-more'));
     await userEvent.press(screen.getByTestId('guests-more'));
-    // «Search» è anche il pulsante del megamenù: quello del foglio è l'ultimo disegnato.
+    // Il pulsante del foglio è l'ultimo disegnato.
     await userEvent.press(screen.getAllByRole('button', { name: 'Search' }).at(-1)!);
-    await waitFor(() => expect(screen).toHavePathname('/search'));
-    expect(screen).toHaveSearchParams({ zone: 'Mondello', guests: '2' });
+    await waitFor(() => expect(screen).toHaveSearchParams({ zone: 'Mondello', guests: '2' }));
   });
 });
 

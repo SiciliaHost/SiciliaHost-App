@@ -60,7 +60,7 @@ export function HouseScreen() {
         {house.status === 'loading' ? <LoadingState rows={2} /> : null}
         {house.status === 'error' ? <ErrorState error={house.error} onRetry={house.retry} /> : null}
         {house.status === 'ready' ? (
-          <EmptyState title={a('notFoundTitle')} body={a('notFoundBody')} actionLabel={home('noResultsAction')} onAction={() => router.replace('/')} />
+          <EmptyState title={a('notFoundTitle')} body={a('notFoundBody')} actionLabel={home('noResultsAction')} onAction={() => router.replace('/soggiorni')} />
         ) : null}
       </Screen>
     );

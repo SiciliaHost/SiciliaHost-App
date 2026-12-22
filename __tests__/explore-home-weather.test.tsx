@@ -1,10 +1,8 @@
-// La home con il meteo: un chip accanto alla ricerca (icona e gradi), sopra le case, che non blocca
+// La home con il meteo: un chip accanto alla ricerca (icona e gradi), sopra il megamenù, che non blocca
 // mai la home. L’attribuzione a MET Norway sta in fondo, solo se il meteo c’è.
 import { renderRouter, screen } from 'expo-router/testing-library';
 
 import type { Forecast } from '@/features/explore/weather/forecast';
-
-import { makeProperty } from './explore-fixtures';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
 
@@ -64,48 +62,45 @@ beforeEach(() => {
   mockWeather.mockReset();
   mockBackend.mockReset();
   mockBackend.mockImplementation(async (path) =>
-    path.startsWith('/listEvents') ? [] : [makeProperty({ id: 'kalsa', title: { it: 'Casa alla Kalsa', en: 'Kalsa house' }, zone: 'Palermo — Kalsa' })]
+    path.startsWith('/listEvents') ? [] : null
   );
 });
 
 describe('Home con il meteo', () => {
-  it('il chip sta dopo la ricerca e prima delle case, con la temperatura', async () => {
+  it('il chip sta dopo la ricerca e prima del megamenù, con la temperatura', async () => {
     mockWeather.mockResolvedValue(FORECAST);
     await renderRouter('./src/app', { initialUrl: '/' });
     const weather = await screen.findByTestId('weather');
-    const card = await screen.findByTestId('property-card:kalsa');
-    const order = testIdsInOrder(['search-pill', 'weather', 'property-card:kalsa']);
-    expect(order).toEqual(['search-pill', 'weather', 'property-card:kalsa']);
+    const wanted = ['place-search-pill', 'weather', 'home-menu'];
+    expect(testIdsInOrder(wanted)).toEqual(wanted);
     expect(weather).toBeOnTheScreen();
-    expect(card).toBeOnTheScreen();
     expect(screen.getByText('21°')).toBeOnTheScreen();
     // Niente scheda: né minime e massime a vista né i giorni dopo.
     expect(screen.queryByText(/Min 14|Max 22/)).toBeNull();
     expect(String(weather.props.accessibilityLabel)).toBe('Weather in Palermo: now 21 degrees, Clear. Today low 14, high 22.');
   });
 
-  it('l’attribuzione è in fondo alla home, dopo le case', async () => {
+  it('l’attribuzione è in fondo alla home', async () => {
     mockWeather.mockResolvedValue(FORECAST);
     await renderRouter('./src/app', { initialUrl: '/' });
     await screen.findByTestId('weather');
-    await screen.findByTestId('property-card:kalsa');
     expect(screen.getByText('Data: MET Norway')).toBeOnTheScreen();
-    expect(testIdsInOrder(['property-card:kalsa', 'weather-credit'])).toEqual(['property-card:kalsa', 'weather-credit']);
+    expect(testIdsInOrder(['home-discover', 'weather-credit'])).toEqual(['home-discover', 'weather-credit']);
   });
 
-  it('senza meteo la home mostra comunque le case, senza errori', async () => {
+  it('senza meteo la home mostra comunque gli strumenti, senza errori', async () => {
     mockWeather.mockResolvedValue(null);
     await renderRouter('./src/app', { initialUrl: '/' });
-    expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
+    expect(await screen.findByTestId('home-menu')).toBeOnTheScreen();
     expect(screen.queryByTestId('weather')).toBeNull();
     expect(screen.queryByTestId('weather-credit')).toBeNull();
     expect(screen.getByTestId('route:(tabs)/index')).toBeOnTheScreen();
   });
 
-  it('con il meteo ancora in attesa la home non aspetta: le case ci sono', async () => {
+  it('con il meteo ancora in attesa la home non aspetta: gli strumenti ci sono', async () => {
     mockWeather.mockReturnValue(new Promise(() => undefined));
     await renderRouter('./src/app', { initialUrl: '/' });
-    expect(await screen.findByTestId('property-card:kalsa')).toBeOnTheScreen();
+    expect(await screen.findByTestId('home-menu')).toBeOnTheScreen();
     expect(screen.getByTestId('weather-loading')).toBeOnTheScreen();
   });
 });

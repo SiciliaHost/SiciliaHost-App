@@ -60,9 +60,9 @@ __tests__/          test (mai dentro src/app: lì ogni file è una rotta)
 
 | Area | Rotte in `src/app/` | Cartella e testi |
 |---|---|---|
-| A Esplora | `(tabs)/index`, `search`, `zona/[slug]`, `casa/[id]` | `features/explore`, `explore.*.json` |
+| A Esplora | `(tabs)/index`, `(tabs)/soggiorni` (le case), `search`, `zona/[slug]`, `casa/[id]` | `features/explore`, `explore.*.json` |
 | B Prenotazione | `prenota/[id]`, `prenotazione-inviata`, `pagamento/[bookingId]` | `features/booking`, `booking.*.json` |
-| C Account | `accedi`, `registrati`, `(tabs)/soggiorni`, `(tabs)/profilo`, `messaggi/*` | `features/account`, `account.*.json` |
+| C Account | `accedi`, `registrati`, `miei-soggiorni`, `(tabs)/profilo`, `messaggi/*` | `features/account`, `account.*.json` |
 | D Eventi e Hub | `hub/[bookingId]`, `guest/[code]`, `(tabs)/eventi`, `eventi/*`, `esperienze`, `assistenza`, `privacy`, `termini`, `cookie`, `diventa-host` | `features/events`, `events.*.json` |
 
 - Ogni area lavora nel proprio worktree e ramo `feat/<area>` e tocca **solo** i propri file.

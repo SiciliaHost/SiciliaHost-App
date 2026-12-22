@@ -15,7 +15,7 @@ const ITEMS: { name: string; title: string; icon: IconName }[] = [
   { name: 'index', title: 'Esplora', icon: 'explore' },
   { name: 'guida', title: 'Palermo', icon: 'map' },
   { name: 'eventi', title: 'Eventi', icon: 'events' },
-  { name: 'soggiorni', title: 'Cerca', icon: 'search' },
+  { name: 'soggiorni', title: 'Soggiorni', icon: 'stays' },
   { name: 'profilo', title: 'Profilo', icon: 'profile' },
 ];
 const BANDS = [colors.cielo, colors.sole, colors.verde, colors.corallo];

@@ -1,7 +1,7 @@
-// La scheda «Cerca»: la ricerca delle case di SiciliaHost (date, ospiti, zona, filtri, risultati in
-// colonne). `/soggiorni` resta il suo indirizzo; i soggiorni dell'utente sono in `/miei-soggiorni`.
+// La scheda «Soggiorni»: le case di SiciliaHost, tutte, con la ricerca (date, ospiti, zona, filtri, risultati in
+// colonne). È l'unico posto dove stanno le case; i soggiorni dell'utente sono in `/miei-soggiorni`.
 import { SearchView } from '@/features/explore/screens/SearchScreen';
 
-export default function SearchTabScreen() {
+export default function StaysTabScreen() {
   return <SearchView testID="route:(tabs)/soggiorni" />;
 }

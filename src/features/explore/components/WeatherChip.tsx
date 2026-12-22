@@ -1,5 +1,5 @@
 // Il meteo di Palermo ridotto al minimo: l'icona del cielo e la temperatura di adesso, accanto alla
-// ricerca. Niente scheda, niente giorni dopo: serve a colpo d'occhio e non toglie spazio alle case.
+// ricerca. Niente scheda, niente giorni dopo: serve a colpo d'occhio e non toglie spazio agli strumenti.
 // Il nome del cielo e le minime/massime stanno nell'etichetta per chi usa lo screen reader. Se il meteo
 // non arriva sparisce (mai un errore); l'attribuzione a MET Norway, obbligo della licenza, sta in
 // fondo alla home (`WeatherCredit`). Mentre carica occupa già il posto del chip: la ricerca non salta.

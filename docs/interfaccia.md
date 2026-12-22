@@ -8,7 +8,7 @@ Completa «Come si scrive una schermata» di [CLAUDE.md](../CLAUDE.md). Regole v
 1. **Usare la skill impeccable per ogni schermata** (richiesta del titolare). `PRODUCT.md` e
    `DESIGN.md` stanno nella radice: il comando `impeccable context` va eseguito da lì (dalla radice
    del proprio worktree).
-2. **Schede principali** (Esplora, Palermo, Eventi, Cerca, Profilo): **niente intestazione**. Il
+2. **Schede principali** (Esplora, Palermo, Eventi, Soggiorni, Profilo): **niente intestazione**. Il
    contenuto parte dall'alto; un titolo di pagina è la prima riga del contenuto
    (`<AppText variant="title" accessibilityRole="header">`).
 3. **Spazio sotto la barra**: lo mette `Screen`. Niente `paddingBottom` proprio, niente

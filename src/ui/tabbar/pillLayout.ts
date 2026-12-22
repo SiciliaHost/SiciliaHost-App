@@ -13,9 +13,14 @@ const CHROME = 2 + 8;
 /** Rientro orizzontale e distanza dall'icona della voce attiva con etichetta. */
 export const PILL_FOCUSED_PADDING = 12;
 export const PILL_LABEL_MARGIN = 6;
-/** Larghezza media di un carattere dell'etichetta (Karla Bold 14) e margine di sicurezza. */
-const CHAR_WIDTH = 7.6;
-const SLACK = 4;
+/**
+ * Larghezza stimata di un'etichetta in Karla Bold 14: tre classi di lettere, tarate sul font per eccesso
+ * («Soggiorni» 65,1 contro 64,5 veri; «Événements» 85,8 contro 81,4). Contare i caratteri non basta:
+ * «Soggiorni» ha nove lettere ma cinque strette, e a 360 dp ci sta.
+ */
+export function labelWidth(title: string): number {
+  return [...title].reduce((sum, char) => sum + (/[iIljftr]/.test(char) ? 4.5 : /[mMwW]/.test(char) ? 12.5 : 8.6), 0);
+}
 /** L'etichetta della barra non cresce oltre questo con i caratteri grandi. */
 export const PILL_LABEL_MAX_SCALE = 1.2;
 export const PILL_LABEL_SIZE = 14;
@@ -26,8 +31,8 @@ export interface PillLayoutInput {
   fontScale: number;
   /** Quante voci. */
   count: number;
-  /** Lunghezza in caratteri del titolo più lungo. */
-  longestLabel: number;
+  /** Larghezza del titolo più largo a testo normale (`labelWidth`). */
+  widestLabel: number;
 }
 
 export interface PillLayout {
@@ -41,15 +46,15 @@ export interface PillLayout {
   needed: number;
 }
 
-export function pillLayout({ width, fontScale, count, longestLabel }: PillLayoutInput): PillLayout {
+export function pillLayout({ width, fontScale, count, widestLabel }: PillLayoutInput): PillLayout {
   // Sui telefoni stretti la pillola si avvicina ai bordi: 12 invece di 20.
   const margin = width < 380 ? 12 : 20;
   const gap = count > 4 ? 2 : 4;
   const dock = width - margin * 2;
   const scale = Math.min(Math.max(fontScale, 1), PILL_LABEL_MAX_SCALE);
-  const label = Math.ceil(longestLabel * CHAR_WIDTH * scale);
+  const label = Math.ceil(widestLabel * scale);
   const idle = (count - 1) * (PILL_ITEM + gap);
   const focused = ICON + PILL_FOCUSED_PADDING * 2 + PILL_LABEL_MARGIN + label;
-  const needed = CHROME + idle + focused + SLACK;
+  const needed = CHROME + idle + focused;
   return { margin, gap, showLabel: needed <= dock, needed };
 }

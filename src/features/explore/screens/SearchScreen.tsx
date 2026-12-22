@@ -1,6 +1,5 @@
-// La ricerca delle case: la ricerca modificabile, i filtri del sito, e le case in colonne (le stesse
-// della home) o sulla mappa con i prezzi (solo le aree approssimate: vedi results.ts). È la scheda
-// «Cerca» della barra (`SearchView` senza intestazione) e la rotta `/search` (con la freccia indietro).
+// La ricerca delle case: la ricerca modificabile, i filtri del sito, e le case in colonne o sulla mappa con i prezzi (solo le aree approssimate: vedi results.ts). È la scheda
+// «Soggiorni» della barra (`SearchView` senza intestazione) e la rotta `/search` (con la freccia indietro).
 import type { ReactNode } from 'react';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
@@ -88,7 +87,7 @@ export function SearchView({ testID, header }: { testID: string; header?: ReactN
     <Screen testID={testID} header={header} scroll={!showMap}>
       <SearchPill query={query} onPress={() => setSheet('search')} />
 
-      {results.status === 'loading' ? <HouseGrid loading properties={[]} onDate={onDate} onOpen={open} testID="search-houses" /> : null}
+      {results.status === 'loading' ? <HouseGrid loading properties={[]} onDate={onDate} onOpen={open} /> : null}
       {results.status === 'error' ? <ErrorState error={results.error} onRetry={results.retry} /> : null}
 
       {all && all.length === 0 ? (
@@ -128,7 +127,7 @@ export function SearchView({ testID, header }: { testID: string; header?: ReactN
             <EmptyState title={filterText('noMatch')} actionLabel={filterText('noMatchAction')} onAction={() => setFilters(NO_STAY_FILTERS)} />
           ) : null}
 
-          {view === 'list' ? <HouseGrid properties={visible} guests={query.guests} onDate={onDate} onOpen={open} testID="search-houses" /> : null}
+          {view === 'list' ? <HouseGrid properties={visible} guests={query.guests} onDate={onDate} onOpen={open} /> : null}
 
           {showMap ? (
             <>

@@ -79,7 +79,7 @@ open_link() {
 
 xcrun simctl launch "$UDID" "$BUNDLE"
 sleep 30
-# La home nuova: ricerca con il meteo, megamenù (Cerca, Eventi, Palermo, Profilo), gli slider degli eventi e di Esplora Palermo, e le case in due colonne.
+# La home: ricerca di un luogo con il meteo, megamenù (Palermo, Eventi, Soggiorni, Profilo), Luoghi/Percorsi/La tua giornata, gli slider degli eventi e di Esplora Palermo. Niente case.
 # La barra ha cinque voci: Esplora · Palermo · Eventi · Soggiorni · Profilo.
 alive 01-esplora
 shot 01-esplora
@@ -90,8 +90,8 @@ open_link dev/mappa 03-mappa 20
 open_link dev/hub 03b-hub 8
 open_link dev/barra 03c-barra 8
 open_link eventi 04-eventi 6
-# «Cerca» (/soggiorni) è la ricerca delle case; «I miei soggiorni» ha la sua rotta.
-open_link soggiorni 05-cerca 8
+# «Soggiorni» sono le case con la ricerca; «I miei soggiorni» ha la sua rotta.
+open_link soggiorni 05-soggiorni 8
 open_link miei-soggiorni 05b-miei-soggiorni 6
 open_link profilo 06-profilo 6
 

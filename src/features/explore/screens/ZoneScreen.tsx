@@ -38,7 +38,7 @@ export function ZoneScreen() {
           title={zones('notFoundTitle')}
           body={zones('notFoundBody')}
           actionLabel={home('noResultsAction')}
-          onAction={() => router.replace('/')}
+          onAction={() => router.replace('/soggiorni')}
         />
       ) : null}
       {found ? (

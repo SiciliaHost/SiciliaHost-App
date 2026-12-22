@@ -12,7 +12,7 @@ import { colors, radius, shadow } from '@/theme';
 
 import { selectionHaptic } from '../haptics';
 import { AppText } from '../Text';
-import { PILL_FOCUSED_PADDING, PILL_ITEM, PILL_LABEL_MARGIN, PILL_LABEL_MAX_SCALE, PILL_LABEL_SIZE, pillLayout } from './pillLayout';
+import { PILL_FOCUSED_PADDING, PILL_ITEM, PILL_LABEL_MARGIN, PILL_LABEL_MAX_SCALE, PILL_LABEL_SIZE, labelWidth, pillLayout } from './pillLayout';
 import { tabBarBottomOffset, useTabBarState } from './TabBarInset';
 
 const SLIDE_SPRING = { damping: 18, stiffness: 210, mass: 0.8 } as const;
@@ -130,7 +130,7 @@ export function PillTabBar({ state, descriptors, emitter, navigateToTab, insets 
     width: window.width,
     fontScale: window.fontScale,
     count: state.routes.length,
-    longestLabel: Math.max(0, ...titles.map((title) => title.length)),
+    widestLabel: Math.max(0, ...titles.map(labelWidth)),
   });
 
   const indicatorStyle = useAnimatedStyle(() => ({ width: width.get(), transform: [{ translateX: x.get() }] }));

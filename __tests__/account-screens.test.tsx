@@ -176,7 +176,7 @@ describe('Soggiorni', () => {
     mockApi.listMyBookings.mockResolvedValue([]);
     await renderIt(<StaysView testID="route:stays" />);
     await userEvent.press(await screen.findByRole('button', { name: 'Cerca una casa' }));
-    expect(mockNavigate).toHaveBeenCalledWith('/');
+    expect(mockNavigate).toHaveBeenCalledWith('/soggiorni');
   });
 
   it('aggiunge un soggiorno con il codice e ricarica l’elenco', async () => {

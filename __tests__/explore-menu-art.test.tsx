@@ -5,7 +5,7 @@ import { isValidElement, type ReactElement, type ReactNode } from 'react';
 import { MENU_ART_FIELD, MenuArt, type MenuEntry } from '@/features/explore/components/MenuArt';
 import { colors } from '@/theme';
 
-const ENTRIES: MenuEntry[] = ['search', 'events', 'guide', 'profile'];
+const ENTRIES: MenuEntry[] = ['guide', 'events', 'stays', 'profile'];
 
 function luminance(hex: string): number {
   const channel = (offset: number) => {

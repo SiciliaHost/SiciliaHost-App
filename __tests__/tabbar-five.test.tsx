@@ -8,7 +8,7 @@ import { I18nProvider } from '@/i18n';
 import { PillTabBar } from '@/ui/tabbar/PillTabBar';
 
 const ORIGINAL = Dimensions.get('window');
-const titles = ['Esplora', 'Palermo', 'Eventi', 'Cerca', 'Profilo'];
+const titles = ['Esplora', 'Palermo', 'Eventi', 'Soggiorni', 'Profilo'];
 
 function props(index: number) {
   const routes = titles.map((title) => ({ key: `k-${title}`, name: title.toLowerCase() }));
@@ -51,14 +51,14 @@ describe('pillola a cinque voci', () => {
   it('a 320 dp la voce attiva è solo icona (nessuna etichetta accorciata), l’etichetta resta accessibile', async () => {
     setWindow(320, 1);
     await bar(3);
-    expect(screen.queryByText('Cerca', { includeHiddenElements: true })).toBeNull();
-    expect(screen.getByRole('tab', { name: 'Cerca' })).toBeSelected();
+    expect(screen.queryByText('Soggiorni', { includeHiddenElements: true })).toBeNull();
+    expect(screen.getByRole('tab', { name: 'Soggiorni' })).toBeSelected();
   });
 
   it('a 390 dp la voce attiva mostra l’etichetta intera su una riga', async () => {
     setWindow(390, 1);
     await bar(3);
-    const label = screen.getByText('Cerca', { includeHiddenElements: true });
+    const label = screen.getByText('Soggiorni', { includeHiddenElements: true });
     expect(label.props.numberOfLines).toBe(1);
   });
 

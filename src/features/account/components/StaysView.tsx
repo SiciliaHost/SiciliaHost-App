@@ -44,7 +44,7 @@ function Stays({ user, reloadRef }: { user: User; reloadRef: RefObject<(() => Pr
         <EmptyState
           title={t('profile.bookingsEmpty')}
           actionLabel={t('app.account.stays.findHouse')}
-          onAction={() => router.navigate('/')}
+          onAction={() => router.navigate('/soggiorni')}
         />
       ) : (
         <>

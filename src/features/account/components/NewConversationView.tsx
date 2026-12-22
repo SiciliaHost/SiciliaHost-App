@@ -44,7 +44,7 @@ export function NewConversationView({ testID }: { testID: string }) {
         title={t('app.account.messages.noHouseTitle')}
         body={t('app.account.messages.noHouseBody')}
         actionLabel={t('app.account.stays.findHouse')}
-        onAction={() => router.navigate('/')}
+        onAction={() => router.navigate('/soggiorni')}
       />
     );
   } else if (loading) {

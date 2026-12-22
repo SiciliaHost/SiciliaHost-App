@@ -1,4 +1,4 @@
-// Gli sfondi dei quattro pulsanti del megamenù della home (Cerca, Eventi, Palermo, Profilo): stesso
+// Gli sfondi dei quattro pulsanti del megamenù della home (Palermo, Eventi, Soggiorni, Profilo): stesso
 // linguaggio delle tavole dei mondi della Guida (`WorldArt`), illustrazioni piatte da manifesto
 // disegnate nel codice, senza foto né file da scaricare. Una tavola 320×200 per voce, ritagliata
 // con «slice» in qualunque riquadro; il soggetto sta al centro (x 40-280, y 30-170). Colori: solo il
@@ -12,7 +12,7 @@ import { colors } from '@/theme';
 const W = 320;
 const H = 200;
 
-export type MenuEntry = 'search' | 'events' | 'guide' | 'profile';
+export type MenuEntry = 'stays' | 'events' | 'guide' | 'profile';
 
 /**
  * Campo pieno della tavola e accento della fascia del titolo (testo calce puro sopra: ogni accento
@@ -20,7 +20,7 @@ export type MenuEntry = 'search' | 'events' | 'guide' | 'profile';
  */
 export const MENU_ART_FIELD: Record<MenuEntry, { field: string; accent: string }> = {
   // Pomeriggio dorato sui vicoli: il giallo pieno, fascia nel giallo leggibile.
-  search: { field: colors.sole, accent: colors.soleScuro },
+  stays: { field: colors.sole, accent: colors.soleScuro },
   // La sera della festa: il fondo è la notte, la fascia il corallo scuro dei fuochi.
   events: { field: colors.ombra, accent: colors.coralloFondo },
   // Il cielo di Palermo dietro le cupole rosse.
@@ -34,8 +34,8 @@ function arch(x: number, base: number, height: number, half: number): string {
   return `M${x - half} ${base} V${base - height + half} Q${x - half} ${base - height} ${x} ${base - height - half * 0.6} Q${x + half} ${base - height} ${x + half} ${base - height + half} V${base}Z`;
 }
 
-/** Cerca: la facciata di un palazzetto con il balcone in ferro battuto e la lente sul vicolo. */
-function Search(): ReactNode {
+/** Soggiorni: la facciata di un palazzetto con il balcone in ferro battuto e la lente sul vicolo. */
+function Stays(): ReactNode {
   const bars = [128, 138, 148, 158, 168, 178, 188];
   return (
     <>
@@ -222,7 +222,7 @@ function Profile(): ReactNode {
   );
 }
 
-const SCENES: Record<MenuEntry, () => ReactNode> = { search: Search, events: Events, guide: Palermo, profile: Profile };
+const SCENES: Record<MenuEntry, () => ReactNode> = { stays: Stays, events: Events, guide: Palermo, profile: Profile };
 
 export interface MenuArtProps {
   entry: MenuEntry;

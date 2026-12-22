@@ -1,5 +1,5 @@
 // Le case in colonne: schede compatte (foto, nome, prezzo «da»), 2 colonne e una sola con schermi
-// stretti o caratteri grandi (misure in homeLayout.ts). Le usano la home e la ricerca.
+// stretti o caratteri grandi (misure in homeLayout.ts). Le usa la ricerca (scheda «Soggiorni» e `/search`).
 import { useState } from 'react';
 import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { useTranslations } from 'use-intl';
@@ -23,7 +23,7 @@ export interface HouseGridProps {
   testID?: string;
 }
 
-export function HouseGrid({ properties, onDate, guests, onOpen, loading = false, testID = 'home-houses' }: HouseGridProps) {
+export function HouseGrid({ properties, onDate, guests, onOpen, loading = false, testID = 'search-houses' }: HouseGridProps) {
   const dimensions = useWindowDimensions();
   const [measured, setMeasured] = useState(0);
   // Colonne dalla larghezza vera del contenitore (anche su un pannello del Fold).
@@ -35,7 +35,7 @@ export function HouseGrid({ properties, onDate, guests, onOpen, loading = false,
     <View testID={testID} style={styles.grid} onLayout={(event) => setMeasured(Math.floor(event.nativeEvent.layout.width))}>
       {loading ? <HouseSkeletons width={width} /> : null}
       {properties.map((property) => (
-        <View key={property.id} testID={`home-house:${property.id}`} style={{ width }}>
+        <View key={property.id} testID={`house-tile:${property.id}`} style={{ width }}>
           <PropertyCard tile property={property} guests={guests} onDate={onDate} onPress={() => onOpen(property)} />
         </View>
       ))}

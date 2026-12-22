@@ -41,7 +41,7 @@ function Inbox({ user, onLoaded, reloadRef }: { user: User; onLoaded?: () => voi
   if (list.error && !list.data) return <ErrorState error={list.error} onRetry={() => void list.reload()} />;
   if (!list.data) return <LoadingState rows={3} />;
   if (list.data.length === 0) {
-    return <EmptyState title={t('messages.title')} body={t('messages.emptyGuest')} actionLabel={t('app.account.stays.findHouse')} onAction={() => router.navigate('/')} />;
+    return <EmptyState title={t('messages.title')} body={t('messages.emptyGuest')} actionLabel={t('app.account.stays.findHouse')} onAction={() => router.navigate('/soggiorni')} />;
   }
   return <ConversationList conversations={list.data} />;
 }

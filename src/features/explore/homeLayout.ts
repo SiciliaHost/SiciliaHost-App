@@ -1,4 +1,4 @@
-// Le misure della home, in funzioni pure (si provano a 320, 360, 437 dp senza vedere lo schermo).
+// Le misure del megamenù e della griglia delle case, in funzioni pure (si provano a 320, 360, 437 dp senza vedere lo schermo).
 import { spacing } from '@/theme';
 
 /** Distanza tra le colonne di case e tra i due pulsanti del megamenù. */

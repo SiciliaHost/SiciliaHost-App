@@ -40,7 +40,7 @@ describe('/miei-soggiorni', () => {
     expect(await screen.findByTestId('route:(tabs)/soggiorni')).toBeOnTheScreen();
     expect(screen.getByTestId('search-pill')).toBeOnTheScreen();
     expect(screen.queryByText('My stays')).toBeNull();
-    expect(screen.getByRole('tab', { name: 'Search' })).toBeSelected();
+    expect(screen.getByRole('tab', { name: 'Stays' })).toBeSelected();
   });
 
   it('da disconnessi il Profilo non offre «I miei soggiorni»', async () => {
