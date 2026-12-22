@@ -165,6 +165,8 @@ export function buildMapHtml(content: MapContent, labels: MapLabels): string {
     // L'origine della pagina è https://siciliahost.com/ (baseUrl della WebView): le tessere la
     // ricevono come Referer, come richiede la politica d'uso di OpenStreetMap.
     '<meta name="referrer" content="strict-origin-when-cross-origin">',
+    // Senza, la WebView chiede /favicon.ico al sito: un 404 che si porta dietro tre font.
+    '<link rel="icon" href="data:,">',
     `<style>${LEAFLET_CSS}${STYLE}</style></head><body><div id="map"></div>`,
     `<script>${LEAFLET_JS}</script>`,
     `<script>\nvar CONFIG=${serializeConfig(toConfig(content, labels))};\n${SCRIPT}</script></body></html>`,

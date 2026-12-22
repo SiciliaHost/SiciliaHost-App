@@ -60,7 +60,9 @@ export async function readPosition(): Promise<LatLng> {
       timer = setTimeout(() => reject(new LocationError('timeout')), FIX_TIMEOUT_MS);
     });
     try {
-      const fix = await Promise.race([Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced }), timeout]);
+      // `High` accende anche il GPS. Con `Balanced` Android usa solo Wi-Fi e celle: dove non bastano non
+      // arriva mai una posizione (visto sull'emulatore il 2026-12-22).
+      const fix = await Promise.race([Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High }), timeout]);
       return roundPoint({ lat: fix.coords.latitude, lng: fix.coords.longitude });
     } finally {
       clearTimeout(timer);

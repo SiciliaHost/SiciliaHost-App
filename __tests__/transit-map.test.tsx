@@ -68,6 +68,10 @@ describe('mode="route"', () => {
     expect(own).toContain('body.still .sh-pt.stop .ring{animation:none');
   });
 
+  it('non chiede la favicon al sito', () => {
+    expect(buildMapHtml({ mode: 'route', route }, labels)).toContain('<link rel="icon" href="data:,">');
+  });
+
   it('un nome ostile non può chiudere lo script e arriva come testo, mai come HTML', () => {
     const hostile = '</script><script>alert(1)</script>';
     const html = buildMapHtml({ mode: 'route', route: { ...route, stop: { ...route.stop, name: hostile } } }, labels);
