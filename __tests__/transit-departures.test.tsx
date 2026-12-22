@@ -380,6 +380,46 @@ describe('ripiego Google Maps', () => {
   });
 });
 
+describe('fermata più vicina', () => {
+  const previewHtml = () => screen.getByTestId('webview', { includeHiddenElements: true }).props.source.html as string;
+
+  it('è in cima all’elenco, sulla mappa con «Tu», anche se un’altra linea parte prima', async () => {
+    await open();
+    await flush();
+    const config = configOf(previewHtml());
+    expect(config).toMatchObject({ mode: 'stop', dragging: false });
+    expect(config.stop).toEqual({
+      origin: { lat: 38.1155, lng: 13.3612 },
+      originLabel: 'Tu',
+      stop: { name: 'Piazza Ruggero Settimo', lat: 38.1218, lng: 13.3578 },
+      color: '#ffd200',
+      rail: false,
+      interactive: false,
+    });
+    const card = screen.getByTestId('transit-nearest');
+    expect(card.props.accessibilityLabel).toBe('Piazza Ruggero Settimo, 4 minuti a piedi, 320 metri. Linee: Bus 101');
+    expect(within(card).getByText('4 min a piedi · 320 m')).toBeOnTheScreen();
+  });
+
+  it('il tocco apre la mappa grande, che si può muovere, e si chiude', async () => {
+    await open();
+    await flush();
+    await press('transit-nearest');
+    const sheet = within(screen.getByTestId('transit-stop-sheet'));
+    expect(sheet.getByText('Fermata Piazza Ruggero Settimo')).toBeOnTheScreen();
+    expect(configOf(sheet.getByTestId('webview').props.source.html as string)).toMatchObject({ mode: 'stop', dragging: true, controls: true });
+    await press('sheet-close');
+    expect(screen.queryByTestId('transit-stop-sheet')).toBeNull();
+  });
+
+  it('senza partenze da mostrare non c’è', async () => {
+    callMock.mockResolvedValue({ ...(rawResponse() as object), options: [] });
+    await open();
+    await flush();
+    expect(screen.queryByTestId('transit-nearest')).toBeNull();
+  });
+});
+
 describe('mappa al tocco di un orario', () => {
   const openMap = async () => {
     await open();
@@ -400,6 +440,7 @@ describe('mappa al tocco di un orario', () => {
       destination: DESTINATION,
       path: [[38.1218, 13.3578], [38.1211, 13.3576], [38.1205, 13.3575]],
       color: '#ffd200',
+      rail: false,
       animate: true,
       attribution: 'AMAT Palermo / Comune di Palermo',
     });

@@ -10,10 +10,11 @@ import { colors, spacing } from '@/theme';
 import { AppText, Button, Card, ErrorState, Icon, LoadingState } from '@/ui';
 
 import { DepartureCard } from './components/DepartureCard';
+import { NearestStopCard } from './components/NearestStopCard';
 import { OriginChooser } from './components/OriginChooser';
 import { PickSheet, RouteSheet } from './components/MapSheets';
 import { openTransitDirections } from './links';
-import { feedUnusable, shownOptions, usableOptions } from './logic';
+import { feedUnusable, nearestStop, shownOptions, usableOptions } from './logic';
 import { buildRouteMap } from './present';
 import type { Departure, DepartureOption, Destination, Origin } from './types';
 import { CENTER_POINT, useOrigin } from './useOrigin';
@@ -245,9 +246,12 @@ function DepartureList({ origin, destination, home, onChangeOrigin }: DepartureL
       attribution: loaded.attribution,
     });
 
+  const nearest = nearestStop(shown);
+
   return (
     <View style={styles.group}>
-      <AppText variant="headline" accessibilityRole="header">
+      {nearest ? <NearestStopCard nearest={nearest} origin={origin} originLabel={originLabelFor(origin, home, t)} attribution={loaded.attribution} /> : null}
+      <AppText variant="headline" accessibilityRole="header" style={styles.listTitle}>
         {t('list.title')}
       </AppText>
       <AppText variant="small" color="ombra70">
@@ -277,6 +281,7 @@ function originLabelFor(origin: Origin, home: Destination | null | undefined, t:
 const styles = StyleSheet.create({
   root: { gap: spacing.lg },
   group: { gap: spacing.md },
+  listTitle: { marginTop: spacing.sm },
   explain: { gap: spacing.md, backgroundColor: colors.calcePuro },
   fromRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm, flexWrap: 'wrap' },
   fromText: { flexShrink: 1 },

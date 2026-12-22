@@ -262,7 +262,12 @@ Disegnate, griglia 24, tratto 1,75, un punto Sole. Mai caratteri o emoji al post
 ### Mappa (`MapView`)
 Leaflet + OpenStreetMap con attribuzione visibile. `area`: cerchio cielo senza punto (scheda casa);
 `exact`: disco sole (Guest Hub, eventi); `pins`: pillole col prezzo, attiva in sole; `place`: disco sole
-col nome e, se si sa, il disco cielo «Tu».
+col nome e, se si sa, il disco cielo «Tu»; `stop`: la fermata più vicina, disco Ombra di 40 con l'icona del
+mezzo (la stessa in `route`) dentro un anello nel colore della linea, unita a «Tu» dal tratteggio a piedi. I due
+nomi stanno dalle parti opposte.
+
+**Fermata più vicina** (partenze): in cima all'elenco una scheda con la mappa ferma, il nome, la camminata e le
+linee; tutta la scheda è un pulsante che apre la stessa mappa a tutto schermo, da spostare e ingrandire.
 
 **Schermata `/mappa`**: ogni pulsante «Mappa e come arrivare» apre questa, non un'altra app. La mappa occupa
 tutto lo spazio sopra un pannello che scorre (al più il 45% dello schermo): indirizzo, distanza da chi guarda,

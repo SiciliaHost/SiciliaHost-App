@@ -11,6 +11,7 @@ import {
   usableOptions,
   lineColor,
   minutesUntil,
+  nearestStop,
   normalizeColor,
   parseCoordinate,
   parseRouteParams,
@@ -380,6 +381,21 @@ describe('testi', () => {
   });
 });
 
+describe('nearestStop', () => {
+  it('sceglie la fermata meno distante e raccoglie le sue linee senza doppioni', () => {
+    const { options } = parsedResponse();
+    const near = options.find((option) => option.stop.id === 'S1')!;
+    const other = { ...near, route: { ...near.route, id: 'B102', shortName: '102' } };
+    const back = { ...near, headsign: 'Stazione' };
+    const found = nearestStop(shownOptions([...options, other, back], NOW))!;
+    expect(found.option.stop.id).toBe('S1');
+    expect(found.walkMinutes).toBe(4);
+    expect(found.lines.map((option) => option.route.shortName).sort()).toEqual(['101', '102']);
+  });
+
+  it('senza linee non c’è', () => expect(nearestStop([])).toBeNull());
+});
+
 describe('buildRouteMap', () => {
   it('passa alla mappa fermata, linea, camminate e meta', () => {
     const bus = parsedResponse().options[1];
@@ -399,6 +415,7 @@ describe('buildRouteMap', () => {
       destination: DESTINATION,
       path: bus.path,
       color: '#ffd200',
+      rail: false,
       animate: true,
       attribution: 'AMAT Palermo / Comune di Palermo',
     });

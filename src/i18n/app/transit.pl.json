@@ -41,6 +41,13 @@
     "close": "Zamknij",
     "mapLabel": "Mapa do wyboru punktu startu"
   },
+  "nearest": {
+    "title": "Najbliższy przystanek",
+    "open": "Otwórz",
+    "hint": "Otwiera dużą mapę przystanku",
+    "cardLabel": "{name}, {walk}. Linie: {lines}",
+    "mapLabel": "Mapa z przystankiem {name} i miejscem, z którego ruszasz"
+  },
   "list": {
     "title": "Do złapania w pobliżu",
     "walk": "{minutes} min pieszo · {meters} m",

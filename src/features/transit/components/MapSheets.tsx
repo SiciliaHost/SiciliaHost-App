@@ -1,5 +1,5 @@
-// Le due mappe a tutto schermo che salgono dal basso: il percorso della partenza scelta e la
-// scelta di un punto di partenza. Sono `Modal` (non rotte): i dati non stanno in un URL e il
+// Le mappe a tutto schermo che salgono dal basso: il percorso della partenza scelta, la fermata più
+// vicina e la scelta di un punto di partenza. Sono `Modal` (non rotte): i dati non stanno in un URL e il
 // tasto Indietro di Android le chiude (`onRequestClose`).
 import { useState, type ReactNode } from 'react';
 import { Linking, Modal, Pressable, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
@@ -7,12 +7,13 @@ import { useReducedMotion } from 'react-native-reanimated';
 import { initialWindowMetrics, SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
 import { colors, radius, spacing, touch } from '@/theme';
-import { AppText, Button, Icon, MapView, type LatLng, type RouteMapData } from '@/ui';
+import { AppText, Button, Icon, MapView, type LatLng, type RouteMapData, type StopMapData } from '@/ui';
 
-import { roundMeters, walkMinutes } from '../logic';
-import { headsignText, lineName } from '../present';
+import { roundMeters, walkMinutes, type NearestStop } from '../logic';
+import { headsignText, lineName, walkText } from '../present';
 import type { Departure, DepartureOption, Destination } from '../types';
 import { useTransitT } from '../useT';
+import { RouteBadge } from './RouteBadge';
 
 // Un Modal è una finestra a parte: ha bisogno del suo SafeAreaProvider (su Android soprattutto). Senza
 // misure iniziali (nei test) il provider non mostrerebbe nulla finché il nativo non le dà.
@@ -109,6 +110,47 @@ export function RouteSheet({ option, departure, destination, route, attribution,
   );
 }
 
+export interface StopSheetProps {
+  nearest: NearestStop;
+  map: StopMapData;
+  attribution: string;
+  onClose: () => void;
+}
+
+/** La fermata più vicina su una mappa che si sposta e si ingrandisce, con la camminata e le linee. */
+export function StopSheet({ nearest, map, attribution, onClose }: StopSheetProps) {
+  const t = useTransitT();
+  const { height } = useWindowDimensions();
+  const { stop } = nearest.option;
+  return (
+    <Sheet title={t('map.title', { name: stop.name })} closeLabel={t('map.close')} onClose={onClose} testID="transit-stop-sheet">
+      <MapView mode="stop" stop={map} style={[styles.map, styles.fill]} accessibilityLabel={t('nearest.mapLabel', { name: stop.name })} />
+      <ScrollView style={[styles.panel, { maxHeight: Math.round(height * 0.45) }]} contentContainerStyle={styles.body}>
+        <AppText variant="bodyStrong">{walkText(stop.walkMeters, nearest.walkMinutes, t)}</AppText>
+        <LineBadges lines={nearest.lines} />
+        <AppText variant="small" color="ombra70">
+          {t('map.legend')}
+        </AppText>
+        <AppText variant="small" color="ombra70">
+          {attribution}
+        </AppText>
+      </ScrollView>
+    </Sheet>
+  );
+}
+
+/** Le linee che partono da una fermata, nel loro colore; a voce si leggono per nome. */
+export function LineBadges({ lines }: { lines: DepartureOption[] }) {
+  const t = useTransitT();
+  return (
+    <View style={styles.lines} accessible accessibilityLabel={lines.map((option) => lineName(option, t)).join(', ')}>
+      {lines.map((option) => (
+        <RouteBadge key={option.route.id} label={option.route.shortName} color={option.route.color} train={option.route.type === 'train'} />
+      ))}
+    </View>
+  );
+}
+
 export interface PickSheetProps {
   center: LatLng;
   onConfirm: (point: LatLng) => void;
@@ -141,6 +183,9 @@ const styles = StyleSheet.create({
   close: { width: touch.button, height: touch.button, borderRadius: radius.pill, alignItems: 'center', justifyContent: 'center' },
   closePressed: { backgroundColor: colors.ombra12 },
   map: { borderRadius: 0, width: '100%' },
+  fill: { flex: 1, aspectRatio: undefined },
+  panel: { flexGrow: 0 },
+  lines: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   body: { padding: spacing.gutter, gap: spacing.md },
   step: { flexDirection: 'row', gap: spacing.md, alignItems: 'flex-start' },
   stepNumber: { width: 24, height: 24, borderRadius: radius.pill, backgroundColor: colors.ombra, alignItems: 'center', justifyContent: 'center' },

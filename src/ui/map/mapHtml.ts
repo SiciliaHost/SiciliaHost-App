@@ -5,7 +5,7 @@ import { PIN_BOX } from '@/site/mapPins';
 import { colors } from '@/theme';
 
 import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
-import { PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE } from './routeScript';
+import { MARKER_SCRIPT, PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE, STOP_SCRIPT } from './routeScript';
 
 export interface LatLng {
   lat: number;
@@ -38,10 +38,24 @@ export interface RouteMapData {
   path: [number, number][];
   /** Colore della linea, `#rrggbb` (qualunque altro valore ripiega su Cielo). */
   color: string;
+  /** Treno o tram: sulla fermata l'icona del treno al posto dell'autobus. */
+  rail?: boolean;
   /** false con «riduci movimento»: niente volo né pulsazione, solo la vista finale. */
   animate: boolean;
   /** Fonte dei dati (AMAT), accanto all'attribuzione di OpenStreetMap. */
   attribution?: string;
+}
+
+/** La fermata più vicina e da dove si parte. */
+export interface StopMapData {
+  origin?: LatLng;
+  originLabel: string;
+  stop: RoutePlace;
+  /** Colore della linea (l'anello attorno alla fermata). */
+  color: string;
+  rail?: boolean;
+  /** false: anteprima ferma, senza comandi (il tocco è di chi la contiene). */
+  interactive: boolean;
 }
 
 export type MapContent =
@@ -55,6 +69,8 @@ export type MapContent =
   | { mode: 'pins'; pins: MapPin[]; path?: [number, number][] }
   // Percorso coi mezzi: scorre fino alla fermata, la evidenzia, disegna la linea fino alla meta.
   | { mode: 'route'; route: RouteMapData }
+  // La fermata più vicina, grande, con la camminata per arrivarci.
+  | { mode: 'stop'; stop: StopMapData }
   // Scelta di un punto: un tocco sulla mappa lo segna e lo comunica (`onPick` di MapView).
   | { mode: 'pick'; center: LatLng };
 
@@ -76,14 +92,16 @@ function toConfig(content: MapContent, labels: MapLabels) {
   const radiusM = content.mode === 'area' && Number.isFinite(content.radiusM) && content.radiusM > 0 ? content.radiusM : 0;
   return {
     mode: content.mode,
-    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.mode === 'place' ? content.place : content.center,
+    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.mode === 'stop' ? content.stop.stop : content.mode === 'place' ? content.place : content.center,
     radiusM,
     pins: content.mode === 'pins' ? content.pins : [],
     path: content.mode === 'pins' ? content.path ?? [] : [],
     route: content.mode === 'route' ? content.route : null,
-    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'place' ? PLACE_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
+    stop: content.mode === 'stop' ? content.stop : null,
+    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'place' || content.mode === 'stop' ? PLACE_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
     // Come sul sito: la mappa dell'area è decorativa e un dito non deve restarci intrappolato.
-    dragging: content.mode !== 'area',
+    dragging: content.mode !== 'area' && !(content.mode === 'stop' && !content.stop.interactive),
+    controls: content.mode !== 'stop' || content.stop.interactive,
     tileUrl: TILE_URL,
     attribution: TILE_ATTRIBUTION,
     colors: MAP_COLORS,
@@ -111,7 +129,7 @@ const SCRIPT = `
     center: [first.lat, first.lng], zoom: CONFIG.zoom.initial, minZoom: CONFIG.zoom.min, maxZoom: CONFIG.zoom.max,
     zoomControl: false, dragging: CONFIG.dragging
   });
-  L.control.zoom({ position: 'topright', zoomInText: CONFIG.zoomInSvg, zoomOutText: CONFIG.zoomOutSvg, zoomInTitle: CONFIG.labels.zoomIn, zoomOutTitle: CONFIG.labels.zoomOut }).addTo(map);
+  if (CONFIG.controls) L.control.zoom({ position: 'topright', zoomInText: CONFIG.zoomInSvg, zoomOutText: CONFIG.zoomOutSvg, zoomInTitle: CONFIG.labels.zoomIn, zoomOutTitle: CONFIG.labels.zoomOut }).addTo(map);
   L.tileLayer(CONFIG.tileUrl, { attribution: CONFIG.attribution, maxZoom: CONFIG.zoom.max }).addTo(map);
   if (CONFIG.mode === 'area' && CONFIG.radiusM > 0) {
     L.circle([first.lat, first.lng], { radius: CONFIG.radiusM, color: CONFIG.colors.cielo, weight: 2, fillColor: CONFIG.colors.cielo, fillOpacity: 0.16, interactive: false }).addTo(map);
@@ -153,7 +171,7 @@ const SCRIPT = `
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }
-${ROUTE_SCRIPT}${PLACE_SCRIPT}${PICK_SCRIPT}
+${MARKER_SCRIPT}${ROUTE_SCRIPT}${STOP_SCRIPT}${PLACE_SCRIPT}${PICK_SCRIPT}
   send({ type: 'ready' });
 })();
 `;

@@ -31,11 +31,15 @@ Non importa moduli nativi (la posizione sta dietro `location.ts`, raggiunta solo
 | `location.ts` | **unico** file che importa `expo-location`: permesso «solo mentre usi l'app», lettura con timeout |
 | `useOrigin.ts` | spiegazione → richiesta → posizione; permesso negato = alternative (centro, casa, punto sulla mappa) |
 | `useDepartures.ts` | carica; ricarica al più una volta al minuto (limite del backend) |
-| `NextDepartures.tsx`, `components/` | elenco per linea, due mappe a tutto schermo (`MapSheets.tsx`) |
+| `NextDepartures.tsx`, `components/` | elenco per linea, mappe a tutto schermo (`MapSheets.tsx`); in cima `NearestStopCard.tsx`, la fermata più vicina su mappa |
 | `api.ts`, raggio | 500 m; se non parte nulla si riprova una volta a 1000 m (la stazione dell'aeroporto è a ~600 m dal terminal) |
 | `links.ts` | ripiego «Come arrivare»: **Google Maps** in modalità mezzi pubblici (iOS: prima l'app `comgooglemaps://`, poi il browser; mai Apple Maps). L'origine solo se l'utente ha dato la posizione |
 
-Mappa: `MapView` di `@/ui` ha due modi in più, retrocompatibili: `mode="route"` (volo fino alla
+**Fermata più vicina** (`nearestStop` in `logic.ts`): la meno distante tra quelle delle partenze mostrate, cioè da cui
+parte un mezzo diretto per la meta; può esserci una fermata più vicina ancora, ma senza corse utili. L'anteprima
+(`mode="stop"`, `interactive: false`) non riceve tocchi: la scheda intera apre la mappa grande.
+
+Mappa: `MapView` di `@/ui` ha tre modi in più, retrocompatibili: `mode="stop"`, `mode="route" (volo fino alla
 fermata, anello che pulsa, linea disegnata nel suo colore, camminate tratteggiate in linea d'aria) e
 `mode="pick"` (un tocco segna un punto, `onPick`). Con «riduci movimento» niente volo né pulsazione:
 vista finale e anello fermo.

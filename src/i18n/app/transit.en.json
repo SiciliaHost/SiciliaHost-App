@@ -41,6 +41,13 @@
     "close": "Close",
     "mapLabel": "Map to pick the starting point"
   },
+  "nearest": {
+    "title": "Nearest stop",
+    "open": "Open",
+    "hint": "Opens the large map of the stop",
+    "cardLabel": "{name}, {walk}. Lines: {lines}",
+    "mapLabel": "Map with the {name} stop and your starting point"
+  },
   "list": {
     "title": "To catch nearby",
     "walk": "{minutes} min walk · {meters} m",

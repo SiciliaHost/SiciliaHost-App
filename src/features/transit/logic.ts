@@ -88,6 +88,26 @@ export function shownOptions(options: DepartureOption[], now: number): ShownOpti
   });
 }
 
+export interface NearestStop {
+  /** Una delle linee che ci passano (la prossima a partire): dà fermata, colore e camminata. */
+  option: DepartureOption;
+  walkMinutes: number;
+  /** Le linee dell'elenco che partono da lì, senza doppioni. */
+  lines: DepartureOption[];
+}
+
+/** Tra le fermate dell'elenco (quelle da cui parte un mezzo per la meta), la più vicina a piedi. */
+export function nearestStop(shown: ShownOption[]): NearestStop | null {
+  if (shown.length === 0) return null;
+  const nearest = shown.reduce((best, item) => (item.option.stop.walkMeters < best.option.stop.walkMeters ? item : best));
+  const { option } = nearest;
+  const lines = shown
+    .map((item) => item.option)
+    .filter((other) => other.source === option.source && other.stop.id === option.stop.id)
+    .filter((other, index, all) => all.findIndex((candidate) => candidate.route.id === other.route.id) === index);
+  return { option, walkMinutes: nearest.walkMinutes, lines };
+}
+
 // --- Colore della linea ------------------------------------------------------------------------
 
 /** Colore della linea come `#rrggbb` in minuscolo; il GTFS lo dà senza «#». Altro: `null`. */

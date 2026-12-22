@@ -104,6 +104,18 @@ describe('mode="route"', () => {
   });
 });
 
+describe('mode="stop"', () => {
+  const stop = { origin: route.origin, originLabel: 'Tu', stop: route.stop, color: '#ffd200', rail: false, interactive: false };
+
+  it('l’anteprima è ferma e senza comandi; la mappa grande si muove', () => {
+    const preview = buildMapHtml({ mode: 'stop', stop }, labels);
+    expect(configOf(preview)).toMatchObject({ mode: 'stop', stop, center: route.stop, dragging: false, controls: false });
+    expect(configOf(buildMapHtml({ mode: 'stop', stop: { ...stop, interactive: true } }, labels))).toMatchObject({ dragging: true, controls: true });
+    const own = ownHtml(preview);
+    expect(() => new Function(own.slice(0, own.indexOf('</script>')))).not.toThrow();
+  });
+});
+
 describe('mode="pick"', () => {
   it('mappa libera con un tocco che segna il punto', () => {
     const html = buildMapHtml({ mode: 'pick', center: { lat: 38.1158, lng: 13.3615 } }, labels);

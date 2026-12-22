@@ -41,6 +41,13 @@
     "close": "Fermer",
     "mapLabel": "Carte pour choisir le point de départ"
   },
+  "nearest": {
+    "title": "Arrêt le plus proche",
+    "open": "Ouvrir",
+    "hint": "Ouvre la grande carte de l’arrêt",
+    "cardLabel": "{name}, {walk}. Lignes : {lines}",
+    "mapLabel": "Carte avec l’arrêt {name} et votre point de départ"
+  },
   "list": {
     "title": "À prendre près d’ici",
     "walk": "{minutes} min à pied · {meters} m",

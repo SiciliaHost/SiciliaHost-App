@@ -4,6 +4,7 @@
 //   <MapView mode="exact" center={coordinates} />                                        // Guest Hub
 //   <MapView mode="pins" pins={pins} activeId={id} onPinPress={setId} />                 // elenco
 //   <MapView mode="route" route={route} />                  // percorso coi mezzi (scorre alla fermata)
+//   <MapView mode="stop" stop={stop} />                     // la fermata più vicina e chi guarda
 //   <MapView mode="place" place={place} me={me} />            // un luogo e dove si è (/mappa)
 //   <MapView mode="pick" center={c} onPick={setPoint} />    // un tocco sceglie un punto
 import { useEffect, useMemo, useRef } from 'react';
@@ -48,6 +49,8 @@ function contentKeyOf(props: MapContent): string {
       return JSON.stringify({ mode: props.mode, place: props.place });
     case 'route':
       return JSON.stringify({ mode: props.mode, route: props.route });
+    case 'stop':
+      return JSON.stringify({ mode: props.mode, stop: props.stop });
     default:
       return JSON.stringify({ mode: props.mode, center: props.center, radiusM: props.mode === 'area' ? props.radiusM : undefined });
   }

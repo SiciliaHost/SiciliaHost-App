@@ -1,7 +1,7 @@
 // Dai dati alle parole e alla mappa: funzioni pure, provate senza schermate.
-import type { RouteMapData } from '@/ui';
+import type { RouteMapData, StopMapData } from '@/ui';
 
-import { lineColor, roundMeters, type Relative, type ShownDeparture } from './logic';
+import { lineColor, roundMeters, type NearestStop, type Relative, type ShownDeparture } from './logic';
 import type { TransitTranslate } from './useT';
 import type { Departure, DepartureOption, Destination, LatLng, Origin } from './types';
 
@@ -55,7 +55,21 @@ export function buildRouteMap(args: {
     destination: place(destination),
     path: option.path,
     color: lineColor(option.route.color),
+    rail: option.route.type !== 'bus',
     animate,
     attribution,
+  };
+}
+
+/** La fermata più vicina e chi guarda: `interactive` false per l'anteprima nell'elenco. */
+export function buildStopMap(nearest: NearestStop, origin: Origin, originLabel: string, interactive: boolean): StopMapData {
+  const { stop, route } = nearest.option;
+  return {
+    origin: origin.point,
+    originLabel,
+    stop: { name: stop.name, lat: stop.lat, lng: stop.lng },
+    color: lineColor(route.color),
+    rail: route.type !== 'bus',
+    interactive,
   };
 }

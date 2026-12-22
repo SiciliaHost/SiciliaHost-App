@@ -1,7 +1,15 @@
-// La parte della mappa che disegna un percorso coi mezzi (`mode: 'route'`) e quella che fa
-// scegliere un punto (`mode: 'pick'`). Stringhe di CSS e JavaScript (ES5, come il resto della
-// pagina) incollate in mapHtml.ts; nessun dato entra qui dentro, arriva tutto da CONFIG.
+// La parte della mappa che disegna un percorso coi mezzi (`mode: 'route'`), la fermata più vicina
+// (`mode: 'stop'`), un luogo (`mode: 'place'`) e quella che fa scegliere un punto (`mode: 'pick'`).
+// Stringhe di CSS e JavaScript (ES5, come il resto della pagina) incollate in mapHtml.ts; nessun dato entra qui dentro, arriva tutto da CONFIG.
 import { colors } from '@/theme';
+
+import { BUS_GLYPH, TRAIN_GLYPH, type GlyphPath } from '../iconPaths';
+
+// L'icona sta nel CSS (immagine di sfondo): nella pagina non serve scrivere HTML.
+const glyph = ({ d, accent: [cx, cy] }: GlyphPath) =>
+  `url("data:image/svg+xml,${encodeURIComponent(
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="${colors.calcePuro}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/><circle cx="${cx}" cy="${cy}" r="1.4" fill="${colors.sole}" stroke="none"/></svg>`,
+  )}")`;
 
 export const ROUTE_STYLE = `
 .sh-pt-wrap{background:none;border:0}
@@ -11,7 +19,12 @@ export const ROUTE_STYLE = `
 .sh-pt .lab{position:absolute;left:0;top:14px;transform:translateX(-50%);white-space:nowrap;max-width:170px;overflow:hidden;text-overflow:ellipsis;background:${colors.calcePuro};color:${colors.ombra};border:1px solid ${colors.ombra25};border-radius:999px;padding:3px 9px}
 .sh-pt .lab.above{top:auto;bottom:24px}
 .sh-pt.origin .dot{background:${colors.cielo}}
-.sh-pt.stop .dot{background:var(--line,${colors.cielo});box-shadow:0 0 0 1.5px ${colors.ombra};left:-12px;top:-12px;width:24px;height:24px;border-width:4px}
+.sh-pt.stop .dot{background:${colors.ombra} ${glyph(BUS_GLYPH)} center/24px 24px no-repeat;left:-20px;top:-20px;width:40px;height:40px}
+.sh-pt.stop.rail .dot{background-image:${glyph(TRAIN_GLYPH)}}
+.sh-pt.stop .ring{left:-29px;top:-29px;width:58px;height:58px}
+.sh-pt.stop .lab{top:26px;font-size:13px;max-width:200px}
+.sh-pt.stop .lab.above{top:auto;bottom:26px}
+.sh-pt.stop.near .ring{opacity:1}
 .sh-pt.tostop .dot{background:var(--line,${colors.cielo});left:-7px;top:-7px;width:14px;height:14px}
 .sh-pt.dest .dot{background:${colors.sole};border-color:${colors.ombra};left:-10px;top:-10px;width:20px;height:20px}
 .sh-pt.stop.on .ring{animation:sh-pulse 1.6s ease-out infinite}
@@ -19,40 +32,48 @@ body.still .sh-pt.stop .ring{animation:none;opacity:.4;transform:none}
 @keyframes sh-pulse{0%{transform:scale(.45);opacity:.85}100%{transform:scale(1.45);opacity:0}}
 `;
 
+// Un punto della mappa: anello, disco e nome (sempre come testo). `line` è il colore della linea.
+export const MARKER_SCRIPT = `
+  var node = function (tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  };
+  var mark = function (p, cls, label, above, line) {
+    var root = node('div', 'sh-pt ' + cls);
+    if (line) root.style.setProperty('--line', line);
+    root.appendChild(node('span', 'ring'));
+    root.appendChild(node('span', 'dot'));
+    if (label) root.appendChild(node('span', above ? 'lab above' : 'lab', label));
+    var marker = L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'sh-pt-wrap', html: root, iconSize: [0, 0] }), interactive: false, keyboard: false });
+    marker.root = root;
+    return marker.addTo(map);
+  };
+  var hex = function (color) { return /^#[0-9a-fA-F]{6}$/.test(color) ? color : CONFIG.colors.cielo; };
+  var walkStyle = { color: CONFIG.colors.ombra, weight: 4, opacity: 0.9, dashArray: '1 10', lineCap: 'round', interactive: false };
+`;
+
 export const ROUTE_SCRIPT = `
   if (CONFIG.mode === 'route' && CONFIG.route) {
     var R = CONFIG.route;
     var C = CONFIG.colors;
-    var lineColor = /^#[0-9a-fA-F]{6}$/.test(R.color) ? R.color : C.cielo;
+    var lineColor = hex(R.color);
     if (!R.animate) document.body.className += ' still';
     var ll = function (p) { return [p.lat, p.lng]; };
-    var node = function (tag, cls, text) {
-      var n = document.createElement(tag);
-      if (cls) n.className = cls;
-      if (text) n.textContent = text;
-      return n;
-    };
-    var place = function (p, cls, label, above) {
-      var root = node('div', 'sh-pt ' + cls);
-      root.style.setProperty('--line', lineColor);
-      root.appendChild(node('span', 'ring'));
-      root.appendChild(node('span', 'dot'));
-      if (label) root.appendChild(node('span', above ? 'lab above' : 'lab', label));
-      var marker = L.marker(ll(p), { icon: L.divIcon({ className: 'sh-pt-wrap', html: root, iconSize: [0, 0] }), interactive: false, keyboard: false });
-      marker.root = root;
-      return marker.addTo(map);
-    };
     if (R.attribution) {
       map.attributionControl.addAttribution(String(R.attribution).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'));
     }
-    var stopMarker = place(R.stop, 'stop', R.stop.name, true);
-    if (R.origin) place(R.origin, 'origin', R.originLabel);
+    var place = function (p, cls, label, above) { return mark(p, cls, label, above, lineColor); };
+    // I due nomi stanno dalle parti opposte: chi è più a nord ce l'ha sopra.
+    var north = !!R.origin && R.origin.lat > R.stop.lat;
+    var stopMarker = place(R.stop, R.rail ? 'stop rail' : 'stop', R.stop.name, !north);
+    if (R.origin) place(R.origin, 'origin', R.originLabel, north);
     var bounds = L.latLngBounds([ll(R.stop), ll(R.destination)]);
     if (R.origin) bounds.extend(ll(R.origin));
     if (R.toStop) bounds.extend(ll(R.toStop));
     R.path.forEach(function (p) { bounds.extend(p); });
     var fit = { padding: [36, 36], maxZoom: 16 };
-    var walk = { color: C.ombra, weight: 4, opacity: 0.9, dashArray: '1 10', lineCap: 'round', interactive: false };
     var draw = function (layer) {
       var path = layer.getElement && layer.getElement();
       if (!R.animate || !path || !path.getTotalLength) return;
@@ -65,14 +86,14 @@ export const ROUTE_SCRIPT = `
       setTimeout(function () { path.style.strokeDasharray = ''; path.style.strokeDashoffset = ''; path.style.transition = ''; }, 1700);
     };
     var reveal = function () {
-      if (R.origin) L.polyline([ll(R.origin), ll(R.stop)], walk).addTo(map);
+      if (R.origin) L.polyline([ll(R.origin), ll(R.stop)], walkStyle).addTo(map);
       if (R.path.length > 1) {
         draw(L.polyline(R.path, { color: C.ombra, weight: 10, opacity: 0.85, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(map));
         draw(L.polyline(R.path, { color: lineColor, weight: 6, opacity: 1, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(map));
       }
       if (R.toStop) {
         place(R.toStop, 'tostop', R.toStop.name, true);
-        L.polyline([ll(R.toStop), ll(R.destination)], walk).addTo(map);
+        L.polyline([ll(R.toStop), ll(R.destination)], walkStyle).addTo(map);
       }
       place(R.destination, 'dest', R.destination.name);
       stopMarker.setZIndexOffset(1000);
@@ -110,29 +131,38 @@ export const ROUTE_SCRIPT = `
 // ricarica quando la posizione arriva o cambia. Oltre ~60 km l'inquadratura resta sul luogo.
 export const PLACE_SCRIPT = `
   if (CONFIG.mode === 'place') {
-    var spot = function (p, cls, label, above) {
-      var root = document.createElement('div');
-      root.className = 'sh-pt ' + cls;
-      var dot = document.createElement('span');
-      dot.className = 'dot';
-      root.appendChild(dot);
-      var lab = document.createElement('span');
-      lab.className = above ? 'lab above' : 'lab';
-      lab.textContent = label;
-      root.appendChild(lab);
-      return L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'sh-pt-wrap', html: root, iconSize: [0, 0] }), interactive: false, keyboard: false }).addTo(map);
-    };
-    spot(CONFIG.center, 'dest', CONFIG.center.name, true).setZIndexOffset(1000);
+    mark(CONFIG.center, 'dest', CONFIG.center.name, true).setZIndexOffset(1000);
     var meMarker = null;
     window.setMe = function (me) {
       if (meMarker) { map.removeLayer(meMarker); meMarker = null; }
       if (!me) return;
-      meMarker = spot(me, 'origin', me.label, false);
+      meMarker = mark(me, 'origin', me.label, false);
       map.invalidateSize(false);
       if (map.distance([me.lat, me.lng], [CONFIG.center.lat, CONFIG.center.lng]) > 60000) return;
       map.fitBounds([[me.lat, me.lng], [CONFIG.center.lat, CONFIG.center.lng]], { padding: [56, 56], maxZoom: 17, animate: !!me.animate });
     };
     setTimeout(function () { map.invalidateSize(false); }, 60);
+  }
+`;
+
+// La fermata più vicina e chi guarda, uniti dal tratteggio della camminata e inquadrati insieme.
+export const STOP_SCRIPT = `
+  if (CONFIG.mode === 'stop' && CONFIG.stop) {
+    var S = CONFIG.stop;
+    var originNorth = !!S.origin && S.origin.lat > S.stop.lat;
+    if (S.origin) {
+      L.polyline([[S.origin.lat, S.origin.lng], [S.stop.lat, S.stop.lng]], walkStyle).addTo(map);
+      mark(S.origin, 'origin', S.originLabel, originNorth);
+    }
+    mark(S.stop, S.rail ? 'stop near rail' : 'stop near', S.stop.name, !originNorth, hex(S.color)).setZIndexOffset(1000);
+    // In basso serve più aria: il nome non deve finire sotto l'attribuzione di OpenStreetMap.
+    var frameStop = function () {
+      map.invalidateSize(false);
+      if (S.origin) map.fitBounds([[S.origin.lat, S.origin.lng], [S.stop.lat, S.stop.lng]], { paddingTopLeft: [84, 56], paddingBottomRight: [84, 76], maxZoom: CONFIG.zoom.max, animate: false });
+      else map.setView([S.stop.lat, S.stop.lng], 17, { animate: false });
+    };
+    frameStop();
+    setTimeout(frameStop, 60);
   }
 `;
 
