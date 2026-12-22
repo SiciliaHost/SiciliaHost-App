@@ -156,7 +156,7 @@ describe('PlaceCard', () => {
     expect(screen.getByText(/fondazionefedericosecondo\.it · verificato il 1 dicembre 2026/)).toBeOnTheScreen();
   });
 
-  it('chiama solo dopo conferma, apre le mappe e il sito (https)', async () => {
+  it('chiama solo dopo conferma, apre il sito, e ha la mappa (https)', async () => {
     await render(wrap(<PlaceCard place={place} now={new Date('2026-12-01T09:00:00Z')} />));
     await userEvent.press(screen.getByRole('button', { name: 'Chiama' }));
     expect(Linking.openURL).not.toHaveBeenCalled();
@@ -164,7 +164,6 @@ describe('PlaceCard', () => {
     expect(Linking.openURL).toHaveBeenCalledWith('tel:0917054879');
     await userEvent.press(screen.getByRole('button', { name: 'Sito ufficiale' }));
     expect(Linking.openURL).toHaveBeenLastCalledWith('https://www.fondazionefedericosecondo.it');
-    await userEvent.press(screen.getByRole('button', { name: 'Apri in Mappe' }));
-    expect((Linking.openURL as jest.Mock).mock.calls.at(-1)?.[0]).toMatch(/38\.1106,13\.3538/);
+    expect(screen.getByRole('button', { name: 'Mappa e come arrivare' })).toBeOnTheScreen();
   });
 });

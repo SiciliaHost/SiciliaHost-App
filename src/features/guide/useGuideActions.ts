@@ -1,13 +1,17 @@
 // Le tre azioni di una scheda luogo. La telefonata chiede sempre conferma: un tocco sbagliato non
 // deve chiamare il 118.
+import { useRouter } from 'expo-router';
 import { useCallback } from 'react';
 import { Alert } from 'react-native';
 
-import { openInMaps, openTransit as openTransitUrl, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
+import { placeMapHref } from '@/features/map';
+
+import { openInMaps, openUrl, safeWebUrl, telUrl, type MapTarget } from './links';
 import { useGuideT } from './useT';
 
 export function useGuideActions() {
   const t = useGuideT('common');
+  const router = useRouter();
 
   const report = useCallback(
     (opened: boolean) => {
@@ -16,10 +20,14 @@ export function useGuideActions() {
     [t]
   );
 
-  const openMap = useCallback((target: MapTarget) => void openInMaps(target).then(report), [report]);
-
-  /** Indicazioni con i mezzi pubblici verso il luogo, dall'app di mappe. */
-  const openTransit = useCallback((target: MapTarget) => void openTransitUrl(target).then(report), [report]);
+  /** La mappa dell'app (/mappa). Solo senza coordinate verificate si ripiega sull'app di mappe del telefono. */
+  const openMap = useCallback(
+    ({ coordinates, name, address }: MapTarget) => {
+      if (coordinates) router.push(placeMapHref({ ...coordinates, name: name ?? address ?? '', address }));
+      else void openInMaps({ name, address }).then(report);
+    },
+    [report, router]
+  );
 
   const openLink = useCallback(
     (url: string) => {
@@ -43,5 +51,5 @@ export function useGuideActions() {
     [report, t]
   );
 
-  return { openMap, openTransit, openLink, call };
+  return { openMap, openLink, call };
 }

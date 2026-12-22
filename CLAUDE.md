@@ -114,7 +114,8 @@ const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.
   I pacchetti `@react-native-google-signin/google-signin` ed `expo-apple-authentication` sono
   installati; gli id si mettono in `app.config.ts` (variabili `GOOGLE_WEB_CLIENT_ID`,
   `GOOGLE_IOS_CLIENT_ID`, `APPLE_SIGN_IN=1`) e il client id web/iOS arriva in `config.auth`.
-- **Mappe**: solo `<MapView mode="area" | "exact" | "pins">`. `area` non mostra mai un punto:
+- **Mappe**: un pulsante che porta a un luogo apre `/mappa` con `placeMapHref()` di `@/features/map`, mai Google/Apple
+  Maps (solo il link in fondo a quella schermata, o quando mancano le coordinate). Disegno: solo `<MapView>`. `area` non mostra mai un punto:
   per la scheda casa si usa sempre quella (`publicArea` + `areaRadiusM`), anche se arrivano le
   coordinate esatte. `exact` è per il Guest Hub e il luogo di un evento.
 - **Design**: `src/theme` e `AppText`/`Button`/`Card`/`Input`; un solo pulsante corallo per

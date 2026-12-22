@@ -261,7 +261,13 @@ Disegnate, griglia 24, tratto 1,75, un punto Sole. Mai caratteri o emoji al post
 
 ### Mappa (`MapView`)
 Leaflet + OpenStreetMap con attribuzione visibile. `area`: cerchio cielo senza punto (scheda casa);
-`exact`: disco sole (Guest Hub, eventi); `pins`: pillole col prezzo, attiva in sole.
+`exact`: disco sole (Guest Hub, eventi); `pins`: pillole col prezzo, attiva in sole; `place`: disco sole
+col nome e, se si sa, il disco cielo «Tu».
+
+**Schermata `/mappa`**: ogni pulsante «Mappa e come arrivare» apre questa, non un'altra app. La mappa occupa
+tutto lo spazio sopra un pannello che scorre (al più il 45% dello schermo): indirizzo, distanza da chi guarda,
+«Bus e tram» se il luogo è servito, e in fondo il link «Apri in Google Maps» per la navigazione vocale.
+Nessun corallo. La posizione si chiede al tocco di «Mostra dove sono», con la spiegazione accanto.
 
 ## Navigazione e menù
 

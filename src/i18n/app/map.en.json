@@ -1,0 +1,30 @@
+{
+  "title": "Map",
+  "open": "Open the map",
+  "howTo": "Map and how to get there",
+  "mapLabel": "Map showing {name}",
+  "you": "You",
+  "explain": "Want to see where you are from here? Your location is only used for this map: we don’t store it.",
+  "showMe": "Show where I am",
+  "locating": "Finding where you are…",
+  "denied": "Without your location the map only shows the place.",
+  "blocked": "Location is blocked for SiciliaHost: turn it on in your phone’s Settings.",
+  "settings": "Open Settings",
+  "retry": "Try again",
+  "refresh": "Update",
+  "refreshHint": "Reads your location again",
+  "distance": "{distance} from you",
+  "walk": "As the crow flies. About {duration} on foot.",
+  "google": "Open in Google Maps",
+  "googleHint": "Leaves the app: useful for voice navigation",
+  "openFailed": "I can’t open Google Maps on this phone.",
+  "failed": {
+    "services-off": "Location services are off on your phone: turn them on in Settings.",
+    "timeout": "We can’t find you, maybe you’re indoors.",
+    "unavailable": "We can’t read your location."
+  },
+  "missing": {
+    "title": "Place not found",
+    "body": "Open the map from a place, an event or your stay."
+  }
+}

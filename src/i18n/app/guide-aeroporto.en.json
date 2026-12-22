@@ -24,7 +24,7 @@
     "cta": "Choose a home and add the shuttle",
     "holidayFare": "Holiday fare (Sundays and national holidays)"
   },
-  "transit": "Directions by public transport",
-  "transitHint": "Opens your maps app, from your location",
+  "transitToAirport": "Next trains and buses to the airport",
+  "transitToCity": "Next trains and buses to Stazione Centrale",
   "transitTo": "Stazione Centrale, Palermo"
 }

@@ -116,6 +116,20 @@ describe('dettaglio evento', () => {
     expect(question).toBeExpanded();
   });
 
+  it('«Mappa e come arrivare» resta nell’app; senza coordinate si ripiega su Google Maps', async () => {
+    detail.mockResolvedValue(full);
+    events.mockResolvedValue([]);
+    const first = await render(wrap(<EventDetailScreen id="concerto" />));
+    await userEvent.press(await screen.findByTestId('event-map'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/mappa', params: expect.objectContaining({ lat: '38.1', lng: '13.3' }) });
+    expect(openURL).not.toHaveBeenCalled();
+    await first.unmount();
+    detail.mockResolvedValue({ ...full, coordinates: undefined });
+    await render(wrap(<EventDetailScreen id="concerto" />));
+    await press('Indicazioni stradali');
+    expect(openURL).toHaveBeenCalledWith(expect.stringContaining('google.com/maps/dir'));
+  });
+
   it('un evento finito lo dice e non offre biglietti né calendario', async () => {
     detail.mockResolvedValue({ ...full, startAt: future(-5), endAt: future(-5, 23) });
     await render(wrap(<EventDetailScreen id="concerto" />));

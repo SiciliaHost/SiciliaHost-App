@@ -102,12 +102,15 @@ describe('schermata', () => {
     expect(mockPush).toHaveBeenCalledWith('/search');
   });
 
-  it('«Indicazioni con i mezzi pubblici» apre l’app di mappe in modalità transit, senza API di orari', async () => {
+  it('verso il centro: le prossime partenze nell’app, con meta la Stazione Centrale e partenza dall’aeroporto', async () => {
+    (Linking.openURL as jest.Mock).mockClear();
     await render(wrap(<AeroportoScreen />));
-    await userEvent.press(screen.getByTestId('airport-transit'));
-    const url = (Linking.openURL as jest.Mock).mock.calls.at(-1)?.[0] as string;
-    expect(url).toMatch(/travelmode=transit|dirflg=r/);
-    expect(url).toContain('Stazione%20Centrale');
+    await userEvent.press(screen.getByRole('button', { name: 'Prossimi mezzi per la Stazione Centrale' }));
+    expect(Linking.openURL).not.toHaveBeenCalled();
+    expect(mockPush).toHaveBeenCalledWith({
+      pathname: '/guida/partenze',
+      params: { name: 'Stazione Centrale, Palermo', lat: '38.1097', lng: '13.3671', fromName: 'Aeroporto di Palermo', fromLat: '38.1861', fromLng: '13.1042' },
+    });
   });
 
   it('un orario scritto male dà un errore e nessun prezzo', async () => {

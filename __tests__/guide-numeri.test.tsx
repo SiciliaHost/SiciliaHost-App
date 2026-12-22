@@ -11,6 +11,9 @@ import { NumeriScreen } from '@/features/guide/worlds/numeri';
 import { guardiaMedicaStatus, isTouristGuardSeason, isZtlSummerSchedule, ztlStatus } from '@/features/guide/worlds/numeri/status';
 import { everyDay } from '@/features/guide/hours';
 
+const mockPush = jest.fn();
+jest.mock('expo-router', () => ({ useRouter: () => ({ push: mockPush, back: jest.fn(), replace: jest.fn(), canGoBack: () => true }) }));
+
 const wrap = (ui: ReactNode, language = 'it') => <I18nProvider deviceTags={[language]}>{ui}</I18nProvider>;
 const at = (iso: string) => new Date(iso);
 // Martedì 1 dicembre 2026, 10:00 a Roma.
@@ -137,12 +140,13 @@ describe('schermata', () => {
     for (const number of ['113', '115', '118', '1530', '1515']) expect(screen.getByTestId(`emergency:${number}`)).toBeOnTheScreen();
   });
 
-  it('un luogo senza coordinate apre le Mappe dall’indirizzo scritto dalla fonte', async () => {
+  it('un ospedale si apre sulla mappa dell’app, con il punto verificato', async () => {
     await render(wrap(<NumeriScreen now={TUESDAY_MORNING} />));
     const card = screen.getByTestId('contact:policlinico');
-    await userEvent.press(screen.getAllByRole('button', { name: 'Apri in Mappe' })[HOSPITALS.findIndex((h) => h.id === 'policlinico')]);
+    await userEvent.press(screen.getAllByRole('button', { name: 'Mappa e come arrivare' })[HOSPITALS.findIndex((h) => h.id === 'policlinico')]);
     expect(card).toBeOnTheScreen();
-    expect(open.mock.calls[0][0]).toContain('Via%20del%20Vespro%20129');
+    expect(open).not.toHaveBeenCalled();
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/mappa', params: { name: 'Policlinico Paolo Giaccone', lat: '38.10608', lng: '13.35996', address: 'Via del Vespro 129, 90127 Palermo' } });
   });
 
   it('in inglese i testi sono tradotti', async () => {

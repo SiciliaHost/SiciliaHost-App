@@ -54,9 +54,9 @@ describe('BeachesBody', () => {
     expect(screen.getByTestId('beach-mondello')).toBeOnTheScreen();
   });
 
-  it('ogni scheda ha «Apri in Mappe» e la fonte, dalla scheda luogo della guida', async () => {
+  it('ogni scheda ha «Mappa e come arrivare» e la fonte, dalla scheda luogo della guida', async () => {
     await render(wrap(<BeachesBody now={NOON} />));
-    expect(card('beach-mondello').getByRole('button', { name: 'Apri in Mappe' })).toBeOnTheScreen();
+    expect(card('beach-mondello').getByRole('button', { name: 'Mappa e come arrivare' })).toBeOnTheScreen();
     expect(card('beach-mondello').getByText(/Fonte: it\.wikipedia\.org · verificato il 1 dicembre 2026/)).toBeOnTheScreen();
   });
 

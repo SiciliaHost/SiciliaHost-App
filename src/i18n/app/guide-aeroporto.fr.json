@@ -24,7 +24,7 @@
     "cta": "Choisir un logement et ajouter la navette",
     "holidayFare": "Tarif jour férié (dimanches et fêtes nationales)"
   },
-  "transit": "Itinéraire en transports en commun",
-  "transitHint": "Ouvre l’appli de plans, depuis votre position",
+  "transitToAirport": "Prochains trains et bus vers l’aéroport",
+  "transitToCity": "Prochains trains et bus vers la gare centrale",
   "transitTo": "Stazione Centrale, Palermo"
 }

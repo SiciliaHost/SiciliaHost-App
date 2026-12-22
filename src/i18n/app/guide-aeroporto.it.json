@@ -24,7 +24,7 @@
     "cta": "Scegli la casa e aggiungi la navetta",
     "holidayFare": "Tariffa festiva (domeniche e feste nazionali)"
   },
-  "transit": "Indicazioni con i mezzi pubblici",
-  "transitHint": "Si apre l’app di mappe, dalla tua posizione",
+  "transitToAirport": "Prossimi mezzi per l’aeroporto",
+  "transitToCity": "Prossimi mezzi per la Stazione Centrale",
   "transitTo": "Stazione Centrale, Palermo"
 }

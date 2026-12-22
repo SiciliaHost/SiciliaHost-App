@@ -178,7 +178,7 @@ export function NumeriScreen({ now: fixedNow }: { now?: Date } = {}) {
           <AppText variant="small" color="ombra70">
             {l(PARKING_UNGHERIA.text)}
           </AppText>
-          <Button variant="secondary" label={t('map')} onPress={() => openMap({ name: l(PARKING_UNGHERIA.name), address: PARKING_UNGHERIA.address })} />
+          <Button variant="secondary" label={t('map')} onPress={() => openMap({ name: l(PARKING_UNGHERIA.name), address: PARKING_UNGHERIA.address, coordinates: PARKING_UNGHERIA.coordinates })} />
           <SourceNote source={PARKING_UNGHERIA.source} verifiedAt={PARKING_UNGHERIA.verifiedAt} />
         </Card>
       </GuideSection>

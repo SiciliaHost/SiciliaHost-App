@@ -32,6 +32,7 @@ Non importa moduli nativi (la posizione sta dietro `location.ts`, raggiunta solo
 | `useOrigin.ts` | spiegazione → richiesta → posizione; permesso negato = alternative (centro, casa, punto sulla mappa) |
 | `useDepartures.ts` | carica; ricarica al più una volta al minuto (limite del backend) |
 | `NextDepartures.tsx`, `components/` | elenco per linea, due mappe a tutto schermo (`MapSheets.tsx`) |
+| `api.ts`, raggio | 500 m; se non parte nulla si riprova una volta a 1000 m (la stazione dell'aeroporto è a ~600 m dal terminal) |
 | `links.ts` | ripiego «Come arrivare»: **Google Maps** in modalità mezzi pubblici (iOS: prima l'app `comgooglemaps://`, poi il browser; mai Apple Maps). L'origine solo se l'utente ha dato la posizione |
 
 Mappa: `MapView` di `@/ui` ha due modi in più, retrocompatibili: `mode="route"` (volo fino alla

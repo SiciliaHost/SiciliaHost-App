@@ -24,7 +24,7 @@
     "cta": "Wybierz dom i dodaj transfer",
     "holidayFare": "Taryfa świąteczna (niedziele i święta państwowe)"
   },
-  "transit": "Trasa transportem publicznym",
-  "transitHint": "Otwiera aplikację map, z Twojej lokalizacji",
+  "transitToAirport": "Najbliższe połączenia na lotnisko",
+  "transitToCity": "Najbliższe połączenia na dworzec główny",
   "transitTo": "Stazione Centrale, Palermo"
 }

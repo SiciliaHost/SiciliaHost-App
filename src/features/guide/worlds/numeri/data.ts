@@ -7,7 +7,7 @@
 // di guardia medica).
 import { everyDay } from '../../hours';
 import { gt } from '../../localized';
-import type { GuideText, Sourced, WeeklyHours } from '../../model';
+import type { GuideText, LatLng, Sourced, WeeklyHours } from '../../model';
 
 const VERIFIED = '2026-12-01';
 export const INTERNO = 'https://www.interno.gov.it/it/numeri-utili';
@@ -27,16 +27,15 @@ export const EMERGENCY_NUMBERS: EmergencyNumber[] = [
   { number: '1515', label: gt('Incendio boschivo', 'Forest fire', 'Incendie de forêt', 'Pożar lasu'), source: INTERNO, verifiedAt: VERIFIED },
 ];
 
-/** Un recapito con nome, numero e/o indirizzo (per aprire le Mappe). Senza coordinate inventate. */
+/** Un recapito con nome, numero e/o indirizzo. Le coordinate (per la mappa dell'app) vengono da OpenStreetMap, con l'oggetto citato accanto. */
 export interface Contact extends Sourced {
   id: string;
   /** Nome proprio o testo breve. */
   name: GuideText;
   number?: string;
-  /** Indirizzo scritto dalla fonte: si mostra e si cerca nelle Mappe. */
+  /** Indirizzo scritto dalla fonte. */
   address?: string;
-  /** Solo per cercare il luogo nelle Mappe quando la fonte non dà un indirizzo: non si mostra. */
-  mapQuery?: string;
+  coordinates?: LatLng;
   note?: GuideText;
   url?: string;
 }
@@ -47,6 +46,8 @@ export const HOSPITALS: Contact[] = [
     name: gt('Ospedale Civico · Pronto soccorso', 'Civico hospital · Emergency department', 'Hôpital Civico · Urgences', 'Szpital Civico · Pogotowie'),
     number: '091 6665517',
     address: 'Piazza Nicola Leotta 4, 90127 Palermo',
+    // L'ingresso del pronto soccorso, da via Tricomi (node 6265239433).
+    coordinates: { lat: 38.10176, lng: 13.35666 },
     note: gt('Padiglione 8, piano terra, ingresso da via Tricomi. Il numero è per informazioni: in emergenza chiama il 118.', 'Pavilion 8, ground floor, entrance from via Tricomi. The number is for information: in an emergency call 118.', 'Pavillon 8, rez-de-chaussée, entrée par la via Tricomi. Le numéro est pour des renseignements : en urgence, appelez le 118.', 'Pawilon 8, parter, wejście od via Tricomi. Numer służy do informacji: w nagłym wypadku dzwoń pod 118.'),
     source: 'https://www.arnascivico.it/index.php/il-pronto-soccorso',
     verifiedAt: VERIFIED,
@@ -55,7 +56,7 @@ export const HOSPITALS: Contact[] = [
     id: 'di-cristina',
     name: gt('Ospedale Di Cristina · Pronto soccorso pediatrico', 'Di Cristina hospital · Paediatric emergency', 'Hôpital Di Cristina · Urgences pédiatriques', 'Szpital Di Cristina · Pogotowie dziecięce'),
     number: '091 6666028',
-    mapQuery: 'Ospedale Di Cristina, Palermo',
+    coordinates: { lat: 38.1092, lng: 13.35579 }, // relation 2071045
     note: gt('Padiglione Centrale, piano terra. Il numero è per informazioni.', 'Central pavilion, ground floor. The number is for information.', 'Pavillon central, rez-de-chaussée. Le numéro est pour des renseignements.', 'Pawilon Centralny, parter. Numer służy do informacji.'),
     source: 'https://www.arnascivico.it/index.php/il-pronto-soccorso',
     verifiedAt: VERIFIED,
@@ -65,6 +66,7 @@ export const HOSPITALS: Contact[] = [
     name: gt('Policlinico Paolo Giaccone', 'Policlinico Paolo Giaccone', 'Policlinico Paolo Giaccone', 'Policlinico Paolo Giaccone'),
     number: '091 6551111',
     address: 'Via del Vespro 129, 90127 Palermo',
+    coordinates: { lat: 38.10608, lng: 13.35996 }, // way 133636731, il civico 129
     note: gt('Centralino. Si arriva con l’autobus 246 dalla Stazione Centrale o con la metro (fermata Vespri).', 'Switchboard. Take bus 246 from Stazione Centrale or the metro (Vespri stop).', 'Standard. Bus 246 depuis la gare Centrale ou métro (arrêt Vespri).', 'Centrala. Dojazd autobusem 246 ze Stazione Centrale lub metrem (przystanek Vespri).'),
     source: 'https://www.policlinico.pa.it/',
     verifiedAt: VERIFIED,
@@ -101,6 +103,7 @@ export const POLICE: Contact = {
   name: gt('Polizia Municipale di Palermo', 'Palermo Municipal Police', 'Police municipale de Palerme', 'Policja Miejska w Palermo'),
   number: '091 6954111',
   address: 'Via Ugo La Malfa 72, Palermo',
+  coordinates: { lat: 38.16114, lng: 13.31456 }, // way 280097939
   note: gt('Centralino del comando, non un numero di emergenza.', 'Command switchboard, not an emergency number.', 'Standard du commandement, pas un numéro d’urgence.', 'Centrala komendy, nie numer alarmowy.'),
   source: 'https://repository.comune.palermo.it/polizia-municipale.php',
   verifiedAt: VERIFIED,
@@ -173,6 +176,7 @@ export const BLUE_SOURCE = LINKS.blueZones;
 export const PARKING_UNGHERIA = {
   name: gt('Parcheggio di Piazzale Ungheria (AMAT)', 'Piazzale Ungheria car park (AMAT)', 'Parking de Piazzale Ungheria (AMAT)', 'Parking Piazzale Ungheria (AMAT)'),
   address: 'Piazzale Ungheria 38, Palermo',
+  coordinates: { lat: 38.12191, lng: 13.35613 }, // way 757735375
   text: gt('8:00-20:00: 1,50 € all’ora o frazione. 20:00-8:00: 1 € a forfait per 12 ore. Si paga alle casse AMAT prima di ritirare l’auto. Tariffe da riverificare sul sito AMAT.', '8:00-20:00: €1.50 per hour or part. 20:00-8:00: flat €1 for 12 hours. Pay at the AMAT cash desks before collecting the car. Check the rates again on the AMAT website.', '8 h-20 h : 1,50 € l’heure ou fraction. 20 h-8 h : forfait de 1 € pour 12 heures. On paie aux caisses AMAT avant de reprendre la voiture. Tarifs à revérifier sur le site AMAT.', '8:00-20:00: 1,50 € za godzinę lub jej część. 20:00-8:00: ryczałt 1 € za 12 godzin. Płaci się w kasach AMAT przed odbiorem auta. Stawki sprawdź jeszcze na stronie AMAT.'),
   source: LINKS.parkingUngheria,
   verifiedAt: VERIFIED,

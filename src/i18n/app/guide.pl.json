@@ -35,7 +35,7 @@
     "reopensToday": "Zamknięte · otwarcie dziś o {time}",
     "reopensTomorrow": "Zamknięte · otwarcie jutro o {time}",
     "reopensOn": "Zamknięte · otwarcie: {day}, {time}",
-    "map": "Otwórz w Mapach",
+    "map": "Mapa i dojazd",
     "call": "Zadzwoń",
     "website": "Oficjalna strona",
     "fromCenter": "{distance} od centrum",
@@ -62,7 +62,7 @@
       "sat": "sobota",
       "sun": "niedziela"
     },
-    "mapHint": "Otwiera aplikację Mapy z trasą do: {name}",
+    "mapHint": "Pokazuje {name} na mapie i odległość",
     "callHint": "Prosi o potwierdzenie, potem otwiera telefon",
     "websiteHint": "Otwiera oficjalną stronę w przeglądarce",
     "tickets": "Oficjalne bilety",

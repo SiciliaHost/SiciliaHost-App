@@ -46,7 +46,7 @@ export function NumeriScreen() {
   `{ accent, href }` ai figli. **`GuideSection`**: titolo di sezione + riga di spiegazione + contenuto.
 - **`PlaceCard`**: nome, zona, aperto/chiuso adesso (se ha `hours`), distanza (`origin`: centro di
   Palermo, o la casa solo se si conosce il punto esatto: dal Guest Hub di una prenotazione confermata,
-  mai dalle pagine pubbliche), prezzo, indicazioni, e i pulsanti «Apri in Mappe», «Chiama» (con
+  mai dalle pagine pubbliche), prezzo, indicazioni, e i pulsanti «Mappa e come arrivare» (`/mappa`), «Chiama» (con
   conferma), «Sito ufficiale» (solo https), più `source`/`verifiedAt`. `children` per il resto del mondo.
   Nessun pulsante corallo: l'invito corallo di una schermata resta uno, scelto da chi compone il mondo.
   Le azioni sono **cerchi con la sola icona** (`RoundAction`/`RoundActionRow` di `@/ui`, 48 pt, nome e suggerimento accessibili,
@@ -54,12 +54,11 @@ export function NumeriScreen() {
   (per esempio `<RoundAction icon="ticket" …/>`), mai un `Button` largo accanto alla riga.
 - **Bus e tram** (prossime partenze AMAT): `PlaceCard` mostra da sé il pulsante `TransitButton` quando il luogo è a Palermo o
   nei dintorni serviti (`isInAmatArea`: riquadro prudente, Mondello e Monreale dentro; Cefalù, Erice, Segesta fuori, `transit={false}`
-  per spegnerlo). Per le mete lontane resta il link «mezzi pubblici» (`openTransit`). Nel mondo `aeroporto` la meta è `AIRPORT_PMO`.
+  per spegnerlo). Per le mete lontane resta la mappa. Nel mondo `aeroporto` le mete sono `AIRPORT_PMO` e `PALERMO_CENTRALE`.
 - **Mappa**: `<MapView mode="pins" pins=… />` di `@/ui` (`LatLng`, `MapPin`). `exact` solo per un luogo
   che è davvero un punto pubblico (un museo, una spiaggia: sì; la casa: mai).
-- **Azioni**: `useGuideActions()` → `{ openMap({name, coordinates}), openTransit({name, coordinates}), call(numero, nome), openLink(url) }`
-  (`openTransit` = «come arrivare» con i mezzi pubblici dall'app di mappe: Apple Maps `dirflg=r` su iOS, Google Maps `travelmode=transit`
-  altrove, origine = posizione di chi cerca; **mai API di orari**, che non esistono affidabili. Pura: `transitUrl(os, target)`)
+- **Azioni**: `useGuideActions()` → `{ openMap({name, coordinates, address}), call(numero, nome), openLink(url) }`. `openMap` apre `/mappa`,
+  la mappa **dentro l'app** (`src/features/map`); solo senza coordinate ripiega sull'app di mappe del telefono
   (la telefonata chiede sempre conferma; gli errori sono un avviso tradotto). Pure: `telUrl`,
   `safeWebUrl`, `nativeMapUrl`.
 - **Orari** (ora di Roma, `now` si passa sempre da fuori): `WeeklyHours` = `{ mon: [{from:'09:00',
@@ -114,8 +113,8 @@ funzioni pure in `status.ts`/`shuttle.ts` (con test), schermata in `<Mondo>Scree
 - **Il nome di un numero è quello della fonte** (112 = Carabinieri, 091 6954111 = centralino della Polizia Municipale,
   non «sala operativa»): la scheda non promette ciò che la fonte non dice.
 - **Niente coordinate inventate**: `GuidePlace.coordinates` è obbligatorio (e `PlaceCard` calcola la distanza), quindi per
-  un recapito senza coordinate verificate si usa un tipo proprio del mondo (`Contact` in `numeri/data.ts`) e
-  `openMap({ name, address })`. Le Mappe cercano l'indirizzo scritto dalla fonte.
+  un recapito senza coordinate verificate si usa un tipo proprio del mondo (`Contact` in `numeri/data.ts`): senza
+  `coordinates` il pulsante della mappa non c'è. Le coordinate vengono da OpenStreetMap, con l'oggetto citato accanto.
 - **«Attivo adesso»** come funzione pura con `now`: `guardiaMedicaStatus`, `isTouristGuardSeason`, `ztlStatus` (tabelle
   `WeeklyHours` estiva/invernale; per un'attività che non è «aperto/chiuso» si usa `openStatus` e etichette proprie).
 - **Chiamare** passa sempre da `useGuideActions().call` (avviso di conferma, poi `tel:`). Un solo pulsante corallo per

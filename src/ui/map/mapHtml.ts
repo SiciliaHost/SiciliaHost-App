@@ -5,7 +5,7 @@ import { PIN_BOX } from '@/site/mapPins';
 import { colors } from '@/theme';
 
 import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
-import { PICK_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE } from './routeScript';
+import { PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE } from './routeScript';
 
 export interface LatLng {
   lat: number;
@@ -49,6 +49,8 @@ export type MapContent =
   | { mode: 'area'; center: LatLng; radiusM: number }
   // Guest Hub (prenotazione confermata) o luogo di un evento: il punto esatto.
   | { mode: 'exact'; center: LatLng }
+  // Un luogo col suo nome, a tutto schermo; `me` di MapView aggiunge dove si è.
+  | { mode: 'place'; place: RoutePlace }
   // Elenco su mappa: una pillola per voce. Con `path` una linea tratteggiata le unisce nell'ordine dato (un percorso a tappe).
   | { mode: 'pins'; pins: MapPin[]; path?: [number, number][] }
   // Percorso coi mezzi: scorre fino alla fermata, la evidenzia, disegna la linea fino alla meta.
@@ -67,18 +69,19 @@ export function serializeConfig(config: object): string {
 }
 
 const PIN_ZOOM = { min: 8, max: 18, initial: 14 } as const;
+const PLACE_ZOOM = { min: 8, max: 18, initial: 16 } as const;
 const PICK_ZOOM = { min: 10, max: 18, initial: 13 } as const;
 
 function toConfig(content: MapContent, labels: MapLabels) {
   const radiusM = content.mode === 'area' && Number.isFinite(content.radiusM) && content.radiusM > 0 ? content.radiusM : 0;
   return {
     mode: content.mode,
-    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.center,
+    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.mode === 'place' ? content.place : content.center,
     radiusM,
     pins: content.mode === 'pins' ? content.pins : [],
     path: content.mode === 'pins' ? content.path ?? [] : [],
     route: content.mode === 'route' ? content.route : null,
-    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
+    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'place' ? PLACE_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
     // Come sul sito: la mappa dell'area è decorativa e un dito non deve restarci intrappolato.
     dragging: content.mode !== 'area',
     tileUrl: TILE_URL,
@@ -150,7 +153,7 @@ const SCRIPT = `
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }
-${ROUTE_SCRIPT}${PICK_SCRIPT}
+${ROUTE_SCRIPT}${PLACE_SCRIPT}${PICK_SCRIPT}
   send({ type: 'ready' });
 })();
 `;

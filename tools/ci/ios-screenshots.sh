@@ -121,6 +121,7 @@ open_link guida/numeri 24-guida-numeri 6
 open_link guida/luoghi 24b-guida-luoghi 10
 open_link guida/percorsi 24c-guida-percorsi 6
 open_link guida/giornata 24d-guida-giornata 6
+open_link "mappa?name=Teatro%20Massimo&lat=38.1203&lng=13.3573&address=Piazza%20Verdi" 24e-mappa-luogo 10
 open_link "guida/partenze?name=Mondello&lat=38.2006&lng=13.3221" 25-partenze-amat 10
 
 # Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche

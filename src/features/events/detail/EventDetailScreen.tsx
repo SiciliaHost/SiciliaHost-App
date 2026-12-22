@@ -5,6 +5,7 @@ import { useEffect, useState } from 'react';
 import { Image, Platform, Share, StyleSheet, View } from 'react-native';
 
 import { listEvents } from '@/api';
+import { placeMapHref } from '@/features/map';
 import { useLanguage } from '@/i18n';
 import type { PublicEvent, PublicEventDetail } from '@/site/api';
 import { formatEventWhen } from '@/site/eventDate';
@@ -67,7 +68,8 @@ function EventPage({ event }: { event: PublicEventDetail }) {
   const page = useT('eventPage');
   const events = useT('events');
   const a = useT('app.events.detail');
-  const { open, openInMaps } = useOpenLink();
+  const map = useT('app.map');
+  const { open } = useOpenLink();
   const [now] = useState(() => Date.now());
   const others = useAsync(() => listEvents().catch((): PublicEvent[] => []), 'related-events');
 
@@ -258,14 +260,21 @@ function EventPage({ event }: { event: PublicEventDetail }) {
           ) : (
             <AppText color="ombra70">{page('noMap')}</AppText>
           )}
-          <View style={styles.actions}>
-            <Button variant="secondary" label={page('directions')} onPress={() => open(directionsUrl(event))} />
+          {event.coordinates ? (
             <Button
               variant="secondary"
-              label={page('openInMaps')}
-              onPress={() => (event.coordinates ? openInMaps({ coordinates: event.coordinates, address: event.address }) : open(mapsUrl(event)))}
+              label={map('howTo')}
+              icon={<Icon name="directions" size={20} />}
+              onPress={() => router.push(placeMapHref({ ...event.coordinates!, name: venue, address: event.address }))}
+              testID="event-map"
             />
-          </View>
+          ) : (
+            // Senza il punto verificato la nostra mappa non basta: si cerca l'indirizzo in Google Maps.
+            <View style={styles.actions}>
+              <Button variant="secondary" label={page('directions')} onPress={() => open(directionsUrl(event))} />
+              <Button variant="secondary" label={page('openInMaps')} onPress={() => open(mapsUrl(event))} />
+            </View>
+          )}
         </Section>
 
         {article?.faq?.length ? (

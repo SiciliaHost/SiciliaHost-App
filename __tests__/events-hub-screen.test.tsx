@@ -90,13 +90,14 @@ describe('Guest Hub con codice', () => {
     expect(await screen.findByText(/Non riesco a copiare/)).toBeOnTheScreen();
   });
 
-  it('indirizzo: mappa con il punto esatto e apertura in Mappe', async () => {
+  it('indirizzo: mappa con il punto esatto, e il pulsante apre la mappa dell’app', async () => {
     load.mockResolvedValue(makeHub());
     await open();
     await press(/^Indirizzo e mappa/);
     expect(screen.getByTestId('webview')).toBeOnTheScreen();
-    await press('Apri in Maps');
-    await waitFor(() => expect(openURL).toHaveBeenCalledWith('https://maps.apple.com/?q=38.1,13.3'));
+    await press('Mappa e come arrivare');
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/mappa', params: expect.objectContaining({ lat: '38.1', lng: '13.3' }) });
+    expect(openURL).not.toHaveBeenCalled();
     expect(alert).not.toHaveBeenCalled();
   });
 

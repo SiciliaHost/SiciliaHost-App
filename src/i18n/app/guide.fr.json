@@ -35,7 +35,7 @@
     "reopensToday": "Fermé · ouvre aujourd'hui à {time}",
     "reopensTomorrow": "Fermé · ouvre demain à {time}",
     "reopensOn": "Fermé · ouvre {day} à {time}",
-    "map": "Ouvrir dans Plans",
+    "map": "Carte et itinéraire",
     "call": "Appeler",
     "website": "Site officiel",
     "fromCenter": "{distance} du centre",
@@ -62,7 +62,7 @@
       "sat": "samedi",
       "sun": "dimanche"
     },
-    "mapHint": "Ouvre l'application Plans avec l'itinéraire vers {name}",
+    "mapHint": "Montre {name} sur la carte et la distance",
     "callHint": "Demande confirmation, puis ouvre le téléphone",
     "websiteHint": "Ouvre le site officiel dans le navigateur",
     "tickets": "Billets officiels",

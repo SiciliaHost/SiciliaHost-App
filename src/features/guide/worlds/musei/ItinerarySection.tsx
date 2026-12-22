@@ -1,5 +1,5 @@
 // «Mezza giornata a piedi»: due giri in ordine di visita, con lo stato di ogni tappa adesso.
-// Ogni tappa è un pulsante: apre il luogo nelle Mappe.
+// Ogni tappa è un pulsante: apre il luogo sulla mappa dell'app.
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 

@@ -4,6 +4,7 @@
 //   <MapView mode="exact" center={coordinates} />                                        // Guest Hub
 //   <MapView mode="pins" pins={pins} activeId={id} onPinPress={setId} />                 // elenco
 //   <MapView mode="route" route={route} />                  // percorso coi mezzi (scorre alla fermata)
+//   <MapView mode="place" place={place} me={me} />            // un luogo e dove si è (/mappa)
 //   <MapView mode="pick" center={c} onPick={setPoint} />    // un tocco sceglie un punto
 import { useEffect, useMemo, useRef } from 'react';
 import { Linking, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
@@ -12,13 +13,15 @@ import { useTranslations } from 'use-intl';
 
 import { colors, radius } from '@/theme';
 
-import { buildMapHtml, type LatLng, type MapContent } from './mapHtml';
+import { buildMapHtml, serializeConfig, type LatLng, type MapContent } from './mapHtml';
 
 export const MAP_BASE_URL = 'https://siciliahost.com/';
 
 export type MapViewProps = MapContent & {
   activeId?: string | null;
   onPinPress?: (id: string) => void;
+  /** Solo `mode="place"`: dove si è. Arriva o cambia senza ricaricare la mappa. */
+  me?: (LatLng & { label: string; animate: boolean }) | null;
   /** Solo `mode="pick"`: il punto toccato sulla mappa. */
   onPick?: (point: LatLng) => void;
   /** Di norma la mappa è 3:2 come sul sito; `style` può cambiare dimensioni. */
@@ -41,6 +44,8 @@ function contentKeyOf(props: MapContent): string {
   switch (props.mode) {
     case 'pins':
       return JSON.stringify({ mode: props.mode, pins: props.pins, path: props.path });
+    case 'place':
+      return JSON.stringify({ mode: props.mode, place: props.place });
     case 'route':
       return JSON.stringify({ mode: props.mode, route: props.route });
     default:
@@ -62,13 +67,21 @@ export function MapView(props: MapViewProps) {
     webview.current?.injectJavaScript?.(activeScript);
   }, [activeScript]);
 
+  const meScript = props.mode === 'place' ? `window.setMe && window.setMe(${props.me ? serializeConfig(props.me) : 'null'}); true;` : null;
+  useEffect(() => {
+    if (meScript) webview.current?.injectJavaScript?.(meScript);
+  }, [meScript]);
+
   const onMessage = (event: WebViewMessageEvent) => {
     const message = parseMessage(event.nativeEvent.data);
     if (message.type === 'pin' && typeof message.id === 'string') props.onPinPress?.(message.id);
     if (message.type === 'pick' && typeof message.lat === 'number' && typeof message.lng === 'number') {
       props.onPick?.({ lat: message.lat, lng: message.lng });
     }
-    if (message.type === 'ready') webview.current?.injectJavaScript?.(activeScript);
+    if (message.type === 'ready') {
+      webview.current?.injectJavaScript?.(activeScript);
+      if (meScript) webview.current?.injectJavaScript?.(meScript);
+    }
   };
 
   return (

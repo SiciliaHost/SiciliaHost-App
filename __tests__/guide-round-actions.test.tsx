@@ -9,7 +9,8 @@ import { I18nProvider } from '@/i18n';
 import { RoundAction, RoundActionRow } from '@/ui';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
-jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn(), back: jest.fn(), replace: jest.fn(), canGoBack: () => true }) }));
+const mockPush = jest.fn();
+jest.mock('expo-router', () => ({ useRouter: () => ({ push: mockPush, back: jest.fn(), replace: jest.fn(), canGoBack: () => true }) }));
 const wrap = (ui: ReactNode) => <I18nProvider deviceTags={['it']}>{ui}</I18nProvider>;
 
 const place = {
@@ -24,10 +25,10 @@ const place = {
 };
 
 describe('azioni circolari', () => {
-  it('la scheda ha indicazioni, bus e tram, sito e chiamata, ognuno con nome e suggerimento', async () => {
+  it('la scheda ha mappa, bus e tram, sito e chiamata, ognuno con nome e suggerimento', async () => {
     await render(wrap(<PlaceCard place={place} testID="p" />));
     for (const [name, hint] of [
-      ['Apri in Mappe', /indicazioni per arrivare a Cappella Palatina/],
+      ['Mappa e come arrivare', /Cappella Palatina sulla mappa/],
       ['Bus e tram: prossime partenze', /orari AMAT/],
       ['Sito ufficiale', /sito ufficiale/],
       ['Chiama', /conferma/],
@@ -36,6 +37,12 @@ describe('azioni circolari', () => {
       expect(button).toBeOnTheScreen();
       expect(button.props.accessibilityHint).toMatch(hint);
     }
+  });
+
+  it('la mappa si apre nell’app, non nelle Mappe del telefono', async () => {
+    await render(wrap(<PlaceCard place={place} testID="p" />));
+    await userEvent.press(screen.getByTestId('p-map'));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/mappa', params: { name: 'Cappella Palatina', lat: '38.1106', lng: '13.3538' } });
   });
 
   it('i cerchi sono di almeno 44 pt e stanno nella stessa riga che va a capo', async () => {

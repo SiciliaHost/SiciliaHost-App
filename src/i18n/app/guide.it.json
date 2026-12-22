@@ -35,7 +35,7 @@
     "reopensToday": "Chiuso · riapre oggi alle {time}",
     "reopensTomorrow": "Chiuso · riapre domani alle {time}",
     "reopensOn": "Chiuso · riapre {day} alle {time}",
-    "map": "Apri in Mappe",
+    "map": "Mappa e come arrivare",
     "call": "Chiama",
     "website": "Sito ufficiale",
     "fromCenter": "{distance} dal centro",
@@ -62,7 +62,7 @@
       "sat": "sabato",
       "sun": "domenica"
     },
-    "mapHint": "Apre l'app Mappe con le indicazioni per arrivare a {name}",
+    "mapHint": "Mostra {name} sulla mappa e quanto dista da te",
     "callHint": "Chiede conferma, poi apre il telefono",
     "websiteHint": "Apre il sito ufficiale nel browser",
     "tickets": "Biglietti ufficiali",

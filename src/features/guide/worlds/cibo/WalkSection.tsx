@@ -1,5 +1,5 @@
 // Il percorso a piedi tra i mercati: tappe in ordine, distanza in linea d'aria, piatti da cercare.
-// Ogni tappa è un pulsante che apre il mercato nelle Mappe.
+// Ogni tappa è un pulsante che apre il mercato sulla mappa dell'app.
 import { StyleSheet, View } from 'react-native';
 
 import { useLanguage } from '@/i18n';

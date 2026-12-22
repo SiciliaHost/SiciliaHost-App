@@ -343,6 +343,14 @@ describe('ripiego Google Maps', () => {
     expect(screen.getByTestId('transit-how-to')).toBeOnTheScreen();
   });
 
+  it('se entro 500 m non parte nulla riprova una volta entro un chilometro', async () => {
+    callMock.mockResolvedValueOnce({ ...(rawResponse() as object), options: [] });
+    await open();
+    await flush();
+    expect(callMock.mock.calls.map(([, data]) => (data as { radiusM: number }).radiusM)).toEqual([500, 1000]);
+    expect(screen.getByText('Da prendere qui vicino')).toBeOnTheScreen();
+  });
+
   it('errore del backend (per esempio non ancora pubblicato): riprova e Come arrivare', async () => {
     callMock.mockRejectedValueOnce(new ApiError('unavailable'));
     await open();

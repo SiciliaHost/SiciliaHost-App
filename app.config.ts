@@ -46,7 +46,7 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
     'expo-location',
     {
       locationWhenInUsePermission:
-        'SiciliaHost uses your location only while the app is open, to show nearby AMAT bus and tram stops and the next departures to your destination. Your location is not stored.',
+        'SiciliaHost uses your location only while the app is open, to show where you are on the map, nearby bus and tram stops and the next departures to your destination. Your location is not stored.',
       locationAlwaysAndWhenInUsePermission: false,
       locationAlwaysPermission: false,
       motionUsagePermission: false,

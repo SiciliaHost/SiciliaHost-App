@@ -1,9 +1,11 @@
 // Il contenuto a tutta pagina di ogni riquadro del Guest Hub. Ogni sezione ha al più un
 // pulsante corallo: quello della cosa che si è venuti a fare.
 import * as Clipboard from 'expo-clipboard';
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { AccessibilityInfo, StyleSheet, View } from 'react-native';
 
+import { placeMapHref } from '@/features/map';
 import { useLanguage } from '@/i18n';
 import type { GuestHubData } from '@/site/firebaseTypes';
 import { localizedText } from '@/site/localizedText';
@@ -112,6 +114,9 @@ export function ArrivalSection({ data, now }: { data: GuestHubData; now: Date })
 
 export function AddressSection({ data }: { data: GuestHubData }) {
   const t = useT('guestHub');
+  const map = useT('app.map');
+  const { language } = useLanguage();
+  const router = useRouter();
   const { openInMaps } = useOpenLink();
   const { address, coordinates } = data.property;
   return (
@@ -122,7 +127,15 @@ export function AddressSection({ data }: { data: GuestHubData }) {
         </AppText>
       ) : null}
       {coordinates ? <MapView mode="exact" center={coordinates} accessibilityLabel={t('mapLabel')} style={styles.map} /> : null}
-      <Button label={t('openInMaps')} onPress={() => openInMaps({ address, coordinates })} />
+      {coordinates ? (
+        <Button
+          label={map('howTo')}
+          onPress={() => router.push(placeMapHref({ ...coordinates, name: localizedText(data.property.title, language), address }))}
+          testID="hub-map"
+        />
+      ) : (
+        <Button label={t('openInMaps')} onPress={() => openInMaps({ address })} />
+      )}
     </>
   );
 }

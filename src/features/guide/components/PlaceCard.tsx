@@ -1,5 +1,5 @@
 // La scheda di un luogo: nome, zona, aperto/chiuso adesso, distanza, prezzo, e le tre azioni
-// (Mappe, Chiama, Sito ufficiale). Mostra solo ciò che la fonte dice: un campo assente non si
+// (Mappa, Chiama, Sito ufficiale). Mostra solo ciò che la fonte dice: un campo assente non si
 // disegna. Un solo registro (navigazione); nessun pulsante corallo (l'invito della schermata
 // resta uno solo, scelto da chi compone il mondo).
 import type { ReactNode } from 'react';

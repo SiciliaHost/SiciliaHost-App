@@ -22,6 +22,30 @@ const route: RouteMapData = {
 const ownHtml = (html: string) => html.slice(html.indexOf('var CONFIG='));
 const configOf = (html: string) => JSON.parse(ownHtml(html).match(/^var CONFIG=(.*);$/m)![1]);
 
+describe('mode="place"', () => {
+  const place = { name: 'Teatro Massimo', lat: 38.1203, lng: 13.3573 };
+  const view = (me: { lat: number; lng: number; label: string; animate: boolean } | null) => (
+    <I18nProvider deviceTags={['it']}>
+      <MapView mode="place" place={place} me={me} />
+    </I18nProvider>
+  );
+
+  it('parte dal luogo, col nome come testo e lo script valido', () => {
+    const html = buildMapHtml({ mode: 'place', place }, labels);
+    expect(configOf(html)).toMatchObject({ mode: 'place', center: place, dragging: true });
+    expect(ownHtml(html)).toContain('window.setMe = function');
+    const script = ownHtml(html).slice(0, ownHtml(html).indexOf('</script>'));
+    expect(() => new Function(script)).not.toThrow();
+  });
+
+  it('la posizione che arriva non ricarica la mappa', async () => {
+    const rendered = await render(view(null));
+    const first = screen.getByTestId('webview').props.source.html;
+    await rendered.rerender(view({ lat: 38.1, lng: 13.3, label: 'Tu', animate: false }));
+    expect(screen.getByTestId('webview').props.source.html).toBe(first);
+  });
+});
+
 describe('mode="route"', () => {
   it('porta nella pagina fermata, percorso, colore, camminate, meta e fonte', () => {
     const config = configOf(buildMapHtml({ mode: 'route', route }, labels));

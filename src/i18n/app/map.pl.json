@@ -1,0 +1,30 @@
+{
+  "title": "Mapa",
+  "open": "Otwórz mapę",
+  "howTo": "Mapa i dojazd",
+  "mapLabel": "Mapa: {name}",
+  "you": "Ty",
+  "explain": "Chcesz zobaczyć, gdzie jesteś względem tego miejsca? Lokalizacja służy tylko tej mapie: nie zapisujemy jej.",
+  "showMe": "Pokaż, gdzie jestem",
+  "locating": "Szukam Twojej lokalizacji…",
+  "denied": "Bez lokalizacji mapa pokazuje tylko to miejsce.",
+  "blocked": "Lokalizacja jest zablokowana dla SiciliaHost: włącz ją w Ustawieniach telefonu.",
+  "settings": "Otwórz Ustawienia",
+  "retry": "Spróbuj ponownie",
+  "refresh": "Odśwież",
+  "refreshHint": "Ponownie odczytuje Twoją lokalizację",
+  "distance": "{distance} od Ciebie",
+  "walk": "W linii prostej. Pieszo około {duration}.",
+  "google": "Otwórz w Mapach Google",
+  "googleHint": "Wychodzi z aplikacji: przydatne do nawigacji głosowej",
+  "openFailed": "Nie mogę otworzyć Map Google na tym telefonie.",
+  "failed": {
+    "services-off": "Lokalizacja w telefonie jest wyłączona: włącz ją w Ustawieniach.",
+    "timeout": "Nie możemy Cię znaleźć, być może jesteś w budynku.",
+    "unavailable": "Nie możemy odczytać lokalizacji."
+  },
+  "missing": {
+    "title": "Nie znaleziono miejsca",
+    "body": "Otwórz mapę z miejsca, wydarzenia lub swojego pobytu."
+  }
+}

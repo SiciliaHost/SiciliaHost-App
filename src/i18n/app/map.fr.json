@@ -1,0 +1,30 @@
+{
+  "title": "Carte",
+  "open": "Ouvrir la carte",
+  "howTo": "Carte et itinéraire",
+  "mapLabel": "Carte avec {name}",
+  "you": "Vous",
+  "explain": "Voulez-vous voir où vous êtes par rapport à ce lieu ? La position ne sert qu’à cette carte : nous ne l’enregistrons pas.",
+  "showMe": "Montrer où je suis",
+  "locating": "Recherche de votre position…",
+  "denied": "Sans la position, la carte ne montre que le lieu.",
+  "blocked": "La position est bloquée pour SiciliaHost : activez-la dans les Réglages du téléphone.",
+  "settings": "Ouvrir les Réglages",
+  "retry": "Réessayer",
+  "refresh": "Actualiser",
+  "refreshHint": "Relit votre position",
+  "distance": "À {distance} de vous",
+  "walk": "À vol d’oiseau. Environ {duration} à pied.",
+  "google": "Ouvrir dans Google Maps",
+  "googleHint": "Quitte l’application : utile pour la navigation vocale",
+  "openFailed": "Impossible d’ouvrir Google Maps sur ce téléphone.",
+  "failed": {
+    "services-off": "La localisation du téléphone est désactivée : activez-la dans les Réglages.",
+    "timeout": "Impossible de vous trouver, vous êtes peut-être à l’intérieur.",
+    "unavailable": "Impossible de lire la position."
+  },
+  "missing": {
+    "title": "Lieu introuvable",
+    "body": "Ouvrez la carte depuis un lieu, un événement ou votre séjour."
+  }
+}

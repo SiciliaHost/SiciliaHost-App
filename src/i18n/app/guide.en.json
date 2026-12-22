@@ -35,7 +35,7 @@
     "reopensToday": "Closed · opens today at {time}",
     "reopensTomorrow": "Closed · opens tomorrow at {time}",
     "reopensOn": "Closed · opens {day} at {time}",
-    "map": "Open in Maps",
+    "map": "Map and how to get there",
     "call": "Call",
     "website": "Official website",
     "fromCenter": "{distance} from the centre",
@@ -62,7 +62,7 @@
       "sat": "Saturday",
       "sun": "Sunday"
     },
-    "mapHint": "Opens the Maps app with directions to {name}",
+    "mapHint": "Shows {name} on the map and how far it is",
     "callHint": "Asks for confirmation, then opens the phone",
     "websiteHint": "Opens the official website in the browser",
     "tickets": "Official tickets",

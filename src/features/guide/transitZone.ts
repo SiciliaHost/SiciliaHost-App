@@ -18,3 +18,6 @@ export function isInAmatArea({ lat, lng }: LatLng): boolean {
  * non trova percorsi. Serve solo come meta, non per stimare tempi o prezzi.
  */
 export const AIRPORT_PMO: LatLng = { lat: 38.1861, lng: 13.1042 };
+
+/** Palermo Centrale, piazza Giulio Cesare (OpenStreetMap, relation 1223249). */
+export const PALERMO_CENTRALE: LatLng = { lat: 38.1097, lng: 13.3671 };

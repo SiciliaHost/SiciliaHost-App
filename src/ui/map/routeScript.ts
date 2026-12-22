@@ -106,6 +106,36 @@ export const ROUTE_SCRIPT = `
   }
 `;
 
+// Un luogo col suo nome e, se si sa, dove si è (`window.setMe`, chiamata da MapView): la pagina non si
+// ricarica quando la posizione arriva o cambia. Oltre ~60 km l'inquadratura resta sul luogo.
+export const PLACE_SCRIPT = `
+  if (CONFIG.mode === 'place') {
+    var spot = function (p, cls, label, above) {
+      var root = document.createElement('div');
+      root.className = 'sh-pt ' + cls;
+      var dot = document.createElement('span');
+      dot.className = 'dot';
+      root.appendChild(dot);
+      var lab = document.createElement('span');
+      lab.className = above ? 'lab above' : 'lab';
+      lab.textContent = label;
+      root.appendChild(lab);
+      return L.marker([p.lat, p.lng], { icon: L.divIcon({ className: 'sh-pt-wrap', html: root, iconSize: [0, 0] }), interactive: false, keyboard: false }).addTo(map);
+    };
+    spot(CONFIG.center, 'dest', CONFIG.center.name, true).setZIndexOffset(1000);
+    var meMarker = null;
+    window.setMe = function (me) {
+      if (meMarker) { map.removeLayer(meMarker); meMarker = null; }
+      if (!me) return;
+      meMarker = spot(me, 'origin', me.label, false);
+      map.invalidateSize(false);
+      if (map.distance([me.lat, me.lng], [CONFIG.center.lat, CONFIG.center.lng]) > 60000) return;
+      map.fitBounds([[me.lat, me.lng], [CONFIG.center.lat, CONFIG.center.lng]], { padding: [56, 56], maxZoom: 17, animate: !!me.animate });
+    };
+    setTimeout(function () { map.invalidateSize(false); }, 60);
+  }
+`;
+
 export const PICK_SCRIPT = `
   if (CONFIG.mode === 'pick') {
     var chosen = null;

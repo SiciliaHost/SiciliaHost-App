@@ -5,8 +5,7 @@
 import { useRouter } from 'expo-router';
 
 import { GuideSection, GuideWorld } from '../../components/GuideWorld';
-import { useGuideActions } from '../../useGuideActions';
-import { AIRPORT_PMO } from '../../transitZone';
+import { AIRPORT_PMO, PALERMO_CENTRALE } from '../../transitZone';
 import { useGuideT, useSiteT } from '../../useT';
 import { TransitButton } from '@/features/transit';
 import { Button } from '@/ui';
@@ -18,16 +17,16 @@ import { ShuttleSection } from './ShuttleSection';
 export function AeroportoScreen() {
   const a = useGuideT('worlds.aeroporto');
   const router = useRouter();
-  const { openTransit } = useGuideActions();
   const site = useSiteT('shuttle');
+  const airport = { name: site('airport.PMO'), ...AIRPORT_PMO };
   return (
     <GuideWorld world="aeroporto" testID="route:guida/aeroporto">
       <GuideSection title={a('compare.title')} description={a('compare.note')} testID="airport-compare">
         {AIRPORT_OPTIONS.map((option) => (
           <OptionCard key={option.id} option={option} />
         ))}
-        <TransitButton testID="airport-amat" destination={{ name: site('airport.PMO'), ...AIRPORT_PMO }} />
-        <Button testID="airport-transit" variant="secondary" label={a('transit')} accessibilityHint={a('transitHint')} onPress={() => openTransit({ name: a('transitTo') })} />
+        <TransitButton testID="airport-transit" label={a('transitToCity')} destination={{ name: a('transitTo'), ...PALERMO_CENTRALE }} home={airport} />
+        <TransitButton testID="airport-amat" label={a('transitToAirport')} destination={airport} />
         <Button variant="secondary" label={a('ztlLink')} onPress={() => router.push('/guida/numeri')} />
       </GuideSection>
       <GuideSection title={a('shuttle.title')} description={a('shuttle.note')}>

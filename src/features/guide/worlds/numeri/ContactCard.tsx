@@ -1,5 +1,5 @@
-// Un recapito: nome, numero, nota, e i pulsanti Chiama (con conferma), Mappe (dall'indirizzo scritto
-// dalla fonte: nessuna coordinata inventata) e sito ufficiale. Il numero resta in Karla: il
+// Un recapito: nome, numero, nota, e i pulsanti Chiama (con conferma), la mappa dell'app (se il punto è
+// verificato) e sito ufficiale. Il numero resta in Karla: il
 // monospazio è solo per prezzi e date.
 import type { ReactNode } from 'react';
 import { StyleSheet, View } from 'react-native';
@@ -39,7 +39,7 @@ export function ContactCard({ contact, children, testID }: { contact: Contact; c
       {children}
       <View style={styles.actions}>
         {contact.number ? <Button variant="secondary" label={`${t('call')} ${contact.number}`} icon={<Icon name="phone" size={20} />} onPress={() => call(contact.number!, name)} /> : null}
-        {contact.address || contact.mapQuery ? <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name, address: contact.address ?? contact.mapQuery })} /> : null}
+        {contact.coordinates ? <Button variant="secondary" label={t('map')} icon={<Icon name="pin" size={20} />} onPress={() => openMap({ name, address: contact.address, coordinates: contact.coordinates })} /> : null}
         {contact.url ? <Button variant="link" label={t('website')} onPress={() => openLink(contact.url!)} /> : null}
       </View>
       <SourceNote source={contact.source} verifiedAt={contact.verifiedAt} />

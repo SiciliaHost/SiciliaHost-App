@@ -1,0 +1,30 @@
+{
+  "title": "Mappa",
+  "open": "Apri la mappa",
+  "howTo": "Mappa e come arrivare",
+  "mapLabel": "Mappa con {name}",
+  "you": "Tu",
+  "explain": "Vuoi vedere dove sei rispetto a questo luogo? La posizione serve solo a questa mappa: non la salviamo.",
+  "showMe": "Mostra dove sono",
+  "locating": "Cerco dove sei…",
+  "denied": "Senza la posizione la mappa mostra solo il luogo.",
+  "blocked": "La posizione è bloccata per SiciliaHost: attivala nelle Impostazioni del telefono.",
+  "settings": "Apri le Impostazioni",
+  "retry": "Riprova",
+  "refresh": "Aggiorna",
+  "refreshHint": "Rilegge la tua posizione",
+  "distance": "A {distance} da te",
+  "walk": "In linea d’aria. A piedi circa {duration}.",
+  "google": "Apri in Google Maps",
+  "googleHint": "Esce dall’app: utile per la navigazione vocale",
+  "openFailed": "Non riesco ad aprire Google Maps su questo telefono.",
+  "failed": {
+    "services-off": "La localizzazione del telefono è spenta: accendila nelle Impostazioni.",
+    "timeout": "Non riesco a trovarti, forse sei al chiuso.",
+    "unavailable": "Non riesco a leggere la posizione."
+  },
+  "missing": {
+    "title": "Luogo non trovato",
+    "body": "Apri la mappa da un luogo, un evento o dal tuo soggiorno."
+  }
+}
