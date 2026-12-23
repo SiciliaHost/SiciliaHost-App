@@ -16,6 +16,7 @@ export function fakeDeps(overrides: { pickStory?: PickStory } = {}) {
     here: { lat: origin.lat, lng: origin.lng, accuracyM: 5, at: START },
     requestPermission: jest.fn(async (): Promise<'granted' | 'denied' | 'blocked'> => 'granted'),
     hasPermission: jest.fn(async () => true),
+    willAsk: jest.fn(async () => false),
     servicesEnabled: jest.fn(async () => true),
     current: jest.fn(async (): Promise<Fix> => location.here),
     start: jest.fn(async (_service: { title: string; body: string }): Promise<void> => {
@@ -36,7 +37,8 @@ export function fakeDeps(overrides: { pickStory?: PickStory } = {}) {
     dismiss: jest.fn(async (ids: readonly string[]) => ids.forEach((id) => shade.delete(id))),
   };
   const speech = { say: jest.fn(), stop: jest.fn() };
-  const stored: Partial<WalkPreferences> = {};
+  /** Di base la guida è già stata usata: l'avviso sulla posizione ha i suoi test (walk-notice). */
+  const stored: Partial<WalkPreferences> = { noticeAccepted: true };
   const preferences = {
     stored,
     load: jest.fn(async () => ({ ...stored })),

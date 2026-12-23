@@ -1,8 +1,10 @@
 // L'avvio della guida, uguale dai tre punti (mappa, fermata, percorso a tappe): il permesso di
-// posizione si chiede solo dopo il tocco. Se non si può partire lo dice qui, senza cambiare schermata.
+// posizione si chiede solo dopo il tocco e, la prima volta, dopo un avviso che spiega come la guida
+// la usa. L'avviso c'è anche a permesso già dato: solo il suo pulsante fa partire la guida.
+// Se non si può partire lo dice qui, senza cambiare schermata.
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Alert, Linking, StyleSheet, View } from 'react-native';
+import { Alert, Linking, Platform, StyleSheet, View } from 'react-native';
 
 import { TransitButton } from '@/features/transit';
 import { useLanguage } from '@/i18n';
@@ -31,13 +33,28 @@ export function StartWalkButton({ kind, stops, destination, label, variant = 'se
   const [busy, setBusy] = useState(false);
   const [failure, setFailure] = useState<StartFailure | null>(null);
 
-  const start = async () => {
+  // La richiesta è quella del tocco: se la scheda cambia sotto la finestra, la meta resta la stessa.
+  const start = async (request: WalkRequest = { kind, stops, destination, language }, noticeAccepted = false) => {
     setBusy(true);
     setFailure(null);
-    const result = await walkController.start({ kind, stops, destination, language });
+    const result = await walkController.start(request, { noticeAccepted });
     setBusy(false);
     if (result.ok) router.push('/cammina');
+    else if (result.reason === 'notice') showNotice(result.asksPermission, () => void start(request, true));
     else if (result.reason !== 'cancelled') setFailure(result.reason);
+  };
+
+  const showNotice = (asksPermission: boolean, accept: () => void) => {
+    // Apple: la finestra che precede la richiesta del sistema ha un solo pulsante, e porta lì.
+    const buttons =
+      Platform.OS === 'ios' && asksPermission
+        ? [{ text: t('start.notice.continue'), onPress: accept }]
+        : [
+            { text: t('start.notice.no'), style: 'cancel' as const },
+            { text: t('start.notice.yes'), onPress: accept },
+          ];
+    // «Indietro» e un tocco fuori chiudono e basta: non sono un sì.
+    Alert.alert(t('start.notice.title'), t('start.notice.body'), buttons, { cancelable: true });
   };
 
   // Una sola guida alla volta: quella in corso non si butta via per un tocco.

@@ -48,7 +48,7 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
     'expo-location',
     {
       locationWhenInUsePermission:
-        'SiciliaHost uses your location to show where you are, nearby stops and departures and, when you start a guided walk, to guide you even with the screen off until you stop it. Your location is not stored.',
+        'SiciliaHost uses your location to show where you are, to find nearby departures (it is sent rounded to our server) and to guide you on foot, even with the screen off, until you stop the guide.',
       locationAlwaysAndWhenInUsePermission: false,
       locationAlwaysPermission: false,
       motionUsagePermission: false,

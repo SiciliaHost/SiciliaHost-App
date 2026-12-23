@@ -19,7 +19,11 @@ export interface WalkRequest {
 }
 
 export type StartFailure = 'outside' | 'unreachable' | 'too-far' | 'denied' | 'blocked' | 'services-off' | 'no-position' | 'failed';
-export type StartResult = { ok: true } | { ok: false; reason: StartFailure | 'cancelled' };
+export type StartResult =
+  | { ok: true }
+  | { ok: false; reason: StartFailure | 'cancelled' }
+  /** Prima va mostrato l'avviso sulla posizione. `asksPermission`: subito dopo il sistema chiederà il permesso. */
+  | { ok: false; reason: 'notice'; asksPermission: boolean };
 
 export type EndReason = 'stopped' | 'arrived' | 'idle' | 'timeout' | 'replaced';
 
@@ -59,6 +63,8 @@ export interface LocationPort {
   /** Chiede il solo permesso «mentre usi l'app». */
   requestPermission(): Promise<'granted' | 'denied' | 'blocked'>;
   hasPermission(): Promise<boolean>;
+  /** Vero se `requestPermission` farà comparire la richiesta del sistema. Non chiede nulla. */
+  willAsk(): Promise<boolean>;
   servicesEnabled(): Promise<boolean>;
   current(): Promise<Fix>;
   /** Aggiornamenti in background, con il servizio in primo piano. Va chiamata ad app aperta. */
@@ -90,6 +96,8 @@ export interface WalkPreferences {
   notificationsAsked: boolean;
   /** Si è già detto che le notifiche sono negate: non si ripete. */
   notificationsTold: boolean;
+  /** Ha accettato l'avviso sulla posizione (e il permesso): non si ripete. */
+  noticeAccepted: boolean;
 }
 
 export interface PreferencesPort {

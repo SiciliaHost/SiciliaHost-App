@@ -13,7 +13,7 @@
   },
   "permission": {
     "title": "Stops near you",
-    "body": "To find the nearest AMAT stops we need to know where you are. We use your location only while the app is open: we don’t store it, and it reaches our servers rounded to about ten metres.",
+    "body": "To find the nearest AMAT stops we need to know where you are. For departures we read your location when this screen opens: we don’t store it, and it reaches our servers rounded to about ten metres.",
     "allow": "Use my location",
     "locating": "Finding where you are…",
     "deniedTitle": "Without your location",

@@ -44,6 +44,13 @@
       "no-position": "Impossible de vous localiser, vous êtes peut-être à l’intérieur. Réessayez dehors.",
       "failed": "Le guidage n’a pas démarré. Réessayez."
     },
+    "notice": {
+      "title": "Le guidage utilise votre position",
+      "body": "SiciliaHost utilise votre position pour vous guider à pied, même lorsque l’application est en arrière-plan ou l’écran éteint, jusqu’à ce que vous appuyiez sur « Terminer » ou que vous arriviez. Pendant le guidage, nous ne l’enregistrons pas et ne l’envoyons pas à nos serveurs. Les cartes sont téléchargées depuis OpenStreetMap.",
+      "yes": "Commencer",
+      "no": "Pas maintenant",
+      "continue": "Continuer"
+    },
     "replace": {
       "title": "Un guidage est déjà en cours",
       "body": "Si vous lancez celui-ci, l’actuel s’arrête.",

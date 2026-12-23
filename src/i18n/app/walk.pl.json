@@ -44,6 +44,13 @@
       "no-position": "Nie możemy cię zlokalizować, może jesteś w budynku. Spróbuj na zewnątrz.",
       "failed": "Nawigacja się nie uruchomiła. Spróbuj ponownie."
     },
+    "notice": {
+      "title": "Nawigacja używa Twojej lokalizacji",
+      "body": "SiciliaHost używa Twojej lokalizacji, aby prowadzić Cię pieszo, także gdy aplikacja działa w tle lub ekran jest wyłączony, dopóki nie naciśniesz „Zakończ” lub nie dotrzesz do celu. Podczas nawigacji nie zapisujemy jej i nie wysyłamy na nasze serwery. Mapy są pobierane z OpenStreetMap.",
+      "yes": "Rozpocznij",
+      "no": "Nie teraz",
+      "continue": "Kontynuuj"
+    },
     "replace": {
       "title": "Nawigacja już trwa",
       "body": "Jeśli zaczniesz tę, obecna się zakończy.",
