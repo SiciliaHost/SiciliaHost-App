@@ -4,7 +4,6 @@
     "description": "Shore, how to get there and where to check times. Distances are as the crow flies."
   },
   "filters": {
-    "label": "Filter beaches",
     "groundTitle": "Shore",
     "transitTitle": "How you get there",
     "sabbia": "Sand",

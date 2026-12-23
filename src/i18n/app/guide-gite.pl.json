@@ -4,7 +4,6 @@
     "description": "Pół dnia lub cały dzień: czas to nasza rada, rozkłady są na stronach oficjalnych."
   },
   "filters": {
-    "label": "Filtruj wycieczki",
     "themeTitle": "Czego szukasz",
     "commitmentTitle": "Ile masz czasu",
     "any": "Wszystkie",

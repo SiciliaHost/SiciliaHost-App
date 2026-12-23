@@ -4,7 +4,6 @@
     "description": "Half a day or a full day: the time is our suggestion, transport timetables are on the official sites."
   },
   "filters": {
-    "label": "Filter trips",
     "themeTitle": "What you are after",
     "commitmentTitle": "How much time you have",
     "any": "All",

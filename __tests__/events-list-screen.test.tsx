@@ -114,6 +114,9 @@ describe('scheda Eventi', () => {
     expect(sheet().getByRole('button', { name: 'Mostra 2 eventi' })).toBeOnTheScreen();
     await userEvent.press(checkbox('Solo domani'));
     expect(sheet().getByRole('button', { name: 'Mostra 1 evento' })).toBeOnTheScreen();
+    await closeFilters();
+    expect(screen.getByRole('button', { name: /^Domani, 20:30|^Teatro di domani/ })).toBeOnTheScreen();
+    await openFilters();
     await userEvent.press(checkbox('Questo weekend'));
     expect(checkbox('Questo weekend')).toBeChecked();
     expect(checkbox('Solo domani')).not.toBeChecked();

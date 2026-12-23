@@ -4,7 +4,6 @@
     "description": "Dno, jak dojechać i gdzie sprawdzić rozkłady. Odległości są w linii prostej."
   },
   "filters": {
-    "label": "Filtruj plaże",
     "groundTitle": "Dno i brzeg",
     "transitTitle": "Jak dojechać",
     "sabbia": "Piasek",

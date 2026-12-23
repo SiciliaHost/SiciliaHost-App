@@ -4,7 +4,6 @@
     "description": "Demi-journée ou journée entière : la durée est notre conseil, les horaires sont sur les sites officiels."
   },
   "filters": {
-    "label": "Filtrer les excursions",
     "themeTitle": "Ce que vous cherchez",
     "commitmentTitle": "Le temps dont vous disposez",
     "any": "Toutes",

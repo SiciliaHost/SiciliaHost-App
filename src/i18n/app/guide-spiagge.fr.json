@@ -4,7 +4,6 @@
     "description": "Fond, comment y aller et où vérifier les horaires. Les distances sont à vol d’oiseau."
   },
   "filters": {
-    "label": "Filtrer les plages",
     "groundTitle": "Fond",
     "transitTitle": "Comment y aller",
     "sabbia": "Sable",

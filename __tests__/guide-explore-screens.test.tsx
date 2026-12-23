@@ -109,6 +109,14 @@ describe('catalogo dei luoghi: filtri nel foglio', () => {
     count(CATALOG.length);
   });
 
+  it('l’interruttore passa dall’elenco alla mappa', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    await userEvent.press(screen.getByRole('tab', { name: 'Mappa' }));
+    expect(screen.getByRole('tab', { name: 'Mappa' })).toBeSelected();
+    expect(screen.getByLabelText('Mappa dei luoghi di Palermo')).toBeOnTheScreen();
+    expect(screen.queryAllByTestId(/^place-row:/)).toHaveLength(0);
+  });
+
   it('aperta su una categoria: pillola attiva, e «Azzera» torna a tutti i luoghi', async () => {
     await render(wrap(<CatalogScreen now={TUESDAY} initialCategory="garden" />));
     expect(screen.getByRole('button', { name: 'Togli il filtro Giardini e parchi' })).toBeOnTheScreen();
