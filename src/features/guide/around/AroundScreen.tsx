@@ -22,8 +22,6 @@ import { aroundEntries, distanceText, MAX_RADIUS_M, nextRadius, RADII_M, within,
 import { OriginPanel } from './OriginPanel';
 
 export const PAGE = 20;
-/** Oltre, sulla mappa le pillole si coprono a vicenda. */
-export const MAP_PINS = 20;
 const ME = 'me';
 const KINDS: AroundKind[] = ['all', 'places', 'stories'];
 
@@ -101,7 +99,8 @@ function AroundList({ from, now: fixedNow, onCenter }: { from: Origin; now?: Dat
   }
 
   const places = visible.filter((entry) => entry.type === 'place').length;
-  const onMap = visible.slice(0, MAP_PINS);
+  // La mappa mostra le stesse voci dell'elenco: una pagina alla volta, poi si allarga.
+  const onMap = visible.slice(0, shown);
   const activeEntry = onMap.find((entry) => entry.key === active) ?? null;
   const pin = (entry: AroundEntry): MapPin => ({
     id: entry.key,
@@ -115,7 +114,7 @@ function AroundList({ from, now: fixedNow, onCenter }: { from: Origin; now?: Dat
   const open = (href: Parameters<typeof router.push>[0]) => router.push(href);
 
   const more =
-    view === 'list' && visible.length > shown ? (
+    visible.length > shown ? (
       <Button variant="secondary" label={t('more', { count: Math.min(PAGE, visible.length - shown) })} onPress={() => setShown(shown + PAGE)} testID="around-more" />
     ) : wider ? (
       <Button variant="secondary" label={t('wider', { radius: `${wider / 1000} km` })} onPress={() => setRadius(wider)} testID="around-wider" />
@@ -153,13 +152,13 @@ function AroundList({ from, now: fixedNow, onCenter }: { from: Origin; now?: Dat
           {filters.length > 0 ? <Button variant="secondary" label={catalog('filters.reset')} onPress={reset} /> : null}
         </View>
       ) : view === 'list' ? (
-        visible.slice(0, shown).map((entry) => <AroundRow key={entry.key} entry={entry} now={now} onOpenPlace={open} />)
+        onMap.map((entry) => <AroundRow key={entry.key} entry={entry} now={now} onOpenPlace={open} />)
       ) : (
         <View style={styles.group}>
           <MapView mode="pins" pins={pins} activeId={active} onPinPress={(id) => (id === ME ? null : setActive(id))} accessibilityLabel={t('map.label')} style={styles.map} />
-          {visible.length > MAP_PINS ? (
+          {visible.length > shown ? (
             <AppText variant="small" color="ombra70">
-              {t('map.limit', { count: MAP_PINS })}
+              {t('map.limit', { count: shown })}
             </AppText>
           ) : null}
           {activeEntry ? (

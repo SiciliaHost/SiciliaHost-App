@@ -5,8 +5,10 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { act, userEvent, within } from '@testing-library/react-native';
 import * as Location from 'expo-location';
 import { renderRouter, screen } from 'expo-router/testing-library';
+import { httpsCallable } from 'firebase/functions';
 import { createTranslator } from 'use-intl';
 
+import { getJson, getJsonOrNull, request } from '@/api/http';
 import { STORIES } from '@/features/walk/stories';
 import { appCatalogs } from '@/i18n/messages';
 
@@ -15,9 +17,9 @@ jest.mock('react-native-safe-area-context', () => jest.requireActual('react-nati
 jest.setTimeout(30_000);
 jest.mock('@/api/http', () => {
   const never = () => new Promise(() => undefined);
-  return { ...jest.requireActual('@/api/http'), request: never, getJson: never, getJsonOrNull: never };
+  return { ...jest.requireActual('@/api/http'), request: jest.fn(never), getJson: jest.fn(never), getJsonOrNull: jest.fn(never) };
 });
-jest.mock('firebase/functions', () => ({ getFunctions: () => ({}), httpsCallable: () => () => new Promise(() => undefined) }));
+jest.mock('firebase/functions', () => ({ getFunctions: () => ({}), httpsCallable: jest.fn(() => jest.fn(() => new Promise(() => undefined))) }));
 jest.mock('@/api/firebase', () => {
   const auth = () => ({ currentUser: null, authStateReady: async () => undefined, _getPersistenceType: () => 'LOCAL' });
   return { DEFAULT_APP_NAME: '[DEFAULT]', GUEST_HUB_APP_NAME: 'guest-hub', firebaseApp: () => ({}), functionsClient: () => ({}), accountAuth: auth, guestHubAuth: auth };
@@ -141,12 +143,15 @@ it('filtra le curiosità: si leggono lì, con fonte, e portano alla scheda del l
 
 it('mappa e «Portami qui»: la posizione non finisce in memoria salvata, log, rete o rotte', async () => {
   const logs = (['log', 'info', 'warn', 'error', 'debug'] as const).map((level) => jest.spyOn(console, level));
-  const request = jest.spyOn(globalThis, 'fetch');
+  const network = jest.spyOn(globalThis, 'fetch');
   const save = jest.spyOn(AsyncStorage, 'setItem');
   await open();
   await locate();
   await screen.findByTestId('around-count');
+  read.mockResolvedValue(response(true, 'granted'));
   await userEvent.press(screen.getByTestId('around-refresh'));
+  await screen.findByTestId('around-count');
+  expect(position).toHaveBeenCalledTimes(2);
   await userEvent.press(screen.getByRole('tab', { name: 'Map' }));
   const map = screen.getByTestId('webview');
   expect(String(map.props.source.html)).toContain('"id":"me"');
@@ -155,9 +160,20 @@ it('mappa e «Portami qui»: la posizione non finisce in memoria salvata, log, r
   await userEvent.press(screen.getByTestId(`around-take:${first}`));
   expect(screen).toHavePathname('/mappa');
 
-  const leaked = [...logs.flatMap((spy) => spy.mock.calls), ...request.mock.calls, ...save.mock.calls, (screen as unknown as { getPathnameWithParams(): string }).getPathnameWithParams(), await AsyncStorage.getAllKeys()];
+  const leaked = [...logs.flatMap((spy) => spy.mock.calls), ...network.mock.calls, ...[request, getJson, getJsonOrNull].flatMap((fn) => jest.mocked(fn).mock.calls), ...jest.mocked(httpsCallable).mock.results.flatMap((result) => (result.value as jest.Mock).mock.calls), ...save.mock.calls, (screen as unknown as { getPathnameWithParams(): string }).getPathnameWithParams(), await AsyncStorage.getAllKeys()];
   expect(JSON.stringify(leaked)).not.toMatch(SECRET);
-  for (const spy of [...logs, request, save]) spy.mockRestore();
+  for (const spy of [...logs, network, save]) spy.mockRestore();
+});
+
+it('in mappa «Mostra altri» aggiunge puntine, le stesse dell’elenco', async () => {
+  read.mockResolvedValue(response(true, 'granted'));
+  await open();
+  await screen.findByTestId('around-count');
+  await userEvent.press(screen.getByRole('tab', { name: 'Map' }));
+  const pins = () => new Set([...String(screen.getByTestId('webview').props.source.html).matchAll(/"id":"((?:place|story):[^"]+)"/g)].map((match) => match[1])).size;
+  expect(pins()).toBe(20);
+  await userEvent.press(screen.getByTestId('around-more'));
+  expect(pins()).toBe(40);
 });
 
 it.each([
