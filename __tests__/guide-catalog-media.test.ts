@@ -13,6 +13,8 @@ function checkPhoto(owner: string, photo: PlacePhoto) {
   expect(photo.license).not.toMatch(/\b(NC|ND)\b|non[- ]?commercial|no[- ]?deriv|<[a-z]/i);
   expect(photo.license.trim()).not.toBe('');
   expect(photo.author).not.toMatch(/<[a-z]/i);
+  // Il credito è un nome: niente note, contatti o frasi di servizio di Commons.
+  expect(photo.author).not.toMatch(/machine-readable|taken by|\(at\)|@|User:|uploader/i);
   if (photo.licenseKind === 'by' || photo.licenseKind === 'by-sa') {
     expect(`${owner}: ${photo.author.trim()}`).not.toBe(`${owner}: `);
     expect(photo.licenseUrl).toMatch(/^https:\/\//);

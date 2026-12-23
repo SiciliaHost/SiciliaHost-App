@@ -33,13 +33,25 @@ function thumbs(photo) {
   return { url: size(960), thumbUrl: size(500) };
 }
 
+/** Il solo nome dell'autore: Commons ci mescola note, contatti e frasi di servizio. */
+function authorName(raw) {
+  return raw
+    .replace(/^No machine-readable author provided\. (.+?)(?:~commonswiki)? assumed.*$/s, '$1')
+    .replace(/^This Photo was taken by ([^.]+)\..*$/s, '$1')
+    .replace(/^uploader was /, '')
+    .replace(/\bUser:/g, '')
+    .replace(/\s*\(talk\)/g, '')
+    .replace(/\s*\([^()]*\(at\)[^()]*(?:\(dot\)[^()]*)*\)/g, '')
+    .trim();
+}
+
 function photoRecord(photo) {
   return {
     file: photo.file,
     ...thumbs(photo),
     width: photo.width,
     height: photo.height,
-    author: photo.author,
+    author: authorName(photo.author),
     license: photo.license,
     licenseKind: photo.licenseKind,
     licenseUrl: photo.licenseUrl.replace(/^http:\/\//, 'https://'),

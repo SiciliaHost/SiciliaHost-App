@@ -9,6 +9,8 @@ export const COVERS = {
   "oratorio-san-lorenzo": "Palermo - Oratorio di San Lorenzo - 2.jpg",
   "capo-zafferano": "SoluntZafferano.jpg",
   "barcarello": "Barcarello 1.jpg",
+  "san-francesco-assisi": "San Francesco d'Assisi (Palermo)-msu-1992.jpg",
+  "focacceria-san-francesco": "Antica Focacceria San Francesco (Palermo).jpg",
 };
 
 export const GALLERY = {
