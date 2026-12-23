@@ -16,3 +16,10 @@ export { previewLines, visibleSections, hubColumns, type HubPreview } from './hu
 export { TabBarInsetProvider, useTabBarInset, useInTabs, useKeyboardVisible } from './tabbar/TabBarInset';
 export { PressableScale, type PressableScaleProps } from './PressableScale';
 export { tapHaptic, selectionHaptic } from './haptics';
+export { Sheet, type SheetProps } from './sheet/Sheet';
+export { FiltersButton, type FiltersButtonProps } from './filters/FiltersButton';
+export { ActiveFilters, type ActiveFilter, type ActiveFiltersProps } from './filters/ActiveFilters';
+export { FiltersSheet, type FiltersSheetProps } from './filters/FiltersSheet';
+export { FilterGroup, type FilterGroupProps } from './filters/FilterGroup';
+export { PhotoGallery, type PhotoGalleryProps } from './photos/PhotoGallery';
+export type { GalleryPhoto, PhotoCreditData } from './photos/types';
