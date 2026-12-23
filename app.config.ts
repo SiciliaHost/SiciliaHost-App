@@ -62,6 +62,7 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
   ],
   // L'APK di debug include il bundle JavaScript: il titolare lo prova sul telefono senza Metro.
   './plugins/withBundledDebug',
+  './plugins/withReleaseSigning',
   // Windows: senza percorsi corti la compilazione C++ supera i 260 caratteri.
   './plugins/withShortCmakePaths',
 ];
@@ -93,6 +94,8 @@ const config: ExpoConfig = {
   },
   android: {
     package: 'com.siciliahost.app',
+    // Da alzare a ogni caricamento su Play Console (un numero già usato viene rifiutato).
+    versionCode: 1,
     adaptiveIcon: { backgroundColor: CALCE, foregroundImage: './assets/images/adaptive-foreground.png' },
     predictiveBackGestureEnabled: false,
     intentFilters: [
