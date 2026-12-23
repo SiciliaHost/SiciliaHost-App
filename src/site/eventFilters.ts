@@ -1,4 +1,4 @@
-// File copiato dal sito (SiciliaHost, ref 5d265c80c123b154929700e92fc90c6b93549b29): site/src/lib/eventFilters.ts
+// File copiato dal sito (SiciliaHost, ref 7bdfba1f7e0a926d9aef31ce81ba07feb85aa751): site/src/lib/eventFilters.ts
 // NON modificare a mano: si rigenera con `npm run sync:site`.
 // site/src/lib/eventFilters.ts
 // Pure filtering logic for the public events page. All calendar-day maths is done in Europe/Rome.
@@ -28,7 +28,7 @@ const ROME_WEEKDAY = new Intl.DateTimeFormat('en-US', { weekday: 'short', timeZo
 const WEEKDAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 
 // Day arithmetic on YYYY-MM-DD strings, anchored at 12:00 UTC so DST never shifts the day.
-function addDays(day: string, n: number): string {
+export function addDays(day: string, n: number): string {
   const d = new Date(`${day}T12:00:00Z`);
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);

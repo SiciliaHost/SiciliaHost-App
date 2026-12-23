@@ -63,7 +63,44 @@
     "ticketsLink": "Bilety i informacje",
     "genericVenue": "Palermo",
     "submitPrompt": "Organizujesz wydarzenie?",
-    "submitLink": "Zgłoś je tutaj"
+    "submitLink": "Zgłoś je tutaj",
+    "featuredTitle": "Polecane",
+    "featuredPrev": "Poprzednie wydarzenia",
+    "featuredNext": "Więcej wydarzeń",
+    "dayToday": "Dziś",
+    "dayTomorrow": "Jutro",
+    "daysNav": "Dni programu",
+    "dayCount": "{count, plural, one {# wydarzenie} few {# wydarzenia} many {# wydarzeń} other {# wydarzenia}}",
+    "longTitle": "Wystawy i cykle",
+    "longIntro": "Trwają ponad tydzień, dlatego nie powtarzamy ich dzień po dniu.",
+    "longTile": "Wystawy",
+    "mapShowingDay": "Na mapie: {day}",
+    "mapDayFallback": "Wydarzenia z dnia {day} nie mają jeszcze lokalizacji: mapa pokazuje te z pozostałych dni.",
+    "ongoingLabel": "Trwają nadal:",
+    "ongoingCount": "{count} w toku",
+    "daysPrev": "Wcześniejsze dni",
+    "daysNext": "Kolejne dni",
+    "weekTitle": "W tym tygodniu",
+    "showMore": "Pokaż więcej ({count})",
+    "seeAllLong": "Zobacz wszystkie ({count})",
+    "dayPageTitle": "{date}",
+    "dayEmpty": "Brak wydarzeń w tym dniu.",
+    "dayPast": "Ten dzień już minął.",
+    "prevDay": "Poprzedni dzień",
+    "nextDay": "Następny dzień",
+    "dayAlsoOn": "Już trwają",
+    "searchButton": "Szukaj",
+    "searchTitle": "Wyniki dla „{query}”",
+    "searchAllTitle": "Wszystkie wydarzenia",
+    "pageNav": "Strony wyników",
+    "prevPage": "Poprzednie",
+    "nextPage": "Następne",
+    "pageOf": "Strona {page} z {pages}",
+    "dayMetaTitle": "Wydarzenia w Palermo, {date}",
+    "dayMetaDescription": "Koncerty, teatr, wieczory i festyny w Palermo i okolicach: program na {date}.",
+    "longMetaTitle": "Wystawy i cykle w Palermo",
+    "longMetaDescription": "Wystawy, sezony i festiwale trwające i nadchodzące w Palermo i okolicach.",
+    "searchMetaTitle": "Szukaj wydarzeń w Palermo"
   },
   "eventCard": {
     "genericVenue": "Palermo"
@@ -414,9 +451,9 @@
     "submit": "Wyślij prośbę o rezerwację",
     "submitting": "Wysyłanie…",
     "genericError": "Coś poszło nie tak. Spróbuj ponownie.",
-    "consentPrefix": "Akceptuję",
+    "consentPrefix": "Przeczytałem(-am)",
     "consentPrivacyLink": "politykę prywatności",
-    "consentMiddle": "oraz",
+    "consentMiddle": "i akceptuję",
     "consentTermsLink": "warunki rezerwacji",
     "promoToggle": "Masz kod promocyjny?",
     "datesTaken": "Niektóre wybrane noce są już zajęte: wybierz inne daty w kalendarzu.",
@@ -456,7 +493,11 @@
     "mapZoomIn": "Powiększ",
     "mapZoomOut": "Pomniejsz",
     "hostContactTitle": "Kontakt do gospodarza",
-    "hostCall": "Zadzwoń"
+    "hostCall": "Zadzwoń",
+    "saveStayTitle": "Zapisz swój pobyt",
+    "saveStayBody": "Mając konto, znajdziesz ten przewodnik w swoim profilu.",
+    "saveStayRegister": "Zarejestruj się",
+    "saveStayLogin": "Zaloguj się"
   },
   "errorBoundary": {
     "title": "Coś poszło nie tak",
@@ -493,9 +534,9 @@
     "backToLogin": "Wróć do logowania",
     "submitting": "Chwileczkę…",
     "passwordTooShort": "Hasło musi mieć co najmniej 8 znaków.",
-    "consentPrefix": "Akceptuję",
+    "consentPrefix": "Przeczytałem(-am)",
     "consentPrivacyLink": "politykę prywatności",
-    "consentMiddle": "oraz",
+    "consentMiddle": "i akceptuję",
     "consentTermsLink": "warunki rezerwacji",
     "errors": {
       "invalidCredentials": "Nieprawidłowy e-mail lub hasło.",
@@ -508,7 +549,9 @@
       "generic": "Coś poszło nie tak. Spróbuj ponownie."
     },
     "googleContinue": "Kontynuuj z Google",
-    "orDivider": "lub przez e-mail"
+    "orDivider": "lub przez e-mail",
+    "googlePrivacy": "Jeśli kontynuujesz z Google, utworzymy Twoje konto zgodnie z opisem w naszej",
+    "googlePrivacyLink": "polityce prywatności"
   },
   "profile": {
     "greeting": "Cześć, {name}",
@@ -580,75 +623,135 @@
   "legal": {
     "privacy": {
       "title": "Polityka prywatności",
-      "updated": "Ostatnia aktualizacja: listopad 2026",
-      "intro": "Niniejsza polityka opisuje, w jaki sposób SiciliaHost przetwarza dane osobowe użytkowników odwiedzających stronę siciliahost.com, wysyłających prośbę o rezerwację, zgłaszających wydarzenie lub korzystających z panelu gospodarza i aplikacji do zarządzania, zgodnie z art. 13 Rozporządzenia (UE) 2016/679 (RODO).",
+      "updated": "Ostatnia aktualizacja: grudzień 2026",
+      "intro": "Niniejsza polityka wyjaśnia, jakie dane osobowe przetwarzamy, dlaczego, jak długo i jakie prawa Ci przysługują. Dotyczy strony siciliahost.com, aplikacji SiciliaHost przeznaczonej dla gości i turystów, panelu gospodarza i aplikacji do zarządzania Cactus Host oraz telewizorów połączonych w obiektach. Stanowi informację przekazywaną na podstawie art. 13 i 14 rozporządzenia (UE) 2016/679 (RODO).",
       "sections": [
         {
+          "heading": "W skrócie",
+          "body": "• Używamy Twoich danych, aby usługa działała: rezerwacje, wiadomości, konto, Guest Hub i narzędzia dla gospodarzy.\n• Nie sprzedajemy danych, nie wyświetlamy reklam i nie profilujemy Cię. Strona i aplikacje nie zawierają narzędzi statystycznych ani narzędzi śledzenia reklamowego.\n• Możesz odwiedzać stronę i korzystać z przewodnika w aplikacji bez konta.\n• Lokalizacja jest potrzebna tylko wtedy, gdy używasz funkcji, która jej wymaga. Podczas nawigacji pieszej trasa jest obliczana na Twoim telefonie.\n• Dokumenty tożsamości zbierane na potrzeby zameldowania nie trafiają na nasze serwery.\n• Część danych jest przetwarzana w Stanach Zjednoczonych, z zabezpieczeniami opisanymi dalej.\n• Możesz zażądać dostępu do swoich danych, ich sprostowania lub usunięcia, pisząc na adres info@siciliahost.com."
+        },
+        {
           "heading": "Administrator danych",
-          "body": "Administratorem danych jest Alessandro Lo Verde, jako gospodarz bezpośrednio zarządzający obiektami prezentowanymi na tej stronie. W sprawie jakichkolwiek żądań dotyczących Twoich danych osobowych napisz na info@siciliahost.com."
+          "body": "Administratorem danych jest Alessandro Lo Verde, Via Isidoro La Lumia 7, Palermo, Włochy. Z każdym pytaniem dotyczącym Twoich danych napisz na adres info@siciliahost.com. Nie wyznaczyliśmy inspektora ochrony danych (DPO)."
         },
         {
-          "heading": "Jakie dane zbieramy i dlaczego",
-          "body": "Podczas rezerwacji pobytu zbieramy imię i nazwisko, adres e-mail oraz dane rezerwacji (daty, obiekt, kwotę), aby obsłużyć rezerwację i, gdy wymaga tego prawo, przekazać dane tożsamości gości organom bezpieczeństwa publicznego (portal Alloggiati Web). Jeśli zakładasz konto, zbieramy także preferowany język, aby dostosować komunikację. Nie zbieramy danych płatniczych: zaliczkę wpłacasz bezpośrednio gospodarzowi przelewem lub przez PayPal, poza tą stroną. Abyś mógł ją wpłacić, pokazujemy Ci dane do płatności przekazane nam przez gospodarza (właściciel rachunku, IBAN, link PayPal.me). Jeśli piszesz do gospodarza na czacie serwisu, przechowujemy wiadomości oraz podane daty i liczbę gości, aby przekazać je gospodarzowi i pokazać Ci rozmowę; gospodarz widzi Twoje imię i nazwisko, a Twój e-mail tylko przy potwierdzonej rezerwacji. Telefon i WhatsApp gospodarza widzisz tylko przy potwierdzonej rezerwacji."
+          "heading": "Kto decyduje o danych: SiciliaHost i gospodarze",
+          "body": "SiciliaHost jest administratorem danych potrzebnych do działania strony, aplikacji, kont, próśb o rezerwację i wiadomości. W przypadku obiektów zarządzanych bezpośrednio przez nas jesteśmy również administratorem danych dotyczących pobytu.\n\nPozostałe obiekty są publikowane przez niezależnych gospodarzy. Każdy gospodarz jest odrębnym administratorem danych, których używa do obsługi pobytu: przyjęcie gości, zadatek, zameldowanie, obowiązki podatkowe i zgłoszenia do organów władzy. Gdy gospodarz wprowadza lub importuje na platformę własne rezerwacje, przetwarzamy te dane w jego imieniu, aby zapewnić mu narzędzia do zarządzania."
         },
         {
-          "heading": "Podstawa prawna i okres przechowywania",
-          "body": "Przetwarzamy Twoje dane w celu wykonania umowy pobytu zawartej z nami oraz w celu wypełnienia obowiązków prawnych w zakresie bezpieczeństwa publicznego i podatków. Dane rezerwacji przechowujemy przez okres wymagany przez przepisy podatkowe i administracyjne; dane konta przechowujemy do czasu Twojej prośby o ich usunięcie."
+          "heading": "Wizyty na stronie i bezpieczeństwo",
+          "body": "Gdy otwierasz stronę lub korzystasz z aplikacji, nasze serwery i dostawcy, którzy je hostują, otrzymują dane techniczne niezbędne do nawiązania połączenia: adres IP, datę i godzinę, żądaną stronę lub funkcję, rodzaj przeglądarki lub urządzenia.\n\nAby ograniczyć nadużycia i automatyczne żądania, przekształcamy adres IP w kod (hash) i liczymy żądania. Kod ten jest zapisywany również wraz z prośbami o rezerwację i propozycjami wydarzeń. Nie zawiera adresu w postaci jawnej, ale mimo to traktujemy go jako dane osobowe.\n\nPodstawa prawna: nasz prawnie uzasadniony interes polegający na ochronie usługi, gospodarzy i użytkowników przed nadużyciami i nieprawidłowym działaniem (art. 6 ust. 1 lit. f RODO)."
         },
         {
-          "heading": "Komu przekazujemy Twoje dane",
-          "body": "Twoje dane są przetwarzane przy pomocy dostawców działających jako podmioty przetwarzające: Google Firebase (uwierzytelnianie, przechowywanie danych rezerwacji, wysyłanie powiadomień) oraz nasz dostawca poczty e-mail w zakresie e-maili potwierdzających. Imię i nazwisko, daty i kwota rezerwacji są widoczne dla gospodarza rezerwowanego obiektu, który przetwarza je w celu obsługi pobytu i zaliczki. Jeśli płacisz przez PayPal, płatność podlega polityce prywatności PayPal. Nie sprzedajemy ani nie udostępniamy Twoich danych osobom trzecim w celach komercyjnych."
+          "heading": "Konto",
+          "body": "Aby utworzyć konto, przetwarzamy imię i nazwisko, adres e-mail, hasło (zarządzane przez Firebase Authentication: my go nie widzimy) i preferowany język. Jeśli logujesz się przez Google lub, tam gdzie to dostępne, przez Apple, otrzymujemy od tych dostawców imię i nazwisko, adres e-mail, identyfikator oraz ewentualne zdjęcie profilowe. Apple może przekazać nam anonimowy adres e-mail.\n\nUżywamy tych danych, aby umożliwić Ci logowanie, zweryfikować adres e-mail oraz pokazywać Ci Twoje pobyty i wiadomości. Podstawa prawna: wykonanie usługi, o którą prosisz (art. 6 ust. 1 lit. b RODO). Konto nie jest wymagane, aby odwiedzać stronę i dokonywać rezerwacji; jest niezbędne, aby pisać do gospodarzy i odnaleźć swoje pobyty."
         },
         {
-          "heading": "Przekazywanie danych poza Unię Europejską",
-          "body": "Niektórzy dostawcy (Google Firebase) mogą przetwarzać dane również na serwerach znajdujących się poza Europejskim Obszarem Gospodarczym. W takich przypadkach przekazanie odbywa się na podstawie standardowych klauzul umownych zatwierdzonych przez Komisję Europejską lub innych zabezpieczeń równoważnych wymaganym przez RODO."
+          "heading": "Rezerwacje i zadatek",
+          "body": "Gdy wysyłasz prośbę o rezerwację, przetwarzamy imię i nazwisko, adres e-mail, język, obiekt, daty, liczbę gości, kwoty, ewentualny kod rabatowy oraz, jeśli prosisz o transfer lotniskowy, lotnisko, kierunek i godzinę. Dane te są niezbędne: bez nich nie możemy przekazać prośby.\n\nUżywamy ich, aby obsłużyć prośbę, wysyłać Ci e-mailem potwierdzenia i instrukcje oraz umożliwić gospodarzowi przyjęcie Cię. Podstawy prawne: działania przed zawarciem umowy i umowa (art. 6 ust. 1 lit. b RODO); obowiązki prawne, na przykład podatkowe (art. 6 ust. 1 lit. c); prawnie uzasadniony interes polegający na obsłudze sporów i obronie praw (art. 6 ust. 1 lit. f).\n\nStrona nie pobiera płatności i nie zbiera danych Twojej karty. Zadatek wpłaca się bezpośrednio gospodarzowi przelewem lub przez PayPal: dlatego pokazujemy Ci dane do płatności gospodarza. Jeśli korzystasz z PayPal, obowiązuje polityka prywatności tego dostawcy. Link do strony płatności jest osobisty: nie udostępniaj go."
         },
         {
-          "heading": "Twoje prawa",
-          "body": "W dowolnym momencie możesz poprosić nas o dostęp do swoich danych, ich sprostowanie, usunięcie lub ograniczenie przetwarzania, a także sprzeciwić się przetwarzaniu opartemu na naszym prawnie uzasadnionym interesie. Aby skorzystać z tych praw, napisz na info@siciliahost.com. Masz również prawo wniesienia skargi do włoskiego organu ochrony danych osobowych, Garante per la protezione dei dati personali (garanteprivacy.it)."
+          "heading": "Wiadomości do gospodarzy i pomoc",
+          "body": "Jeśli piszesz do gospodarza, przechowujemy treść wiadomości, Twoje imię i nazwisko, Twój adres e-mail, daty, liczbę gości i powiązaną rezerwację. Gospodarz czyta wiadomości i widzi Twoje imię i nazwisko; Twój adres e-mail widzi tylko przy potwierdzonej rezerwacji. Podobnie Ty widzisz telefon i WhatsApp gospodarza dopiero po potwierdzeniu. O nowej wiadomości powiadamiamy e-mailem, wraz z jej treścią, a gospodarza także powiadomieniem, które pokazuje Twoje imię i nazwisko oraz początek wiadomości.\n\nJeśli kontaktujesz się z nami w sprawie pomocy, otrzymujemy e-mailem Twoje imię i nazwisko, Twój adres oraz to, co do nas piszesz.\n\nPodstawa prawna: udzielenie odpowiedzi na Twoją prośbę i wykonanie umowy (art. 6 ust. 1 lit. b RODO). Nie umieszczaj w wiadomościach dokumentów tożsamości, danych kart ani informacji o zdrowiu."
         },
         {
-          "heading": "Bezpieczeństwo i zmiany niniejszej polityki",
-          "body": "Stosujemy odpowiednie środki techniczne i organizacyjne, aby chronić Twoje dane przed nieuprawnionym dostępem. Niniejsza polityka może być aktualizowana; data powyżej wskazuje ostatnią rewizję."
+          "heading": "Guest Hub",
+          "body": "Guest Hub to strona pobytu, którą otwiera się za pomocą osobistego kodu lub linku. Pokazuje daty, zasady, wskazówki, osobę kontaktową i wydarzenia, a przy potwierdzonej rezerwacji także adres, Wi-Fi i dane kontaktowe gospodarza. Pozostaje dostępna do 7 dni po wyjeździe. Każda osoba, która ma kod, może ją otworzyć: udostępniaj go tylko osobom, które przebywają tam z Tobą.\n\nJeśli Twoja rezerwacja pochodzi z innego portalu, gospodarz może przekazać Ci kod utworzony dla tej rezerwacji. Podstawa prawna: wykonanie umowy pobytu (art. 6 ust. 1 lit. b RODO)."
+        },
+        {
+          "heading": "Aplikacja SiciliaHost dla gości i turystów",
+          "body": "Aplikacja oferuje te same funkcje co strona (wyszukiwanie, rezerwacja, konto, wiadomości, Guest Hub, wydarzenia), a dodatkowo przewodnik po Palermo z mapami, trasami, odjazdami autobusów i pociągów oraz nawigacją pieszą.\n\nNa telefonie pozostają język, preferencje przewodnika, trasa „Twój dzień”, sesja logowania do konta i sesja Guest Hub. Jeśli usuniesz konto, język, preferencje, trasa i dostęp do Guest Hub pozostaną na telefonie, dopóki nie wyczyścisz danych aplikacji lub jej nie odinstalujesz. W systemie Android mogą być objęte kopią zapasową telefonu, jeśli jest ona włączona.\n\nAplikacja wysyła tylko powiadomienia lokalne, tworzone przez telefon podczas nawigacji. Nie korzysta z aparatu, mikrofonu, kontaktów ani zdjęć. Głos przewodnika jest generowany przez usługę głosową telefonu. Aplikacja nie zawiera narzędzi statystycznych ani narzędzi automatycznego zgłaszania błędów.\n\nMapy, zdjęcia i prognoza pogody pochodzą z usług zewnętrznych (OpenStreetMap, Wikimedia, MET Norway), które w celu ich przesłania otrzymują adres IP telefonu. Prognoza pogody jest pobierana dla Palermo, a nie dla Twojej lokalizacji."
+        },
+        {
+          "heading": "Lokalizacja",
+          "body": "Aplikacja dla gości i turystów prosi o lokalizację tylko wtedy, gdy używasz funkcji, która jej potrzebuje, i tylko „podczas używania aplikacji”. Podstawa prawna: Twoja zgoda (art. 6 ust. 1 lit. a RODO), której udzielasz przez nadanie uprawnienia w telefonie i którą możesz w każdej chwili wycofać w ustawieniach. Bez tego uprawnienia możesz korzystać z pozostałych funkcji aplikacji i ręcznie wybrać punkt początkowy dla komunikacji publicznej.\n\n• Nawigacja piesza: uruchamia się tylko wtedy, gdy włączysz ją samodzielnie, i działa również przy wygaszonym ekranie, z zawsze widocznym komunikatem, dopóki nie naciśniesz „Zakończ”, nie dotrzesz do celu lub nawigacja nie wyłączy się samoczynnie. Trasa jest obliczana na telefonie. Nie zapisujemy lokalizacji. Nawigacja nie wysyła jej na nasze serwery, z jednym wyjątkiem: jeśli celem jest przystanek, po dotarciu otwierają się odjazdy, które używają jej w sposób opisany poniżej.\n• Wokół mnie i mapa miejsca: odległości są obliczane na telefonie.\n• Mapy: aby narysować obszar wokół Ciebie, telefon pobiera obrazy z OpenStreetMap. Usługa ta może zatem poznać adres IP i obszar, który oglądasz.\n• Odjazdy autobusów i pociągów: punkt początkowy i cel są wysyłane na nasz serwer, zaokrąglone do około 10 metrów, wyłącznie w celu obliczenia odpowiedzi. Nie zapisujemy ich. Aby uzupełnić rozkłady jazdy, serwer może wysłać zapytanie do HERE Technologies, któremu przekazuje jedynie obszar o wielkości około 300 metrów i cel podróży, bez Twojego imienia i nazwiska i bez Twojego adresu IP.\n• Otwórz w Mapach Google i Jak dojechać: jeśli wybierzesz jeden z tych przycisków, cel i, w razie potrzeby, punkt początkowy zostaną przekazane do Google.\n\nStrona i aplikacja Cactus Host nie proszą o lokalizację urządzenia."
+        },
+        {
+          "heading": "Gospodarze i współpracownicy: panel i aplikacja Cactus Host",
+          "body": "Jeśli publikujesz obiekt lub nim zarządzasz, przetwarzamy dane konta, dane kontaktowe, dane do otrzymywania zadatku (posiadacz rachunku, IBAN, PayPal), informacje o obiektach i ich zdjęcia, połączone kalendarze, rezerwacje, zapasy, współpracowników wraz z ich uprawnieniami oraz akceptację warunków korzystania.\n\nPodstawa prawna: wykonanie usługi (art. 6 ust. 1 lit. b RODO). Dowód akceptacji warunków oraz oświadczenia o prawie własności importowanego ogłoszenia przechowujemy na podstawie prawnie uzasadnionego interesu polegającego na obronie praw (art. 6 ust. 1 lit. f).\n\n• Dane publiczne: opis, zdjęcia i położenie obiektu na mapie, kod CIN (włoski krajowy kod identyfikacyjny obiektu) i imię i nazwisko lub nazwa gospodarza. Dokładny adres jest pokazywany tylko osobom z potwierdzoną rezerwacją.\n• Współpracownicy: osoba zaproszona widzi adres e-mail osoby zapraszającej; właściciel widzi imiona i nazwiska oraz adresy e-mail współpracowników.\n• Finanse: kwoty, wydatki i kontakty importowane z programu Excel pozostają na telefonie właściciela i nie trafiają na nasze serwery. Mogą być objęte kopią zapasową telefonu.\n• Uprawnienia: aparat służy do odczytu dokumentów i kodów kreskowych oraz do fotografowania produktów (te zdjęcia są zapisywane na naszych serwerach); mikrofon do dyktowania poleceń asystentowi; powiadomienia do informowania Cię o prośbach, wiadomościach i przypomnieniach. Na potrzeby powiadomień przechowujemy kod urządzenia powiązany z kontem.\n• Kody kreskowe: odczytany kod jest wysyłany do Open Food Facts w celu znalezienia nazwy produktu. Nazwa jest zapisywana w katalogu wspólnym dla wszystkich gospodarzy.\n• Mapy: wyszukiwanie adresu korzysta z OpenStreetMap; na iPhonie mapy dostarcza Apple.\n• Diagnostyka: tylko Cactus Host korzysta z Firebase Crashlytics (Google), aby otrzymywać raporty o awariach, zawierające model urządzenia, wersję systemu i aplikacji oraz identyfikator instalacji. Podstawa prawna: prawnie uzasadniony interes polegający na utrzymaniu stabilności i bezpieczeństwa aplikacji (art. 6 ust. 1 lit. f)."
         },
         {
           "heading": "Zameldowanie gości (Alloggiati Web)",
-          "body": "Karty meldunkowe, w tym dane dokumentów tożsamości, oraz dane logowania do Alloggiati Web pozostają wyłącznie w telefonie gospodarza, który przeprowadza zameldowanie, i są wysyłane bezpośrednio do włoskiej Policji Państwowej. SiciliaHost ich nie otrzymuje ani nie przechowuje. Na naszym serwerze zapisujemy tylko informację, że zameldowanie dla rezerwacji zostało wysłane, z datą i liczbą gości."
+          "body": "Włoskie prawo (art. 109 T.U.L.P.S., jednolitego tekstu przepisów o bezpieczeństwie publicznym) zobowiązuje osoby udzielające zakwaterowania do przekazywania włoskiej policji państwowej (Polizia di Stato) danych osobowych zakwaterowanych osób, w tym niepełnoletnich. Podstawa prawna: obowiązek prawny (art. 6 ust. 1 lit. c RODO). Bez tych danych gospodarz nie może udzielić Ci zakwaterowania.\n\nGospodarz zbiera imię, nazwisko, płeć, datę i miejsce urodzenia, obywatelstwo oraz, w przewidzianych przypadkach, rodzaj, numer i miejsce wydania dokumentu. W aplikacji Cactus Host odczyt dokumentu odbywa się na telefonie, a zdjęcie nie jest zapisywane. Karty meldunkowe i dane logowania pozostają na telefonie osoby dokonującej zameldowania i są wysyłane bezpośrednio do portalu Alloggiati Web: SiciliaHost ich nie otrzymuje. Karty meldunkowe mogą być objęte kopią zapasową telefonu gospodarza.\n\nNa naszym serwerze pozostaje tylko informacja, że zameldowanie zostało wysłane: data, liczba gości i konto, z którego je wysłano."
         },
         {
-          "heading": "Asystent sztucznej inteligencji",
-          "body": "W panelu gospodarza i w aplikacji do zarządzania możesz korzystać z asystenta opartego na sztucznej inteligencji. Gdy z niego korzystasz, przetwarzamy wiadomości, które piszesz lub dyktujesz, oraz dane Twoich obiektów, które asystent sprawdza, aby odpowiedzieć (rezerwacje z imieniem i nazwiskiem gościa oraz datami, dostępność, zapasy), aby świadczyć żądaną usługę (art. 6 ust. 1 lit. b RODO); nie przetwarzamy dokumentów tożsamości gości, danych logowania Alloggiati, danych kontaktowych, e-maili, kwot, wydatków ani innych danych finansowych (dane finansowe pozostają wyłącznie w Twoim telefonie). Wiadomości i te dane są przekazywane dostawcy modelu sztucznej inteligencji, który działa jako nasz podmiot przetwarzający i wykorzystuje je wyłącznie do wygenerowania odpowiedzi; jeśli dostawca przetwarza dane poza Europejskim Obszarem Gospodarczym, transfer odbywa się z zachowaniem gwarancji przewidzianych w RODO (np. standardowe klauzule umowne). Głos jest przetwarzany przez usługę głosową przeglądarki lub urządzenia; do nas trafia tylko tekst. Nie ma historii: rozmowa jest usuwana po zamknięciu lub przyciskiem „Nowy czat”, a w każdym razie w ciągu 3 dni; przechowujemy tylko zagregowane liczniki użycia (liczbę wiadomości i tokenów), bez treści wiadomości, ze względów bezpieczeństwa i kontroli kosztów, oraz dowód Twojej zgody tak długo, jak jest potrzebny do jej wykazania. Zmiany w Twoich danych są wprowadzane dopiero po Twoim wyraźnym potwierdzeniu."
+          "heading": "Asystent sztucznej inteligencji i asystenci zewnętrzni",
+          "body": "Gospodarze mogą korzystać z Cactusa, asystenta opartego na sztucznej inteligencji. Aby odpowiadać, przetwarza on wiadomości pisane lub dyktowane oraz dane obiektów, do których zagląda: rezerwacje z imieniem i nazwiskiem gościa, daty i liczbę gości, dostępność, zapasy, ceny i teksty ogłoszeń. Nie otrzymuje dokumentów tożsamości, danych logowania do Alloggiati, haseł Wi-Fi, danych kontaktowych ani danych finansowych.\n\nPodstawa prawna: zapewnienie gospodarzowi funkcji, którą zdecydował się włączyć (art. 6 ust. 1 lit. b RODO); w przypadku danych gości prawnie uzasadniony interes gospodarza polegający na zarządzaniu rezerwacjami za pomocą wydajnych narzędzi (art. 6 ust. 1 lit. f). Dane są wysyłane do dostawcy modelu, którym może być Google (Vertex AI) lub Anthropic, wyłącznie w celu wygenerowania odpowiedzi. Głos jest przekształcany na tekst przez usługę przeglądarki lub telefonu, na przykład Google lub Apple: do nas trafia tylko tekst.\n\nRozmowy i propozycje wygasają po 3 dniach. Dłużej przechowujemy rejestr wykonanych zmian, który może zawierać krótkie fragmenty zmienionych tekstów, oraz liczbę wiadomości i tokenów przypadającą na konto, w celu zapewnienia bezpieczeństwa i kontroli kosztów. Asystent modyfikuje dane tylko po potwierdzeniu przez gospodarza.\n\nGospodarz może również połączyć z SiciliaHost wybranego przez siebie asystenta zewnętrznego, z dostępem tylko do odczytu. W takim przypadku wybrany dostawca otrzymuje przeglądane dane, w tym imiona i nazwiska gości oraz daty, i przetwarza je zgodnie z własną polityką prywatności. Gospodarz może cofnąć to połączenie."
         },
         {
-          "heading": "Aplikacje do zarządzania: diagnostyka, powiadomienia i zdjęcia",
-          "body": "W aplikacjach do zarządzania korzystamy z Firebase Crashlytics (Google), aby otrzymywać raporty o awariach i dane diagnostyczne potrzebne do ich naprawy (model urządzenia, wersja systemu i aplikacji, stan aplikacji w chwili błędu) wraz z identyfikatorem instalacji; podstawą prawną jest nasz prawnie uzasadniony interes w utrzymaniu stabilności i bezpieczeństwa aplikacji (art. 6 ust. 1 lit. f RODO). Aby wysyłać Ci powiadomienia push (prośby o rezerwację, wiadomości, przypomnienia), przechowujemy token urządzenia powiązany z Twoim kontem, tak długo, jak jest potrzebny do ich dostarczania lub do usunięcia konta. Zdjęcia nieruchomości przesyłane z aplikacji są zapisywane w Firebase Storage i wyświetlane w ogłoszeniach. Nie używamy narzędzi statystyk użytkowania, reklam ani SDK profilujących. Powiadomienia możesz wyłączyć w ustawieniach telefonu, a konto usunąć w aplikacji: powiązane dane są usuwane, z wyjątkiem tych, które prawo każe nam zachować."
+          "heading": "Telewizory w obiektach",
+          "body": "Niektóre obiekty mają telewizor połączony z SiciliaHost. Może on wyświetlać imię gościa, daty pobytu, Wi-Fi, zasady, wskazówki, dane kontaktowe gospodarza, wydarzenia i prognozę pogody. Kopia tych informacji pozostaje w telewizorze, aby działał również bez sieci; imię gościa jest usuwane po zakończeniu pobytu.\n\nPrzetwarzamy model i wersję telewizora, informację o obiekcie, z którym jest połączony, oraz o ostatnim połączeniu. Na potrzeby prognozy pogody telewizor wysyła do MET Norway przybliżone położenie obiektu. Podstawa prawna: wykonanie umowy pobytu (art. 6 ust. 1 lit. b RODO) oraz prawnie uzasadniony interes gospodarza polegający na udostępnianiu przydatnych informacji (art. 6 ust. 1 lit. f).\n\nAplikacje streamingowe zainstalowane w telewizorze pochodzą od innych dostawców. Przed wyjazdem wyloguj się ze swoich kont: SiciliaHost nie robi tego za Ciebie."
+        },
+        {
+          "heading": "Wydarzenia",
+          "body": "Jeśli proponujesz wydarzenie, przetwarzamy imię i nazwisko lub nazwę organizatora, adres e-mail, treść wydarzenia i plakat, aby je ocenić i opublikować. Adres e-mail nie jest publikowany. Podstawa prawna: udzielenie odpowiedzi na Twoją prośbę (art. 6 ust. 1 lit. b RODO).\n\nZbieramy ponadto informacje o wydarzeniach ze źródeł publicznych: stron instytucji, teatrów, gazet i serwisów biletowych oraz profesjonalnych profili na Instagramie. Mogą one obejmować nazwiska i nazwy artystów oraz organizatorów, nazwę profilu, treść wpisu i plakat. Oprogramowanie, także z wykorzystaniem modeli sztucznej inteligencji, wybiera, weryfikuje i streszcza te informacje; może opublikować lub wycofać wydarzenie. Podstawa prawna: prawnie uzasadniony interes polegający na informowaniu odwiedzających o wydarzeniach w okolicy (art. 6 ust. 1 lit. f).\n\nJeśli Twoje dane pojawiają się w wydarzeniu i chcesz je poprawić lub usunąć, napisz na adres info@siciliahost.com."
+        },
+        {
+          "heading": "Dane, które otrzymujemy od innych",
+          "body": "Czasami dane nie pochodzą od Ciebie:\n• z kalendarzy Airbnb i Booking.com połączonych przez gospodarza otrzymujemy daty oraz, gdy portal to wskazuje, imię i nazwisko przypisane do rezerwacji;\n• z plików rezerwacji importowanych przez gospodarza otrzymujemy imię i nazwisko, daty, liczbę dorosłych i dzieci oraz kraj;\n• od gospodarza otrzymujemy rezerwacje, które wprowadza ręcznie;\n• od osoby, która zaprasza Cię do współpracy lub przekazuje Ci obiekt, otrzymujemy Twój adres e-mail, gdy jest to potrzebne;\n• od Google lub Apple otrzymujemy dane konta, którego używasz do logowania;\n• ze źródeł publicznych otrzymujemy informacje o wydarzeniach.\n\nUżywamy tych danych wyłącznie do celów opisanych w niniejszej polityce."
+        },
+        {
+          "heading": "Komu przekazujemy dane",
+          "body": "Dane są widoczne tylko dla tych, którzy ich potrzebują:\n• gospodarz obiektu i upoważnieni przez niego współpracownicy; jeśli prosisz o transfer lotniskowy, także wykonawca tej usługi, któremu dane przekazuje gospodarz;\n• Google (Firebase i Google Cloud): logowanie, baza danych, przechowywanie plików, serwery, powiadomienia oraz, w przypadku Cactus Host, diagnostyka;\n• Cloudflare: ochrona i dystrybucja strony;\n• Resend, który korzysta z infrastruktury Amazon Web Services: wysyłanie i odbieranie e-maili;\n• Google (Vertex AI) lub Anthropic: asystent dla gospodarzy i przetwarzanie informacji o wydarzeniach;\n• Brave: wyszukiwanie publicznych źródeł o wydarzeniach;\n• HERE Technologies: rozkłady jazdy komunikacji, gdy serwer o nie prosi;\n• OpenStreetMap, Wikimedia, MET Norway, Open Food Facts i Apple: mapy, wyszukiwanie adresów, zdjęcia, prognoza pogody i produkty, w przypadkach opisanych powyżej;\n• organy władzy publicznej, gdy wymaga tego prawo.\n\nDostawcy działający na naszą rzecz przetwarzają dane zgodnie z naszymi poleceniami jako podmioty przetwarzające. Inne podmioty, takie jak OpenStreetMap, Wikimedia, PayPal, WhatsApp, Google Maps, Airbnb i Booking.com, samodzielnie decydują o sposobie przetwarzania otrzymywanych danych: zapoznaj się z ich politykami prywatności.\n\nNie sprzedajemy ani nie udostępniamy danych osobom trzecim w celach komercyjnych."
+        },
+        {
+          "heading": "Przekazywanie danych poza Europejski Obszar Gospodarczy",
+          "body": "Nasza główna baza danych znajduje się w Unii Europejskiej. Funkcje serwera, które przetwarzają żądania, oraz usługa logowania do kont znajdują się w Stanach Zjednoczonych: dane, których używasz w tych operacjach, przechodzą więc przez to państwo. Również Cloudflare, Resend, Anthropic i Brave mogą przetwarzać dane w Stanach Zjednoczonych.\n\nPrzekazywanie danych opiera się na decyzji stwierdzającej odpowiedni stopień ochrony dotyczącej Ram Ochrony Danych UE–USA (Data Privacy Framework), w przypadku dostawców, którzy do nich przystąpili (Google, Cloudflare i Resend deklarują, że do nich przystąpili), lub na standardowych klauzulach umownych Komisji Europejskiej. OpenStreetMap ma siedzibę w Zjednoczonym Królestwie, w odniesieniu do którego istnieje decyzja stwierdzająca odpowiedni stopień ochrony. Zdjęcia w przewodniku Twój telefon pobiera bezpośrednio od Wikimedia, która ma serwery w Stanach Zjednoczonych.\n\nAby otrzymać kopię zabezpieczeń lub dowiedzieć się, gdzie je znaleźć, napisz na adres info@siciliahost.com."
+        },
+        {
+          "heading": "Jak długo przechowujemy dane",
+          "body": "Niektóre dane usuwają się samoczynnie po upływie określonego czasu. W przypadku pozostałych nie ma automatycznego usuwania: przechowujemy je zgodnie z kryteriami wskazanymi poniżej. W każdej chwili możesz poprosić o ich usunięcie; usuniemy je, o ile żadne przepisy nie nakazują nam ich zachować i nie są potrzebne do obrony praw.\n\nAutomatyczne usuwanie:\n• rozmowy i propozycje asystenta: po 3 dniach; szczegóły zużycia: po 40 dniach; rejestr zmian: po 90 dniach. Techniczne usunięcie może potrwać kilka dni dłużej;\n• karty meldunkowe na telefonie gospodarza: 30 dni po wysłaniu, gdy wszystkie karty dotyczące pobytu zostały wysłane. Niewysłane karty pozostają, dopóki gospodarz ich nie wyśle lub nie usunie;\n• raporty o awariach: około 90 dni w Google.\n\nKryteria dotyczące pozostałych danych:\n• konto, dane kontaktowe i dane do płatności gospodarza: dopóki ich nie usuniesz lub nie usuniesz konta;\n• rezerwacje: przez czas wymagany obowiązkami podatkowymi i księgowymi oraz do obrony praw, zwykle 10 lat (art. 2946 Codice civile, włoskiego kodeksu cywilnego, dotyczący przedawnienia); rezerwacje wprowadzone lub zaimportowane przez gospodarza – dopóki gospodarz je przechowuje lub do usunięcia obiektu;\n• wiadomości do gospodarzy i prośby o pomoc: dopóki są potrzebne do obsługi pobytu, prośby i ewentualnych sporów;\n• kody uzyskane z adresu IP: dopóki są potrzebne do zapobiegania nadużyciom i ich wykrywania; kody zapisane wraz z rezerwacją lub propozycją wydarzenia są przechowywane tak długo jak dany dokument;\n• propozycje wydarzeń: dopóki są potrzebne do obsługi publikacji. Strony opublikowanych wydarzeń mogą pozostać w archiwum;\n• akceptacja warunków korzystania, oświadczenia dotyczące importowanych ogłoszeń i zaproszenia: przez czas trwania stosunku umownego, a następnie dopóki są potrzebne do obrony praw. Kod zaproszenia jest ważny 7 dni;\n• miesięczne zużycie asystenta, połączenia z asystentami zewnętrznymi i rejestr ich dostępu: dopóki są potrzebne do kontroli kosztów i zapewnienia bezpieczeństwa. Dostęp asystenta zewnętrznego i tak wygasa po 90 dniach nieużywania;\n• telewizor: dopóki jest połączony z obiektem i przez czas niezbędny dla bezpieczeństwa połączenia.\n\nPo usunięciu danych ich pozostałe kopie mogą przez ograniczony czas pozostawać w systemach dostawców (w przypadku Google do 180 dni)."
+        },
+        {
+          "heading": "Twoje prawa",
+          "body": "Masz prawo:\n• dowiedzieć się, czy przetwarzamy Twoje dane, i otrzymać ich kopię;\n• sprostować dane nieprawidłowe lub uzupełnić niekompletne;\n• żądać usunięcia danych lub ograniczenia przetwarzania;\n• otrzymać dostarczone nam przez Ciebie dane w formacie nadającym się do odczytu maszynowego i przesłać je innym podmiotom (przenoszenie danych);\n• w każdej chwili wycofać zgodę, bez wpływu na to, co zostało wykonane wcześniej;\n• wnieść skargę do Garante per la protezione dei dati personali, włoskiego organu nadzorczego ds. ochrony danych (https://www.garanteprivacy.it), lub do organu państwa, w którym mieszkasz lub pracujesz.\n\nNapisz na adres info@siciliahost.com: odpowiadamy bezpłatnie w ciągu miesiąca, a w skomplikowanych przypadkach termin ten można przedłużyć o kolejne dwa miesiące. Możemy poprosić Cię o potwierdzenie tożsamości. Jeśli żądanie dotyczy danych zarządzanych przez gospodarza, przekazujemy mu je i informujemy Cię, do kogo się zwrócić.\n\nMożesz samodzielnie usunąć konto z poziomu Profilu: co zostaje usunięte, a co pozostaje, wyjaśniono na stronie https://siciliahost.com/pl/elimina-account."
+        },
+        {
+          "heading": "Prawo do sprzeciwu",
+          "body": "Z przyczyn związanych z Twoją szczególną sytuacją możesz w każdej chwili wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie: bezpieczeństwo i limity przeciwdziałające nadużyciom, diagnostyka Cactus Host, wydarzenia zbierane ze źródeł publicznych, przechowywanie dowodów. Napisz na adres info@siciliahost.com. Przestaniemy przetwarzać te dane, chyba że istnieją nadrzędne prawnie uzasadnione podstawy lub konieczność obrony praw."
+        },
+        {
+          "heading": "Osoby niepełnoletnie",
+          "body": "Rezerwacje i konta są przeznaczone dla osób pełnoletnich. W przypadku osób niepełnoletnich przebywających z Tobą otrzymujemy co najwyżej ich liczbę; dane osobowe wymagane do zameldowania zbiera gospodarz i nie trafiają one na nasze serwery. Z przewodnika w aplikacji można korzystać bez konta. Jeśli uważasz, że osoba niepełnoletnia przesłała nam dane, napisz do nas, a je usuniemy."
+        },
+        {
+          "heading": "Zautomatyzowane decyzje i reklama",
+          "body": "Nie podejmujemy decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, które wywoływałyby wobec Ciebie skutki prawne lub w podobny sposób istotnie na Ciebie wpływały, i nie tworzymy profili. Niektóre kontrole są automatyczne: zbyt wiele żądań w krótkim czasie zostaje tymczasowo zablokowanych, a rezerwacja bez zadatku wygasa. Jeśli uważasz, że doszło do błędu, napisz do nas.\n\nNie wysyłamy reklam i nie używamy danych w celach marketingowych."
+        },
+        {
+          "heading": "Bezpieczeństwo i zmiany niniejszej polityki",
+          "body": "Połączenia są szyfrowane, dostęp do danych jest ograniczony zależnie od roli, a najbardziej wrażliwe informacje związane z zameldowaniem nie przechodzą przez nasze serwery. Żaden system nie jest wolny od ryzyka: jeśli naruszenie ochrony danych powoduje dla Ciebie wysokie ryzyko, zawiadamiamy Cię zgodnie z wymogami prawa.\n\nGdy aktualizujemy niniejszą politykę, zmieniamy datę na górze. O istotnych zmianach informujemy Cię na stronie, w aplikacji lub e-mailem, zanim zaczną obowiązywać."
         }
       ]
     },
     "cookie": {
       "title": "Polityka plików cookie",
-      "updated": "Ostatnia aktualizacja: listopad 2026",
-      "intro": "Ta strona wykorzystuje wyłącznie techniczne pliki cookie oraz równoważną pamięć lokalną przeglądarki niezbędną do prawidłowego działania platformy. Nie stosujemy plików cookie do profilowania, reklamowych ani zewnętrznych narzędzi śledzenia statystyk.",
+      "updated": "Ostatnia aktualizacja: grudzień 2026",
+      "intro": "Strona siciliahost.com używa wyłącznie technicznych plików cookie i narzędzi przechowywania danych ściśle niezbędnych do jej działania. Nie używa plików cookie profilujących, reklamowych ani statystycznych. Ta strona uzupełnia politykę prywatności.",
       "sections": [
         {
-          "heading": "Czym są pliki cookie",
-          "body": "Pliki cookie to małe pliki, które strony internetowe zapisują na Twoim urządzeniu, aby zapamiętać informacje między kolejnymi wizytami, takie jak Twoje preferencje."
+          "heading": "Czym są pliki cookie i pamięć lokalna",
+          "body": "Pliki cookie to małe pliki, które strona internetowa zapisuje w przeglądarce. Pamięć lokalna to obszar przeglądarki, w którym strona może przechowywać informacje na Twoim urządzeniu. Do obu mają zastosowanie te same zasady."
         },
         {
-          "heading": "Techniczne pliki cookie, których używamy",
-          "body": "Używamy pliku cookie, aby zapamiętać wybrany przez Ciebie język oraz, jeśli zakładasz konto, technicznego pliku cookie niezbędnego do utrzymania sesji logowania. Te pliki cookie są niezbędne do działania strony i nie wymagają zgody."
+          "heading": "Co zapisujemy w Twojej przeglądarce",
+          "body": "• NEXT_LOCALE (plik cookie): zapamiętuje język strony. Jest tworzony przy pierwszej wizycie i działa przez 1 rok.\n• sh.locale (pamięć lokalna): zapamiętuje wybrany przez Ciebie język. Pozostaje, dopóki nie usuniesz danych strony.\n• siciliahost.pendingStay (pamięć lokalna): przechowuje kod Guest Hub, dopóki nie połączysz go ze swoim kontem. Jest ważny 30 dni.\n• sh.host.property (pamięć sesji): zapamiętuje obiekt wybrany w panelu gospodarza. Działa do zamknięcia karty przeglądarki.\n• firebaseLocalStorageDb (pamięć przeglądarki): utrzymuje zalogowanie do Twojego konta lub do Guest Hub. Dane logowania pozostają, dopóki się nie wylogujesz lub nie usuniesz danych strony.\n• firebase-heartbeat-database (pamięć przeglądarki): techniczne dane o wersji używane przez usługę logowania Google Firebase. Pozostają, dopóki nie usuniesz danych strony."
         },
         {
-          "heading": "Usługi stron trzecich",
-          "body": "Aby pokazać obszar, w którym znajduje się obiekt, korzystamy z map OpenStreetMap, które podlegają własnej polityce (osmfoundation.org/wiki/Privacy_Policy). Ta strona nie obsługuje płatności: jeśli wpłacasz zaliczkę przez PayPal, robisz to na stronie PayPal, z jej własnymi plikami cookie i polityką prywatności."
+          "heading": "Dlaczego nie widzisz baneru",
+          "body": "Narzędzia te służą wyłącznie do świadczenia usługi, o którą prosisz. Dlatego prawo (art. 122 włoskiego Codice privacy, czyli kodeksu ochrony danych osobowych) nie wymaga zgody, lecz jedynie niniejszej informacji. Jeśli w przyszłości będziemy używać narzędzi statystycznych lub marketingowych, najpierw poprosimy o Twoją zgodę."
         },
         {
-          "heading": "Pliki cookie profilujące lub marketingowe",
-          "body": "Ta strona nie wykorzystuje plików cookie profilujących ani marketingowych, ani własnych, ani stron trzecich."
+          "heading": "Usługi podmiotów trzecich",
+          "body": "• Cloudflare chroni i dystrybuuje stronę. W przypadku podejrzanego ruchu może użyć technicznego pliku cookie bezpieczeństwa, aby odróżnić ludzi od programów automatycznych.\n• Google: jeśli wybierzesz logowanie przez Google, otworzy się okno tego dostawcy, z jego plikami cookie i jego polityką prywatności.\n• OpenStreetMap: mapy są ładowane z serwerów tej usługi, które otrzymują adres IP i informację o wyświetlanym obszarze (https://osmfoundation.org/wiki/Privacy_Policy).\n• Linki zewnętrzne, takie jak PayPal, WhatsApp i Google Maps: po ich otwarciu obowiązują zasady tych serwisów."
+        },
+        {
+          "heading": "Aplikacje",
+          "body": "Aplikacje nie używają własnych plików cookie. Informacje zapisywane na telefonie opisano w polityce prywatności."
         },
         {
           "heading": "Jak zarządzać plikami cookie",
-          "body": "W każdej chwili możesz usunąć lub zablokować pliki cookie w ustawieniach przeglądarki; pamiętaj, że wyłączenie technicznych plików cookie może uniemożliwić logowanie do konta."
+          "body": "Możesz usunąć lub zablokować pliki cookie i dane stron w ustawieniach przeglądarki. Jeśli zablokujesz techniczne, logowanie do konta i wybór języka mogą nie działać."
         }
       ]
     },
@@ -693,31 +796,32 @@
     },
     "deleteAccount": {
       "title": "Usuń swoje konto",
-      "updated": "Ostatnia aktualizacja: listopad 2026",
-      "intro": "Ta strona wyjaśnia, jak usunąć konto SiciliaHost (strona i aplikacja Cactus Host) oraz co dzieje się z Twoimi danymi.",
+      "updated": "Ostatnia aktualizacja: grudzień 2026",
+      "intro": "Ta strona wyjaśnia, jak usunąć Twoje konto SiciliaHost, ważne dla strony, aplikacji SiciliaHost i aplikacji Cactus Host, oraz co dzieje się z Twoimi danymi.",
       "sections": [
         {
           "heading": "Jak samodzielnie usunąć konto",
-          "body": "Zaloguj się na siciliahost.com lub w aplikacji, otwórz swój Profil i wybierz „Usuń konto”, a następnie potwierdź. Usunięcie jest natychmiastowe i nieodwracalne."
+          "body": "Zaloguj się na stronie siciliahost.com lub w aplikacji, otwórz swój Profil, wybierz „Usuń moje konto” i potwierdź. Operacja jest natychmiastowa i nie można jej cofnąć. Jeśli korzystasz z Cactus Host i logujesz się za pomocą adresu e-mail i hasła, usuń konto na stronie."
         },
         {
           "heading": "Jeśli nie możesz się zalogować",
-          "body": "Napisz na info@siciliahost.com z adresu e-mail użytego przy rejestracji, wpisując „Usunięcie konta”: odpowiemy i usuniemy konto w ciągu 30 dni."
+          "body": "Napisz na adres info@siciliahost.com z adresu e-mail użytego przy rejestracji, wpisując „Usunięcie konta”: odpowiemy Ci i usuniemy konto w ciągu 30 dni."
         },
         {
-          "heading": "Jakie dane zostaną usunięte",
-          "body": "Usuwamy konto logowania, profil, dane kontaktowe i płatnicze podane jako gospodarz, Twoje preferencje i zgody oraz Twoje imię z list współpracowników nieruchomości. Tokeny powiadomień powiązane z kontem są usuwane."
+          "heading": "Które dane są usuwane",
+          "body": "Usuwane są konto logowania, profil, dane kontaktowe i dane do płatności wprowadzone jako gospodarz, zgoda dotycząca asystenta, powiązania między kontem a pobytami, kod powiadomień zapisany w profilu oraz Twoja obecność wśród współpracowników obiektów."
         },
         {
-          "heading": "Jakie dane możemy zachować",
-          "body": "Dokonane już rezerwacje oraz dane, które prawo każe nam przechowywać (np. do celów podatkowych i bezpieczeństwa publicznego), są przechowywane przez wymagany prawem okres, a potem usuwane."
+          "heading": "Które dane możemy zachować",
+          "body": "Zgodnie z kryteriami wskazanymi w polityce prywatności pozostają rezerwacje, wiadomości wymieniane z gospodarzami, zaproponowane wydarzenia, akceptacja warunków korzystania, oświadczenia dotyczące importowanych ogłoszeń, zaproszenia i rejestry asystenta. Jeśli chcesz, abyśmy rozważyli usunięcie również tych danych, napisz na adres info@siciliahost.com: zachowamy tylko to, czego wymaga prawo lub co służy obronie praw.\n\nNa telefonie mogą pozostać język, preferencje i dostęp do Guest Hub: aby je usunąć, wyczyść dane aplikacji lub ją odinstaluj."
         },
         {
-          "heading": "Jeśli jesteś właścicielem nieruchomości",
-          "body": "Przed usunięciem konta musisz usunąć (lub przekazać) swoje nieruchomości w aplikacji lub panelu gospodarza: dopóki jakąś posiadasz, usunięcie jest odrzucane, aby żadne ogłoszenie ani rezerwacja nie pozostały bez odpowiedzialnego gospodarza."
+          "heading": "Jeśli jesteś właścicielem obiektu",
+          "body": "Przed usunięciem konta musisz usunąć swoje obiekty lub przekazać je innej osobie w aplikacji albo w panelu gospodarza: dopóki posiadasz choć jeden, usunięcie konta jest odrzucane, aby ogłoszenia i rezerwacje nie pozostały bez osoby odpowiedzialnej."
         }
       ]
-    }
+    },
+    "contents": "Na tej stronie"
   },
   "submitEvent": {
     "pageTitle": "Zgłoś wydarzenie",

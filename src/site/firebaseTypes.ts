@@ -1,4 +1,4 @@
-// File copiato dal sito (SiciliaHost, ref 5d265c80c123b154929700e92fc90c6b93549b29): site/src/lib/firebase.ts (solo i tipi)
+// File copiato dal sito (SiciliaHost, ref 7bdfba1f7e0a926d9aef31ce81ba07feb85aa751): site/src/lib/firebase.ts (solo i tipi)
 // NON modificare a mano: si rigenera con `npm run sync:site`.
 
 import type { MultilingualText } from './types';
@@ -98,6 +98,8 @@ export interface MyBooking {
   status: 'pending_payment' | 'awaiting_confirmation' | 'confirmed' | 'conflict' | 'cancelled';
   // Only for a confirmed booking.
   guestHubCode?: string;
+  // Soggiorno importato da Airbnb/Booking: niente messaggio all'host legato alla prenotazione.
+  imported?: boolean;
 }
 
 // --- Messaggistica interna ospite ↔ host (2026-11-03) ---

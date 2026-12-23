@@ -1,4 +1,4 @@
-// File copiato dal sito (SiciliaHost, ref 5d265c80c123b154929700e92fc90c6b93549b29): site/src/lib/services.ts
+// File copiato dal sito (SiciliaHost, ref 7bdfba1f7e0a926d9aef31ce81ba07feb85aa751): site/src/lib/services.ts
 // NON modificare a mano: si rigenera con `npm run sync:site`.
 import { SERVICE_CATEGORIES } from './types';
 import type { PublicService } from './api';

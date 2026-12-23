@@ -1,7 +1,7 @@
 {
   "note": "Cartella generata da tools/sync-from-site.mjs: file copiati dal sito. Non modificare a mano.",
   "ref": "origin/master",
-  "sha": "5d265c80c123b154929700e92fc90c6b93549b29",
+  "sha": "7bdfba1f7e0a926d9aef31ce81ba07feb85aa751",
   "excludedNamespaces": [
     "host",
     "seo"

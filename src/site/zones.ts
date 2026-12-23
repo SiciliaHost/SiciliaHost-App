@@ -1,4 +1,4 @@
-// File copiato dal sito (SiciliaHost, ref 5d265c80c123b154929700e92fc90c6b93549b29): site/src/lib/zones.ts
+// File copiato dal sito (SiciliaHost, ref 7bdfba1f7e0a926d9aef31ce81ba07feb85aa751): site/src/lib/zones.ts
 // NON modificare a mano: si rigenera con `npm run sync:site`.
 // Zone landing pages (/{locale}/case-vacanza/{slug}), built from the zones of the published houses.
 // Hosts write a zone as "Palermo — Kalsa" (city, then district) or just "Mondello": every prefix

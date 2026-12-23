@@ -63,7 +63,44 @@
     "ticketsLink": "Tickets & info",
     "genericVenue": "Palermo",
     "submitPrompt": "Organising an event?",
-    "submitLink": "Submit it here"
+    "submitLink": "Submit it here",
+    "featuredTitle": "Featured",
+    "featuredPrev": "Previous events",
+    "featuredNext": "More events",
+    "dayToday": "Today",
+    "dayTomorrow": "Tomorrow",
+    "daysNav": "Programme days",
+    "dayCount": "{count, plural, one {# event} other {# events}}",
+    "longTitle": "Exhibitions and seasons",
+    "longIntro": "They run for more than a week, so we don't repeat them day by day.",
+    "longTile": "Exhibitions",
+    "mapShowingDay": "On the map: {day}",
+    "mapDayFallback": "The events of {day} have no position yet: the map shows those of the other days.",
+    "ongoingLabel": "Still on:",
+    "ongoingCount": "{count} still on",
+    "daysPrev": "Earlier days",
+    "daysNext": "Later days",
+    "weekTitle": "This week",
+    "showMore": "Show more ({count})",
+    "seeAllLong": "See all ({count})",
+    "dayPageTitle": "{date}",
+    "dayEmpty": "No events on this day.",
+    "dayPast": "This day has already gone by.",
+    "prevDay": "Previous day",
+    "nextDay": "Next day",
+    "dayAlsoOn": "Already on",
+    "searchButton": "Search",
+    "searchTitle": "Results for “{query}”",
+    "searchAllTitle": "All events",
+    "pageNav": "Result pages",
+    "prevPage": "Previous",
+    "nextPage": "Next",
+    "pageOf": "Page {page} of {pages}",
+    "dayMetaTitle": "Events in Palermo, {date}",
+    "dayMetaDescription": "Concerts, theatre, nights out and festivals in Palermo and its province: the programme for {date}.",
+    "longMetaTitle": "Exhibitions and seasons in Palermo",
+    "longMetaDescription": "Exhibitions, seasons and festivals running now and coming up in Palermo and its province.",
+    "searchMetaTitle": "Search events in Palermo"
   },
   "eventCard": {
     "genericVenue": "Palermo"
@@ -414,9 +451,9 @@
     "submit": "Request to book",
     "submitting": "Sending…",
     "genericError": "Something went wrong. Please try again.",
-    "consentPrefix": "I accept the",
+    "consentPrefix": "I have read the",
     "consentPrivacyLink": "privacy policy",
-    "consentMiddle": "and the",
+    "consentMiddle": "and accept the",
     "consentTermsLink": "booking terms",
     "promoToggle": "Have a promo code?",
     "datesTaken": "Some of the nights you chose are already taken: pick other dates from the calendar.",
@@ -456,7 +493,11 @@
     "mapZoomIn": "Zoom in",
     "mapZoomOut": "Zoom out",
     "hostContactTitle": "Host's contacts",
-    "hostCall": "Call"
+    "hostCall": "Call",
+    "saveStayTitle": "Save your stay",
+    "saveStayBody": "With an account you will find this guide in your profile.",
+    "saveStayRegister": "Register",
+    "saveStayLogin": "Sign in"
   },
   "errorBoundary": {
     "title": "Something went wrong",
@@ -493,9 +534,9 @@
     "backToLogin": "Back to sign in",
     "submitting": "One moment…",
     "passwordTooShort": "The password must be at least 8 characters.",
-    "consentPrefix": "I accept the",
+    "consentPrefix": "I have read the",
     "consentPrivacyLink": "privacy policy",
-    "consentMiddle": "and the",
+    "consentMiddle": "and accept the",
     "consentTermsLink": "booking terms",
     "errors": {
       "invalidCredentials": "Incorrect email or password.",
@@ -508,7 +549,9 @@
       "generic": "Something went wrong. Please try again."
     },
     "googleContinue": "Continue with Google",
-    "orDivider": "or with your email"
+    "orDivider": "or with your email",
+    "googlePrivacy": "If you continue with Google, we create your account as described in our",
+    "googlePrivacyLink": "privacy policy"
   },
   "profile": {
     "greeting": "Hello, {name}",
@@ -580,75 +623,135 @@
   "legal": {
     "privacy": {
       "title": "Privacy Policy",
-      "updated": "Last updated: November 2026",
-      "intro": "This privacy notice explains how SiciliaHost processes the personal data of users who visit siciliahost.com, send a booking request, submit an event or use the host panel and management apps, in accordance with Article 13 of Regulation (EU) 2016/679 (GDPR).",
+      "updated": "Last updated: December 2026",
+      "intro": "This policy explains what personal data we process, why, for how long and what rights you have. It applies to the website siciliahost.com, to the SiciliaHost app for guests and tourists, to the host panel and the Cactus Host management app, and to the TVs connected in the properties. It is provided under Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).",
       "sections": [
         {
+          "heading": "In brief",
+          "body": "• We use your data to run the service: bookings, messages, accounts, the Guest Hub and tools for hosts.\n• We do not sell data, we do not carry out advertising and we do not profile you. The website and the apps do not contain analytics tools or advertising tracking tools.\n• You can visit the website and use the guide in the app without an account.\n• Your location is needed only when you use a feature that requires it. During walking navigation, the route is calculated on your phone.\n• Identity documents collected for check-in do not reach our servers.\n• Some of the data is processed in the United States, with the safeguards described below.\n• You can request access to, rectification or erasure of your data by writing to info@siciliahost.com."
+        },
+        {
           "heading": "Data controller",
-          "body": "The data controller is Alessandro Lo Verde, as the host who directly manages the properties advertised on this site. For any request about your personal data, write to info@siciliahost.com."
+          "body": "The data controller is Alessandro Lo Verde, Via Isidoro La Lumia 7, Palermo, Italy. For any question about your data, write to info@siciliahost.com. We have not appointed a data protection officer (DPO)."
         },
         {
-          "heading": "What data we collect and why",
-          "body": "When you book a stay we collect your name, email and booking details (dates, property, amount) to manage the booking and, where required by law, to report guest identity data to public-security authorities (the Alloggiati Web portal). If you create an account we also collect your preferred language, to personalise communications. We do not collect payment data: you pay the deposit directly to the host by bank transfer or PayPal, outside this site. To let you pay it we show you the payment details the host has given us (account holder, IBAN, PayPal.me link). If you write to a host with the site's chat we keep the messages and the dates and guests you give, to deliver them to the host and show you the conversation; the host sees your name and, only with a confirmed booking, your email. You see the host's phone and WhatsApp only with a confirmed booking."
+          "heading": "Who decides about the data: SiciliaHost and the hosts",
+          "body": "SiciliaHost is the controller of the data needed to run the website, the apps, accounts, booking requests and messages. For the properties managed directly by us, we are also the controller of the data relating to the stay.\n\nThe other properties are published by independent hosts. Each host is an independent controller of the data they use to manage the stay: welcoming guests, the deposit, check-in, tax obligations and reports to the authorities. When a host enters or imports their own bookings into the platform, we process that data on their behalf, in order to provide them with the management tools."
         },
         {
-          "heading": "Legal basis and retention",
-          "body": "We process your data to perform the stay contract you enter into with us and to comply with public-security and tax obligations. We keep booking data for as long as tax and administrative rules require; account data is kept until you ask us to delete it."
+          "heading": "Website visits and security",
+          "body": "When you open the website or use the apps, our servers and the providers that host them receive the technical data needed for the connection: IP address, date and time, page or function requested, type of browser or device.\n\nTo limit abuse and automated requests, we turn the IP address into a code (hash) and count the requests. This code is also saved with booking requests and event submissions. It does not contain the address in plain text, but we nevertheless treat it as personal data.\n\nLegal basis: our legitimate interests in protecting the service, hosts and users against abuse and malfunctions (Art. 6(1)(f) GDPR)."
         },
         {
-          "heading": "Who we share your data with",
-          "body": "Your data is processed with the help of providers acting as data processors: Google Firebase (authentication, storing booking data, sending notifications) and our email provider for confirmation emails. Your name, dates and booking amount are visible to the host of the property you book, who processes them to manage the stay and the deposit. If you pay with PayPal, the payment is subject to PayPal's privacy notice. We do not sell or share your data with third parties for commercial purposes."
+          "heading": "Account",
+          "body": "To create an account we process your name, email address, password (managed by Firebase Authentication: we do not see it) and preferred language. If you sign in with Google or, where available, with Apple, we receive from them your name, email address, an identifier and your profile photo, if any. Apple may provide us with an anonymous email address.\n\nWe use this data to sign you in, verify your email address, and show you your stays and messages. Legal basis: performance of the service you request (Art. 6(1)(b) GDPR). An account is optional for visiting the website and for booking; it is required to write to hosts and to find your stays again."
         },
         {
-          "heading": "Transfers outside the European Union",
-          "body": "Some providers (Google Firebase) may process data on servers located outside the European Economic Area. In those cases the transfer relies on the European Commission's standard contractual clauses or other safeguards equivalent to those required by the GDPR."
+          "heading": "Bookings and deposit",
+          "body": "When you send a booking request we process your name, email address, language, the property, dates, number of guests, amounts, any discount code and, if you request the shuttle, the airport, direction and time. This data is necessary: without it we cannot forward the request.\n\nWe use it to handle the request, send you confirmations and instructions by email and enable the host to welcome you. Legal bases: pre-contractual measures and contract (Art. 6(1)(b) GDPR); legal obligations, for example tax obligations (Art. 6(1)(c)); legitimate interests in handling disputes and defending a legal claim (Art. 6(1)(f)).\n\nThe website does not collect payments and does not collect your card details. The deposit is paid directly to the host by bank transfer or PayPal: for this reason we show you the host's payment details. If you use PayPal, its privacy policy applies. The link to the payment page is personal: do not share it."
         },
         {
-          "heading": "Your rights",
-          "body": "You can ask us at any time to access, correct, delete or restrict the processing of your data, and you can object to processing based on our legitimate interest. To exercise these rights, write to info@siciliahost.com. You also have the right to lodge a complaint with the Italian data protection authority, the Garante per la protezione dei dati personali (garanteprivacy.it)."
+          "heading": "Messages with hosts and support",
+          "body": "If you write to a host, we keep the text of the messages, your name, your email address, the dates, the number of guests and the related booking. The host reads the messages and your name; they see your email address only where there is a confirmed booking. In the same way, you see the host's telephone number and WhatsApp only after confirmation. We give notice of a new message by email, including its text, and we also notify the host with a notification showing your name and the beginning of the message.\n\nIf you contact us for support, we receive by email your name, your address and what you write to us.\n\nLegal basis: responding to your request and performing the contract (Art. 6(1)(b) GDPR). Do not include identity documents, card details or health information in messages."
         },
         {
-          "heading": "Security and changes to this notice",
-          "body": "We take appropriate technical and organisational measures to protect your data from unauthorised access. This notice may be updated; the date above shows the latest revision."
+          "heading": "Guest Hub",
+          "body": "The Guest Hub is the page for your stay, which is opened with a code or a personal link. It shows dates, rules, tips, the contact person and events and, where the booking is confirmed, the address, Wi-Fi and the host's contact details. It remains accessible for up to 7 days after departure. Anyone who has the code can open it: share it only with those staying with you.\n\nIf you booked through another platform, the host can give you a code created for your booking. Legal basis: performance of the contract for your stay (Art. 6(1)(b) GDPR)."
+        },
+        {
+          "heading": "SiciliaHost app for guests and tourists",
+          "body": "The app offers the same features as the website (search, booking, account, messages, Guest Hub, events) and in addition a guide to Palermo with maps, routes, bus and train departures and walking navigation.\n\nThe following remain on your phone: your language, your guide preferences, the route from “Your day”, your account sign-in session and your Guest Hub session. If you delete your account, the language, preferences, route and Guest Hub access remain on the phone until you clear the app's data or uninstall it. On Android they may be included in your phone's backup, if you have turned it on.\n\nThe app sends only local notifications, created by the phone during navigation. It does not use the camera, the microphone, your contacts or your photos. The guidance voice is generated by the phone's speech service. The app does not contain analytics tools or automatic error reporting tools.\n\nMaps, photos and weather come from external services (OpenStreetMap, Wikimedia, MET Norway) which, in order to send them, receive the phone's IP address. The weather is requested for Palermo, not for your location."
+        },
+        {
+          "heading": "Location",
+          "body": "The app for guests and tourists asks for your location only when you use a feature that needs it, and only “while using the app”. Legal basis: your consent (Art. 6(1)(a) GDPR), which you give through your phone's permission and can withdraw at any time in the settings. Without permission you can use the rest of the app and choose the starting point for public transport manually.\n\n• Walking navigation: it starts only when you start it and continues even with the screen off, with a notice that is always visible, until you press “End”, you arrive or the guidance closes by itself. The route is calculated on the phone. We do not save your location. The guidance does not send it to our servers, with one exception: if your destination is a stop, the departures open when you arrive and use it as described below.\n• Around me and the map of a place: distances are calculated on the phone.\n• Maps: to draw the area around you, the phone requests the images from OpenStreetMap. The service can therefore learn your IP address and the area you are looking at.\n• Bus and train departures: the starting point and destination are sent to our server, rounded to about 10 metres, solely to calculate the response. We do not save them. To complete the timetables, the server may query HERE Technologies, to which it discloses only an area of about 300 metres and the destination, without your name and without your IP address.\n• Open in Google Maps and How to get there: if you choose one of these buttons, the destination and, where needed, the starting point are passed to Google.\n\nThe website and the Cactus Host app do not ask for the device's location."
+        },
+        {
+          "heading": "Hosts and collaborators: host panel and Cactus Host app",
+          "body": "If you publish or manage a property, we process your account data, contact details, the details for receiving the deposit (account holder, IBAN, PayPal), the information and photos of the properties, linked calendars, bookings, supplies, collaborators with their permissions and your acceptance of the terms of use.\n\nLegal basis: performance of the service (Art. 6(1)(b) GDPR). We keep proof of acceptance of the terms and of the declaration of ownership of an imported listing on the basis of our legitimate interests in defending a legal claim (Art. 6(1)(f)).\n\n• Public data: description, photos and location of the property on the map, the CIN code (Italian national identification code for accommodation) and the host's name. The exact address is shown only to those with a confirmed booking.\n• Collaborators: the person invited sees the email address of the person who invites them; the owner sees the name and email address of collaborators.\n• Finances: amounts, expenses and contacts imported from Excel remain on the owner's phone and do not reach our servers. They may be included in the phone's backup.\n• Permissions: the camera is used to read documents and barcodes and to photograph products (these photos are saved on our servers); the microphone to dictate to the assistant; notifications to alert you to requests, messages and reminders. For notifications we keep a device code linked to the account.\n• Barcodes: the code read is sent to Open Food Facts to find the product name. The name is saved in a catalogue shared by all hosts.\n• Maps: address search uses OpenStreetMap; on iPhone the maps are provided by Apple.\n• Diagnostics: only Cactus Host uses Firebase Crashlytics (Google) to receive crash reports, with the device model, the system and app versions and an installation identifier. Legal basis: legitimate interests in keeping the app stable and secure (Art. 6(1)(f))."
         },
         {
           "heading": "Guest check-in (Alloggiati Web)",
-          "body": "Check-in forms, including identity document data, and the Alloggiati Web credentials stay only on the phone of the host who performs the check-in and are sent directly to the Italian State Police. SiciliaHost does not receive or keep them. Our server only records that a booking's check-in was sent, with the date and the number of guests."
+          "body": "Italian law (Art. 109 of the T.U.L.P.S., the consolidated public security act) requires anyone providing accommodation to report to the State Police the identification details of the persons accommodated, including minors. Legal basis: legal obligation (Art. 6(1)(c) GDPR). Without this data the host cannot accommodate you.\n\nThe host collects first name, surname, sex, date and place of birth, citizenship and, where required, the type, number and place of issue of the identity document. With Cactus Host the document is read on the phone and the photo is not saved. The check-in records and credentials remain on the phone of the person carrying out the check-in and are sent directly to the Alloggiati Web portal (the State Police service for reporting guests): SiciliaHost does not receive them. The check-in records may be included in the backup of the host's phone.\n\nOnly an indication that the check-in has been sent remains on our server: date, number of guests and the account that sent it."
         },
         {
-          "heading": "Artificial intelligence assistant",
-          "body": "In the host panel and in the management app you can use an assistant based on artificial intelligence. When you use it we process the messages you write or dictate and the data of your homes that the assistant looks up in order to answer (bookings with the guest's name and dates, availability, supplies), to provide the service you requested (art. 6.1.b GDPR); guests' identity documents, Alloggiati credentials, contact details, emails, amounts, expenses and other financial data are not processed (financial data stays only on your phone). The messages and this data are sent to the provider of the artificial intelligence model, which acts as our data processor and uses them only to produce the answer; if the provider processes data outside the European Economic Area, the transfer takes place with the safeguards required by the GDPR (for example standard contractual clauses). Voice is processed by the voice service of your browser or device; only the text reaches us. There is no history: the conversation is deleted when you close it or press “New chat” and in any case within 3 days; we keep only aggregated usage counters (number of messages and tokens), without the content of the messages, for security and cost control, and the record of your consent for as long as it is needed to prove it. Changes to your data are made only after your explicit confirmation."
+          "heading": "Artificial intelligence assistant and external assistants",
+          "body": "Hosts can use Cactus, an assistant based on artificial intelligence. In order to reply, it processes written or dictated messages and the property data it consults: bookings with the guest's name, dates and number of guests, availability, supplies, prices and listing texts. It does not receive identity documents, Alloggiati credentials, Wi-Fi passwords, contact details or financial data.\n\nLegal basis: providing the host with the feature they have chosen to activate (Art. 6(1)(b) GDPR); for guest data, the host's legitimate interests in managing bookings with efficient tools (Art. 6(1)(f)). The data is sent to the model provider, which may be Google (Vertex AI) or Anthropic, solely to generate the reply. Voice is transcribed by the browser's or the phone's service, for example that of Google or Apple: we receive only the text.\n\nConversations and proposals expire after 3 days. We keep for longer a log of the changes carried out, which may contain short extracts of the texts changed, and the number of messages and tokens per account, for security and cost control. The assistant changes data only after the host's confirmation.\n\nA host may also connect to SiciliaHost an external assistant of their choice, with read-only access. In this case the chosen provider receives the data consulted, including guest names and dates, and processes it in accordance with its own privacy policy. The host can revoke the connection."
         },
         {
-          "heading": "Management apps: diagnostics, notifications and photos",
-          "body": "In the management apps we use Firebase Crashlytics (Google) to receive crash reports and the diagnostic data needed to fix them (device model, system and app version, app state at the time of the error), together with an installation identifier; the legal basis is our legitimate interest in keeping the app stable and secure (Art. 6(1)(f) GDPR). To send you push notifications (booking requests, messages, reminders) we keep a device token linked to your account, for as long as it is needed to deliver them or until you delete your account. The photos of your properties that you upload from the app are stored on Firebase Storage and shown in listings. We do not use usage analytics, advertising or profiling SDKs. You can turn notifications off in your phone settings and delete your account from the app: linked data is erased, except what the law requires us to keep."
+          "heading": "TVs in the properties",
+          "body": "Some properties have a TV connected to SiciliaHost. It may show the guest's first name, the dates of the stay, the Wi-Fi, the rules, tips, the host's contact details, events and the weather. A copy of this information remains on the TV so that it also works without a network connection; the guest's name is removed when the stay ends.\n\nWe process the model and version of the TV, the property it is connected to and the last connection. For the weather, the TV sends the approximate location of the property to MET Norway. Legal basis: performance of the contract for your stay (Art. 6(1)(b) GDPR) and the host's legitimate interests in offering useful information (Art. 6(1)(f)).\n\nThe streaming apps installed on the TV belong to other providers. Before you leave, sign out of your accounts: SiciliaHost does not do this for you."
+        },
+        {
+          "heading": "Events",
+          "body": "If you submit an event, we process the organiser's name, email address, the event content and the poster, in order to assess and publish it. The email address is not published. Legal basis: responding to your request (Art. 6(1)(b) GDPR).\n\nWe also collect information about events from public sources: websites of public bodies, theatres, newspapers and ticket offices, and professional Instagram profiles. It may include names of artists and organisers, the profile name, the post text and the poster. Software, including with artificial intelligence models, selects, verifies and summarises this information; it may publish or withdraw an event. Legal basis: legitimate interests in informing visitors about local events (Art. 6(1)(f)).\n\nIf you appear in an event and wish to correct or remove your data, write to info@siciliahost.com."
+        },
+        {
+          "heading": "Data we receive from others",
+          "body": "Sometimes the data does not come from you:\n• from the Airbnb and Booking.com calendars linked by a host we receive the dates and, where the platform indicates it, the name associated with the booking;\n• from the booking files that a host imports we receive name, dates, number of adults and children and country;\n• from the host we receive the bookings that they enter manually;\n• from whoever invites you to collaborate or transfers a property to you we receive your email address, when needed;\n• from Google or Apple we receive the data of the account you use to sign in;\n• from public sources we receive information about events.\n\nWe use this data only for the purposes described in this policy."
+        },
+        {
+          "heading": "Who we disclose data to",
+          "body": "The data is visible only to those who need it:\n• the host of the property and the collaborators they have authorised; if you request the shuttle, also whoever provides the service, to whom the host discloses the data;\n• Google (Firebase and Google Cloud): sign-in, database, storage, servers, notifications and, for Cactus Host, diagnostics;\n• Cloudflare: protection and distribution of the website;\n• Resend, which uses the Amazon Web Services infrastructure: sending and receiving emails;\n• Google (Vertex AI) or Anthropic: assistant for hosts and processing of information about events;\n• Brave: searching public sources about events;\n• HERE Technologies: public transport timetables, when the server requests them;\n• OpenStreetMap, Wikimedia, MET Norway, Open Food Facts and Apple: maps, address search, photos, weather and products, in the cases described above;\n• public authorities, when required by law.\n\nThe providers that work for us process the data according to our instructions, as processors. Others, such as OpenStreetMap, Wikimedia, PayPal, WhatsApp, Google Maps, Airbnb and Booking.com, decide independently how to process the data they receive: please consult their privacy policies.\n\nWe do not sell or transfer data to third parties for commercial purposes."
+        },
+        {
+          "heading": "Transfers outside the European Economic Area",
+          "body": "Our main database is in the European Union. The server functions that process requests and the account sign-in service are located in the United States: the data you use in these operations therefore passes through there. Cloudflare, Resend, Anthropic and Brave may also process data in the United States.\n\nTransfers are based on the adequacy decision relating to the EU-US Data Privacy Framework, for the providers that participate in it (Google, Cloudflare and Resend state that they participate), or on the European Commission's standard contractual clauses. OpenStreetMap is based in the United Kingdom, for which an adequacy decision exists. The photos in the guide are requested by your phone directly from Wikimedia, which has servers in the United States.\n\nTo obtain a copy of the safeguards or to find out where to find them, write to info@siciliahost.com."
+        },
+        {
+          "heading": "How long we keep data",
+          "body": "Some data is deleted automatically after a fixed period. For the rest there is no automatic deletion: we keep it according to the criteria set out below. You can request its deletion at any time; we carry it out if no law requires us to keep the data and it is not needed to defend a legal claim.\n\nAutomatic deletion:\n• assistant conversations and proposals: after 3 days; usage details: after 40 days; log of changes: after 90 days. Technical deletion may take a few days longer;\n• check-in records on the host's phone: 30 days after sending, once all the check-in records for the stay have been sent. Those not sent remain until the host sends or deletes them;\n• crash reports: about 90 days at Google.\n\nCriteria for other data:\n• the host's account, contact details and payment details: until you delete them or delete the account;\n• bookings: for the time required by tax and accounting obligations and for the defence of a legal claim, as a rule 10 years (Art. 2946 of the codice civile, the Italian Civil Code); those entered or imported by a host, for as long as the host keeps them or until the host deletes the property;\n• messages with hosts and support requests: for as long as they are needed to manage the stay, the request and any disputes;\n• codes derived from the IP address: for as long as they are needed to prevent and detect abuse; those saved with a booking or an event submission follow the retention period of that document;\n• event submissions: for as long as they are needed to manage publication. The pages of published events may remain in the archive;\n• acceptance of the terms of use, declarations about imported listings and invitations: for the duration of the relationship and thereafter for as long as they are needed to defend a legal claim. An invitation code is valid for 7 days;\n• the assistant's monthly usage, connections to external assistants and the log of their access: for as long as they are needed for cost control and security. An external assistant's access in any case expires after 90 days without use;\n• TV: for as long as it is connected to the property and for the time necessary for the security of the connection.\n\nAfter deletion, residual copies may remain in providers' systems for a limited period (up to 180 days for Google)."
+        },
+        {
+          "heading": "Your rights",
+          "body": "You have the right to:\n• know whether we process your data and obtain a copy of it;\n• rectify inaccurate or incomplete data;\n• request erasure or restriction of processing;\n• receive the data you have provided to us in a machine-readable format and transmit it to others (portability);\n• withdraw consent at any time, without affecting what was done before;\n• lodge a complaint with the Garante per la protezione dei dati personali, the Italian supervisory authority for data protection (https://www.garanteprivacy.it), or with the supervisory authority of the country where you live or work.\n\nWrite to info@siciliahost.com: we respond free of charge within one month, which may be extended by a further two in complex cases. We may ask you to confirm your identity. If the request concerns data managed by a host, we forward it to them and tell you whom to contact.\n\nYou can delete your account yourself from your Profile: what is deleted and what remains is explained at https://siciliahost.com/en/elimina-account."
+        },
+        {
+          "heading": "Right to object",
+          "body": "You may object at any time, on grounds relating to your particular situation, to processing based on legitimate interests: security and anti-abuse limits, Cactus Host diagnostics, events collected from public sources, retention of evidence. Write to info@siciliahost.com. We will stop processing that data, unless there are overriding legitimate grounds or a need to defend a legal claim."
+        },
+        {
+          "heading": "Minors",
+          "body": "Bookings and accounts are intended for adults. For minors staying with you, we receive at most their number; the identification details required for check-in are collected by the host and do not reach our servers. The guide in the app can be used without an account. If you believe that a minor has sent us data, write to us and we will delete it."
+        },
+        {
+          "heading": "Automated decisions and advertising",
+          "body": "We do not take decisions based solely on automated processing which produce legal effects concerning you or similarly significantly affect you, and we do not create profiles. Some checks are automatic: too many requests in a short time are temporarily blocked and a booking without a deposit expires. If you think there is an error, write to us.\n\nWe do not send advertising and we do not use data for marketing purposes."
+        },
+        {
+          "heading": "Security and changes to this policy",
+          "body": "Connections are encrypted, access to data is limited according to role and the most sensitive check-in information does not pass through our servers. No system is free from risk: if a data breach entails a high risk for you, we will inform you as required by law.\n\nWhen we update this policy we change the date at the top. For significant changes we will notify you on the website, in the app or by email before they take effect."
         }
       ]
     },
     "cookie": {
       "title": "Cookie Policy",
-      "updated": "Last updated: November 2026",
-      "intro": "This website only uses technical cookies and equivalent local browser storage strictly necessary for the platform to function. We do not use profiling cookies, advertising cookies, or third-party analytics trackers.",
+      "updated": "Last updated: December 2026",
+      "intro": "The website siciliahost.com uses only technical cookies and storage tools that are strictly necessary for it to work. It does not use profiling, advertising or analytics cookies. This page supplements the privacy policy.",
       "sections": [
         {
-          "heading": "What cookies are",
-          "body": "Cookies are small files that websites save on your device to remember information between visits, such as your preferences."
+          "heading": "What cookies and local storage are",
+          "body": "Cookies are small files that a website saves in the browser. Local storage is a space in the browser where the website can keep information on your device. The same rules apply to both."
         },
         {
-          "heading": "Technical cookies we use",
-          "body": "We use a cookie to remember the language you chose and, if you create an account, a technical cookie needed to keep your sign-in session. These cookies are essential for the site to work and do not require consent."
+          "heading": "What we save in your browser",
+          "body": "• NEXT_LOCALE (cookie): remembers the website language. It is created on the first visit and lasts 1 year.\n• sh.locale (local storage): remembers the language you have chosen. It remains until you clear the website data.\n• siciliahost.pendingStay (local storage): keeps the Guest Hub code until you link it to your account. It is valid for 30 days.\n• sh.host.property (session storage): remembers the property selected in the host panel. It lasts until the tab is closed.\n• firebaseLocalStorageDb (browser storage): keeps you signed in to your account or to the Guest Hub. The sign-in data remains until you sign out or clear the website data.\n• firebase-heartbeat-database (browser storage): technical version data used by the Google Firebase sign-in service. It remains until you clear the website data."
+        },
+        {
+          "heading": "Why you do not see a banner",
+          "body": "These tools serve only to provide the service you request. For this reason the law (Art. 122 of the Codice privacy, the Italian Privacy Code) does not require consent, but only this notice. If in future we use analytics or marketing tools, we will ask for your consent first."
         },
         {
           "heading": "Third-party services",
-          "body": "To show the area where a property is located we use OpenStreetMap maps, subject to their own notice (osmfoundation.org/wiki/Privacy_Policy). This site does not handle payments: if you pay the deposit with PayPal, you do so on PayPal's site, with its own cookies and privacy notice."
+          "body": "• Cloudflare protects and distributes the website. In the event of suspicious traffic it may use a technical security cookie to distinguish people from automated programs.\n• Google: if you choose to sign in with Google, a Google window opens, with its own cookies and privacy policy.\n• OpenStreetMap: maps are loaded from its servers, which receive the IP address and the area displayed (https://osmfoundation.org/wiki/Privacy_Policy).\n• External links, such as PayPal, WhatsApp and Google Maps: when you open them, the rules of those websites apply."
         },
         {
-          "heading": "Profiling or marketing cookies",
-          "body": "This site does not use profiling or marketing cookies, whether our own or from third parties."
+          "heading": "Apps",
+          "body": "The apps do not use their own cookies. The information saved on the phone is described in the privacy policy."
         },
         {
           "heading": "How to manage cookies",
-          "body": "You can delete or block cookies at any time in your browser settings; note that disabling technical cookies may stop you from signing in to your account."
+          "body": "You can delete or block cookies and website data in your browser settings. If you block the technical ones, signing in to your account and choosing the language might not work."
         }
       ]
     },
@@ -693,31 +796,32 @@
     },
     "deleteAccount": {
       "title": "Delete your account",
-      "updated": "Last updated: November 2026",
-      "intro": "This page explains how to delete your SiciliaHost account (website and Cactus Host app) and what happens to your data.",
+      "updated": "Last updated: December 2026",
+      "intro": "This page explains how to delete your SiciliaHost account, which is valid for the website, the SiciliaHost app and the Cactus Host app, and what happens to your data.",
       "sections": [
         {
           "heading": "How to delete your account yourself",
-          "body": "Sign in on siciliahost.com or in the app, open your Profile and choose “Delete account”, then confirm. The deletion is immediate and cannot be undone."
+          "body": "Sign in to the website siciliahost.com or to the app, open your Profile, choose “Delete my account” and confirm. The operation is immediate and cannot be undone. If you use Cactus Host and sign in with email and password, delete your account from the website."
         },
         {
           "heading": "If you cannot sign in",
-          "body": "Write to info@siciliahost.com from the email address you registered with, stating “Account deletion”: we will reply and delete the account within 30 days."
+          "body": "Write to info@siciliahost.com from the email address you registered with, stating “Account deletion”: we will reply to you and delete the account within 30 days."
         },
         {
-          "heading": "Which data is erased",
-          "body": "Your sign-in account, profile, the contact and payment details you entered as a host, your preferences and consents, and your name from the properties' collaborator lists are erased. Notification tokens linked to the account are removed."
+          "heading": "What data is deleted",
+          "body": "The following are deleted: the sign-in account, the profile, the contact and payment details entered as a host, the consent to the assistant, the links between the account and stays, the notification code saved in the profile and your presence among the collaborators of properties."
         },
         {
-          "heading": "Which data we may keep",
-          "body": "Bookings already made and data we are legally required to keep (for example for tax and public-security purposes) are retained for the period required by law and then erased."
+          "heading": "What data we may keep",
+          "body": "According to the criteria set out in the privacy policy, the following remain: bookings, messages exchanged with hosts, submitted events, acceptance of the terms of use, declarations about imported listings, invitations and the assistant's logs. If you would like us to consider deleting this data too, write to info@siciliahost.com: we will keep only what the law requires or what is needed to defend a legal claim.\n\nLanguage, preferences and Guest Hub access may remain on the phone: to remove them, clear the app's data or uninstall it."
         },
         {
           "heading": "If you own a property",
-          "body": "Before deleting your account you must delete (or transfer) your properties from the app or the host panel: while you own one, deletion is refused so that no listing or booking is left without a responsible host."
+          "body": "Before deleting your account you must delete or transfer your properties from the app or the host panel: as long as you own one, deletion is refused so that listings and bookings are not left with no one responsible for them."
         }
       ]
-    }
+    },
+    "contents": "On this page"
   },
   "submitEvent": {
     "pageTitle": "Submit an event",

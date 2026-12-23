@@ -58,7 +58,7 @@ const button = (name: string | RegExp) => screen.getByRole('button', { name });
 const press = (name: string | RegExp) => userEvent.press(button(name));
 const submitButton = () => screen.queryByRole('button', { name: 'Richiedi la prenotazione' });
 const type = (label: string, value: string) => fireEvent.changeText(screen.getByLabelText(label), value);
-const acceptTerms = () => userEvent.press(screen.getByRole('checkbox', { name: /Accetto/ }));
+const acceptTerms = () => userEvent.press(screen.getByRole('checkbox', { name: /Ho letto l'informativa privacy e accetto le condizioni/ }));
 
 async function fillDetails() {
   await type('Nome e cognome', 'Ada Prova');
