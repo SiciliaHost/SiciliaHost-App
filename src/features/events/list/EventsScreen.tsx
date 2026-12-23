@@ -147,7 +147,9 @@ export function EventsScreen() {
   const controls = (
     <View style={styles.controls}>
       <View style={styles.toolbar}>
-        <FiltersButton testID="events-filters" count={filterCount} onPress={openFilters} />
+        <View>
+          <FiltersButton testID="events-filters" count={filterCount} onPress={openFilters} />
+        </View>
         <Segmented
           accessibilityLabel={t('viewToggle')}
           value={view}

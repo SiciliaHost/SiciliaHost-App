@@ -4,6 +4,7 @@ import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
+import { Segmented } from '@/features/explore/components/Controls';
 import { useLanguage } from '@/i18n';
 import { colors, spacing } from '@/theme';
 import { ActiveFilters, AppText, Button, FilterGroup, FiltersButton, FiltersSheet, Input, MapView, type ActiveFilter, type MapPin } from '@/ui';
@@ -90,19 +91,18 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
           testID="catalog-search"
         />
         <View style={styles.toolbar}>
-          <FiltersButton testID="catalog-filters" count={activeFilters.length} onPress={() => setSheetOpen(true)} />
-          <View style={styles.viewSwitch}>
-            <FilterChips
-              testID="catalog-view"
-              accessibilityLabel={t('view.label')}
-              value={view}
-              onChange={setView}
-              options={[
-                { id: 'list', label: t('view.list') },
-                { id: 'map', label: t('view.map') },
-              ]}
-            />
+          <View>
+            <FiltersButton testID="catalog-filters" count={activeFilters.length} onPress={() => setSheetOpen(true)} />
           </View>
+          <Segmented
+            accessibilityLabel={t('view.label')}
+            value={view}
+            onChange={setView}
+            options={[
+              { key: 'list', label: t('view.list') },
+              { key: 'map', label: t('view.map') },
+            ]}
+          />
         </View>
         <ActiveFilters items={activeFilters} onReset={reset} testID="catalog-active-filters" />
         <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite" testID="catalog-count">
@@ -185,7 +185,6 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
 const styles = StyleSheet.create({
   links: { gap: spacing.sm },
   toolbar: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
-  viewSwitch: { flexShrink: 1, minWidth: 180 },
   list: { gap: spacing.md },
   map: { gap: spacing.md },
   mapFrame: { aspectRatio: 1 },
