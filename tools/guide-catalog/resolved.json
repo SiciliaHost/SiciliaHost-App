@@ -2774,5 +2774,430 @@
       "checkedAt": "2026-12-09"
     },
     "photoRejected": []
+  },
+  "barcarello": {
+    "id": "barcarello",
+    "qid": "Q2276096",
+    "label": "Sferracavallo",
+    "description": "unità di primo livello di Palermo",
+    "wikipedia": "https://it.wikipedia.org/wiki/Sferracavallo",
+    "wikidata": "https://www.wikidata.org/wiki/Q2276096",
+    "coordinates": {
+      "lat": 38.19944,
+      "lng": 13.27889
+    },
+    "inception": "+1976-12-21T00:00:00Z",
+    "officialUrl": null,
+    "extract": "Sferracavallo (Sferracavaḍḍu in siciliano) è una frazione di Palermo, inserita nella VII circoscrizione.\nUna buona parte del territorio rientra nella riserva naturale orientata Capo Gallo, mentre il tratto di mare che bagna la borgata fa parte dell'area naturale marina protetta Capo Gallo - Isola delle Femmine, sancita dal decreto ministeriale del 24 luglio 2002.",
+    "commonsCategory": "Sferracavallo",
+    "p18": [
+      "File:Sferracavallo (41117610721).jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Sferracavallo (41117610721).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/500px-Sferracavallo_%2841117610721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sferracavallo_%2841117610721%29.jpg/960px-Sferracavallo_%2841117610721%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4428,
+      "height": 2952,
+      "author": "Jorge Franganillo from Barcelona, Spain",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sferracavallo_(41117610721).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "isola-delle-femmine": {
+    "id": "isola-delle-femmine",
+    "qid": "Q489865",
+    "label": "Isola delle Femmine",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Isola_delle_Femmine",
+    "wikidata": "https://www.wikidata.org/wiki/Q489865",
+    "coordinates": {
+      "lat": 38.2,
+      "lng": 13.25
+    },
+    "inception": null,
+    "officialUrl": "https://www.comune.isoladellefemmine.pa.it/",
+    "extract": "Isola delle Femmine (Ìsula in siciliano) è un comune italiano di 6 975 abitanti della città metropolitana di Palermo in Sicilia.",
+    "commonsCategory": "Isola delle Femmine",
+    "p18": [
+      "File:IsolaDelleFemmine.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "IsolaDelleFemmine.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/IsolaDelleFemmine.jpg/500px-IsolaDelleFemmine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/IsolaDelleFemmine.jpg/960px-IsolaDelleFemmine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4000,
+      "height": 3000,
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsolaDelleFemmine.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "capo-zafferano": {
+    "id": "capo-zafferano",
+    "qid": "Q1034749",
+    "label": "Capo Zafferano",
+    "description": "",
+    "wikipedia": "https://it.wikipedia.org/wiki/Capo_Zafferano",
+    "wikidata": "https://www.wikidata.org/wiki/Q1034749",
+    "coordinates": {
+      "lat": 38.11267,
+      "lng": 13.53772
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Capo Zafferano è un piccolo promontorio che si protende nel Mar Tirreno, appartenente al territorio di Santa Flavia nella città metropolitana di Palermo. Da esso, procedendo verso occidente, inizia il Golfo di Palermo sul quale si affaccia la Conca d'Oro.",
+    "commonsCategory": "Capo Zafferano",
+    "p18": [],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Vues de Sicile et de Malte - btv1b8432865m (37 of 93).jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Vues_de_Sicile_et_de_Malte_-_btv1b8432865m_%2837_of_93%29.jpg/500px-Vues_de_Sicile_et_de_Malte_-_btv1b8432865m_%2837_of_93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Vues_de_Sicile_et_de_Malte_-_btv1b8432865m_%2837_of_93%29.jpg/960px-Vues_de_Sicile_et_de_Malte_-_btv1b8432865m_%2837_of_93%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5360,
+      "height": 4104,
+      "author": "Sommer, Giorgio (1834-1914). Photographe Agius, Horatio (1840 ?-1910). Photographe Incorpora, Giuseppe (1834-1914). Photographe Rive, Robert (1817-1868). Photographe Bruno, Giuseppe (1836-1904 ; photographe). Photographe Tagliarini fratelli. Photographe",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vues_de_Sicile_et_de_Malte_-_btv1b8432865m_(37_of_93).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "cefalu": {
+    "id": "cefalu",
+    "qid": "Q235163",
+    "label": "Cefalù",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Cefal%C3%B9",
+    "wikidata": "https://www.wikidata.org/wiki/Q235163",
+    "coordinates": {
+      "lat": 38.03948,
+      "lng": 14.02206
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Cefalù (Čifalù in siciliano) è un comune italiano di 13 756 abitanti della città metropolitana di Palermo in Sicilia.\nÈ situato sulla costa siciliana settentrionale ai piedi di un promontorio roccioso. Nota meta turistica, la cittadina è uno dei maggiori centri balneari di tutta la regione ed è inclusa nel parco regionale delle Madonie.",
+    "commonsCategory": "Cefalù",
+    "p18": [
+      "File:Cefalu View 0832.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Cefalu View 0832.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cefalu_View_0832.jpg/500px-Cefalu_View_0832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cefalu_View_0832.jpg/960px-Cefalu_View_0832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5464,
+      "height": 3640,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefalu_View_0832.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "zingaro": {
+    "id": "zingaro",
+    "qid": "Q1435077",
+    "label": "Riserva naturale orientata dello Zingaro",
+    "description": "riserva regionale in provincia di Trapani",
+    "wikipedia": "https://it.wikipedia.org/wiki/Riserva_naturale_orientata_dello_Zingaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q1435077",
+    "coordinates": {
+      "lat": 38.10424,
+      "lng": 12.79083
+    },
+    "inception": "+1981-05-06T00:00:00Z",
+    "officialUrl": null,
+    "extract": "La riserva naturale orientata dello Zingaro è un'area naturale protetta situata a ovest del golfo di Castellammare nei comuni di Castellammare del Golfo e San Vito Lo Capo, in provincia di Trapani.\nIstituita nel 1981, è gestita dall'Azienda Foreste Demaniali della Regione Siciliana.",
+    "commonsCategory": "Zingaro reserve",
+    "p18": [
+      "File:Zingaro Sicilia 2005-09-30-1.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Zingaro Sicilia 2005-09-30-1.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zingaro_Sicilia_2005-09-30-1.jpg/500px-Zingaro_Sicilia_2005-09-30-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zingaro_Sicilia_2005-09-30-1.jpg/960px-Zingaro_Sicilia_2005-09-30-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2592,
+      "height": 1944,
+      "author": "User:StefanC",
+      "license": "CC BY-SA 2.5",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zingaro_Sicilia_2005-09-30-1.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "san-vito-lo-capo": {
+    "id": "san-vito-lo-capo",
+    "qid": "Q481890",
+    "label": "San Vito Lo Capo",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/San_Vito_Lo_Capo",
+    "wikidata": "https://www.wikidata.org/wiki/Q481890",
+    "coordinates": {
+      "lat": 38.16667,
+      "lng": 12.75
+    },
+    "inception": "+1859-00-00T00:00:00Z",
+    "officialUrl": "https://www.comune.sanvitolocapo.tp.it/",
+    "extract": "San Vito Lo Capo (Santu Vitu in siciliano) è un comune italiano di 4 859 abitanti del libero consorzio comunale di Trapani, in Sicilia.\nLocalità balneare, sorge all'estremità ovest del golfo di Castellammare delimitandone l'inizio della vasta insenatura che da Capo San Vito si apre fino a Capo Rama. È molto diffusa anche l'arrampicata.",
+    "commonsCategory": "San Vito Lo Capo",
+    "p18": [
+      "File:San Vito Lo Capo (TP).jpg",
+      "File:San Vito Lo Capo view.jpg",
+      "File:San Vito lo Capo (9523620874).jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "San Vito Lo Capo view.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/San_Vito_Lo_Capo_view.jpg/500px-San_Vito_Lo_Capo_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/San_Vito_Lo_Capo_view.jpg/960px-San_Vito_Lo_Capo_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2534,
+      "height": 1100,
+      "author": "Mateusz Giełczyński",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_view.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": [
+      "File:San Vito Lo Capo (TP).jpg [CC BY 2.0]"
+    ]
+  },
+  "monreale": {
+    "id": "monreale",
+    "qid": "Q207448",
+    "label": "Monreale",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Monreale",
+    "wikidata": "https://www.wikidata.org/wiki/Q207448",
+    "coordinates": {
+      "lat": 38.08167,
+      "lng": 13.28889
+    },
+    "inception": null,
+    "officialUrl": "https://www.comune.monreale.pa.it/",
+    "extract": "Monreale (in siciliano Muṛṛiàli) è un comune italiano di 38 859 abitanti della città metropolitana di Palermo, in Sicilia.\nFa parte dell'area metropolitana di Palermo; con il capoluogo forma un unico agglomerato urbano. Il territorio circonda interamente quelli di San Giuseppe Jato e San Cipirello, tra loro confinanti, e quasi del tutto Camporeale; un'enclave più piccola è invece Ficuzza, frazione di Corleone.",
+    "commonsCategory": "Monreale",
+    "p18": [
+      "File:Sicilia Monreale1 tango7174.jpg",
+      "File:MonrealeCathedral-pjt1.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Sicilia Monreale1 tango7174.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sicilia_Monreale1_tango7174.jpg/500px-Sicilia_Monreale1_tango7174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sicilia_Monreale1_tango7174.jpg/960px-Sicilia_Monreale1_tango7174.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2200,
+      "height": 600,
+      "author": "Tango7174",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sicilia_Monreale1_tango7174.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "bagheria": {
+    "id": "bagheria",
+    "qid": "Q27000",
+    "label": "Bagheria",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Bagheria",
+    "wikidata": "https://www.wikidata.org/wiki/Q27000",
+    "coordinates": {
+      "lat": 38.08333,
+      "lng": 13.5
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Bagherìa (Ba[g]arìa in siciliano) è un comune italiano di 53 075 abitanti della città metropolitana di Palermo in Sicilia.\nDetta anche «Città delle ville», dopo Palermo è il comune più popoloso della città metropolitana. Comprende la frazione marinara di Aspra.",
+    "commonsCategory": "Bagheria",
+    "p18": [
+      "File:Barques de pêche sur la plage d' Aspra (1).jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Barques de pêche sur la plage d' Aspra (1).jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg/500px-Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg/960px-Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 5467,
+      "height": 3590,
+      "author": "Jpbazard Jean-Pierre Bazard",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_(1).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "corleone": {
+    "id": "corleone",
+    "qid": "Q485724",
+    "label": "Corleone",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Corleone",
+    "wikidata": "https://www.wikidata.org/wiki/Q485724",
+    "coordinates": {
+      "lat": 37.81667,
+      "lng": 13.3
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Corleone (/korleˈoːne/; Cunigghiuni in siciliano) è un comune italiano di 10 095 abitanti della città metropolitana di Palermo in Sicilia.",
+    "commonsCategory": "Corleone",
+    "p18": [
+      "File:Corleone.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Corleone, Palermo, Sicily, Italy - panoramio (4).jpg",
+      "source": "category",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg/500px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg/960px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 4900,
+      "height": 2756,
+      "author": "trolvag",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corleone,_Palermo,_Sicily,_Italy_-_panoramio_(4).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": [
+      "File:Corleone.jpg [CC BY-SA 3.0]"
+    ]
+  },
+  "erice": {
+    "id": "erice",
+    "qid": "Q192917",
+    "label": "Erice",
+    "description": "comune italiano",
+    "wikipedia": "https://it.wikipedia.org/wiki/Erice",
+    "wikidata": "https://www.wikidata.org/wiki/Q192917",
+    "coordinates": {
+      "lat": 38.0375,
+      "lng": 12.5875
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Erice (dal 1167 al 1934 Monte San Giuliano) è un comune italiano di 25 585 abitanti del libero consorzio comunale di Trapani, in Sicilia.\nNel centro cittadino, posto sulla vetta dell'omonimo monte, è residente solo un'esigua percentuale di abitanti, mentre la maggior parte della popolazione si concentra a valle, nell'abitato di Casa Santa, contiguo alla città di Trapani.\nIl nome di Erice deriva da Eryx, un personaggio mitologico, figlio di Afrodite e di Bute, ucciso da Eracle.",
+    "commonsCategory": "Erice",
+    "p18": [
+      "File:Erice.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Erice.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Erice.jpg/500px-Erice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Erice.jpg/960px-Erice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 2496,
+      "height": 1664,
+      "author": "b.roveran",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erice.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "segesta": {
+    "id": "segesta",
+    "qid": "Q692847",
+    "label": "Segesta",
+    "description": "città della Sicilia antica e sito archeologico nel comune italiano di Calatafimi Segesta (TP)",
+    "wikipedia": "https://it.wikipedia.org/wiki/Segesta",
+    "wikidata": "https://www.wikidata.org/wiki/Q692847",
+    "coordinates": {
+      "lat": 37.91591,
+      "lng": 12.86359
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Segesta (in greco antico Ἕγεστα?) fu un'antica città elima situata nella parte nord-occidentale della Sicilia. La vecchia città sorge sul Monte Barbaro, nel territorio comunale di Calatafimi Segesta, nel libero consorzio comunale di Trapani, a pochi chilometri da Alcamo e da Castellammare del Golfo.\nCustodisce, all'interno del parco archeologico, un tempio in stile dorico e un teatro di età ellenistica, in parte scavato nella roccia della collina.",
+    "commonsCategory": "Segesta",
+    "p18": [
+      "File:Segesta, Tempio greco.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Segesta, Tempio greco.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Segesta%2C_Tempio_greco.jpg/500px-Segesta%2C_Tempio_greco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Segesta%2C_Tempio_greco.jpg/960px-Segesta%2C_Tempio_greco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 1201,
+      "height": 828,
+      "author": "",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Segesta,_Tempio_greco.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
+  },
+  "trapani-saline": {
+    "id": "trapani-saline",
+    "qid": "Q13664",
+    "label": "Trapani",
+    "description": "comune italiano, capoluogo dell’omonimo libero consorzio comunale in Sicilia",
+    "wikipedia": "https://it.wikipedia.org/wiki/Trapani",
+    "wikidata": "https://www.wikidata.org/wiki/Q13664",
+    "coordinates": {
+      "lat": 38.0175,
+      "lng": 12.515
+    },
+    "inception": null,
+    "officialUrl": null,
+    "extract": "Trapani (, Tràpani in siciliano) è un comune italiano di 54 466 abitanti, capoluogo dell'omonimo libero consorzio comunale, in Sicilia.\nSituata all'estremità nord-occidentale dell'isola, ai piedi del monte Erice, la città si sviluppa attorno a una penisola dalla caratteristica forma di falce, da cui deriva l'antico nome di Drepanon. Sorta in relazione con l'insediamento elimo di Eryx, fu una piazzaforte navale cartaginese e, nel 249 a.C., teatro di una delle principali battaglie della prima guerra punica.",
+    "commonsCategory": "Trapani",
+    "p18": [
+      "File:Trapani, Sicily.jpg"
+    ],
+    "checkedAt": "2026-12-23",
+    "photo": {
+      "file": "Trapani, Sicily.jpg",
+      "source": "wikidata",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trapani%2C_Sicily.jpg/500px-Trapani%2C_Sicily.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trapani%2C_Sicily.jpg/960px-Trapani%2C_Sicily.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "width": 3646,
+      "height": 2476,
+      "author": "Myke Bryan",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trapani,_Sicily.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "photoRejected": []
   }
 }

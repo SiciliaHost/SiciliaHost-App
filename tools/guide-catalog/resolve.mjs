@@ -6,7 +6,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { api, fileInfo, usable } from './commons.mjs';
-import { SEED } from './seed.mjs';
+import { OUTSIDE_SEED, SEED } from './seed.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = join(HERE, 'resolved.json');
@@ -75,7 +75,7 @@ const photoOf = (chosen, source) =>
     checkedAt: today,
   };
 
-const todo = SEED.filter((place) => !only.length || only.includes(place.id));
+const todo = [...SEED, ...OUTSIDE_SEED].filter((place) => !only.length || only.includes(place.id));
 for (const place of todo) {
   if (result[place.id]?.qid && result[place.id].p18 && !only.length) continue;
   try {

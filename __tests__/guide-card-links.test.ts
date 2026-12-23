@@ -10,10 +10,7 @@ import { BEACHES } from '@/features/guide/worlds/spiagge/data';
 
 jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn() }) }));
 
-const AWAITING_DATA = 'spiaggia o meta di gita: la scheda arriva con outside.generated.json';
-const EXCEPTIONS: Record<string, string> = Object.fromEntries(
-  ['barcarello', 'isola-delle-femmine', 'capo-zafferano', 'cefalu', 'zingaro', 'san-vito-lo-capo', 'monreale', 'bagheria', 'corleone', 'erice', 'segesta', 'trapani-saline'].map((id) => [id, AWAITING_DATA])
-);
+const EXCEPTIONS: Record<string, string> = {};
 
 const cited: Record<string, string[]> = {
   percorsi: ROUTES.flatMap((route) => [route.coverId, ...route.stops.map((stop) => stop.placeId)]),

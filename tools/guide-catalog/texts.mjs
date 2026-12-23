@@ -511,4 +511,78 @@ export const SUMMARIES = {
     'Établissement historique de la Kalsa, réputé pour le pani câ mèusa.',
     'Zabytkowy lokal w Kalsie, znany z pani câ mèusa.',
   ),
+
+  // —— Fuori città ——
+  barcarello: t(
+    'La spiaggia di Barcarello è la parte meridionale del litorale di Sferracavallo, borgata di Palermo.',
+    'Barcarello beach is the southern part of the shore of Sferracavallo, a seaside district of Palermo.',
+    'La plage de Barcarello est la partie sud du littoral de Sferracavallo, quartier maritime de Palerme.',
+    'Plaża Barcarello to południowa część wybrzeża Sferracavallo, nadmorskiej dzielnicy Palermo.',
+  ),
+  'isola-delle-femmine': t(
+    'Paese sul mare con di fronte l’isolotto omonimo, oggi riserva naturale, su cui resta una torre in gran parte diroccata.',
+    'A seaside town facing the islet of the same name, now a nature reserve, where a largely ruined tower still stands.',
+    'Bourg du bord de mer face à l’îlot du même nom, aujourd’hui réserve naturelle, avec une tour en grande partie ruinée.',
+    'Miasteczko nad morzem naprzeciw wysepki o tej samej nazwie, dziś rezerwatu, z mocno zrujnowaną wieżą.',
+  ),
+  'capo-zafferano': t(
+    'Piccolo promontorio nel territorio di Santa Flavia, dove inizia il golfo di Palermo, con calette rocciose per scendere al mare.',
+    'A small headland in Santa Flavia where the Gulf of Palermo begins, with rocky coves giving access to the sea.',
+    'Petit promontoire de Santa Flavia où commence le golfe de Palerme, avec des criques rocheuses pour accéder à la mer.',
+    'Niewielki przylądek w gminie Santa Flavia, gdzie zaczyna się Zatoka Palermo, ze skalistymi zatoczkami.',
+  ),
+  cefalu: t(
+    'Cittadina sul mare ai piedi di un promontorio roccioso, nota meta balneare; il suo duomo è Patrimonio dell’umanità UNESCO.',
+    'A seaside town at the foot of a rocky headland and a well-known beach resort; its cathedral is a UNESCO World Heritage site.',
+    'Ville côtière au pied d’un promontoire rocheux, station balnéaire réputée ; sa cathédrale est au patrimoine mondial de l’UNESCO.',
+    'Nadmorskie miasteczko u stóp skalistego cypla i znany kurort; tutejsza katedra jest na liście UNESCO.',
+  ),
+  zingaro: t(
+    'Area naturale protetta istituita nel 1981, a ovest del golfo di Castellammare, tra Castellammare del Golfo e San Vito Lo Capo.',
+    'A protected natural area established in 1981, west of the Gulf of Castellammare, between Castellammare del Golfo and San Vito Lo Capo.',
+    'Espace naturel protégé créé en 1981, à l’ouest du golfe de Castellammare, entre Castellammare del Golfo et San Vito Lo Capo.',
+    'Obszar chroniony utworzony w 1981 roku na zachód od zatoki Castellammare, między Castellammare del Golfo a San Vito Lo Capo.',
+  ),
+  'san-vito-lo-capo': t(
+    'Località balneare all’estremità ovest del golfo di Castellammare; è diffusa anche l’arrampicata.',
+    'A seaside resort at the western end of the Gulf of Castellammare; rock climbing is also popular here.',
+    'Station balnéaire à l’extrémité ouest du golfe de Castellammare ; l’escalade y est aussi très pratiquée.',
+    'Kurort nadmorski na zachodnim krańcu zatoki Castellammare; popularna jest tu także wspinaczka.',
+  ),
+  monreale: t(
+    'Città della città metropolitana di Palermo, sede arcivescovile; la sua cattedrale fa parte del sito UNESCO arabo-normanno.',
+    'A town next to Palermo and seat of an archbishop; its cathedral is part of the Arab-Norman UNESCO site.',
+    'Ville de la métropole de Palerme, siège d’un archevêché ; sa cathédrale fait partie du site UNESCO arabo-normand.',
+    'Miasto tuż obok Palermo, siedziba arcybiskupstwa; jego katedra należy do arabsko-normańskiego obiektu UNESCO.',
+  ),
+  bagheria: t(
+    'Detta «Città delle ville», è il comune più popoloso dell’area metropolitana dopo Palermo e comprende la frazione marinara di Aspra.',
+    'Known as the “town of villas”, it is the most populous town of the area after Palermo and includes the seaside village of Aspra.',
+    'Surnommée « la ville des villas », la plus peuplée de la métropole après Palerme, elle comprend le village marin d’Aspra.',
+    'Zwana „miastem willi”, największe po Palermo w obszarze metropolitalnym; należy do niej nadmorska osada Aspra.',
+  ),
+  corleone: t(
+    'Città di montagna a 542 metri, nell’interno; nel suo territorio ci sono le Gole del Drago e la cascata delle Due Rocche.',
+    'An inland mountain town at 542 metres; its territory includes the Gole del Drago gorges and the Due Rocche waterfall.',
+    'Ville de montagne à 542 mètres, dans l’intérieur ; on y trouve les gorges du Drago et la cascade des Due Rocche.',
+    'Górskie miasto w głębi wyspy, 542 m n.p.m.; w okolicy są wąwozy Gole del Drago i wodospad Due Rocche.',
+  ),
+  erice: t(
+    'Il centro sta sulla vetta del monte omonimo, sopra Trapani; il nome viene da Eryx, personaggio mitologico figlio di Afrodite.',
+    'The old town sits on top of the mountain of the same name, above Trapani; its name comes from Eryx, a mythical son of Aphrodite.',
+    'Le vieux bourg occupe le sommet du mont du même nom, au-dessus de Trapani ; son nom vient d’Éryx, fils mythique d’Aphrodite.',
+    'Stare miasto leży na szczycie góry o tej samej nazwie nad Trapani; nazwa pochodzi od Eryksa, mitycznego syna Afrodyty.',
+  ),
+  segesta: t(
+    'Antica città elima sul Monte Barbaro: nel parco archeologico ci sono un tempio dorico e un teatro di età ellenistica.',
+    'An ancient Elymian city on Monte Barbaro: the archaeological park holds a Doric temple and a Hellenistic theatre.',
+    'Ancienne cité élyme sur le Monte Barbaro : le parc archéologique abrite un temple dorique et un théâtre hellénistique.',
+    'Starożytne miasto Elymów na Monte Barbaro: w parku archeologicznym są świątynia dorycka i teatr hellenistyczny.',
+  ),
+  'trapani-saline': t(
+    'Città su una penisola a forma di falce; nella vicina riserva delle saline si estrae ancora il sale e sostano i fenicotteri.',
+    'A city on a sickle-shaped peninsula; in the nearby salt-pan reserve sea salt is still produced and flamingos stop over.',
+    'Ville sur une péninsule en forme de faucille ; dans la réserve des salines voisine, on récolte encore le sel et les flamants font halte.',
+    'Miasto na półwyspie w kształcie sierpa; w pobliskim rezerwacie salin wciąż pozyskuje się sól i zatrzymują się flamingi.',
+  ),
 };

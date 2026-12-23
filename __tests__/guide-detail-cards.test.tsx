@@ -1,5 +1,5 @@
 // Le schede di dettaglio: galleria, spiagge e mete delle gite, piatti, nomi toccabili nelle carte.
-// I dati di spiagge/gite e delle schede dei piatti qui sono finti (i file veri arrivano a parte).
+// I dati di spiagge/gite e delle schede dei piatti qui sono finti; quelli veri li prova guide-catalog-screens.
 import 'react-native-gesture-handler/jestSetup';
 
 import { fireEvent, render, screen, userEvent, within } from '@testing-library/react-native';

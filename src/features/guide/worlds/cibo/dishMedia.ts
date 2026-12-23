@@ -1,7 +1,9 @@
-// Descrizione e foto delle schede dei piatti. Il file dei dati (`dishes.generated.json`, stesso
-// formato di questo tipo) non c'è ancora: finché manca la scheda usa i testi del mondo «cibo».
+// Descrizione e foto delle schede dei piatti: `dishes.generated.json`, composto da
+// `tools/guide-catalog/build.mjs` (testi dalle voci di Wikipedia, foto di Commons con licenza verificata).
 import type { PlacePhoto } from '../../catalog/types';
 import type { GuideText } from '../../model';
+
+import raw from './dishes.generated.json';
 
 export interface DishMedia {
   summary: GuideText;
@@ -10,4 +12,4 @@ export interface DishMedia {
   verifiedAt: string;
 }
 
-export const DISH_MEDIA: Readonly<Record<string, DishMedia>> = {};
+export const DISH_MEDIA = raw as unknown as Readonly<Record<string, DishMedia>>;

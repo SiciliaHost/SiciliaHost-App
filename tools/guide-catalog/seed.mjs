@@ -28,7 +28,7 @@ p('gam', 'Galleria d\'arte moderna Empedocle Restivo', "Galleria d'arte moderna"
 p('marionette', 'Museo internazionale delle marionette Antonio Pasqualino', 'Museo internazionale delle marionette', 'museum', 'Kalsa', ['kids', 'puppets'], 60, { ref: 'musei' });
 p('ponte-ammiraglio', "Ponte dell'Ammiraglio", "Ponte dell'Ammiraglio", 'monument', 'Brancaccio', ['arabNorman', 'unesco'], 15, { ref: 'musei' });
 p('palazzina-cinese', 'Palazzina Cinese', 'Palazzina Cinese', 'palace', 'Parco della Favorita', ['garden', 'kids'], 45, { ref: 'musei' });
-p('santa-cita', 'Oratorio del Rosario di Santa Cita', 'Oratorio di Santa Cita', 'church', 'Centro storico', ['baroque', 'oratory', 'stucco'], 30, { ref: 'musei', noPhoto: 'su Commons c’è solo una stampa del 1905, non una foto del luogo' });
+p('santa-cita', 'Oratorio del Rosario di Santa Cita', 'Oratorio di Santa Cita', 'church', 'Centro storico', ['baroque', 'oratory', 'stucco'], 30, { ref: 'musei' });
 p('ballaro', 'Ballarò (Palermo)', 'Mercato di Ballarò', 'market', 'Albergheria', ['streetfood', 'market', 'morning'], 60, { ref: 'cibo' });
 p('vucciria', 'Vucciria', 'Mercato della Vucciria', 'market', 'Castellammare', ['streetfood', 'market', 'evening'], 45, { ref: 'cibo' });
 p('capo', 'Il Capo (Palermo)', 'Mercato del Capo', 'market', 'Capo', ['streetfood', 'market', 'morning'], 45, { ref: 'cibo', coordinates: { lat: 38.11923, lng: 13.35374 } });
@@ -108,3 +108,30 @@ p('castellammare', 'Castellammare (Palermo)', 'Castellammare (Loggia)', 'distric
 p('focacceria-san-francesco', 'Antica focacceria San Francesco', 'Antica Focacceria San Francesco', 'food', 'Kalsa', ['streetfood', 'evening', 'kids'], 45);
 
 export const SEED = list;
+
+// —— Fuori città: spiagge e mete delle gite (`outside.generated.json`, fuori dal catalogo e dai percorsi) ——
+// Id uguali a quelli dei mondi. Spiagge: coordinate dal mondo «spiagge» (`ref`). Mete delle gite senza
+// spiaggia: coordinate e fonte del punto come in `worlds/gite/data.ts`.
+const outside = [];
+const o = (id, wiki, name, category, zone, tags, visit, extra = {}) => outside.push({ id, wiki, name, category, zone, tags, visit, noOfficialUrl: true, ...extra });
+const wp = (title) => `https://it.wikipedia.org/wiki/${title}`;
+const at = (lat, lng, coordinatesSource) => ({ coordinates: { lat, lng }, coordinatesSource });
+const beach = (lat, lng) => ({ ref: 'spiagge', coordinates: { lat, lng } });
+
+o('barcarello', 'Sferracavallo', 'Barcarello', 'beach', 'Sferracavallo', ['sea'], 120, beach(38.1955, 13.2765));
+o('isola-delle-femmine', 'Isola delle Femmine', 'Isola delle Femmine', 'beach', 'Isola delle Femmine', ['sea', 'nature'], 180, beach(38.2, 13.25));
+o('capo-zafferano', 'Capo Zafferano', 'Capo Zafferano', 'nature', 'Aspra', ['sea', 'nature', 'panorama'], 120, beach(38.1111, 13.5361));
+o('cefalu', 'Cefalù', 'Cefalù', 'town', 'Cefalù', ['sea', 'history', 'unesco'], 360, beach(38.0394, 14.0219));
+o('zingaro', 'Riserva naturale orientata dello Zingaro', 'Riserva dello Zingaro', 'nature', 'Scopello e San Vito Lo Capo', ['nature', 'sea', 'panorama'], 360, { ...beach(38.0817, 12.8085), officialUrl: 'https://www.riservazingaro.it/' });
+o('san-vito-lo-capo', 'San Vito Lo Capo', 'San Vito Lo Capo', 'town', 'San Vito Lo Capo', ['sea'], 360, beach(38.1667, 12.75));
+o('monreale', 'Monreale', 'Monreale', 'town', 'Monreale', ['history', 'arabNorman', 'unesco'], 240, at(38.0817, 13.2889, wp('Monreale')));
+o('bagheria', 'Bagheria', 'Bagheria', 'town', 'Bagheria', ['history', 'baroque'], 240, at(38.0833, 13.5, wp('Bagheria')));
+o('corleone', 'Corleone', 'Corleone', 'town', 'Corleone', ['nature', 'history'], 360, at(37.8167, 13.3, wp('Corleone')));
+o('erice', 'Erice', 'Erice', 'town', 'Erice e Trapani', ['history', 'panorama'], 360, at(38.0375, 12.5875, wp('Erice')));
+o('segesta', 'Segesta', 'Segesta', 'monument', 'Calatafimi-Segesta', ['archaeology', 'history', 'panorama'], 180, at(37.9414, 12.8325, wp('Segesta')));
+o('trapani-saline', 'Trapani', 'Trapani e le saline', 'town', 'Trapani e Paceco', ['nature', 'sea'], 360, {
+  ...at(38.0176, 12.5365, wp('Trapani')),
+  categories: ['Saline di Trapani e Paceco'],
+});
+
+export const OUTSIDE_SEED = outside;

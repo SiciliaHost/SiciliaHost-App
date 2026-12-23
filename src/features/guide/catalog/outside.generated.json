@@ -1,1 +1,1142 @@
-[]
+[
+  {
+    "id": "barcarello",
+    "name": "Barcarello",
+    "category": "beach",
+    "zone": "Sferracavallo",
+    "tags": [
+      "sea"
+    ],
+    "visitMinutes": 120,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.1955,
+      "lng": 13.2765
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q2276096",
+    "wikipedia": "https://it.wikipedia.org/wiki/Sferracavallo",
+    "wikidata": "https://www.wikidata.org/wiki/Q2276096",
+    "summary": {
+      "it": "La spiaggia di Barcarello è la parte meridionale del litorale di Sferracavallo, borgata di Palermo.",
+      "en": "Barcarello beach is the southern part of the shore of Sferracavallo, a seaside district of Palermo.",
+      "fr": "La plage de Barcarello est la partie sud du littoral de Sferracavallo, quartier maritime de Palerme.",
+      "pl": "Plaża Barcarello to południowa część wybrzeża Sferracavallo, nadmorskiej dzielnicy Palermo."
+    },
+    "photo": {
+      "file": "Barcarello 1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Barcarello_1.jpg/960px-Barcarello_1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Barcarello_1.jpg/500px-Barcarello_1.jpg",
+      "width": 2592,
+      "height": 1456,
+      "author": "Emaval61",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcarello_1.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Barcarello 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Barcarello_2.jpg/960px-Barcarello_2.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Barcarello_2.jpg/500px-Barcarello_2.jpg",
+        "width": 2592,
+        "height": 1456,
+        "author": "Emaval61",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcarello_2.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Riserva di Capo Gallo punta Barcarello.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Riserva_di_Capo_Gallo_punta_Barcarello.jpg/960px-Riserva_di_Capo_Gallo_punta_Barcarello.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Riserva_di_Capo_Gallo_punta_Barcarello.jpg/500px-Riserva_di_Capo_Gallo_punta_Barcarello.jpg",
+        "width": 2048,
+        "height": 1536,
+        "author": "Emaval61",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riserva_di_Capo_Gallo_punta_Barcarello.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Barcarello al Tramonto.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Barcarello_al_Tramonto.jpg/960px-Barcarello_al_Tramonto.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Barcarello_al_Tramonto.jpg/500px-Barcarello_al_Tramonto.jpg",
+        "width": 3876,
+        "height": 2808,
+        "author": "Laurina.06",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcarello_al_Tramonto.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "isola-delle-femmine",
+    "name": "Isola delle Femmine",
+    "category": "beach",
+    "zone": "Isola delle Femmine",
+    "tags": [
+      "sea",
+      "nature"
+    ],
+    "visitMinutes": 180,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.2,
+      "lng": 13.25
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q489865",
+    "wikipedia": "https://it.wikipedia.org/wiki/Isola_delle_Femmine",
+    "wikidata": "https://www.wikidata.org/wiki/Q489865",
+    "summary": {
+      "it": "Paese sul mare con di fronte l’isolotto omonimo, oggi riserva naturale, su cui resta una torre in gran parte diroccata.",
+      "en": "A seaside town facing the islet of the same name, now a nature reserve, where a largely ruined tower still stands.",
+      "fr": "Bourg du bord de mer face à l’îlot du même nom, aujourd’hui réserve naturelle, avec une tour en grande partie ruinée.",
+      "pl": "Miasteczko nad morzem naprzeciw wysepki o tej samej nazwie, dziś rezerwatu, z mocno zrujnowaną wieżą."
+    },
+    "photo": {
+      "file": "IsolaDelleFemmine.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/IsolaDelleFemmine.jpg/960px-IsolaDelleFemmine.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/IsolaDelleFemmine.jpg/500px-IsolaDelleFemmine.jpg",
+      "width": 4000,
+      "height": 3000,
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsolaDelleFemmine.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Isola delle Femmine dall'alto.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Isola_delle_Femmine_dall%27alto.jpg/960px-Isola_delle_Femmine_dall%27alto.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Isola_delle_Femmine_dall%27alto.jpg/500px-Isola_delle_Femmine_dall%27alto.jpg",
+        "width": 3257,
+        "height": 1898,
+        "author": "Marcello Karra from Palermo, Italy",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isola_delle_Femmine_dall%27alto.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Isola delle Femmine by soleermetico.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Isola_delle_Femmine_by_soleermetico.jpg/960px-Isola_delle_Femmine_by_soleermetico.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Isola_delle_Femmine_by_soleermetico.jpg/500px-Isola_delle_Femmine_by_soleermetico.jpg",
+        "width": 1024,
+        "height": 683,
+        "author": "Soleermetico",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isola_delle_Femmine_by_soleermetico.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "SizIsolaDelleFemmine.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/SizIsolaDelleFemmine.jpg/960px-SizIsolaDelleFemmine.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/SizIsolaDelleFemmine.jpg/500px-SizIsolaDelleFemmine.jpg",
+        "width": 3295,
+        "height": 1458,
+        "author": "Ziegler175",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:SizIsolaDelleFemmine.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "IsolaDelleFemmine1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/IsolaDelleFemmine1.jpg/960px-IsolaDelleFemmine1.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/IsolaDelleFemmine1.jpg/500px-IsolaDelleFemmine1.jpg",
+        "width": 4096,
+        "height": 2304,
+        "author": "MariaCristina2",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:IsolaDelleFemmine1.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Terra mia, L'isola delle Femmine.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Terra_mia%2C_L%27isola_delle_Femmine.jpg/960px-Terra_mia%2C_L%27isola_delle_Femmine.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Terra_mia%2C_L%27isola_delle_Femmine.jpg/500px-Terra_mia%2C_L%27isola_delle_Femmine.jpg",
+        "width": 3314,
+        "height": 2232,
+        "author": "gigi agostino from Palermo, Italia",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terra_mia,_L%27isola_delle_Femmine.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "capo-zafferano",
+    "name": "Capo Zafferano",
+    "category": "nature",
+    "zone": "Aspra",
+    "tags": [
+      "sea",
+      "nature",
+      "panorama"
+    ],
+    "visitMinutes": 120,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.1111,
+      "lng": 13.5361
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1034749",
+    "wikipedia": "https://it.wikipedia.org/wiki/Capo_Zafferano",
+    "wikidata": "https://www.wikidata.org/wiki/Q1034749",
+    "summary": {
+      "it": "Piccolo promontorio nel territorio di Santa Flavia, dove inizia il golfo di Palermo, con calette rocciose per scendere al mare.",
+      "en": "A small headland in Santa Flavia where the Gulf of Palermo begins, with rocky coves giving access to the sea.",
+      "fr": "Petit promontoire de Santa Flavia où commence le golfe de Palerme, avec des criques rocheuses pour accéder à la mer.",
+      "pl": "Niewielki przylądek w gminie Santa Flavia, gdzie zaczyna się Zatoka Palermo, ze skalistymi zatoczkami."
+    },
+    "photo": {
+      "file": "SoluntZafferano.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/SoluntZafferano.jpg/960px-SoluntZafferano.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/SoluntZafferano.jpg/500px-SoluntZafferano.jpg",
+      "width": 3165,
+      "height": 2183,
+      "author": "Ziegler175",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SoluntZafferano.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Capo Zafferano ottobre 2025 1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Capo_Zafferano_ottobre_2025_1.jpg/960px-Capo_Zafferano_ottobre_2025_1.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Capo_Zafferano_ottobre_2025_1.jpg/500px-Capo_Zafferano_ottobre_2025_1.jpg",
+        "width": 4624,
+        "height": 3472,
+        "author": "Auregann",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capo_Zafferano_ottobre_2025_1.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Capo-Zafferano-bjs2007-01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Capo-Zafferano-bjs2007-01.jpg/960px-Capo-Zafferano-bjs2007-01.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Capo-Zafferano-bjs2007-01.jpg/500px-Capo-Zafferano-bjs2007-01.jpg",
+        "width": 1432,
+        "height": 955,
+        "author": "Bjs",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Capo-Zafferano-bjs2007-01.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Solunto flickr01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Solunto_flickr01.jpg/960px-Solunto_flickr01.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Solunto_flickr01.jpg/500px-Solunto_flickr01.jpg",
+        "width": 1024,
+        "height": 704,
+        "author": "psub",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solunto_flickr01.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Lo Scarpone, capo Zafferano, Palermo 1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lo_Scarpone%2C_capo_Zafferano%2C_Palermo_1.jpg/960px-Lo_Scarpone%2C_capo_Zafferano%2C_Palermo_1.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Lo_Scarpone%2C_capo_Zafferano%2C_Palermo_1.jpg/500px-Lo_Scarpone%2C_capo_Zafferano%2C_Palermo_1.jpg",
+        "width": 4624,
+        "height": 3472,
+        "author": "Auregann",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lo_Scarpone,_capo_Zafferano,_Palermo_1.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "cefalu",
+    "name": "Cefalù",
+    "category": "town",
+    "zone": "Cefalù",
+    "tags": [
+      "sea",
+      "history",
+      "unesco"
+    ],
+    "visitMinutes": 360,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.0394,
+      "lng": 14.0219
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q235163",
+    "wikipedia": "https://it.wikipedia.org/wiki/Cefal%C3%B9",
+    "wikidata": "https://www.wikidata.org/wiki/Q235163",
+    "summary": {
+      "it": "Cittadina sul mare ai piedi di un promontorio roccioso, nota meta balneare; il suo duomo è Patrimonio dell’umanità UNESCO.",
+      "en": "A seaside town at the foot of a rocky headland and a well-known beach resort; its cathedral is a UNESCO World Heritage site.",
+      "fr": "Ville côtière au pied d’un promontoire rocheux, station balnéaire réputée ; sa cathédrale est au patrimoine mondial de l’UNESCO.",
+      "pl": "Nadmorskie miasteczko u stóp skalistego cypla i znany kurort; tutejsza katedra jest na liście UNESCO."
+    },
+    "photo": {
+      "file": "Cefalu View 0832.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cefalu_View_0832.jpg/960px-Cefalu_View_0832.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Cefalu_View_0832.jpg/500px-Cefalu_View_0832.jpg",
+      "width": 5464,
+      "height": 3640,
+      "author": "Ludvig14",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefalu_View_0832.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Christ Pantocrator - Cathedral of Cefalù - Italy 2015.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Christ_Pantocrator_-_Cathedral_of_Cefal%C3%B9_-_Italy_2015.JPG/960px-Christ_Pantocrator_-_Cathedral_of_Cefal%C3%B9_-_Italy_2015.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Christ_Pantocrator_-_Cathedral_of_Cefal%C3%B9_-_Italy_2015.JPG/500px-Christ_Pantocrator_-_Cathedral_of_Cefal%C3%B9_-_Italy_2015.JPG",
+        "width": 2754,
+        "height": 2046,
+        "author": "José Luiz",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christ_Pantocrator_-_Cathedral_of_Cefal%C3%B9_-_Italy_2015.JPG",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cefalù case e scogli.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cefal%C3%B9_case_e_scogli.JPG/960px-Cefal%C3%B9_case_e_scogli.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cefal%C3%B9_case_e_scogli.JPG/500px-Cefal%C3%B9_case_e_scogli.JPG",
+        "width": 2560,
+        "height": 1920,
+        "author": "Pava",
+        "license": "Public domain",
+        "licenseKind": "pd",
+        "licenseUrl": "",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefal%C3%B9_case_e_scogli.JPG",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cefalu von West.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cefalu_von_West.jpg/960px-Cefalu_von_West.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cefalu_von_West.jpg/500px-Cefalu_von_West.jpg",
+        "width": 4592,
+        "height": 2584,
+        "author": "Moleskine",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefalu_von_West.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cefalú from above, Sicily, Italy (9452324332).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cefal%C3%BA_from_above%2C_Sicily%2C_Italy_%289452324332%29.jpg/960px-Cefal%C3%BA_from_above%2C_Sicily%2C_Italy_%289452324332%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cefal%C3%BA_from_above%2C_Sicily%2C_Italy_%289452324332%29.jpg/500px-Cefal%C3%BA_from_above%2C_Sicily%2C_Italy_%289452324332%29.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "l0da_ralta",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cefal%C3%BA_from_above,_Sicily,_Italy_(9452324332).jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "zingaro",
+    "name": "Riserva dello Zingaro",
+    "category": "nature",
+    "zone": "Scopello e San Vito Lo Capo",
+    "tags": [
+      "nature",
+      "sea",
+      "panorama"
+    ],
+    "visitMinutes": 360,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.0817,
+      "lng": 12.8085
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q1435077",
+    "wikipedia": "https://it.wikipedia.org/wiki/Riserva_naturale_orientata_dello_Zingaro",
+    "wikidata": "https://www.wikidata.org/wiki/Q1435077",
+    "officialUrl": "https://www.riservazingaro.it/",
+    "summary": {
+      "it": "Area naturale protetta istituita nel 1981, a ovest del golfo di Castellammare, tra Castellammare del Golfo e San Vito Lo Capo.",
+      "en": "A protected natural area established in 1981, west of the Gulf of Castellammare, between Castellammare del Golfo and San Vito Lo Capo.",
+      "fr": "Espace naturel protégé créé en 1981, à l’ouest du golfe de Castellammare, entre Castellammare del Golfo et San Vito Lo Capo.",
+      "pl": "Obszar chroniony utworzony w 1981 roku na zachód od zatoki Castellammare, między Castellammare del Golfo a San Vito Lo Capo."
+    },
+    "photo": {
+      "file": "Zingaro Sicilia 2005-09-30-1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zingaro_Sicilia_2005-09-30-1.jpg/960px-Zingaro_Sicilia_2005-09-30-1.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Zingaro_Sicilia_2005-09-30-1.jpg/500px-Zingaro_Sicilia_2005-09-30-1.jpg",
+      "width": 2592,
+      "height": 1944,
+      "author": "StefanC",
+      "license": "CC BY-SA 2.5",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zingaro_Sicilia_2005-09-30-1.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Riserva dello Zingaro - caletta.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Riserva_dello_Zingaro_-_caletta.jpg/960px-Riserva_dello_Zingaro_-_caletta.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Riserva_dello_Zingaro_-_caletta.jpg/500px-Riserva_dello_Zingaro_-_caletta.jpg",
+        "width": 1024,
+        "height": 686,
+        "author": "sikeliakali",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Riserva_dello_Zingaro_-_caletta.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Zingaro 139.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Zingaro_139.jpg/960px-Zingaro_139.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Zingaro_139.jpg/500px-Zingaro_139.jpg",
+        "width": 3008,
+        "height": 2000,
+        "author": "Esculapio",
+        "license": "CC BY-SA 2.5",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zingaro_139.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "5 Zingaro (20) (12841710104).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/5_Zingaro_%2820%29_%2812841710104%29.jpg/960px-5_Zingaro_%2820%29_%2812841710104%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/5_Zingaro_%2820%29_%2812841710104%29.jpg/500px-5_Zingaro_%2820%29_%2812841710104%29.jpg",
+        "width": 4000,
+        "height": 3000,
+        "author": "xorge",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:5_Zingaro_(20)_(12841710104).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Ponte Maria Fiorella - Riserva Naturale dello Zingaro, San Vito lo Capo, Trapani, Italia - 29 Aprile 2023 03.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ponte_Maria_Fiorella_-_Riserva_Naturale_dello_Zingaro%2C_San_Vito_lo_Capo%2C_Trapani%2C_Italia_-_29_Aprile_2023_03.jpg/960px-Ponte_Maria_Fiorella_-_Riserva_Naturale_dello_Zingaro%2C_San_Vito_lo_Capo%2C_Trapani%2C_Italia_-_29_Aprile_2023_03.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Ponte_Maria_Fiorella_-_Riserva_Naturale_dello_Zingaro%2C_San_Vito_lo_Capo%2C_Trapani%2C_Italia_-_29_Aprile_2023_03.jpg/500px-Ponte_Maria_Fiorella_-_Riserva_Naturale_dello_Zingaro%2C_San_Vito_lo_Capo%2C_Trapani%2C_Italia_-_29_Aprile_2023_03.jpg",
+        "width": 8368,
+        "height": 5584,
+        "author": "Giorgio Galeotti",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ponte_Maria_Fiorella_-_Riserva_Naturale_dello_Zingaro,_San_Vito_lo_Capo,_Trapani,_Italia_-_29_Aprile_2023_03.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Mercato Mennola (Zingaro)017.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mercato_Mennola_%28Zingaro%29017.jpg/960px-Mercato_Mennola_%28Zingaro%29017.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Mercato_Mennola_%28Zingaro%29017.jpg/500px-Mercato_Mennola_%28Zingaro%29017.jpg",
+        "width": 1280,
+        "height": 960,
+        "author": "tato grasso",
+        "license": "CC BY-SA 2.5",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercato_Mennola_(Zingaro)017.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "san-vito-lo-capo",
+    "name": "San Vito Lo Capo",
+    "category": "town",
+    "zone": "San Vito Lo Capo",
+    "tags": [
+      "sea"
+    ],
+    "visitMinutes": 360,
+    "ref": "spiagge",
+    "coordinates": {
+      "lat": 38.1667,
+      "lng": 12.75
+    },
+    "coordinatesSource": "https://www.wikidata.org/wiki/Q481890",
+    "wikipedia": "https://it.wikipedia.org/wiki/San_Vito_Lo_Capo",
+    "wikidata": "https://www.wikidata.org/wiki/Q481890",
+    "summary": {
+      "it": "Località balneare all’estremità ovest del golfo di Castellammare; è diffusa anche l’arrampicata.",
+      "en": "A seaside resort at the western end of the Gulf of Castellammare; rock climbing is also popular here.",
+      "fr": "Station balnéaire à l’extrémité ouest du golfe de Castellammare ; l’escalade y est aussi très pratiquée.",
+      "pl": "Kurort nadmorski na zachodnim krańcu zatoki Castellammare; popularna jest tu także wspinaczka."
+    },
+    "photo": {
+      "file": "San Vito Lo Capo view.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/San_Vito_Lo_Capo_view.jpg/960px-San_Vito_Lo_Capo_view.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/San_Vito_Lo_Capo_view.jpg/500px-San_Vito_Lo_Capo_view.jpg",
+      "width": 2534,
+      "height": 1100,
+      "author": "Mateusz Giełczyński",
+      "license": "CC BY 3.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_view.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "San Vito Lo Capo - Darsena.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/San_Vito_Lo_Capo_-_Darsena.jpg/960px-San_Vito_Lo_Capo_-_Darsena.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/San_Vito_Lo_Capo_-_Darsena.jpg/500px-San_Vito_Lo_Capo_-_Darsena.jpg",
+        "width": 3072,
+        "height": 2304,
+        "author": "Leop81 at Italian Wikipedia",
+        "license": "Public domain",
+        "licenseKind": "pd",
+        "licenseUrl": "",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_-_Darsena.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Santuario San Vito Lo Capo.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santuario_San_Vito_Lo_Capo.jpg/960px-Santuario_San_Vito_Lo_Capo.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Santuario_San_Vito_Lo_Capo.jpg/500px-Santuario_San_Vito_Lo_Capo.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Enzo Rippa",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santuario_San_Vito_Lo_Capo.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Santuario di San Vito Martire (San Vito Lo Capo) 29 09 2019 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Santuario_di_San_Vito_Martire_%28San_Vito_Lo_Capo%29_29_09_2019_02.jpg/960px-Santuario_di_San_Vito_Martire_%28San_Vito_Lo_Capo%29_29_09_2019_02.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Santuario_di_San_Vito_Martire_%28San_Vito_Lo_Capo%29_29_09_2019_02.jpg/500px-Santuario_di_San_Vito_Martire_%28San_Vito_Lo_Capo%29_29_09_2019_02.jpg",
+        "width": 4608,
+        "height": 3456,
+        "author": "Effems",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santuario_di_San_Vito_Martire_(San_Vito_Lo_Capo)_29_09_2019_02.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "San Vito Lo Capo - San Vito Lo Capo - 2026-09-28 12-08-42 010.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/San_Vito_Lo_Capo_-_San_Vito_Lo_Capo_-_2026-09-28_12-08-42_010.jpg/960px-San_Vito_Lo_Capo_-_San_Vito_Lo_Capo_-_2026-09-28_12-08-42_010.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/San_Vito_Lo_Capo_-_San_Vito_Lo_Capo_-_2026-09-28_12-08-42_010.jpg/500px-San_Vito_Lo_Capo_-_San_Vito_Lo_Capo_-_2026-09-28_12-08-42_010.jpg",
+        "width": 3869,
+        "height": 1783,
+        "author": "Effems",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Vito_Lo_Capo_-_San_Vito_Lo_Capo_-_2026-09-28_12-08-42_010.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "monreale",
+    "name": "Monreale",
+    "category": "town",
+    "zone": "Monreale",
+    "tags": [
+      "history",
+      "arabNorman",
+      "unesco"
+    ],
+    "visitMinutes": 240,
+    "coordinates": {
+      "lat": 38.0817,
+      "lng": 13.2889
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Monreale",
+    "wikipedia": "https://it.wikipedia.org/wiki/Monreale",
+    "wikidata": "https://www.wikidata.org/wiki/Q207448",
+    "summary": {
+      "it": "Città della città metropolitana di Palermo, sede arcivescovile; la sua cattedrale fa parte del sito UNESCO arabo-normanno.",
+      "en": "A town next to Palermo and seat of an archbishop; its cathedral is part of the Arab-Norman UNESCO site.",
+      "fr": "Ville de la métropole de Palerme, siège d’un archevêché ; sa cathédrale fait partie du site UNESCO arabo-normand.",
+      "pl": "Miasto tuż obok Palermo, siedziba arcybiskupstwa; jego katedra należy do arabsko-normańskiego obiektu UNESCO."
+    },
+    "photo": {
+      "file": "Sicilia Monreale1 tango7174.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sicilia_Monreale1_tango7174.jpg/960px-Sicilia_Monreale1_tango7174.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Sicilia_Monreale1_tango7174.jpg/500px-Sicilia_Monreale1_tango7174.jpg",
+      "width": 2200,
+      "height": 600,
+      "author": "Tango7174",
+      "license": "CC BY-SA 4.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sicilia_Monreale1_tango7174.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Monreale View 0902.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Monreale_View_0902.jpg/960px-Monreale_View_0902.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Monreale_View_0902.jpg/500px-Monreale_View_0902.jpg",
+        "width": 5016,
+        "height": 3498,
+        "author": "Ludvig14",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monreale_View_0902.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "MonrealeCathedral-pjt1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/MonrealeCathedral-pjt1.jpg/960px-MonrealeCathedral-pjt1.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/MonrealeCathedral-pjt1.jpg/500px-MonrealeCathedral-pjt1.jpg",
+        "width": 4328,
+        "height": 2995,
+        "author": "pjt56 ---",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MonrealeCathedral-pjt1.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Monreale Cloitre1.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Monreale_Cloitre1.jpg/960px-Monreale_Cloitre1.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Monreale_Cloitre1.jpg/500px-Monreale_Cloitre1.jpg",
+        "width": 1024,
+        "height": 768,
+        "author": "Urban",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monreale_Cloitre1.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Monreale (3758636213).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Monreale_%283758636213%29.jpg/960px-Monreale_%283758636213%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Monreale_%283758636213%29.jpg/500px-Monreale_%283758636213%29.jpg",
+        "width": 4224,
+        "height": 3168,
+        "author": "Jerome Bon from Paris, France",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monreale_(3758636213).jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "bagheria",
+    "name": "Bagheria",
+    "category": "town",
+    "zone": "Bagheria",
+    "tags": [
+      "history",
+      "baroque"
+    ],
+    "visitMinutes": 240,
+    "coordinates": {
+      "lat": 38.0833,
+      "lng": 13.5
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Bagheria",
+    "wikipedia": "https://it.wikipedia.org/wiki/Bagheria",
+    "wikidata": "https://www.wikidata.org/wiki/Q27000",
+    "summary": {
+      "it": "Detta «Città delle ville», è il comune più popoloso dell’area metropolitana dopo Palermo e comprende la frazione marinara di Aspra.",
+      "en": "Known as the “town of villas”, it is the most populous town of the area after Palermo and includes the seaside village of Aspra.",
+      "fr": "Surnommée « la ville des villas », la plus peuplée de la métropole après Palerme, elle comprend le village marin d’Aspra.",
+      "pl": "Zwana „miastem willi”, największe po Palermo w obszarze metropolitalnym; należy do niej nadmorska osada Aspra."
+    },
+    "photo": {
+      "file": "Barques de pêche sur la plage d' Aspra (1).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg/960px-Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg/500px-Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_%281%29.jpg",
+      "width": 5467,
+      "height": 3590,
+      "author": "Jpbazard Jean-Pierre Bazard",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barques_de_p%C3%AAche_sur_la_plage_d%27_Aspra_(1).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Palazzo Butera (Bagheria).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Palazzo_Butera_%28Bagheria%29.jpg/960px-Palazzo_Butera_%28Bagheria%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Palazzo_Butera_%28Bagheria%29.jpg/500px-Palazzo_Butera_%28Bagheria%29.jpg",
+        "width": 3678,
+        "height": 2064,
+        "author": "Ferpint at Italian Wikipedia",
+        "license": "Public domain",
+        "licenseKind": "pd",
+        "licenseUrl": "",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Butera_(Bagheria).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Palazzo Butera - Branciforti (Bagheria) 24 11 2024 01.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Palazzo_Butera_-_Branciforti_%28Bagheria%29_24_11_2024_01.jpg/960px-Palazzo_Butera_-_Branciforti_%28Bagheria%29_24_11_2024_01.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Palazzo_Butera_-_Branciforti_%28Bagheria%29_24_11_2024_01.jpg/500px-Palazzo_Butera_-_Branciforti_%28Bagheria%29_24_11_2024_01.jpg",
+        "width": 4555,
+        "height": 3416,
+        "author": "Effems",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Butera_-_Branciforti_(Bagheria)_24_11_2024_01.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Bagheria - Bagheria - 2026-09-30 21-20-13 001.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bagheria_-_Bagheria_-_2026-09-30_21-20-13_001.jpg/960px-Bagheria_-_Bagheria_-_2026-09-30_21-20-13_001.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bagheria_-_Bagheria_-_2026-09-30_21-20-13_001.jpg/500px-Bagheria_-_Bagheria_-_2026-09-30_21-20-13_001.jpg",
+        "width": 3841,
+        "height": 1771,
+        "author": "Effems",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagheria_-_Bagheria_-_2026-09-30_21-20-13_001.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "corleone",
+    "name": "Corleone",
+    "category": "town",
+    "zone": "Corleone",
+    "tags": [
+      "nature",
+      "history"
+    ],
+    "visitMinutes": 360,
+    "coordinates": {
+      "lat": 37.8167,
+      "lng": 13.3
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Corleone",
+    "wikipedia": "https://it.wikipedia.org/wiki/Corleone",
+    "wikidata": "https://www.wikidata.org/wiki/Q485724",
+    "summary": {
+      "it": "Città di montagna a 542 metri, nell’interno; nel suo territorio ci sono le Gole del Drago e la cascata delle Due Rocche.",
+      "en": "An inland mountain town at 542 metres; its territory includes the Gole del Drago gorges and the Due Rocche waterfall.",
+      "fr": "Ville de montagne à 542 mètres, dans l’intérieur ; on y trouve les gorges du Drago et la cascade des Due Rocche.",
+      "pl": "Górskie miasto w głębi wyspy, 542 m n.p.m.; w okolicy są wąwozy Gole del Drago i wodospad Due Rocche."
+    },
+    "photo": {
+      "file": "Corleone, Palermo, Sicily, Italy - panoramio (4).jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg/960px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg/500px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%284%29.jpg",
+      "width": 4900,
+      "height": 2756,
+      "author": "trolvag",
+      "license": "CC BY-SA 3.0",
+      "licenseKind": "by-sa",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corleone,_Palermo,_Sicily,_Italy_-_panoramio_(4).jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Cascate delle due Rocche - Corleone PA, Sicilia, Italia.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cascate_delle_due_Rocche_-_Corleone_PA%2C_Sicilia%2C_Italia.jpg/960px-Cascate_delle_due_Rocche_-_Corleone_PA%2C_Sicilia%2C_Italia.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Cascate_delle_due_Rocche_-_Corleone_PA%2C_Sicilia%2C_Italia.jpg/500px-Cascate_delle_due_Rocche_-_Corleone_PA%2C_Sicilia%2C_Italia.jpg",
+        "width": 2048,
+        "height": 1358,
+        "author": "Vater_fotografo Salvatore Ciambra from Palermo, Italia",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cascate_delle_due_Rocche_-_Corleone_PA,_Sicilia,_Italia.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Corleone2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Corleone2.jpg/960px-Corleone2.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Corleone2.jpg/500px-Corleone2.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "Dedda 71",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corleone2.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Corleone, Palermo, Sicily, Italy - panoramio (1).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/960px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg/500px-Corleone%2C_Palermo%2C_Sicily%2C_Italy_-_panoramio_%281%29.jpg",
+        "width": 4898,
+        "height": 2756,
+        "author": "trolvag",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corleone,_Palermo,_Sicily,_Italy_-_panoramio_(1).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "2009 09 23 september 372 corleone dolceria.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2009_09_23_september_372_corleone_dolceria.jpg/960px-2009_09_23_september_372_corleone_dolceria.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2009_09_23_september_372_corleone_dolceria.jpg/500px-2009_09_23_september_372_corleone_dolceria.jpg",
+        "width": 1920,
+        "height": 1080,
+        "author": "Suwa",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009_09_23_september_372_corleone_dolceria.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "United colors of Sicily 18 - panoramio.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/United_colors_of_Sicily_18_-_panoramio.jpg/960px-United_colors_of_Sicily_18_-_panoramio.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/United_colors_of_Sicily_18_-_panoramio.jpg/500px-United_colors_of_Sicily_18_-_panoramio.jpg",
+        "width": 1728,
+        "height": 1152,
+        "author": "milos milosevic",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_colors_of_Sicily_18_-_panoramio.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "erice",
+    "name": "Erice",
+    "category": "town",
+    "zone": "Erice e Trapani",
+    "tags": [
+      "history",
+      "panorama"
+    ],
+    "visitMinutes": 360,
+    "coordinates": {
+      "lat": 38.0375,
+      "lng": 12.5875
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Erice",
+    "wikipedia": "https://it.wikipedia.org/wiki/Erice",
+    "wikidata": "https://www.wikidata.org/wiki/Q192917",
+    "summary": {
+      "it": "Il centro sta sulla vetta del monte omonimo, sopra Trapani; il nome viene da Eryx, personaggio mitologico figlio di Afrodite.",
+      "en": "The old town sits on top of the mountain of the same name, above Trapani; its name comes from Eryx, a mythical son of Aphrodite.",
+      "fr": "Le vieux bourg occupe le sommet du mont du même nom, au-dessus de Trapani ; son nom vient d’Éryx, fils mythique d’Aphrodite.",
+      "pl": "Stare miasto leży na szczycie góry o tej samej nazwie nad Trapani; nazwa pochodzi od Eryksa, mitycznego syna Afrodyty."
+    },
+    "photo": {
+      "file": "Erice.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Erice.jpg/960px-Erice.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Erice.jpg/500px-Erice.jpg",
+      "width": 2496,
+      "height": 1664,
+      "author": "b.roveran",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erice.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Erice - Italy (15035305685).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Erice_-_Italy_%2815035305685%29.jpg/960px-Erice_-_Italy_%2815035305685%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Erice_-_Italy_%2815035305685%29.jpg/500px-Erice_-_Italy_%2815035305685%29.jpg",
+        "width": 1685,
+        "height": 1123,
+        "author": "Rodrigo Silva",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erice_-_Italy_(15035305685).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Church of Saint John the Baptist in Erice.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Church_of_Saint_John_the_Baptist_in_Erice.jpg/960px-Church_of_Saint_John_the_Baptist_in_Erice.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Church_of_Saint_John_the_Baptist_in_Erice.jpg/500px-Church_of_Saint_John_the_Baptist_in_Erice.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Kned Wiki",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Church_of_Saint_John_the_Baptist_in_Erice.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Erice - Italy (14848770667).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Erice_-_Italy_%2814848770667%29.jpg/960px-Erice_-_Italy_%2814848770667%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Erice_-_Italy_%2814848770667%29.jpg/500px-Erice_-_Italy_%2814848770667%29.jpg",
+        "width": 1685,
+        "height": 1123,
+        "author": "Rodrigo Silva",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erice_-_Italy_(14848770667).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Porta Carmine Enrice.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Porta_Carmine_Enrice.jpg/960px-Porta_Carmine_Enrice.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Porta_Carmine_Enrice.jpg/500px-Porta_Carmine_Enrice.jpg",
+        "width": 1944,
+        "height": 2592,
+        "author": "Lantus",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porta_Carmine_Enrice.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Erice mura3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Erice_mura3.jpg/960px-Erice_mura3.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Erice_mura3.jpg/500px-Erice_mura3.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "Dedda71",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erice_mura3.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "segesta",
+    "name": "Segesta",
+    "category": "monument",
+    "zone": "Calatafimi-Segesta",
+    "tags": [
+      "archaeology",
+      "history",
+      "panorama"
+    ],
+    "visitMinutes": 180,
+    "coordinates": {
+      "lat": 37.9414,
+      "lng": 12.8325
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Segesta",
+    "wikipedia": "https://it.wikipedia.org/wiki/Segesta",
+    "wikidata": "https://www.wikidata.org/wiki/Q692847",
+    "summary": {
+      "it": "Antica città elima sul Monte Barbaro: nel parco archeologico ci sono un tempio dorico e un teatro di età ellenistica.",
+      "en": "An ancient Elymian city on Monte Barbaro: the archaeological park holds a Doric temple and a Hellenistic theatre.",
+      "fr": "Ancienne cité élyme sur le Monte Barbaro : le parc archéologique abrite un temple dorique et un théâtre hellénistique.",
+      "pl": "Starożytne miasto Elymów na Monte Barbaro: w parku archeologicznym są świątynia dorycka i teatr hellenistyczny."
+    },
+    "photo": {
+      "file": "Segesta, Tempio greco.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Segesta%2C_Tempio_greco.jpg/960px-Segesta%2C_Tempio_greco.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Segesta%2C_Tempio_greco.jpg/500px-Segesta%2C_Tempio_greco.jpg",
+      "width": 1201,
+      "height": 828,
+      "author": "",
+      "license": "Public domain",
+      "licenseKind": "pd",
+      "licenseUrl": "",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Segesta,_Tempio_greco.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Panorama dal teatro di Segesta.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Panorama_dal_teatro_di_Segesta.jpg/960px-Panorama_dal_teatro_di_Segesta.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Panorama_dal_teatro_di_Segesta.jpg/500px-Panorama_dal_teatro_di_Segesta.jpg",
+        "width": 6608,
+        "height": 2536,
+        "author": "Davide Mauro",
+        "license": "CC BY 4.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panorama_dal_teatro_di_Segesta.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Calatafimi Segesta - Segesta - 2026-09-14 16-41-31 001.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Calatafimi_Segesta_-_Segesta_-_2026-09-14_16-41-31_001.JPG/960px-Calatafimi_Segesta_-_Segesta_-_2026-09-14_16-41-31_001.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Calatafimi_Segesta_-_Segesta_-_2026-09-14_16-41-31_001.JPG/500px-Calatafimi_Segesta_-_Segesta_-_2026-09-14_16-41-31_001.JPG",
+        "width": 5751,
+        "height": 3834,
+        "author": "Palut71",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calatafimi_Segesta_-_Segesta_-_2026-09-14_16-41-31_001.JPG",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Segesta - panoramio (8).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Segesta_-_panoramio_%288%29.jpg/960px-Segesta_-_panoramio_%288%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Segesta_-_panoramio_%288%29.jpg/500px-Segesta_-_panoramio_%288%29.jpg",
+        "width": 2560,
+        "height": 1920,
+        "author": "Emanuela Meme Giudic…",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Segesta_-_panoramio_(8).jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "id": "trapani-saline",
+    "name": "Trapani e le saline",
+    "category": "town",
+    "zone": "Trapani e Paceco",
+    "tags": [
+      "nature",
+      "sea"
+    ],
+    "visitMinutes": 360,
+    "coordinates": {
+      "lat": 38.0176,
+      "lng": 12.5365
+    },
+    "coordinatesSource": "https://it.wikipedia.org/wiki/Trapani",
+    "wikipedia": "https://it.wikipedia.org/wiki/Trapani",
+    "wikidata": "https://www.wikidata.org/wiki/Q13664",
+    "summary": {
+      "it": "Città su una penisola a forma di falce; nella vicina riserva delle saline si estrae ancora il sale e sostano i fenicotteri.",
+      "en": "A city on a sickle-shaped peninsula; in the nearby salt-pan reserve sea salt is still produced and flamingos stop over.",
+      "fr": "Ville sur une péninsule en forme de faucille ; dans la réserve des salines voisine, on récolte encore le sel et les flamants font halte.",
+      "pl": "Miasto na półwyspie w kształcie sierpa; w pobliskim rezerwacie salin wciąż pozyskuje się sól i zatrzymują się flamingi."
+    },
+    "photo": {
+      "file": "Trapani, Sicily.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trapani%2C_Sicily.jpg/960px-Trapani%2C_Sicily.jpg",
+      "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Trapani%2C_Sicily.jpg/500px-Trapani%2C_Sicily.jpg",
+      "width": 3646,
+      "height": 2476,
+      "author": "Myke Bryan",
+      "license": "CC BY 2.0",
+      "licenseKind": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trapani,_Sicily.jpg",
+      "checkedAt": "2026-12-23"
+    },
+    "gallery": [
+      {
+        "file": "Saline di Trapani in Sicilia.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Saline_di_Trapani_in_Sicilia.jpg/960px-Saline_di_Trapani_in_Sicilia.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Saline_di_Trapani_in_Sicilia.jpg/500px-Saline_di_Trapani_in_Sicilia.jpg",
+        "width": 2048,
+        "height": 1536,
+        "author": "Elisa Marianini",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saline_di_Trapani_in_Sicilia.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Reflections of old Trapani.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Reflections_of_old_Trapani.jpg/960px-Reflections_of_old_Trapani.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Reflections_of_old_Trapani.jpg/500px-Reflections_of_old_Trapani.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Kned Wiki",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reflections_of_old_Trapani.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Spiagggia di S.Nicola.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Spiagggia_di_S.Nicola.jpg/960px-Spiagggia_di_S.Nicola.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Spiagggia_di_S.Nicola.jpg/500px-Spiagggia_di_S.Nicola.jpg",
+        "width": 4128,
+        "height": 2322,
+        "author": "GiuseppeR",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spiagggia_di_S.Nicola.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Trapani - panoramio (18).jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Trapani_-_panoramio_%2818%29.jpg/960px-Trapani_-_panoramio_%2818%29.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Trapani_-_panoramio_%2818%29.jpg/500px-Trapani_-_panoramio_%2818%29.jpg",
+        "width": 3264,
+        "height": 4912,
+        "author": "Emanuela Meme Giudic…",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trapani_-_panoramio_(18).jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Tp-villa-margherita.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tp-villa-margherita.jpg/960px-Tp-villa-margherita.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Tp-villa-margherita.jpg/500px-Tp-villa-margherita.jpg",
+        "width": 2048,
+        "height": 1536,
+        "author": "Kroko",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tp-villa-margherita.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "checkedAt": "2026-12-23"
+  }
+]
