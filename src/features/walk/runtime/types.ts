@@ -3,6 +3,7 @@
 import type { AppLanguage } from '@/i18n/languages';
 
 import type { Fix, WalkState, WalkStop } from '../engine';
+import type { Story, StoryMemory } from '../stories/types';
 
 export type LatLng = { lat: number; lng: number };
 
@@ -22,21 +23,7 @@ export type StartResult = { ok: true } | { ok: false; reason: StartFailure | 'ca
 
 export type EndReason = 'stopped' | 'arrived' | 'idle' | 'timeout' | 'replaced';
 
-/** Una curiosità lungo il cammino (compatibile con `Story` di `../stories`). */
-export interface WalkStory {
-  id: string;
-  name: string;
-  text: Record<AppLanguage, string>;
-  placeId?: string;
-  source?: string;
-}
-
-export interface WalkStoryMemory {
-  told: string[];
-  lastAt: number | null;
-}
-
-export type PickStory = (options: { at: LatLng; now: number; memory: WalkStoryMemory; nextTurnInM: number | null }) => WalkStory | null;
+export type PickStory = (options: { at: LatLng; now: number; memory: StoryMemory; nextTurnInM: number | null }) => Story | null;
 
 export interface WalkSnapshot {
   status: 'idle' | 'starting' | 'walking' | 'ended';
@@ -58,7 +45,7 @@ export interface WalkSnapshot {
   notificationsDenied: boolean;
   voice: boolean;
   stories: boolean;
-  story: WalkStory | null;
+  story: Story | null;
   endReason: EndReason | null;
   /** Arrivati a una fermata: le partenze da aprire, con la meta di partenza. */
   departuresFor: (LatLng & { name: string }) | null;

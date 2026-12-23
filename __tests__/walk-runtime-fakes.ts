@@ -1,7 +1,8 @@
 // Le dipendenze finte del controllore della passeggiata, con un orologio comandato dal test.
 import type { Fix } from '@/features/walk/engine';
 import { createWalkController, type WalkController } from '@/features/walk/runtime/controller';
-import type { PickStory, WalkDeps, WalkRequest, WalkStory } from '@/features/walk/runtime/types';
+import type { PickStory, WalkDeps, WalkRequest } from '@/features/walk/runtime/types';
+import type { Story } from '@/features/walk/stories';
 
 import { plan, stop, trace, type Walk } from './walk-engine-helpers';
 
@@ -73,7 +74,16 @@ export async function walkAlong(controller: WalkController, clock: { now: number
   }
 }
 
-export const story = (id: string): WalkStory => ({ id, name: `Storia ${id}`, text: { it: `Testo ${id}`, en: `Text ${id}`, fr: `Texte ${id}`, pl: `Tekst ${id}` } });
+export const story = (id: string): Story => ({
+  id,
+  name: `Storia ${id}`,
+  lat: 38.1,
+  lng: 13.3,
+  radiusM: 30,
+  text: { it: `Testo ${id}`, en: `Text ${id}`, fr: `Texte ${id}`, pl: `Tekst ${id}` },
+  source: 'https://example.org/',
+  verifiedAt: '2026-12-23',
+});
 
 export function setup(overrides: { pickStory?: PickStory } = {}) {
   const fakes = fakeDeps(overrides);

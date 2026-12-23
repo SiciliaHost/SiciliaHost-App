@@ -2,6 +2,7 @@
 // notifiche solo in background, voce, curiosità, privacy. Fix finti, orologio finto.
 import { IDLE_LIMIT_MS, TOTAL_LIMIT_MS } from '@/features/walk/runtime/controller';
 import { walkableStops } from '@/features/walk/runtime/stops';
+import { pickStory, STORIES } from '@/features/walk/stories';
 
 import { setup, START, stop, story, tourRequest, walkAlong } from './walk-runtime-fakes';
 
@@ -313,6 +314,22 @@ describe('curiosità', () => {
     expect(new Set(told).size).toBe(told.length);
     expect(told[0]).toBe('Storia a');
     expect(pickStory.mock.calls.every(([options]) => 'nextTurnInM' in options)).toBe(true);
+  });
+
+  it('una curiosità vera incontrata lungo il percorso: titolo col nome, testo nella lingua, una volta sola', async () => {
+    const all = await started('tour', { pickStory });
+    all.controller.setVoice(true);
+    all.clock.foreground = false;
+    await walkAlong(all.controller, all.clock);
+    expect(all.controller.getSnapshot().endReason).toBe('arrived');
+    const told = all.notifications.show.mock.calls.filter(([id]) => id === 'walk-story');
+    expect(told.length).toBeGreaterThan(0);
+    for (const [, title, body] of told) {
+      const real = STORIES.find((s) => s.name === title)!;
+      expect(body).toBe(real.text.it);
+      expect(all.speech.say).toHaveBeenCalledWith(`${title}. ${body}`, 'it');
+    }
+    expect(new Set(told.map(([, title]) => title)).size).toBe(told.length);
   });
 
   it('spente non si chiede nulla', async () => {

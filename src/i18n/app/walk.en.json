@@ -84,7 +84,9 @@
     },
     "bus": "From here {name} is too far to walk.",
     "busAhead": "The guide takes you to {target}; you need transport for {name}.",
-    "close": "Close"
+    "close": "Close",
+    "source": "Source",
+    "sourceHint": "Opens the cited page"
   },
   "pill": {
     "label": "Back to the guide",

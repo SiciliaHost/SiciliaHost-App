@@ -84,7 +84,9 @@
     },
     "bus": "Da qui per {name} è troppo lontano a piedi.",
     "busAhead": "La guida arriva fino a {target}; per {name} serve un mezzo.",
-    "close": "Chiudi"
+    "close": "Chiudi",
+    "source": "Fonte",
+    "sourceHint": "Apre la pagina citata"
   },
   "pill": {
     "label": "Torna alla guida",

@@ -9,7 +9,8 @@ import { metersBetween } from '../engine/projection';
 import { currentInstruction } from './instruction';
 import { walkableStops } from './stops';
 import { sentence, walkT } from './texts';
-import type { EndReason, NoticeId, StartResult, WalkDeps, WalkRequest, WalkSnapshot, WalkStoryMemory } from './types';
+import type { StoryMemory } from '../stories/types';
+import type { EndReason, NoticeId, StartResult, WalkDeps, WalkRequest, WalkSnapshot } from './types';
 
 export const IDLE_LIMIT_MS = 30 * 60_000;
 export const TOTAL_LIMIT_MS = 4 * 60 * 60_000;
@@ -43,7 +44,7 @@ export function createWalkController(deps: WalkDeps) {
   let startedAt = 0;
   let anchor: { lat: number; lng: number; at: number } | null = null;
   let reroutedAt = 0;
-  const memory: WalkStoryMemory = { told: [], lastAt: null };
+  const memory: StoryMemory = { told: [], lastAt: null };
 
   // Avvio e arresto degli aggiornamenti uno alla volta, nell'ordine in cui sono chiesti.
   let chain: Promise<unknown> = Promise.resolve();

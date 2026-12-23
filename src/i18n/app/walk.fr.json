@@ -84,7 +84,9 @@
     },
     "bus": "D’ici, {name} est trop loin à pied.",
     "busAhead": "Le guidage va jusqu’à {target} ; pour {name}, il faut un transport.",
-    "close": "Fermer"
+    "close": "Fermer",
+    "source": "Source",
+    "sourceHint": "Ouvre la page citée"
   },
   "pill": {
     "label": "Revenir au guidage",

@@ -84,7 +84,9 @@
     },
     "bus": "Stąd do celu {name} jest za daleko na piechotę.",
     "busAhead": "Nawigacja prowadzi do: {target}; dalej ({name}) potrzebny jest transport.",
-    "close": "Zamknij"
+    "close": "Zamknij",
+    "source": "Źródło",
+    "sourceHint": "Otwiera cytowaną stronę"
   },
   "pill": {
     "label": "Wróć do nawigacji",

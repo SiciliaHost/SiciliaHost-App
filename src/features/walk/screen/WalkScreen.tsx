@@ -8,6 +8,7 @@ import { Alert, ScrollView, StyleSheet, Switch, useWindowDimensions, View } from
 import { useReducedMotion } from 'react-native-reanimated';
 
 import { PlaceLink } from '@/features/guide/components/PlaceLink';
+import { openUrl } from '@/features/guide/links';
 import { formatDistance } from '@/features/guide/geo';
 import { formatDuration } from '@/features/guide/catalog/walking';
 import { TransitButton } from '@/features/transit';
@@ -172,13 +173,22 @@ function Walking({ walk }: { walk: WalkSnapshot }) {
           <View style={styles.story} testID="walk-story">
             <Cactus pose={pose} size={72} testID="walk-cactus" />
             <ScrollView style={{ maxHeight: Math.round(height * 0.22) }} contentContainerStyle={styles.storyText}>
-              <AppText variant="cardTitle" accessibilityRole="header">
-                {walk.story.name}
-              </AppText>
+              {walk.story.placeId ? (
+                <PlaceLink id={walk.story.placeId} variant="cardTitle" testID="walk-story-place">
+                  {walk.story.name}
+                </PlaceLink>
+              ) : (
+                <AppText variant="cardTitle" accessibilityRole="header">
+                  {walk.story.name}
+                </AppText>
+              )}
               <AppText variant="small" accessibilityLiveRegion="polite">
                 {walk.story.text[language] || walk.story.text.it}
               </AppText>
-              <Button variant="link" label={t('screen.close')} accessibilityHint={t('screen.storyClose')} onPress={walkController.dismissStory} testID="walk-story-close" />
+              <View style={styles.storyActions}>
+                <StorySource url={walk.story.source} />
+                <Button variant="link" label={t('screen.close')} accessibilityHint={t('screen.storyClose')} onPress={walkController.dismissStory} testID="walk-story-close" />
+              </View>
             </ScrollView>
           </View>
         ) : (
@@ -223,6 +233,11 @@ function Walking({ walk }: { walk: WalkSnapshot }) {
       </ScrollView>
     </View>
   );
+}
+
+function StorySource({ url }: { url: string }) {
+  const t = useWalkT();
+  return <Button variant="link" label={t('screen.source')} accessibilityHint={t('screen.sourceHint')} onPress={() => void openUrl(url)} testID="walk-story-source" />;
 }
 
 function InstructionPanel({ instruction, waiting, t }: { instruction: Instruction | null; waiting: boolean; t: WalkTranslate }) {
@@ -290,6 +305,7 @@ const styles = StyleSheet.create({
     ...shadow.lift,
   },
   storyText: { gap: spacing.xs },
+  storyActions: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.md },
   panel: { flexGrow: 0 },
   panelContent: { paddingHorizontal: spacing.gutter, paddingVertical: spacing.lg, gap: spacing.md },
   switches: { flexDirection: 'row', flexWrap: 'wrap', columnGap: spacing.xl, rowGap: spacing.sm },
