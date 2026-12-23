@@ -44,6 +44,13 @@
       "no-position": "We can’t find you, maybe you’re indoors. Try again outside.",
       "failed": "The guide didn’t start. Try again."
     },
+    "notice": {
+      "title": "The guide uses your location",
+      "body": "SiciliaHost uses your location to guide you on foot, even when the app is in the background or the screen is off, until you press “End” or arrive. During the guide we don’t store it or send it to our servers. Maps are downloaded from OpenStreetMap.",
+      "yes": "Start",
+      "no": "Not now",
+      "continue": "Continue"
+    },
     "replace": {
       "title": "A guide is already running",
       "body": "If you start this one, the current one ends.",

@@ -10,7 +10,7 @@ import { currentInstruction } from './instruction';
 import { walkableStops } from './stops';
 import { sentence, walkT } from './texts';
 import type { StoryMemory } from '../stories/types';
-import type { EndReason, NoticeId, StartResult, WalkDeps, WalkRequest, WalkSnapshot } from './types';
+import type { EndReason, NoticeId, StartFailure, StartResult, WalkDeps, WalkRequest, WalkSnapshot } from './types';
 
 export const IDLE_LIMIT_MS = 30 * 60_000;
 /** In un tour ci si ferma a visitare: un museo o un pranzo durano ben più di mezz'ora. */
@@ -74,21 +74,23 @@ export function createWalkController(deps: WalkDeps) {
   const language = (): AppLanguage => request?.language ?? 'it';
   const service = () => ({ title: walkT(language())('service.title'), body: walkT(language())('service.body') });
 
-  // Le preferenze (quattro sì e no, nessun dato di posizione) si leggono una volta.
+  // Le preferenze (solo sì e no, nessun dato di posizione) si leggono una volta.
   let asked = false;
   let told = false;
+  let noticed = false;
   const save = () =>
     void deps.preferences
-      .save({ voice: snapshot.voice, stories: snapshot.stories, notificationsAsked: asked, notificationsTold: told })
+      .save({ voice: snapshot.voice, stories: snapshot.stories, notificationsAsked: asked, notificationsTold: told, noticeAccepted: noticed })
       .catch(() => undefined);
   let preferencesRead: Promise<void> | null = null;
   const touched = new Set<'voice' | 'stories'>();
   function loadPreferences(): Promise<void> {
     preferencesRead ??= deps.preferences
       .load()
-      .then(({ voice, stories, notificationsAsked, notificationsTold }) => {
+      .then(({ voice, stories, notificationsAsked, notificationsTold, noticeAccepted }) => {
         asked = asked || !!notificationsAsked;
         told = told || !!notificationsTold;
+        noticed = noticed || !!noticeAccepted;
         set({
           voice: touched.has('voice') ? snapshot.voice : (voice ?? false),
           stories: touched.has('stories') ? snapshot.stories : (stories ?? true),
@@ -270,22 +272,37 @@ export function createWalkController(deps: WalkDeps) {
     },
     loadPreferences,
 
-    async start(next: WalkRequest): Promise<StartResult> {
+    /**
+     * La prima volta, senza `noticeAccepted`, non legge e non chiede nulla: risponde `notice`. Chi avvia
+     * mostra l'avviso sulla posizione e, solo dopo il tocco sul pulsante, richiama con `noticeAccepted`.
+     */
+    async start(next: WalkRequest, { noticeAccepted = false } = {}): Promise<StartResult> {
       // Due passeggiate (o due servizi) insieme non esistono.
       await finish('replaced');
       const mine = ++generation;
       const stale = () => mine !== generation;
       request = next;
       set({ ...BLANK, status: 'starting', kind: next.kind });
-      const fail = (reason: Exclude<StartResult, { ok: true }>['reason']): StartResult => {
+      const fail = (reason: StartFailure | 'cancelled'): StartResult => {
         if (!stale()) set({ ...BLANK, status: 'idle' });
         return { ok: false, reason: stale() ? 'cancelled' : reason };
       };
       try {
         await loadPreferences();
         if (next.stops.length === 0 || !isInWalkArea(next.stops[0])) return fail('outside');
+        if (!noticed && !noticeAccepted) {
+          const asksPermission = await deps.location.willAsk();
+          if (stale()) return fail('cancelled');
+          set({ ...BLANK, status: 'idle' });
+          return { ok: false, reason: 'notice', asksPermission };
+        }
         const permission = await deps.location.requestPermission();
         if (permission !== 'granted') return fail(permission);
+        // Il sì si ricorda solo col permesso dato: chi lo nega al sistema, la volta dopo rivede l'avviso.
+        if (!noticed) {
+          noticed = true;
+          save();
+        }
         if (!(await deps.location.servicesEnabled())) return fail('services-off');
         let here: Fix;
         try {

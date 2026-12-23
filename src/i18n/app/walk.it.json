@@ -44,6 +44,13 @@
       "no-position": "Non riesco a trovarti, forse sei al chiuso. Riprova all’aperto.",
       "failed": "La guida non è partita. Riprova."
     },
+    "notice": {
+      "title": "La guida usa la tua posizione",
+      "body": "SiciliaHost usa la tua posizione per guidarti a piedi, anche quando l’app è in background o lo schermo è spento, finché non premi «Termina» o arrivi. Durante la guida non la salviamo e non la inviamo ai nostri server. Le mappe si scaricano da OpenStreetMap.",
+      "yes": "Inizia",
+      "no": "Non ora",
+      "continue": "Continua"
+    },
     "replace": {
       "title": "Hai già una guida in corso",
       "body": "Partendo da qui, quella di adesso si chiude.",

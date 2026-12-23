@@ -5,7 +5,7 @@ import * as Location from 'expo-location';
 import * as TaskManager from 'expo-task-manager';
 
 import '@/features/walk/runtime/task';
-import { notifications, preferences, WALK_TASK } from '@/features/walk/runtime/expo';
+import { location, notifications, preferences, WALK_TASK } from '@/features/walk/runtime/expo';
 import { walkController } from '@/features/walk/runtime/instance';
 
 import { stop } from './walk-engine-helpers';
@@ -67,7 +67,7 @@ it('senza passeggiata il task ferma gli aggiornamenti rimasti e basta', async ()
 });
 
 it('parte col servizio in primo piano, solo col permesso «mentre usi l’app», e il task alimenta la stessa istanza', async () => {
-  await expect(walkController.start({ kind: 'place', language: 'en', stops: [stop('quattro-canti')] })).resolves.toEqual({ ok: true });
+  await expect(walkController.start({ kind: 'place', language: 'en', stops: [stop('quattro-canti')] }, { noticeAccepted: true })).resolves.toEqual({ ok: true });
   expect(Location.startLocationUpdatesAsync).toHaveBeenCalledWith(
     WALK_TASK,
     expect.objectContaining({
@@ -90,8 +90,19 @@ it('parte col servizio in primo piano, solo col permesso «mentre usi l’app»,
   await expect(Location.hasStartedLocationUpdatesAsync(WALK_TASK)).resolves.toBe(false);
 });
 
-it('sul disco restano solo i due interruttori', async () => {
-  const value = { voice: true, stories: false, notificationsAsked: true, notificationsTold: false };
+it('il sistema chiederà il permesso solo se manca e non è bloccato', async () => {
+  const read = jest.mocked(Location.getForegroundPermissionsAsync);
+  const answer = (granted: boolean, canAskAgain: boolean) => read.mockResolvedValueOnce({ granted, canAskAgain } as Location.LocationPermissionResponse);
+  answer(false, true);
+  await expect(location.willAsk()).resolves.toBe(true);
+  answer(false, false);
+  await expect(location.willAsk()).resolves.toBe(false);
+  answer(true, true);
+  await expect(location.willAsk()).resolves.toBe(false);
+});
+
+it('sul disco restano solo sì e no', async () => {
+  const value = { voice: true, stories: false, notificationsAsked: true, notificationsTold: false, noticeAccepted: true };
   await preferences.save(value);
   await expect(preferences.load()).resolves.toEqual(value);
   expect(await AsyncStorage.getAllKeys()).toEqual(['walk.preferences']);

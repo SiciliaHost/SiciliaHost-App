@@ -36,6 +36,10 @@ export const location: LocationPort = {
   async hasPermission() {
     return (await Location.getForegroundPermissionsAsync()).granted;
   },
+  async willAsk() {
+    const { granted, canAskAgain } = await Location.getForegroundPermissionsAsync();
+    return !granted && canAskAgain;
+  },
   servicesEnabled: () => Location.hasServicesEnabledAsync(),
   async current() {
     let timer: ReturnType<typeof setTimeout> | undefined;
@@ -109,7 +113,7 @@ export const speech: SpeechPort = {
   },
 };
 
-/** Solo sì e no (interruttori e permesso notifiche): nessun dato di posizione tocca il disco. */
+/** Solo sì e no (interruttori, permesso notifiche, avviso sulla posizione): nessun dato di posizione tocca il disco. */
 export const preferences: PreferencesPort = {
   async load() {
     const data = JSON.parse((await AsyncStorage.getItem(PREFERENCES_KEY)) ?? '{}') as Record<string, unknown>;
@@ -119,6 +123,7 @@ export const preferences: PreferencesPort = {
       stories: flag(data.stories),
       notificationsAsked: flag(data.notificationsAsked),
       notificationsTold: flag(data.notificationsTold),
+      noticeAccepted: flag(data.noticeAccepted),
     };
   },
   save: (value) => AsyncStorage.setItem(PREFERENCES_KEY, JSON.stringify(value)),

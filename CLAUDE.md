@@ -122,7 +122,8 @@ const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.
   OpenStreetMap incluso, si rigenera con `tools/walk-graph/`), guida e background in `runtime/` (leggere i README). La
   guida continua in background con un servizio in primo piano avviato ad app aperta: **mai** il permesso «Consenti
   sempre», mai geofencing. La posizione resta in memoria: mai salvata, nei log, nelle rotte o in rete. Si avvia solo
-  con `<StartWalkButton>`. Il Cactus delle notifiche è in `cactus/`; le curiosità in `stories/` (`tools/walk-stories/`).
+  con `<StartWalkButton>`, che la prima volta mostra l'avviso sulla posizione (per Google Play: non toglierlo).
+  Il Cactus delle notifiche è in `cactus/`; le curiosità in `stories/` (`tools/walk-stories/`).
 - **Luoghi**: ogni luogo della guida ha una scheda (`placeHref(id)`); dove compare il suo nome si usa `<PlaceLink id>`
   (per i piatti `DishLink`), mai dentro una frase. Foto di Wikimedia sempre con `photoSource(uri)`: senza il nostro
   User-Agent rispondono 403.

@@ -25,12 +25,15 @@ it('parte verso la fermata con la meta di partenza, e apre /cammina', async () =
   expect(walkController.start).not.toHaveBeenCalled();
   await act(async () => fireEvent.press(screen.getByTestId('transit-walk')));
   const { stop } = nearest.option;
-  expect(walkController.start).toHaveBeenCalledWith({
-    kind: 'transit-stop',
-    language: 'it',
-    destination: DESTINATION,
-    stops: [{ id: `fermata:${stop.id}`, name: stop.name, lat: stop.lat, lng: stop.lng }],
-  });
+  expect(walkController.start).toHaveBeenCalledWith(
+    {
+      kind: 'transit-stop',
+      language: 'it',
+      destination: DESTINATION,
+      stops: [{ id: `fermata:${stop.id}`, name: stop.name, lat: stop.lat, lng: stop.lng }],
+    },
+    { noticeAccepted: false }
+  );
   expect(mockPush).toHaveBeenCalledWith('/cammina');
 });
 
