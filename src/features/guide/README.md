@@ -149,7 +149,9 @@ luogo è `/guida/luogo/[id]`, il percorso `/guida/percorsi/[id]`). La home della
   (`PhotoGallery`, 960 px: copertina più `gallery`, `catalog/gallery.ts`), con autore, licenza e pagina di Commons
   **sotto** la foto, mai sopra. Una scheda senza foto non ha riquadri vuoti.
 - **Nomi**: il nome di un luogo è un `PlaceLink`, quello di un piatto un `DishLink`; i piatti hanno la scheda
-  `/guida/piatto/[id]` (`worlds/cibo/DishScreen.tsx`; descrizione e foto in `dishMedia.ts`).
+  `/guida/piatto/[id]` (`worlds/cibo/DishScreen.tsx`; descrizione e foto in `worlds/cibo/dishes.generated.json`).
+- **Dati delle schede**: gallerie, luoghi fuori città (`outside.generated.json`) e piatti si rigenerano con
+  gli strumenti di `tools/guide-catalog/` (vedi il suo README): le foto si scelgono guardandole, in `picks.mjs`.
 - **Percorsi** (`routes/data.ts`): nove, scritti a mano come id di luoghi del catalogo. Tempi a piedi stimati
   (`catalog/walking.ts`: linea d'aria × 1,3 a 75 m/min, dichiarati «stimati»); oltre 40 minuti la tratta è segnalata e
   offre «Bus e tram». Le note di tappa non portano orari o prezzi.
