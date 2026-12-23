@@ -4,7 +4,7 @@
 import type { GuideText, LatLng, Sourced, WeeklyHours } from '../model';
 import type { Schedule } from '../worlds/musei/schedule';
 
-export const CATALOG_CATEGORIES = ['monument', 'church', 'palace', 'museum', 'market', 'food', 'district', 'garden', 'landmark'] as const;
+export const CATALOG_CATEGORIES = ['monument', 'church', 'palace', 'museum', 'market', 'food', 'district', 'garden', 'landmark', 'beach', 'town', 'nature'] as const;
 export type CatalogCategory = (typeof CATALOG_CATEGORIES)[number];
 
 /** Etichette di tema e di stile: servono a filtri, percorsi e al wizard «La tua giornata». */
@@ -54,7 +54,10 @@ export interface CatalogPlace extends Sourced {
   /** Quanto ci si ferma, in minuti: una stima nostra per i percorsi, non un dato della fonte. */
   visitMinutes: number;
   summary: GuideText;
+  /** La foto di copertina. */
   photo: PlacePhoto | null;
+  /** Le altre foto della galleria (senza la copertina), stessa verifica delle licenze. */
+  gallery: PlacePhoto[];
   /** Voce di Wikipedia (italiano) e di Wikidata. */
   wikipedia: string;
   wikidata: string;

@@ -71,7 +71,10 @@
       "food": "Street food",
       "district": "Dzielnice",
       "garden": "Ogrody i parki",
-      "landmark": "Miejsca warte uwagi"
+      "landmark": "Miejsca warte uwagi",
+      "beach": "Plaże",
+      "town": "Miasta i miasteczka",
+      "nature": "Przyroda"
     },
     "tag": {
       "arabNorman": "Arabsko-normański",

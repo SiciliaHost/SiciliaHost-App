@@ -71,7 +71,10 @@
       "food": "Cibo di strada",
       "district": "Quartieri",
       "garden": "Giardini e parchi",
-      "landmark": "Luoghi notevoli"
+      "landmark": "Luoghi notevoli",
+      "beach": "Spiagge",
+      "town": "Borghi e città",
+      "nature": "Natura"
     },
     "tag": {
       "arabNorman": "Arabo-normanno",

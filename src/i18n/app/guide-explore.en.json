@@ -71,7 +71,10 @@
       "food": "Street food",
       "district": "Districts",
       "garden": "Gardens and parks",
-      "landmark": "Notable places"
+      "landmark": "Notable places",
+      "beach": "Beaches",
+      "town": "Towns",
+      "nature": "Nature"
     },
     "tag": {
       "arabNorman": "Arab-Norman",

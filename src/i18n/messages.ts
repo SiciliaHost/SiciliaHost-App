@@ -36,6 +36,10 @@ import transitEn from './app/transit.en.json';
 import transitFr from './app/transit.fr.json';
 import transitIt from './app/transit.it.json';
 import transitPl from './app/transit.pl.json';
+import walkEn from './app/walk.en.json';
+import walkFr from './app/walk.fr.json';
+import walkIt from './app/walk.it.json';
+import walkPl from './app/walk.pl.json';
 import exploreEn from './app/explore.en.json';
 import exploreFr from './app/explore.fr.json';
 import exploreIt from './app/explore.it.json';
@@ -43,7 +47,7 @@ import explorePl from './app/explore.pl.json';
 
 import type { AppLanguage } from './languages';
 
-export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events', 'guide', 'map', 'transit'] as const;
+export const APP_AREAS = ['core', 'explore', 'booking', 'account', 'events', 'guide', 'map', 'transit', 'walk'] as const;
 export type AppArea = (typeof APP_AREAS)[number];
 
 export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
@@ -55,6 +59,7 @@ export const appCatalogs: Record<AppArea, Record<AppLanguage, object>> = {
   guide: guideCatalogs,
   map: { it: mapIt, en: mapEn, fr: mapFr, pl: mapPl },
   transit: { it: transitIt, en: transitEn, fr: transitFr, pl: transitPl },
+  walk: { it: walkIt, en: walkEn, fr: walkFr, pl: walkPl },
 };
 
 const siteCatalogs: Record<AppLanguage, object> = { it: siteIt, en: siteEn, fr: siteFr, pl: sitePl };

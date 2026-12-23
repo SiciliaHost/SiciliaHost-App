@@ -40,20 +40,32 @@ const plugins: NonNullable<ExpoConfig['plugins']> = [
   'expo-status-bar',
   'expo-localization',
   'expo-web-browser',
-  // Posizione «solo mentre usi l'app» (fermate AMAT vicine): niente background, niente movimento.
-  // Il testo di iOS sta in `locales/` nelle quattro lingue; questo è quello di riserva.
+  // Posizione: con l'app aperta e, SOLO durante una passeggiata guidata avviata dall'utente, a schermo
+  // spento. Su Android è un servizio in primo piano con notifica fissa, avviato ad app aperta: il
+  // permesso «Consenti sempre» non serve e non si chiede. Su iOS basta «Mentre usi l'app» più la
+  // modalità in background. Il testo di iOS sta in `locales/`; questo è quello di riserva.
   [
     'expo-location',
     {
       locationWhenInUsePermission:
-        'SiciliaHost uses your location only while the app is open, to show where you are on the map, nearby bus and tram stops and the next departures to your destination. Your location is not stored.',
+        'SiciliaHost uses your location to show where you are, nearby stops and departures and, when you start a guided walk, to guide you even with the screen off until you stop it. Your location is not stored.',
       locationAlwaysAndWhenInUsePermission: false,
       locationAlwaysPermission: false,
       motionUsagePermission: false,
       locationFullAccuracyPermission: false,
-      isIosBackgroundLocationEnabled: false,
+      isIosBackgroundLocationEnabled: true,
       isAndroidBackgroundLocationEnabled: false,
-      isAndroidForegroundServiceEnabled: false,
+      isAndroidForegroundServiceEnabled: true,
+    },
+  ],
+  // Solo notifiche locali (svolte, arrivo, curiosità): nessun server, nessun token push.
+  [
+    'expo-notifications',
+    {
+      icon: './assets/images/notification-icon.png',
+      largeIcon: './assets/images/notification-large.png',
+      color: '#2F7A47',
+      enableRemoteNotifications: false,
     },
   ],
   [

@@ -1,5 +1,5 @@
 {
   "ios": {
-    "NSLocationWhenInUseUsageDescription": "SiciliaHost uses your location only while the app is open, to show nearby AMAT bus and tram stops and the next departures to your destination. Your location is not stored."
+    "NSLocationWhenInUseUsageDescription": "SiciliaHost uses your location to show where you are, nearby stops and the next departures and, when you start a guided walk, to guide you even with the screen off until you stop it. Your location is not stored."
   }
 }

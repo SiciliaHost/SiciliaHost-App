@@ -1,5 +1,5 @@
 {
   "ios": {
-    "NSLocationWhenInUseUsageDescription": "SiciliaHost usa la tua posizione solo mentre l’app è aperta, per mostrarti le fermate AMAT vicine e i prossimi orari verso la tua meta. La posizione non viene salvata."
+    "NSLocationWhenInUseUsageDescription": "SiciliaHost usa la tua posizione per mostrarti dove sei, le fermate vicine e le prossime partenze e, quando avvii una passeggiata guidata, per accompagnarti anche a schermo spento finché non la fermi. La posizione non viene salvata."
   }
 }

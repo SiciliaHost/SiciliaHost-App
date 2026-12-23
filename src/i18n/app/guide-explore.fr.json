@@ -71,7 +71,10 @@
       "food": "Street food",
       "district": "Quartiers",
       "garden": "Jardins et parcs",
-      "landmark": "Lieux remarquables"
+      "landmark": "Lieux remarquables",
+      "beach": "Plages",
+      "town": "Villes et villages",
+      "nature": "Nature"
     },
     "tag": {
       "arabNorman": "Arabo-normand",

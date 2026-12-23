@@ -7,13 +7,14 @@ import { MARKET_BY_ID } from '../worlds/cibo/data';
 import { MUSEUM_BY_ID } from '../worlds/musei/data';
 
 import raw from './catalog.generated.json';
-import type { CatalogPlace } from './types';
+import rawOutside from './outside.generated.json';
+import type { CatalogPlace, PlacePhoto } from './types';
 
-type RawPlace = Omit<CatalogPlace, 'source' | 'verifiedAt'> & { checkedAt: string };
+type RawPlace = Omit<CatalogPlace, 'source' | 'verifiedAt' | 'gallery'> & { checkedAt: string; gallery?: PlacePhoto[] };
 
 function adapt(place: RawPlace): CatalogPlace {
   const { checkedAt, ...rest } = place;
-  const base: CatalogPlace = { ...rest, source: place.officialUrl ?? place.wikipedia, verifiedAt: checkedAt };
+  const base: CatalogPlace = { ...rest, gallery: place.gallery ?? [], source: place.officialUrl ?? place.wikipedia, verifiedAt: checkedAt };
   if (place.ref === 'musei') {
     const museum = MUSEUM_BY_ID[place.id];
     if (!museum) throw new Error(`catalogo: luogo «${place.id}» assente nei musei`);
@@ -41,8 +42,12 @@ function adapt(place: RawPlace): CatalogPlace {
   return base;
 }
 
+/** I luoghi di Palermo: elenco, percorsi e «La tua giornata» usano solo questi. */
 export const CATALOG: readonly CatalogPlace[] = (raw as unknown as RawPlace[]).map(adapt);
-export const CATALOG_BY_ID: Readonly<Record<string, CatalogPlace>> = Object.fromEntries(CATALOG.map((place) => [place.id, place]));
+/** Spiagge e mete delle gite: hanno una scheda, ma non entrano nel catalogo della città né nei percorsi. */
+export const OUTSIDE_PLACES: readonly CatalogPlace[] = (rawOutside as unknown as RawPlace[]).map(adapt);
+export const ALL_PLACES: readonly CatalogPlace[] = [...CATALOG, ...OUTSIDE_PLACES];
+export const CATALOG_BY_ID: Readonly<Record<string, CatalogPlace>> = Object.fromEntries(ALL_PLACES.map((place) => [place.id, place]));
 export const catalogPlace = (id: string): CatalogPlace | undefined => CATALOG_BY_ID[id];
 
 /** La rotta di una scheda luogo. */

@@ -71,7 +71,7 @@ export function nearbyPlaces(place: CatalogPlace, all: readonly CatalogPlace[], 
 }
 
 export function countByCategory(places: readonly CatalogPlace[]): Record<CatalogCategory | 'all', number> {
-  const counts = { all: places.length, monument: 0, church: 0, palace: 0, museum: 0, market: 0, food: 0, district: 0, garden: 0, landmark: 0 };
+  const counts = { all: places.length, monument: 0, church: 0, palace: 0, museum: 0, market: 0, food: 0, district: 0, garden: 0, landmark: 0, beach: 0, town: 0, nature: 0 };
   for (const place of places) counts[place.category] += 1;
   return counts;
 }
