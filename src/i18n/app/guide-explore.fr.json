@@ -10,14 +10,16 @@
     },
     "search": {
       "label": "Chercher un lieu ou un quartier",
-      "placeholder": "Par exemple « Martorana » ou « Kalsa »"
+      "placeholder": "Par exemple « Martorana » ou « Kalsa »",
+      "clear": "Effacer la recherche"
     },
     "filters": {
       "category": "Catégorie",
       "theme": "Thème",
       "anyTheme": "Tous les thèmes",
       "openNow": "Ouverts maintenant",
-      "reset": "Effacer les filtres"
+      "reset": "Effacer les filtres",
+      "opening": "Ouverture"
     },
     "view": {
       "label": "Affichage",
@@ -103,7 +105,8 @@
       "kids": "Avec des enfants",
       "evening": "Le soir",
       "morning": "Le matin"
-    }
+    },
+    "show": "Afficher {count, plural, one {# lieu} other {# lieux}}"
   },
   "routes": {
     "title": "Parcours suggérés",

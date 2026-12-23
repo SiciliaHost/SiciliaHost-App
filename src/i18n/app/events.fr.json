@@ -38,8 +38,6 @@
     "refreshFailed": "Actualisation impossible : vous voyez la liste précédente.",
     "category": "Catégorie",
     "allCategories": "Toutes",
-    "categoryButton": "Catégorie : {value}",
-    "quickFilters": "Filtres rapides",
     "free": "Gratuit uniquement",
     "today": "Aujourd’hui seulement",
     "tomorrow": "Demain seulement",
@@ -55,7 +53,10 @@
     "mapEmptyTitle": "Aucun de ces événements n’a de point sur la carte",
     "mapEmptyBody": "Les emplacements arrivent peu à peu : ces événements existent, mais seulement dans la liste.",
     "mapEmptyAction": "Voir la liste",
-    "mapPickHint": "Touchez un point pour voir l’événement."
+    "mapPickHint": "Touchez un point pour voir l’événement.",
+    "show": "Afficher {count, plural, one {# événement} other {# événements}}",
+    "when": "Quand",
+    "price": "Prix"
   },
   "detail": {
     "posterLabel": "Affiche de {title}",
@@ -104,14 +105,10 @@
     "rail": "Événements à la une"
   },
   "calendar": {
-    "title": "Choisir les dates",
     "start": "Premier jour",
     "end": "Dernier jour",
     "pickStart": "Touchez un jour. Pour plusieurs jours, touchez ensuite le dernier.",
     "pickEnd": "Pour plusieurs jours, touchez aussi le dernier.",
-    "clear": "Effacer les dates",
-    "show": "Afficher {count, plural, one {# événement} other {# événements}}",
-    "showAll": "Afficher les événements",
-    "none": "Aucun événement à ces dates"
+    "clear": "Effacer les dates"
   }
 }

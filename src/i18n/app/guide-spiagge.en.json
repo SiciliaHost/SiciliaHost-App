@@ -15,12 +15,14 @@
     "bus": "By bus",
     "carOnly": "Car only",
     "reserve": "In a nature reserve",
-    "reset": "Clear filters"
+    "reset": "Clear filters",
+    "reserveTitle": "Protected area"
   },
   "list": {
     "count": "{count, plural, one {# beach} other {# beaches}}",
     "empty": "No beach matches these filters.",
-    "emptyHint": "Try removing one."
+    "emptyHint": "Try removing one.",
+    "show": "Show {count, plural, one {# beach} other {# beaches}}"
   },
   "card": {
     "roadKm": "{km} km by road",

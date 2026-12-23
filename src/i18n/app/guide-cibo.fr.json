@@ -62,7 +62,9 @@
       "title": "Sainte-Lucie, 13 décembre",
       "soon": "Dans {days, plural, one {# jour} other {# jours}}, Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée.",
       "today": "Aujourd'hui, c'est la Sainte-Lucie : Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée."
-    }
+    },
+    "count": "{count, plural, one {# plat} other {# plats}}",
+    "show": "Afficher {count, plural, one {# plat} other {# plats}}"
   },
   "dish": {
     "pani-ca-meusa": {

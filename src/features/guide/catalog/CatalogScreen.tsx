@@ -1,12 +1,12 @@
-// «Luoghi di Palermo»: tutto il catalogo, esplorabile. Ricerca per nome e quartiere, categoria,
-// tema, «aperti ora», e due viste: elenco e mappa. Ogni luogo apre la sua scheda.
+// «Luoghi di Palermo»: tutto il catalogo, esplorabile. Ricerca per nome e quartiere, filtri in un
+// foglio (categoria, tema, «aperti ora») e due viste: elenco e mappa. Ogni luogo apre la sua scheda.
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { useLanguage } from '@/i18n';
 import { colors, spacing } from '@/theme';
-import { AppText, Button, Input, MapView, type MapPin } from '@/ui';
+import { ActiveFilters, AppText, Button, FilterGroup, FiltersButton, FiltersSheet, Input, MapView, type ActiveFilter, type MapPin } from '@/ui';
 
 import { GuideShell } from '../components/GuideShell';
 import { GuideSection } from '../components/GuideWorld';
@@ -37,6 +37,7 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
   const [openOnly, setOpenOnly] = useState(false);
   const [view, setView] = useState<View_>('list');
   const [shown, setShown] = useState(PAGE);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const [active, setActive] = useState<string | null>(null);
 
   const counts = useMemo(() => countByCategory(CATALOG), []);
@@ -47,13 +48,26 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
   );
   const pins: MapPin[] = visible.map((place) => ({ id: place.id, lat: place.coordinates.lat, lng: place.coordinates.lng, label: place.name.length > 18 ? `${place.name.slice(0, 17)}…` : place.name, accessibilityLabel: place.name }));
   const activePlace = visible.find((place) => place.id === active) ?? null;
+  // Ogni cambio di filtro riparte dalla prima pagina. La ricerca non è un filtro: non si azzera.
+  const change =
+    <T,>(set: (value: T) => void) =>
+    (value: T) => {
+      set(value);
+      setShown(PAGE);
+    };
+  const changeCategory = change(setCategory);
+  const changeTheme = change(setTheme);
+  const changeOpen = change(setOpenOnly);
   const reset = () => {
-    setQuery('');
-    setCategory('all');
-    setTheme('any');
-    setOpenOnly(false);
+    changeCategory('all');
+    changeTheme('any');
+    changeOpen(false);
   };
-  const filtered = query !== '' || category !== 'all' || theme !== 'any' || openOnly;
+  const activeFilters: ActiveFilter[] = [
+    ...(category !== 'all' ? [{ id: 'category', label: t(`cat.${category}`), onRemove: () => changeCategory('all') }] : []),
+    ...(theme !== 'any' ? [{ id: 'theme', label: t(`tag.${theme}`), onRemove: () => changeTheme('any') }] : []),
+    ...(openOnly ? [{ id: 'open', label: t('filters.openNow'), onRemove: () => changeOpen(false) }] : []),
+  ];
 
   return (
     <GuideShell testID="route:guida/luoghi" title={t('title')} lead={t('lead')} art="musei" accent={colors.cielo}>
@@ -75,37 +89,22 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
           clearButtonMode="while-editing"
           testID="catalog-search"
         />
-        <FilterChips
-          testID="catalog-category"
-          accessibilityLabel={t('filters.category')}
-          value={category}
-          onChange={(next) => {
-            setCategory(next);
-            setShown(PAGE);
-          }}
-          options={[{ id: 'all' as const, label: `${t('cat.all')} (${counts.all})` }, ...CATALOG_CATEGORIES.filter((id) => counts[id] > 0).map((id) => ({ id, label: `${t(`cat.${id}`)} (${counts[id]})` }))]}
-        />
-        <FilterChips
-          testID="catalog-theme"
-          accessibilityLabel={t('filters.theme')}
-          value={theme}
-          onChange={(next) => {
-            setTheme(next);
-            setShown(PAGE);
-          }}
-          options={[{ id: 'any' as const, label: t('filters.anyTheme') }, ...THEME_FILTERS.map((id) => ({ id, label: t(`tag.${id}`) }))]}
-        />
-        <ToggleChip testID="catalog-open-now" label={t('filters.openNow')} value={openOnly} onChange={setOpenOnly} />
-        <FilterChips
-          testID="catalog-view"
-          accessibilityLabel={t('view.label')}
-          value={view}
-          onChange={setView}
-          options={[
-            { id: 'list', label: t('view.list') },
-            { id: 'map', label: t('view.map') },
-          ]}
-        />
+        <View style={styles.toolbar}>
+          <FiltersButton testID="catalog-filters" count={activeFilters.length} onPress={() => setSheetOpen(true)} />
+          <View style={styles.viewSwitch}>
+            <FilterChips
+              testID="catalog-view"
+              accessibilityLabel={t('view.label')}
+              value={view}
+              onChange={setView}
+              options={[
+                { id: 'list', label: t('view.list') },
+                { id: 'map', label: t('view.map') },
+              ]}
+            />
+          </View>
+        </View>
+        <ActiveFilters items={activeFilters} onReset={reset} testID="catalog-active-filters" />
         <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite" testID="catalog-count">
           {t('count', { count: visible.length })}
         </AppText>
@@ -140,8 +139,44 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
       {visible.length === 0 ? (
         <View style={styles.empty} testID="catalog-empty">
           <AppText color="ombra70">{t('empty')}</AppText>
-          {filtered ? <Button variant="secondary" label={t('filters.reset')} onPress={reset} /> : null}
+          {activeFilters.length > 0 ? (
+            <Button variant="secondary" label={t('filters.reset')} onPress={reset} />
+          ) : query !== '' ? (
+            <Button variant="secondary" label={t('search.clear')} onPress={() => change(setQuery)('')} />
+          ) : null}
         </View>
+      ) : null}
+
+      {sheetOpen ? (
+        <FiltersSheet
+          testID="catalog-sheet"
+          count={activeFilters.length}
+          resultLabel={t('show', { count: visible.length })}
+          onReset={reset}
+          onClose={() => setSheetOpen(false)}
+        >
+          <FilterGroup title={t('filters.category')}>
+            <FilterChips
+              testID="catalog-category"
+              accessibilityLabel={t('filters.category')}
+              value={category}
+              onChange={changeCategory}
+              options={[{ id: 'all' as const, label: `${t('cat.all')} (${counts.all})` }, ...CATALOG_CATEGORIES.filter((id) => counts[id] > 0).map((id) => ({ id, label: `${t(`cat.${id}`)} (${counts[id]})` }))]}
+            />
+          </FilterGroup>
+          <FilterGroup title={t('filters.theme')}>
+            <FilterChips
+              testID="catalog-theme"
+              accessibilityLabel={t('filters.theme')}
+              value={theme}
+              onChange={changeTheme}
+              options={[{ id: 'any' as const, label: t('filters.anyTheme') }, ...THEME_FILTERS.map((id) => ({ id, label: t(`tag.${id}`) }))]}
+            />
+          </FilterGroup>
+          <FilterGroup title={t('filters.opening')}>
+            <ToggleChip testID="catalog-open-now" label={t('filters.openNow')} value={openOnly} onChange={changeOpen} />
+          </FilterGroup>
+        </FiltersSheet>
       ) : null}
     </GuideShell>
   );
@@ -149,6 +184,8 @@ export function CatalogScreen({ now: fixedNow, initialCategory = 'all' }: { now?
 
 const styles = StyleSheet.create({
   links: { gap: spacing.sm },
+  toolbar: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+  viewSwitch: { flexShrink: 1, minWidth: 180 },
   list: { gap: spacing.md },
   map: { gap: spacing.md },
   mapFrame: { aspectRatio: 1 },

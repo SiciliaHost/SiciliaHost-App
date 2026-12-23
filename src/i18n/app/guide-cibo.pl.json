@@ -62,7 +62,9 @@
       "title": "Santa Lucia, 13 grudnia",
       "soon": "Za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}} w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko.",
       "today": "Dziś Santa Lucia: w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko."
-    }
+    },
+    "count": "{count, plural, one {# danie} few {# dania} many {# dań} other {# dania}}",
+    "show": "Pokaż {count, plural, one {# danie} few {# dania} many {# dań} other {# dania}}"
   },
   "dish": {
     "pani-ca-meusa": {

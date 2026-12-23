@@ -23,7 +23,8 @@
   "list": {
     "count": "{count, plural, one {# wycieczka} few {# wycieczki} many {# wycieczek} other {# wycieczki}}",
     "empty": "Żadna wycieczka nie spełnia tych filtrów.",
-    "emptyHint": "Spróbuj jeden zdjąć."
+    "emptyHint": "Spróbuj jeden zdjąć.",
+    "show": "Pokaż {count, plural, one {# wycieczkę} few {# wycieczki} many {# wycieczek} other {# wycieczki}}"
   },
   "card": {
     "roadKm": "{km} km drogą",

@@ -62,7 +62,9 @@
       "title": "Santa Lucia, 13 December",
       "soon": "In {days, plural, one {# day} other {# days}} Palermo eats arancine and cuccìa; panelle also have a sweet version.",
       "today": "Today is Santa Lucia: Palermo eats arancine and cuccìa; panelle also have a sweet version."
-    }
+    },
+    "count": "{count, plural, one {# dish} other {# dishes}}",
+    "show": "Show {count, plural, one {# dish} other {# dishes}}"
   },
   "dish": {
     "pani-ca-meusa": {

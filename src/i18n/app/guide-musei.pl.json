@@ -7,7 +7,9 @@
     "palace": "Pałace i teatry",
     "site": "Inne miejsca",
     "unesco": "UNESCO",
-    "openNow": "Otwarte teraz"
+    "openNow": "Otwarte teraz",
+    "typeTitle": "Rodzaj miejsca",
+    "openingTitle": "Godziny otwarcia"
   },
   "list": {
     "title": "Miejsca",
@@ -16,7 +18,8 @@
     "count": "{count, plural, one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}}",
     "empty": "Brak miejsc dla tych filtrów.",
     "reset": "Wyczyść filtry",
-    "unesco": "Arabsko-normańskie Palermo oraz katedry w Cefalù i Monreale (UNESCO)"
+    "unesco": "Arabsko-normańskie Palermo oraz katedry w Cefalù i Monreale (UNESCO)",
+    "show": "Pokaż {count, plural, one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}}"
   },
   "status": {
     "openUntilLast": "Otwarte do {until} · ostatnie wejście {last}",

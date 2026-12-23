@@ -23,7 +23,8 @@
   "list": {
     "count": "{count, plural, one {# gita} other {# gite}}",
     "empty": "Nessuna gita con questi filtri.",
-    "emptyHint": "Prova a toglierne uno."
+    "emptyHint": "Prova a toglierne uno.",
+    "show": "Mostra {count, plural, one {# gita} other {# gite}}"
   },
   "card": {
     "roadKm": "{km} km su strada",

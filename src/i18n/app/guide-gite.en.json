@@ -23,7 +23,8 @@
   "list": {
     "count": "{count, plural, one {# trip} other {# trips}}",
     "empty": "No trip matches these filters.",
-    "emptyHint": "Try removing one."
+    "emptyHint": "Try removing one.",
+    "show": "Show {count, plural, one {# trip} other {# trips}}"
   },
   "card": {
     "roadKm": "{km} km by road",

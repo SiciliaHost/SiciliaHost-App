@@ -10,14 +10,16 @@
     },
     "search": {
       "label": "Szukaj miejsca lub dzielnicy",
-      "placeholder": "Na przykład „Martorana” lub „Kalsa”"
+      "placeholder": "Na przykład „Martorana” lub „Kalsa”",
+      "clear": "Wyczyść wyszukiwanie"
     },
     "filters": {
       "category": "Kategoria",
       "theme": "Temat",
       "anyTheme": "Każdy temat",
       "openNow": "Teraz otwarte",
-      "reset": "Wyczyść filtry"
+      "reset": "Wyczyść filtry",
+      "opening": "Godziny otwarcia"
     },
     "view": {
       "label": "Widok",
@@ -103,7 +105,8 @@
       "kids": "Z dziećmi",
       "evening": "Wieczorem",
       "morning": "Rano"
-    }
+    },
+    "show": "Pokaż {count, plural, one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}}"
   },
   "routes": {
     "title": "Proponowane trasy",

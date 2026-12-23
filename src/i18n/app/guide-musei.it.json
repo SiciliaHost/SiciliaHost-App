@@ -7,7 +7,9 @@
     "palace": "Palazzi e teatri",
     "site": "Altri luoghi",
     "unesco": "UNESCO",
-    "openNow": "Aperti ora"
+    "openNow": "Aperti ora",
+    "typeTitle": "Tipo di luogo",
+    "openingTitle": "Apertura"
   },
   "list": {
     "title": "Luoghi",
@@ -16,7 +18,8 @@
     "count": "{count, plural, one {# luogo} other {# luoghi}}",
     "empty": "Nessun luogo con questi filtri.",
     "reset": "Togli i filtri",
-    "unesco": "Palermo arabo-normanna e cattedrali di Cefalù e Monreale (UNESCO)"
+    "unesco": "Palermo arabo-normanna e cattedrali di Cefalù e Monreale (UNESCO)",
+    "show": "Mostra {count, plural, one {# luogo} other {# luoghi}}"
   },
   "status": {
     "openUntilLast": "Aperto fino alle {until} · ultimo ingresso {last}",

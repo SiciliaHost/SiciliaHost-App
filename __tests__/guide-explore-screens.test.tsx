@@ -11,6 +11,8 @@ import { I18nProvider } from '@/i18n';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
 jest.setTimeout(30_000);
+// Il foglio (Modal) aspetta le misure native dell'area sicura: nei test si usa quella finta della libreria.
+jest.mock('react-native-safe-area-context', () => jest.requireActual('react-native-safe-area-context/jest/mock').default);
 
 const wrap = (ui: ReactNode, language = 'it') => <I18nProvider deviceTags={[language]}>{ui}</I18nProvider>;
 const TUESDAY = new Date('2026-12-01T12:00:00+01:00');
@@ -48,6 +50,70 @@ describe('catalogo dei luoghi', () => {
   it('funziona anche in inglese', async () => {
     await render(wrap(<CatalogScreen now={TUESDAY} />, 'en'));
     expect(screen.getByTestId('catalog-count')).toHaveTextContent(`${CATALOG.length} places`);
+  });
+});
+
+describe('catalogo dei luoghi: filtri nel foglio', () => {
+  const gardens = CATALOG.filter((p) => p.category === 'garden').length;
+  const count = (n: number) => expect(screen.getByTestId('catalog-count')).toHaveTextContent(`${n} luoghi`);
+  const openSheet = async () => {
+    await userEvent.press(screen.getByTestId('catalog-filters'));
+    return within(screen.getByTestId('catalog-sheet'));
+  };
+
+  it('fuori restano solo pulsante, ricerca, vista e conteggio; la scelta vale subito e si vede come pillola', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    expect(screen.queryByTestId('catalog-category')).toBeNull();
+    expect(screen.queryByTestId('catalog-theme')).toBeNull();
+    expect(screen.queryByTestId('catalog-open-now')).toBeNull();
+    expect(screen.queryByTestId('catalog-active-filters')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Filtri' })).toBeOnTheScreen();
+
+    const sheet = await openSheet();
+    await userEvent.press(sheet.getByTestId('catalog-category:garden'));
+    await userEvent.press(sheet.getByRole('button', { name: gardens === 1 ? 'Mostra 1 luogo' : `Mostra ${gardens} luoghi` }));
+    expect(screen.queryByTestId('catalog-sheet')).toBeNull();
+    count(gardens);
+    expect(screen.getByRole('button', { name: 'Filtri (1)' })).toBeOnTheScreen();
+
+    await userEvent.press(screen.getByRole('button', { name: 'Togli il filtro Giardini e parchi' }));
+    count(CATALOG.length);
+    expect(screen.queryByTestId('catalog-active-filters')).toBeNull();
+  });
+
+  it('«Azzera» toglie i filtri ma non la ricerca; il filtro riporta alla prima pagina', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    await userEvent.press(screen.getByTestId('catalog-more'));
+    const sheet = await openSheet();
+    await userEvent.press(sheet.getByTestId('catalog-open-now'));
+    expect(screen.getAllByTestId(/^place-row:/).filter((node) => !String(node.props.testID).endsWith('-open')).length).toBeLessThanOrEqual(20);
+    await userEvent.press(sheet.getByTestId('catalog-category:church'));
+    await userEvent.press(sheet.getByRole('button', { name: 'Azzera' }));
+    count(CATALOG.length);
+    await userEvent.press(sheet.getByRole('button', { name: 'Chiudi' }));
+
+    await userEvent.type(screen.getByTestId('catalog-search'), 'fontana pretoria');
+    const again = await openSheet();
+    await userEvent.press(again.getByTestId('catalog-category:garden'));
+    await userEvent.press(again.getByRole('button', { name: 'Mostra 0 luoghi' }));
+    expect(screen.getByTestId('catalog-empty')).toBeOnTheScreen();
+    await userEvent.press(within(screen.getByTestId('catalog-empty')).getByRole('button', { name: 'Azzera i filtri' }));
+    expect(screen.getByTestId('place-row:fontana-pretoria')).toBeOnTheScreen();
+    expect(screen.getByTestId('catalog-search')).toHaveDisplayValue('fontana pretoria');
+  });
+
+  it('con la sola ricerca senza risultati offre di cancellarla', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} />));
+    await userEvent.type(screen.getByTestId('catalog-search'), 'qwxyz');
+    await userEvent.press(screen.getByRole('button', { name: 'Cancella la ricerca' }));
+    count(CATALOG.length);
+  });
+
+  it('aperta su una categoria: pillola attiva, e «Azzera» torna a tutti i luoghi', async () => {
+    await render(wrap(<CatalogScreen now={TUESDAY} initialCategory="garden" />));
+    expect(screen.getByRole('button', { name: 'Togli il filtro Giardini e parchi' })).toBeOnTheScreen();
+    await userEvent.press(within(screen.getByTestId('catalog-active-filters')).getByRole('button', { name: 'Azzera' }));
+    count(CATALOG.length);
   });
 });
 
