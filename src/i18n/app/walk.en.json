@@ -78,7 +78,7 @@
     "ended": {
       "arrived": "You’ve arrived",
       "stopped": "Guide ended",
-      "idle": "Guide closed after 30 minutes without moving",
+      "idle": "Guide closed: no movement for a long while",
       "timeout": "Guide closed after 4 hours",
       "replaced": "Guide ended"
     },

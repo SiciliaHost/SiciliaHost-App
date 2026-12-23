@@ -78,7 +78,7 @@
     "ended": {
       "arrived": "Vous êtes arrivé",
       "stopped": "Guidage terminé",
-      "idle": "Guidage arrêté après 30 minutes sans déplacement",
+      "idle": "Guidage arrêté : aucun déplacement depuis longtemps",
       "timeout": "Guidage arrêté après 4 heures",
       "replaced": "Guidage terminé"
     },

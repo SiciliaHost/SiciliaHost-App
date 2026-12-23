@@ -1,6 +1,6 @@
 // Il controllore della passeggiata: avvio, guida su un percorso vero, tutti i modi di finire,
 // notifiche solo in background, voce, curiosità, privacy. Fix finti, orologio finto.
-import { IDLE_LIMIT_MS, TOTAL_LIMIT_MS } from '@/features/walk/runtime/controller';
+import { IDLE_LIMIT_MS, TOTAL_LIMIT_MS, TOUR_IDLE_LIMIT_MS } from '@/features/walk/runtime/controller';
 import { walkableStops } from '@/features/walk/runtime/stops';
 import { pickStory, STORIES } from '@/features/walk/stories';
 
@@ -228,7 +228,7 @@ describe('fine', () => {
   });
 
   it('30 minuti senza spostamenti, anche se i fix continuano', async () => {
-    const all = await started();
+    const all = await started('place');
     const here = all.location.here;
     for (let minute = 1; minute <= 30; minute++) {
       all.clock.now = START + minute * 60_000;
@@ -240,9 +240,20 @@ describe('fine', () => {
   });
 
   it('30 minuti di solo segnale debole', async () => {
-    const all = await started();
+    const all = await started('place');
     all.clock.now += IDLE_LIMIT_MS;
     await all.controller.handleFixes([{ ...all.location.here, accuracyM: 500, at: all.clock.now }]);
+    expect(all.controller.getSnapshot().endReason).toBe('idle');
+    expectOff(all);
+  });
+
+  it('in un tour una visita lunga non chiude la guida: si aspetta 2 ore', async () => {
+    const all = await started();
+    all.clock.now += TOUR_IDLE_LIMIT_MS - 1;
+    await all.controller.handleFixes([{ ...all.location.here, at: all.clock.now }]);
+    expect(all.controller.getSnapshot().status).toBe('walking');
+    all.clock.now += 1;
+    await all.controller.handleFixes([{ ...all.location.here, at: all.clock.now }]);
     expect(all.controller.getSnapshot().endReason).toBe('idle');
     expectOff(all);
   });
@@ -256,7 +267,7 @@ describe('fine', () => {
   });
 
   it('senza fix il limite scatta al controllo della schermata', async () => {
-    const all = await started();
+    const all = await started('place');
     all.clock.now += IDLE_LIMIT_MS;
     await all.controller.check();
     expect(all.controller.getSnapshot().endReason).toBe('idle');

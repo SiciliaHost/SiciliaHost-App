@@ -13,6 +13,8 @@ import type { StoryMemory } from '../stories/types';
 import type { EndReason, NoticeId, StartResult, WalkDeps, WalkRequest, WalkSnapshot } from './types';
 
 export const IDLE_LIMIT_MS = 30 * 60_000;
+/** In un tour ci si ferma a visitare: un museo o un pranzo durano ben più di mezz'ora. */
+export const TOUR_IDLE_LIMIT_MS = 2 * 60 * 60_000;
 export const TOTAL_LIMIT_MS = 4 * 60 * 60_000;
 /** Spostarsi meno di così non è «muoversi». */
 const IDLE_RADIUS_M = 30;
@@ -135,7 +137,7 @@ export function createWalkController(deps: WalkDeps) {
 
   function overLimit(now: number): EndReason | null {
     if (now - startedAt >= TOTAL_LIMIT_MS) return 'timeout';
-    if (anchor && now - anchor.at >= IDLE_LIMIT_MS) return 'idle';
+    if (anchor && now - anchor.at >= (request?.kind === 'tour' ? TOUR_IDLE_LIMIT_MS : IDLE_LIMIT_MS)) return 'idle';
     return null;
   }
 

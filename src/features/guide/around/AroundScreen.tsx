@@ -22,7 +22,6 @@ import { aroundEntries, distanceText, MAX_RADIUS_M, nextRadius, RADII_M, within,
 import { OriginPanel } from './OriginPanel';
 
 export const PAGE = 20;
-const ME = 'me';
 const KINDS: AroundKind[] = ['all', 'places', 'stories'];
 
 const short = (name: string) => (name.length > 18 ? `${name.slice(0, 17)}…` : name);
@@ -110,7 +109,7 @@ function AroundList({ from, now: fixedNow, onCenter }: { from: Origin; now?: Dat
     label: entry.type === 'place' ? short(entry.name) : t('story'),
     accessibilityLabel: entry.type === 'place' ? entry.name : `${t('story')}: ${entry.name}`,
   });
-  const pins: MapPin[] = [...onMap.map(pin), { id: ME, ...from.point, label: t(from.kind === 'gps' ? 'map.you' : 'map.center') }];
+  const me = { ...from.point, label: t(from.kind === 'gps' ? 'map.you' : 'map.center'), animate: false };
   const open = (href: Parameters<typeof router.push>[0]) => router.push(href);
 
   const more =
@@ -155,7 +154,7 @@ function AroundList({ from, now: fixedNow, onCenter }: { from: Origin; now?: Dat
         onMap.map((entry) => <AroundRow key={entry.key} entry={entry} now={now} onOpenPlace={open} />)
       ) : (
         <View style={styles.group}>
-          <MapView mode="pins" pins={pins} activeId={active} onPinPress={(id) => (id === ME ? null : setActive(id))} accessibilityLabel={t('map.label')} style={styles.map} />
+          <MapView mode="pins" pins={onMap.map(pin)} me={me} activeId={active} onPinPress={setActive} accessibilityLabel={t('map.label')} style={styles.map} />
           {visible.length > shown ? (
             <AppText variant="small" color="ombra70">
               {t('map.limit', { count: shown })}

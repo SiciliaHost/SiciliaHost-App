@@ -78,7 +78,7 @@
     "ended": {
       "arrived": "Sei arrivato",
       "stopped": "Guida terminata",
-      "idle": "Guida chiusa dopo 30 minuti senza spostamenti",
+      "idle": "Guida chiusa: nessuno spostamento da un bel po’",
       "timeout": "Guida chiusa dopo 4 ore",
       "replaced": "Guida terminata"
     },

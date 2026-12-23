@@ -5,7 +5,7 @@ import { PIN_BOX } from '@/site/mapPins';
 import { colors } from '@/theme';
 
 import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
-import { MARKER_SCRIPT, PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE, STOP_SCRIPT, WALK_SCRIPT } from './routeScript';
+import { MARKER_SCRIPT, PICK_SCRIPT, PINS_ME_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE, STOP_SCRIPT, WALK_SCRIPT } from './routeScript';
 
 export interface LatLng {
   lat: number;
@@ -175,7 +175,7 @@ const SCRIPT = `
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }
-${MARKER_SCRIPT}${ROUTE_SCRIPT}${STOP_SCRIPT}${PLACE_SCRIPT}${WALK_SCRIPT}${PICK_SCRIPT}
+${MARKER_SCRIPT}${ROUTE_SCRIPT}${STOP_SCRIPT}${PINS_ME_SCRIPT}${PLACE_SCRIPT}${WALK_SCRIPT}${PICK_SCRIPT}
   send({ type: 'ready' });
 })();
 `;

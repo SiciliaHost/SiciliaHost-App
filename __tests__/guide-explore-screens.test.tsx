@@ -216,6 +216,7 @@ describe('«La tua giornata»', () => {
     await userEvent.press(screen.getByTestId('day-compose'));
     expect(screen.getByTestId('day-result')).toBeOnTheScreen();
     expect(screen.getAllByTestId(/^stop:/).length).toBeGreaterThan(1);
+    expect(screen.getByTestId('day-walk')).toBeOnTheScreen();
     expect(await AsyncStorage.getItem(MY_DAY_KEY)).toContain('"arabNorman"');
   });
 

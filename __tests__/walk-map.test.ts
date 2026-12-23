@@ -1,16 +1,16 @@
 // La pagina della mappa della passeggiata eseguita davvero (Leaflet in jsdom, senza rete): percorso,
 // ricalcolo, posizione, e la mappa che non si riprende la vista di chi la sta trascinando.
-import { buildMapHtml } from '@/ui/map/mapHtml';
+import { buildMapHtml, type MapContent } from '@/ui/map/mapHtml';
 
 const { JSDOM } = require('jsdom');
 
 const stops = [{ name: 'Quattro Canti', lat: 38.11572, lng: 13.36141 }];
 const at = (lat: number) => ({ lat, lng: 13.3573, label: 'Tu', animate: false });
 
-function openPage() {
+function openPage(content: MapContent = { mode: 'walk', stops }) {
   const sent: string[] = [];
   const errors: unknown[] = [];
-  const dom = new JSDOM(buildMapHtml({ mode: 'walk', stops }, { zoomIn: '+', zoomOut: '-' }), {
+  const dom = new JSDOM(buildMapHtml(content, { zoomIn: '+', zoomOut: '-' }), {
     runScripts: 'dangerously',
     pretendToBeVisual: true,
     beforeParse(window: any) {
@@ -78,4 +78,17 @@ it('chi trascina la mappa non se la vede strappare; si torna a seguire al centro
   page.window.setMe(at(38.1203));
   page.window.setMe(at(38.13));
   expect(page.map.getCenter().lat).toBeCloseTo(38.13, 3);
+});
+
+it('fra le puntine, «Tu» resta sul punto vero e nell’inquadratura', () => {
+  const pins = [0, 1, 2].map((i) => ({ id: `p${i}`, lat: 38.1157 + i * 1e-5, lng: 13.3614, label: `Luogo ${i}` }));
+  const { window, map, errors } = openPage({ mode: 'pins', pins });
+  window.setMe({ lat: 38.1157, lng: 13.3614, label: 'Tu', animate: false });
+  window.setMe({ lat: 38.12, lng: 13.35, label: 'Tu', animate: false });
+  const dots = window.document.querySelectorAll('.sh-pt.origin');
+  expect(dots).toHaveLength(1);
+  expect(dots[0].textContent).toBe('Tu');
+  expect(dots[0].style.marginTop).toBe('');
+  expect(map.getBounds().contains([38.12, 13.35])).toBe(true);
+  expect(errors).toEqual([]);
 });

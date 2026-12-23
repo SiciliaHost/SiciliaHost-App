@@ -78,7 +78,7 @@
     "ended": {
       "arrived": "Jesteś na miejscu",
       "stopped": "Nawigacja zakończona",
-      "idle": "Nawigacja wyłączona po 30 minutach bez ruchu",
+      "idle": "Nawigacja wyłączona: od dłuższego czasu brak ruchu",
       "timeout": "Nawigacja wyłączona po 4 godzinach",
       "replaced": "Nawigacja zakończona"
     },

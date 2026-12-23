@@ -154,7 +154,8 @@ it('mappa e «Portami qui»: la posizione non finisce in memoria salvata, log, r
   expect(position).toHaveBeenCalledTimes(2);
   await userEvent.press(screen.getByRole('tab', { name: 'Map' }));
   const map = screen.getByTestId('webview');
-  expect(String(map.props.source.html)).toContain('"id":"me"');
+  // La posizione non è una puntina e non entra nella pagina: si inietta a parte.
+  expect(String(map.props.source.html)).not.toContain('"id":"me"');
   const [first] = [...String(map.props.source.html).matchAll(/"id":"((?:place|story):[^"]+)"/g)].map((match) => match[1]);
   await act(async () => map.props.onMessage({ nativeEvent: { data: JSON.stringify({ type: 'pin', id: first }) } }));
   await userEvent.press(screen.getByTestId(`around-take:${first}`));

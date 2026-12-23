@@ -22,7 +22,7 @@ export const MAP_BASE_URL = 'https://siciliahost.com/';
 export type MapViewProps = MapContent & {
   activeId?: string | null;
   onPinPress?: (id: string) => void;
-  /** Solo `mode="place"` e `"walk"`: dove si è. Arriva o cambia senza ricaricare la mappa. */
+  /** Solo `mode="place"`, `"walk"` e `"pins"`: dove si è. Arriva o cambia senza ricaricare la mappa. */
   me?: (LatLng & { label: string; animate: boolean }) | null;
   /** Solo `mode="walk"`: il percorso [lat, lng]; cambia (ricalcolo) senza ricaricare la mappa. */
   path?: [number, number][];
@@ -76,7 +76,7 @@ export function MapView(props: MapViewProps) {
   }, [activeScript]);
 
   const meScript =
-    props.mode === 'place' || props.mode === 'walk' ? `window.setMe && window.setMe(${props.me ? serializeConfig(props.me) : 'null'}); true;` : null;
+    props.mode === 'place' || props.mode === 'walk' || (props.mode === 'pins' && props.me !== undefined) ? `window.setMe && window.setMe(${props.me ? serializeConfig(props.me) : 'null'}); true;` : null;
   const pathScript = props.mode === 'walk' ? `window.setWalkPath && window.setWalkPath(${serializeConfig(props.path ?? [])}); true;` : null;
   useEffect(() => {
     if (pathScript) webview.current?.injectJavaScript?.(pathScript);

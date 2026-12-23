@@ -201,6 +201,21 @@ export const WALK_SCRIPT = `
   }
 `;
 
+// Chi guarda, fra le puntine: un punto fermo sul posto vero, fuori dalla pila che sposta le pillole.
+export const PINS_ME_SCRIPT = `
+  if (CONFIG.mode === 'pins') {
+    var here = null;
+    window.setMe = function (me) {
+      if (here) { map.removeLayer(here); here = null; }
+      if (!me) return;
+      here = mark(me, 'origin', me.label, false).setZIndexOffset(1000);
+      var all = CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }).concat([[me.lat, me.lng]]);
+      map.fitBounds(all, { padding: [48, 40], maxZoom: 17, animate: false });
+      stack();
+    };
+  }
+`;
+
 export const PICK_SCRIPT = `
   if (CONFIG.mode === 'pick') {
     var chosen = null;
