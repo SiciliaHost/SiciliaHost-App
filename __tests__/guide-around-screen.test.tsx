@@ -155,7 +155,7 @@ it('mappa e «Portami qui»: la posizione non finisce in memoria salvata, log, r
   await userEvent.press(screen.getByTestId(`around-take:${first}`));
   expect(screen).toHavePathname('/mappa');
 
-  const leaked = [...logs.flatMap((spy) => spy.mock.calls), ...request.mock.calls, ...save.mock.calls, screen.getPathnameWithParams(), await AsyncStorage.getAllKeys()];
+  const leaked = [...logs.flatMap((spy) => spy.mock.calls), ...request.mock.calls, ...save.mock.calls, (screen as unknown as { getPathnameWithParams(): string }).getPathnameWithParams(), await AsyncStorage.getAllKeys()];
   expect(JSON.stringify(leaked)).not.toMatch(SECRET);
   for (const spy of [...logs, request, save]) spy.mockRestore();
 });
