@@ -202,5 +202,58 @@
       "fewStops": "Peu d’étapes tiennent avec ces horaires et ce rythme : essayez une durée plus longue ou une autre heure.",
       "noLunch": "Nous n’avons pas trouvé de pause déjeuner adaptée à vos horaires : mangez où cela vous convient sur le parcours."
     }
+  },
+  "around": {
+    "title": "Autour de moi",
+    "door": "Lieux et anecdotes à deux pas de vous.",
+    "origin": {
+      "explain": "Votre position sert à classer lieux et anecdotes par distance. Elle reste sur votre téléphone.",
+      "useMine": "Utiliser ma position",
+      "center": "Partir du centre (Quattro Canti)",
+      "locating": "Recherche de votre position…",
+      "fromMe": "Distances depuis votre position",
+      "fromCenter": "Distances depuis les Quattro Canti, au centre",
+      "refresh": "Actualiser ma position",
+      "denied": "Sans autorisation de localisation, impossible de savoir où vous êtes. Vous pouvez partir du centre.",
+      "blocked": "La localisation est désactivée pour cette application : réactivez-la dans les Réglages. En attendant, partez du centre.",
+      "settings": "Ouvrir les Réglages",
+      "retry": "Réessayer",
+      "failed": {
+        "services-off": "La localisation du téléphone est désactivée.",
+        "timeout": "Aucun signal : la position n’arrive pas. Réessayez à l’extérieur.",
+        "unavailable": "La position n’est pas disponible."
+      }
+    },
+    "distance": "{distance} · environ {minutes} min à pied",
+    "estimate": "Distances à vol d’oiseau ; les temps à pied sont estimés.",
+    "count": "{places, plural, one {# lieu} other {# lieux}} · {stories, plural, one {# anecdote} other {# anecdotes}} à moins de {radius}",
+    "kind": {
+      "label": "Que montrer",
+      "all": "Tout",
+      "places": "Lieux",
+      "stories": "Anecdotes"
+    },
+    "show": "Afficher {count, plural, one {# résultat} other {# résultats}}",
+    "more": "Afficher {count} de plus",
+    "wider": "Chercher plus loin (jusqu’à {radius})",
+    "take": "Allons-y",
+    "takeHint": "Ouvre la carte pour rejoindre {name}",
+    "story": "Anecdote",
+    "storyAbout": "Anecdote : {name}",
+    "placePage": "Fiche : {name}",
+    "empty": "Rien à moins de {radius}.",
+    "emptyFiltered": "Rien à moins de {radius} ne correspond aux filtres.",
+    "far": {
+      "title": "Le guide n’a rien par ici",
+      "body": "Le plus proche est {name}, à {distance} à vol d’oiseau. Le guide couvre Palerme et ses excursions.",
+      "all": "Voir tous les lieux"
+    },
+    "map": {
+      "label": "Carte de ce qui vous entoure",
+      "hint": "Touchez un repère pour voir de quoi il s’agit.",
+      "limit": "La carte ne montre que les plus proches : {count}.",
+      "you": "Vous",
+      "center": "Départ"
+    }
   }
 }

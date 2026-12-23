@@ -202,5 +202,58 @@
       "fewStops": "W tych godzinach i tempie mieści się niewiele przystanków: spróbuj dłuższego czasu lub innej godziny.",
       "noLunch": "Nie znaleźliśmy przerwy na obiad pasującej do godzin: zjedz, gdzie wypadnie po drodze."
     }
+  },
+  "around": {
+    "title": "Wokół mnie",
+    "door": "Miejsca i ciekawostki kilka kroków od Ciebie.",
+    "origin": {
+      "explain": "Twoja lokalizacja jest potrzebna, aby ułożyć miejsca i ciekawostki według odległości. Zostaje w telefonie.",
+      "useMine": "Użyj mojej lokalizacji",
+      "center": "Zacznij od centrum (Quattro Canti)",
+      "locating": "Szukam Twojej lokalizacji…",
+      "fromMe": "Odległości od Twojej lokalizacji",
+      "fromCenter": "Odległości od Quattro Canti w centrum",
+      "refresh": "Zaktualizuj lokalizację",
+      "denied": "Bez zgody na lokalizację nie wiemy, gdzie jesteś. Możesz zacząć od centrum.",
+      "blocked": "Lokalizacja jest wyłączona dla tej aplikacji: włączysz ją w Ustawieniach. Na razie możesz zacząć od centrum.",
+      "settings": "Otwórz Ustawienia",
+      "retry": "Spróbuj ponownie",
+      "failed": {
+        "services-off": "Lokalizacja w telefonie jest wyłączona.",
+        "timeout": "Brak sygnału: nie można ustalić lokalizacji. Spróbuj na zewnątrz.",
+        "unavailable": "Lokalizacja jest niedostępna."
+      }
+    },
+    "distance": "{distance} · około {minutes} min pieszo",
+    "estimate": "Odległości w linii prostej; czas pieszo jest szacunkowy.",
+    "count": "{places, plural, one {# miejsce} few {# miejsca} many {# miejsc} other {# miejsca}} · {stories, plural, one {# ciekawostka} few {# ciekawostki} many {# ciekawostek} other {# ciekawostki}} w promieniu {radius}",
+    "kind": {
+      "label": "Co pokazać",
+      "all": "Wszystko",
+      "places": "Miejsca",
+      "stories": "Ciekawostki"
+    },
+    "show": "Pokaż {count, plural, one {# wynik} few {# wyniki} many {# wyników} other {# wyniku}}",
+    "more": "Pokaż kolejne ({count})",
+    "wider": "Pokaż dalej (do {radius})",
+    "take": "Zaprowadź mnie",
+    "takeHint": "Otwiera mapę z drogą do: {name}",
+    "story": "Ciekawostka",
+    "storyAbout": "Ciekawostka: {name}",
+    "placePage": "Opis: {name}",
+    "empty": "W promieniu {radius} nie ma niczego.",
+    "emptyFiltered": "W promieniu {radius} nic nie pasuje do filtrów.",
+    "far": {
+      "title": "Przewodnik nie ma tu niczego w pobliżu",
+      "body": "Najbliżej jest {name}, {distance} w linii prostej. Przewodnik opisuje Palermo i wycieczki z miasta.",
+      "all": "Zobacz wszystkie miejsca"
+    },
+    "map": {
+      "label": "Mapa tego, co jest wokół Ciebie",
+      "hint": "Dotknij znacznika, aby zobaczyć, co to jest.",
+      "limit": "Na mapie są tylko najbliższe pozycje: {count}.",
+      "you": "Ty",
+      "center": "Start"
+    }
   }
 }

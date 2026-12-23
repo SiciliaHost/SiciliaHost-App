@@ -202,5 +202,58 @@
       "fewStops": "Few stops fit these times and this pace: try a longer duration or another start time.",
       "noLunch": "We could not find a lunch stop that fits your times: eat wherever suits you along the route."
     }
+  },
+  "around": {
+    "title": "Around me",
+    "door": "Places and stories a few steps from where you are.",
+    "origin": {
+      "explain": "We need your location to sort places and stories by distance. It stays on your phone.",
+      "useMine": "Use my location",
+      "center": "Start from the centre (Quattro Canti)",
+      "locating": "Finding your location…",
+      "fromMe": "Distances from your location",
+      "fromCenter": "Distances from Quattro Canti, in the centre",
+      "refresh": "Update my location",
+      "denied": "Without location permission we can’t tell where you are. You can start from the centre.",
+      "blocked": "Location is turned off for this app: you can turn it back on in Settings. Meanwhile, start from the centre.",
+      "settings": "Open Settings",
+      "retry": "Try again",
+      "failed": {
+        "services-off": "Your phone’s location is turned off.",
+        "timeout": "No signal: your location isn’t coming through. Try again outdoors.",
+        "unavailable": "Your location is not available."
+      }
+    },
+    "distance": "{distance} · about {minutes} min on foot",
+    "estimate": "Straight-line distances; walking times are estimates.",
+    "count": "{places, plural, one {# place} other {# places}} · {stories, plural, one {# story} other {# stories}} within {radius}",
+    "kind": {
+      "label": "What to show",
+      "all": "Everything",
+      "places": "Places",
+      "stories": "Stories"
+    },
+    "show": "Show {count, plural, one {# result} other {# results}}",
+    "more": "Show {count} more",
+    "wider": "Look further (up to {radius})",
+    "take": "Take me there",
+    "takeHint": "Opens the map to reach {name}",
+    "story": "Story",
+    "storyAbout": "A story about {name}",
+    "placePage": "Details: {name}",
+    "empty": "Nothing within {radius}.",
+    "emptyFiltered": "Nothing within {radius} matches the filters.",
+    "far": {
+      "title": "The guide has nothing around here",
+      "body": "The closest is {name}, {distance} away in a straight line. The guide covers Palermo and day trips from it.",
+      "all": "See all places"
+    },
+    "map": {
+      "label": "Map of what is around you",
+      "hint": "Tap a marker to see what it is.",
+      "limit": "The map shows only the closest entries: {count}.",
+      "you": "You",
+      "center": "Start"
+    }
   }
 }
