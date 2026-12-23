@@ -57,18 +57,22 @@ def status_icon():
         ellipse(cx, cy, rx, ry, angle, fill=0, grow=gap)  # il vuoto che separa il pezzo
         ellipse(cx, cy, rx, ry, angle)
 
-    part(21, 35, 12.5, 17.5, -36)  # pala sinistra
-    part(64, 33, 14, 19, 32)  # pala destra
-    for fx, fy in ((65, 8.5), (80.5, 14), (88, 28.5)):  # frutti
-        part(fx, fy, 6, 6, gap=3)
+    part(22, 34, 14, 18.5, -32)  # pala sinistra
+    part(65, 32, 16, 21.5, 30)  # pala destra
+    for fx, fy in ((64.5, 7), (80.5, 12.5), (88, 27)):  # frutti
+        part(fx, fy, 6.5, 6.5, gap=3)
+    part(44.5, 65.5, 24, 29.5, gap=3.5)  # corpo, a uovo
     draw = ImageDraw.Draw(mask)
-    for x0, y0, x1, y1 in ((21, 60, 9, 57), (22, 74, 11, 78), (68, 60, 81, 57), (67, 74, 79, 78)):  # spine
-        draw.line((x0 * k, y0 * k, x1 * k, y1 * k), fill=255, width=4 * k)
-    part(44.5, 63, 25.5, 30)  # corpo
-    for x in (30.5, 49.5):  # occhi ritagliati
-        draw.rounded_rectangle((x * k, 51 * k, (x + 9) * k, 68 * k), radius=4.5 * k, fill=0)
-    draw.arc((32 * k, 61 * k, 57 * k, 82 * k), 35, 145, fill=0, width=round(4.5 * k))  # sorriso
+    for x in (30, 50):  # occhi ritagliati
+        draw.rounded_rectangle((x * k, 51 * k, (x + 9) * k, 66 * k), radius=4.5 * k, fill=0)
+    draw.arc((33 * k, 58 * k, 56 * k, 80 * k), 40, 140, fill=0, width=round(4.5 * k))  # sorriso
 
+    # Centrata con il margine di 4 px che Android si aspetta attorno alle icone di stato.
+    shape = mask.crop(mask.getbbox())
+    scale = 88 * k / max(shape.size)
+    shape = shape.resize((round(shape.width * scale), round(shape.height * scale)), Image.LANCZOS)
+    mask = Image.new('L', mask.size, 0)
+    mask.paste(shape, ((mask.width - shape.width) // 2, (mask.height - shape.height) // 2))
     alpha = mask.resize((96, 96), Image.LANCZOS)
     icon = Image.new('RGBA', (96, 96), (255, 255, 255, 0))
     icon.putalpha(alpha)
