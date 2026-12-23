@@ -116,5 +116,11 @@
       "what": "Deser na łyżkę z wody, cukru i soku owocowego lub innych smaków (cytryna, migdały, czarne morwy, kawa…), podawany z brioche z «tuppo» (małą kulką na wierzchu), robioną z jajek. To typowe sycylijskie śniadanie, zwłaszcza latem i na wybrzeżu.",
       "note": "Na liście produktów tradycyjnych (PAT): granita cytrynowa, migdałowa i z czarnych morw."
     }
+  },
+  "detail": {
+    "notFound": "Nie znaleziono dania",
+    "notFoundBody": "Tego dania nie ma w przewodniku.",
+    "back": "Wróć do ulicznego jedzenia",
+    "whereTitle": "Gdzie zwykle można je znaleźć"
   }
 }

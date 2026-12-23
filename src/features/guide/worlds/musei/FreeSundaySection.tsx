@@ -6,6 +6,7 @@ import { useFormatter } from 'use-intl';
 import { colors, radius, spacing } from '@/theme';
 import { AppText } from '@/ui';
 
+import { PlaceLink } from '../../components/PlaceLink';
 import { useGuideT } from '../../useT';
 
 import { isFirstSunday } from './calendar';
@@ -36,12 +37,12 @@ export function FreeSundaySection({ now }: { now: Date }) {
         </AppText>
       )}
       <View style={styles.list}>
-        {names.map((name) => (
+        {names.map(({ id, name }) => (
           <View key={name} style={styles.item}>
             <View style={styles.dot} />
-            <AppText variant="small" style={styles.grow}>
+            <PlaceLink id={id} variant="small">
               {name}
-            </AppText>
+            </PlaceLink>
           </View>
         ))}
       </View>
@@ -61,5 +62,4 @@ const styles = StyleSheet.create({
   list: { gap: spacing.xs },
   item: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingLeft: spacing.xs },
   dot: { width: 6, height: 6, borderRadius: 3, backgroundColor: colors.sole },
-  grow: { flex: 1 },
 });

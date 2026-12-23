@@ -8,7 +8,12 @@ import { I18nProvider } from '@/i18n';
 import { TripsBody } from '@/features/guide/worlds/gite/ui';
 import { BeachesBody, extraLinks, formatIsoDate, hostOf, latestVerified, oneSourcePerHost, uniqueLinks, uniqueSources } from '@/features/guide/worlds/spiagge/ui';
 
-jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn() }), useLocalSearchParams: () => ({}) }));
+const mockPush = jest.fn();
+jest.mock('expo-router', () => ({ useRouter: () => ({ push: mockPush }), useLocalSearchParams: () => ({}) }));
+// Una scheda finta per la spiaggia collegata a Bagheria: il collegamento non dipende dai dati veri.
+jest.mock('@/features/guide/catalog/outside.generated.json', () => [
+  { id: 'capo-zafferano', name: 'Capo Zafferano', category: 'beach', zone: 'Aspra', coordinates: { lat: 38.11, lng: 13.54 }, coordinatesSource: 'https://www.wikidata.org/wiki/Q1', tags: [], visitMinutes: 60, summary: { it: 'x', en: 'x', fr: 'x', pl: 'x' }, photo: null, gallery: [], wikipedia: 'https://it.wikipedia.org/wiki/X', wikidata: 'Q1', checkedAt: '2026-12-23' },
+]);
 
 // Otto schede luogo per volta: sotto carico (tutta la suite in parallelo) 5 s non bastano.
 jest.setTimeout(30000);
@@ -200,11 +205,10 @@ describe('TripsBody', () => {
   });
 
   it('la spiaggia collegata si apre col suo id', async () => {
-    const onOpenBeach = jest.fn();
-    await render(wrap(<TripsBody onOpenBeach={onOpenBeach} now={NOON} />));
-    await userEvent.press(card('trip-cefalu').getByRole('button', { name: 'Cosa vedere e come arrivare' }));
-    await userEvent.press(screen.getByRole('button', { name: 'Vedi la spiaggia' }));
-    expect(onOpenBeach).toHaveBeenCalledWith('cefalu');
+    await render(wrap(<TripsBody now={NOON} />));
+    await userEvent.press(card('trip-bagheria').getByRole('button', { name: 'Cosa vedere e come arrivare' }));
+    await userEvent.press(screen.getByRole('link', { name: 'Vedi la spiaggia' }));
+    expect(mockPush).toHaveBeenCalledWith({ pathname: '/guida/luogo/[id]', params: { id: 'capo-zafferano' } });
   });
 
   it('filtro per tema «Archeologia», stato vuoto e «Azzera»', async () => {

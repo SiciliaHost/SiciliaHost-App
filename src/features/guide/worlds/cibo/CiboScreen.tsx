@@ -1,19 +1,22 @@
 // Mondo «cibo»: i quattro mercati storici (con «di solito animato…» o, per Ballarò, l'orario
 // ufficiale), un percorso a piedi e il glossario dei piatti da provare con le avvertenze delle
 // fonti. Niente locali privati. Dati e fonti: `data.ts`.
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { colors, radius, spacing } from '@/theme';
 import { ActiveFilters, AppText, FilterGroup, FiltersButton, FiltersSheet, MapView, type ActiveFilter, type MapPin } from '@/ui';
 
+import { placeHref } from '../../catalog/data';
 import { GuideSection, GuideWorld } from '../../components/GuideWorld';
 import { useGuideT } from '../../useT';
 import { FilterChips } from '../musei/FilterChips';
 import { useNow } from '../musei/useNow';
 
 import { DishCard } from './DishCard';
-import { DISH_BY_ID, MARKETS } from './data';
+import { MARKETS } from './data';
+import { DishLink } from './DishLink';
 import { filterDishes, seasonalHighlight } from './logic';
 import { MarketCard } from './MarketCard';
 import { DISH_KINDS, type DishKind } from './types';
@@ -22,6 +25,7 @@ import { WalkSection } from './WalkSection';
 export function CiboScreen({ now: fixedNow }: { now?: Date }) {
   const a = useGuideT('worlds.cibo');
   const now = useNow(60_000, fixedNow);
+  const router = useRouter();
   const [kind, setKind] = useState<DishKind | 'all'>('all');
   const [sheetOpen, setSheetOpen] = useState(false);
   const highlight = seasonalHighlight(now);
@@ -33,19 +37,19 @@ export function CiboScreen({ now: fixedNow }: { now?: Date }) {
   return (
     <GuideWorld world="cibo" testID="route:guida/cibo">
       {highlight ? (
-        <View style={styles.banner} testID="food-santa-lucia" accessible accessibilityLabel={`${a('dishes.santaLucia.title')}. ${highlight.daysLeft === 0 ? a('dishes.santaLucia.today') : a('dishes.santaLucia.soon', { days: highlight.daysLeft })}`}>
+        <View style={styles.banner} testID="food-santa-lucia">
           <AppText variant="headline" accessibilityRole="header">
             {a('dishes.santaLucia.title')}
           </AppText>
           <AppText variant="small">{highlight.daysLeft === 0 ? a('dishes.santaLucia.today') : a('dishes.santaLucia.soon', { days: highlight.daysLeft })}</AppText>
-          <AppText variant="small" color="ombra70">
-            {highlight.dishes.map((id) => DISH_BY_ID[id].name).join(' · ')}
-          </AppText>
+          {highlight.dishes.map((id) => (
+            <DishLink key={id} id={id} variant="small" />
+          ))}
         </View>
       ) : null}
 
       <GuideSection title={a('markets.title')} description={a('markets.description')} testID="food-section-markets">
-        <MapView mode="pins" pins={pins} accessibilityLabel={a('markets.mapLabel')} />
+        <MapView mode="pins" pins={pins} onPinPress={(id) => router.push(placeHref(id))} accessibilityLabel={a('markets.mapLabel')} />
         {MARKETS.map((market) => (
           <MarketCard key={market.id} market={market} now={now} />
         ))}
