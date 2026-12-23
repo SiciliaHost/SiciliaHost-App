@@ -43,6 +43,12 @@
       "services-off": "Lokalizacja w telefonie jest wyłączona: włącz ją i spróbuj ponownie.",
       "no-position": "Nie możemy cię zlokalizować, może jesteś w budynku. Spróbuj na zewnątrz.",
       "failed": "Nawigacja się nie uruchomiła. Spróbuj ponownie."
+    },
+    "replace": {
+      "title": "Nawigacja już trwa",
+      "body": "Jeśli zaczniesz tę, obecna się zakończy.",
+      "yes": "Zacznij tę",
+      "no": "Zostaw obecną"
     }
   },
   "screen": {
@@ -79,7 +85,7 @@
       "arrived": "Jesteś na miejscu",
       "stopped": "Nawigacja zakończona",
       "idle": "Nawigacja wyłączona: od dłuższego czasu brak ruchu",
-      "timeout": "Nawigacja wyłączona po 4 godzinach",
+      "timeout": "Nawigacja wyłączona: działała od wielu godzin",
       "replaced": "Nawigacja zakończona"
     },
     "bus": "Stąd do celu {name} jest za daleko na piechotę.",

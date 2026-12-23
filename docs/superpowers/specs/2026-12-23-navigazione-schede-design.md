@@ -17,7 +17,7 @@ Approvata dal titolare il 2026-12-23 («Procedi con tutto»). Backend e sito non
 - **In background**: `Location.startLocationUpdatesAsync` con servizio in primo piano, avviato con
   l'app aperta. Mai chiedere «Consenti sempre», mai geofencing. La logica gira nel task (definito a
   livello di modulo, importato all'avvio dell'app), non in un componente. Si ferma con «Termina»,
-  all'arrivo finale, o da sola dopo 30 minuti senza spostamenti (2 ore in un tour, dove ci si ferma a visitare) o 4 ore.
+  all'arrivo finale, o da sola dopo 30 minuti senza spostamenti (2 ore in un tour, dove ci si ferma a visitare) o 4 ore (10 in un tour); se si chiude da sola avvisa.
 - **Notifiche locali** con il Cactus: svolta vicina, tappa raggiunta, fuori percorso (con ricalcolo),
   curiosità. Ad app aperta non si mostrano: c'è la schermata. Se il permesso è negato la guida
   funziona lo stesso, a schermo e a voce, e la schermata lo dice.

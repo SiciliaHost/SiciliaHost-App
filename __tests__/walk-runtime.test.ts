@@ -1,10 +1,15 @@
 // Il controllore della passeggiata: avvio, guida su un percorso vero, tutti i modi di finire,
 // notifiche solo in background, voce, curiosità, privacy. Fix finti, orologio finto.
-import { IDLE_LIMIT_MS, TOTAL_LIMIT_MS, TOUR_IDLE_LIMIT_MS } from '@/features/walk/runtime/controller';
+import { catalogPlace } from '@/features/guide/catalog/data';
+import { ROUTES } from '@/features/guide/routes/data';
+import { planRoute } from '@/features/guide/routes/plan';
+import { WIZARD_DURATIONS } from '@/features/guide/routes/wizard';
+import { IDLE_LIMIT_MS, TOTAL_LIMIT_MS, TOUR_IDLE_LIMIT_MS, TOUR_TOTAL_LIMIT_MS } from '@/features/walk/runtime/controller';
 import { walkableStops } from '@/features/walk/runtime/stops';
 import { pickStory, STORIES } from '@/features/walk/stories';
 
 import { setup, START, stop, story, tourRequest, walkAlong } from './walk-runtime-fakes';
+import { trace } from './walk-engine-helpers';
 
 jest.setTimeout(30_000);
 
@@ -258,8 +263,53 @@ describe('fine', () => {
     expectOff(all);
   });
 
+  it.each(['idle', 'timeout'] as const)('se si chiude da sola (%s) lo dice, col telefono in tasca', async (reason) => {
+    const all = await started('place');
+    all.controller.setVoice(true);
+    all.clock.foreground = false;
+    all.clock.now += reason === 'idle' ? IDLE_LIMIT_MS : TOTAL_LIMIT_MS;
+    await all.controller.handleFixes([{ ...all.location.here, at: all.clock.now }]);
+    expect(all.controller.getSnapshot().endReason).toBe(reason);
+    expect(all.notifications.shade.get('walk-end')?.title).toMatch(/^Guida chiusa/);
+    expect(all.speech.say).toHaveBeenLastCalledWith(expect.stringMatching(/^Guida chiusa/), 'it');
+    expectOff(all);
+  });
+
+  it('un tour regge la giornata più lunga che l’app propone', async () => {
+    const longest = Math.max(...WIZARD_DURATIONS, ...ROUTES.map((route) => planRoute(route, catalogPlace).totalMinutes));
+    expect(minutesOf(TOUR_TOTAL_LIMIT_MS)).toBeGreaterThan(longest + 60);
+    const all = await started('tour');
+    all.clock.now = START + TOTAL_LIMIT_MS;
+    await all.controller.handleFixes([{ lat: 38.1175, lng: 13.3601, accuracyM: 5, at: all.clock.now }]);
+    expect(all.controller.getSnapshot().status).toBe('walking');
+  });
+
+  it('durante una visita il GPS che balla non riempie il telefono di avvisi', async () => {
+    const all = await started('tour');
+    all.clock.foreground = false;
+    const first = all.controller.getSnapshot().walk!.plan.stops[0];
+    for (const fix of trace(all.controller.getSnapshot().walk!.plan.path, 5_000, { accuracyM: 3 }, all.clock.now)) {
+      all.clock.now = fix.at;
+      await all.controller.handleFixes([fix]);
+      if (all.controller.getSnapshot().walk?.stopIndex === 1) break;
+    }
+    expect(all.notifications.shade.has('walk-stop')).toBe(true);
+    all.notifications.show.mockClear();
+    let seed = 7;
+    const random = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+    for (let second = 0; second < 3600; second += 5) {
+      all.clock.now += 5000;
+      const angle = random() * 2 * Math.PI;
+      const meters = Math.sqrt(random()) * 100;
+      await all.controller.handleFixes([{ lat: first.lat + (meters * Math.sin(angle)) / 111_320, lng: first.lng + (meters * Math.cos(angle)) / 87_600, accuracyM: 20, at: all.clock.now }]);
+    }
+    expect(all.controller.getSnapshot().status).toBe('walking');
+    expect(all.notifications.show.mock.calls.filter(([id]) => id === 'walk-route')).toEqual([]);
+    expect(all.notifications.show.mock.calls.length).toBeLessThan(12);
+  });
+
   it('4 ore, anche continuando a muoversi', async () => {
-    const all = await started();
+    const all = await started('place');
     all.clock.now = START + TOTAL_LIMIT_MS;
     await all.controller.handleFixes([{ lat: 38.1175, lng: 13.3601, accuracyM: 5, at: all.clock.now }]);
     expect(all.controller.getSnapshot().endReason).toBe('timeout');

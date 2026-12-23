@@ -43,6 +43,12 @@
       "services-off": "Location services are off: turn them on and try again.",
       "no-position": "We can’t find you, maybe you’re indoors. Try again outside.",
       "failed": "The guide didn’t start. Try again."
+    },
+    "replace": {
+      "title": "A guide is already running",
+      "body": "If you start this one, the current one ends.",
+      "yes": "Start this one",
+      "no": "Keep the current one"
     }
   },
   "screen": {
@@ -79,7 +85,7 @@
       "arrived": "You’ve arrived",
       "stopped": "Guide ended",
       "idle": "Guide closed: no movement for a long while",
-      "timeout": "Guide closed after 4 hours",
+      "timeout": "Guide closed: it had been on for many hours",
       "replaced": "Guide ended"
     },
     "bus": "From here {name} is too far to walk.",

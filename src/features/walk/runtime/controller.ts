@@ -16,6 +16,11 @@ export const IDLE_LIMIT_MS = 30 * 60_000;
 /** In un tour ci si ferma a visitare: un museo o un pranzo durano ben più di mezz'ora. */
 export const TOUR_IDLE_LIMIT_MS = 2 * 60 * 60_000;
 export const TOTAL_LIMIT_MS = 4 * 60 * 60_000;
+/** Un percorso a tappe dura anche 8 ore («La tua giornata», «Mare»), più i ritardi. */
+export const TOUR_TOTAL_LIMIT_MS = 10 * 60 * 60_000;
+/** Attorno a una tappa raggiunta si sta visitando: niente «fuori percorso», e ogni svolta si dice di rado. */
+const VISIT_RADIUS_M = 150;
+const VISIT_REPEAT_MS = 20 * 60_000;
 /** Spostarsi meno di così non è «muoversi». */
 const IDLE_RADIUS_M = 30;
 export const WEAK_ACCURACY_M = 60;
@@ -48,6 +53,8 @@ export function createWalkController(deps: WalkDeps) {
   let startedAt = 0;
   let anchor: { lat: number; lng: number; at: number } | null = null;
   let reroutedAt = 0;
+  /** La tappa che si sta visitando, e quando si è detta ogni svolta da lì. */
+  let visit: { lat: number; lng: number; told: Map<string, number> } | null = null;
   const memory: StoryMemory = { told: [], lastAt: null };
 
   // Avvio e arresto degli aggiornamenti uno alla volta, nell'ordine in cui sono chiesti.
@@ -110,6 +117,7 @@ export function createWalkController(deps: WalkDeps) {
     const { target, busStop } = snapshot;
     const transitStop = reason === 'arrived' && ending?.kind === 'transit-stop';
     anchor = null;
+    visit = null;
     set({
       status: wasStarting ? 'idle' : 'ended',
       walk: null,
@@ -132,13 +140,40 @@ export function createWalkController(deps: WalkDeps) {
       const body = transitStop ? t('notify.departures') : busStop ? t('notify.bus', { name: busStop.name }) : t('notify.done');
       say(title);
       await notify('walk-end', title, body);
+    } else if (!wasStarting && ending && (reason === 'idle' || reason === 'timeout')) {
+      // Chiusa da sola, magari col telefono in tasca: si dice, altrimenti sembra ancora attiva.
+      const t = walkT(ending.language);
+      const title = t(`screen.ended.${reason}`);
+      say(title);
+      await notify('walk-end', title, t('notify.tap'));
     }
   }
 
   function overLimit(now: number): EndReason | null {
-    if (now - startedAt >= TOTAL_LIMIT_MS) return 'timeout';
-    if (anchor && now - anchor.at >= (request?.kind === 'tour' ? TOUR_IDLE_LIMIT_MS : IDLE_LIMIT_MS)) return 'idle';
+    const tour = request?.kind === 'tour';
+    if (now - startedAt >= (tour ? TOUR_TOTAL_LIMIT_MS : TOTAL_LIMIT_MS)) return 'timeout';
+    if (anchor && now - anchor.at >= (tour ? TOUR_IDLE_LIMIT_MS : IDLE_LIMIT_MS)) return 'idle';
     return null;
+  }
+
+  /** Durante una visita il GPS balla: si tace il fuori percorso e non si ripete la stessa svolta. */
+  function worthTelling(events: GuideEvent[], walk: WalkState, fix: Fix, now: number): GuideEvent[] {
+    if (visit && metersBetween(visit, fix) > VISIT_RADIUS_M) visit = null;
+    const kept = events.filter((event) => {
+      if (event.type === 'stop-reached' || !visit) return true;
+      if (event.type !== 'turn') return false;
+      const key = `${event.step.maneuver}|${event.step.street ?? ''}`;
+      const last = visit.told.get(key);
+      if (last !== undefined && now - last < VISIT_REPEAT_MS) return false;
+      visit.told.set(key, now);
+      return true;
+    });
+    const reached = events.filter((event) => event.type === 'stop-reached').at(-1);
+    if (reached) {
+      const { lat, lng } = walk.plan.stops[reached.stopIndex];
+      visit = { lat, lng, told: new Map() };
+    }
+    return kept;
   }
 
   async function handleEvents(events: GuideEvent[], walk: WalkState) {
@@ -220,7 +255,8 @@ export function createWalkController(deps: WalkDeps) {
       rerouted: rerouted || (snapshot.rerouted && now - reroutedAt < REROUTED_SHOWN_MS),
     });
     if (state.finished) return finish('arrived');
-    if (events.length > 0) await handleEvents(events, state);
+    const news = worthTelling(events, state, fix, now);
+    if (news.length > 0) await handleEvents(news, state);
     else await tellStory(state, fix, now);
   }
 
@@ -280,6 +316,7 @@ export function createWalkController(deps: WalkDeps) {
         startedAt = deps.now();
         anchor = { lat: here.lat, lng: here.lng, at: startedAt };
         memory.lastAt = null;
+        visit = null;
         const walk = startWalk(planned.plan);
         const good = here.accuracyM <= WEAK_ACCURACY_M;
         set({

@@ -2,7 +2,7 @@
 // posizione si chiede solo dopo il tocco. Se non si può partire lo dice qui, senza cambiare schermata.
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
-import { Linking, StyleSheet, View } from 'react-native';
+import { Alert, Linking, StyleSheet, View } from 'react-native';
 
 import { TransitButton } from '@/features/transit';
 import { useLanguage } from '@/i18n';
@@ -40,9 +40,18 @@ export function StartWalkButton({ kind, stops, destination, label, variant = 'se
     else if (result.reason !== 'cancelled') setFailure(result.reason);
   };
 
+  // Una sola guida alla volta: quella in corso non si butta via per un tocco.
+  const press = () => {
+    if (walkController.getSnapshot().status !== 'walking') return void start();
+    Alert.alert(t('start.replace.title'), t('start.replace.body'), [
+      { text: t('start.replace.no'), style: 'cancel' },
+      { text: t('start.replace.yes'), onPress: () => void start() },
+    ]);
+  };
+
   return (
     <View style={styles.group}>
-      <Button variant={variant} label={label} loading={busy} onPress={() => void start()} testID={testID} />
+      <Button variant={variant} label={label} loading={busy} onPress={press} testID={testID} />
       <AppText variant="small" color="ombra70">
         {t('start.hint')}
       </AppText>

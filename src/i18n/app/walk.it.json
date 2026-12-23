@@ -43,6 +43,12 @@
       "services-off": "La localizzazione del telefono è spenta: accendila e riprova.",
       "no-position": "Non riesco a trovarti, forse sei al chiuso. Riprova all’aperto.",
       "failed": "La guida non è partita. Riprova."
+    },
+    "replace": {
+      "title": "Hai già una guida in corso",
+      "body": "Partendo da qui, quella di adesso si chiude.",
+      "yes": "Parti da qui",
+      "no": "Tieni quella di adesso"
     }
   },
   "screen": {
@@ -79,7 +85,7 @@
       "arrived": "Sei arrivato",
       "stopped": "Guida terminata",
       "idle": "Guida chiusa: nessuno spostamento da un bel po’",
-      "timeout": "Guida chiusa dopo 4 ore",
+      "timeout": "Guida chiusa: era attiva da molte ore",
       "replaced": "Guida terminata"
     },
     "bus": "Da qui per {name} è troppo lontano a piedi.",
