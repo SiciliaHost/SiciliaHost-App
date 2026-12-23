@@ -2,6 +2,8 @@
   "tabs": { "explore": "Explore", "guide": "Palermo", "events": "Events", "stays": "Stays", "profile": "Profile" },
   "common": { "retry": "Try again", "back": "Back", "close": "Close", "loading": "Loading" },
   "map": { "label": "Map", "zoomIn": "Zoom in", "zoomOut": "Zoom out" },
+  "filters": { "title": "Filters", "titleCount": "Filters ({count})", "reset": "Reset", "remove": "Remove the filter {label}" },
+  "gallery": { "open": "Open photo {n}", "count": "Photo {current} of {total}", "missing": "Photo not available: {name}", "by": "Photo by {author}", "licenseHint": "Opens the licence text", "source": "Photo page", "sourceHint": "Opens the page the photo comes from" },
   "errorTitle": "Something went wrong",
   "placeholder": "This screen is coming soon.",
   "routes": {
