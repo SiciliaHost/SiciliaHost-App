@@ -1,12 +1,11 @@
-// Corpo della sezione «Gite in un giorno»: filtri rapidi, gite, giornate già pensate.
+// Corpo della sezione «Gite in un giorno»: filtri (in un foglio), gite, giornate già pensate.
 import { useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { spacing } from '@/theme';
-import { AppText, Button, EmptyState } from '@/ui';
+import { ActiveFilters, AppText, Chip, EmptyState, FilterGroup, FiltersButton, FiltersSheet, type ActiveFilter } from '@/ui';
 
 import { useGuideT } from '../../../useT';
-import { ChipRow, type ChipOption } from '../../spiagge/ui/kit';
 import type { TripTheme } from '../data';
 import { listTrips, resolveItineraries, type TripFilter } from '../logic';
 
@@ -26,35 +25,29 @@ export function TripsBody({ onOpenBeach, now }: TripsBodyProps) {
   const [filter, setFilter] = useState<TripFilter>({});
   const views = useMemo(() => listTrips(filter), [filter]);
   const itineraries = useMemo(() => resolveItineraries(), []);
-  const active = filter.theme !== undefined || filter.commitment !== undefined;
+  const [sheetOpen, setSheetOpen] = useState(false);
 
-  const options: ChipOption[] = [
-    ...COMMITMENTS.map((c) => ({ key: `c:${c}`, label: t(`filters.${c}`), selected: filter.commitment === c })),
-    ...THEMES.map((theme) => ({ key: `t:${theme}`, label: t(`filters.themes.${theme}`), selected: filter.theme === theme })),
+  // Un secondo tocco sulla stessa scelta la spegne.
+  const toggleCommitment = (value: (typeof COMMITMENTS)[number]) => setFilter((f) => ({ ...f, commitment: f.commitment === value ? undefined : value }));
+  const toggleTheme = (value: TripTheme) => setFilter((f) => ({ ...f, theme: f.theme === value ? undefined : value }));
+  const reset = () => setFilter({});
+
+  const { commitment, theme } = filter;
+  const activeFilters: ActiveFilter[] = [
+    ...(commitment ? [{ id: 'commitment', label: t(`filters.${commitment}`), onRemove: () => toggleCommitment(commitment) }] : []),
+    ...(theme ? [{ id: 'theme', label: t(`filters.themes.${theme}`), onRemove: () => toggleTheme(theme) }] : []),
   ];
-
-  const toggle = (key: string) => {
-    if (key.startsWith('c:')) {
-      const value = key.slice(2) as 'half' | 'full';
-      setFilter((f) => ({ ...f, commitment: f.commitment === value ? undefined : value }));
-    } else {
-      const value = key.slice(2) as TripTheme;
-      setFilter((f) => ({ ...f, theme: f.theme === value ? undefined : value }));
-    }
-  };
 
   return (
     <View style={styles.root} testID="guide-gite">
-      <ChipRow title={t('filters.label')} options={options} onToggle={toggle} />
-      <View style={styles.countRow}>
-        <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite">
-          {t('list.count', { count: views.length })}
-        </AppText>
-        {active ? <Button variant="link" label={t('filters.reset')} onPress={() => setFilter({})} /> : null}
-      </View>
+      <FiltersButton testID="trips-filters" count={activeFilters.length} onPress={() => setSheetOpen(true)} />
+      <ActiveFilters items={activeFilters} onReset={reset} testID="trips-active-filters" />
+      <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite">
+        {t('list.count', { count: views.length })}
+      </AppText>
 
       {views.length === 0 ? (
-        <EmptyState title={t('list.empty')} body={t('list.emptyHint')} actionLabel={t('filters.reset')} onAction={() => setFilter({})} />
+        <EmptyState title={t('list.empty')} body={t('list.emptyHint')} actionLabel={t('filters.reset')} onAction={reset} />
       ) : (
         views.map((view) => (
           <TripCard key={view.trip.id} trip={view.trip} straightKm={view.straightKm} onOpenBeach={onOpenBeach} now={now} />
@@ -72,12 +65,32 @@ export function TripsBody({ onOpenBeach, now }: TripsBodyProps) {
           <ItineraryCard key={itinerary.id} itinerary={itinerary} />
         ))}
       </View>
+
+      {sheetOpen ? (
+        <FiltersSheet
+          testID="trips-sheet"
+          count={activeFilters.length}
+          resultLabel={t('list.show', { count: views.length })}
+          onReset={reset}
+          onClose={() => setSheetOpen(false)}
+        >
+          <FilterGroup title={t('filters.commitmentTitle')}>
+            {COMMITMENTS.map((c) => (
+              <Chip key={c} label={t(`filters.${c}`)} selected={filter.commitment === c} onPress={() => toggleCommitment(c)} />
+            ))}
+          </FilterGroup>
+          <FilterGroup title={t('filters.themeTitle')}>
+            {THEMES.map((value) => (
+              <Chip key={value} label={t(`filters.themes.${value}`)} selected={filter.theme === value} onPress={() => toggleTheme(value)} />
+            ))}
+          </FilterGroup>
+        </FiltersSheet>
+      ) : null}
     </View>
   );
 }
 
 const styles = StyleSheet.create({
   root: { gap: spacing.lg },
-  countRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
   section: { gap: spacing.md, marginTop: spacing.section },
 });

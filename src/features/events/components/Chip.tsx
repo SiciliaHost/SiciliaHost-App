@@ -12,14 +12,16 @@ export interface ChipProps {
   /** `checkbox` quando se ne possono accendere più d'una. */
   role?: 'button' | 'checkbox';
   disabled?: boolean;
+  /** Per la pillola che apre un pannello sotto di sé (le date). */
+  expanded?: boolean;
 }
 
-export function Chip({ label, selected, onPress, role = 'button', disabled = false }: ChipProps) {
+export function Chip({ label, selected, onPress, role = 'button', disabled = false, expanded }: ChipProps) {
   return (
     <PressableScale
       accessibilityRole={role}
       accessibilityLabel={label}
-      accessibilityState={role === 'checkbox' ? { checked: selected, disabled } : { selected, disabled }}
+      accessibilityState={role === 'checkbox' ? { checked: selected, disabled } : { selected, disabled, expanded }}
       disabled={disabled}
       onPress={onPress}
       style={[styles.chip, selected && styles.selected, disabled && styles.disabled]}

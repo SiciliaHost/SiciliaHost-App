@@ -38,8 +38,6 @@
     "refreshFailed": "Couldn't refresh: you're seeing the previous list.",
     "category": "Category",
     "allCategories": "All",
-    "categoryButton": "Category: {value}",
-    "quickFilters": "Quick filters",
     "free": "Free only",
     "today": "Today only",
     "tomorrow": "Tomorrow only",
@@ -55,7 +53,10 @@
     "mapEmptyTitle": "None of these events has a point on the map",
     "mapEmptyBody": "Locations are being added gradually: events with these filters exist, but only in the list.",
     "mapEmptyAction": "See the list",
-    "mapPickHint": "Tap a point to see the event."
+    "mapPickHint": "Tap a point to see the event.",
+    "show": "Show {count, plural, one {# event} other {# events}}",
+    "when": "When",
+    "price": "Price"
   },
   "detail": {
     "posterLabel": "Poster for {title}",
@@ -104,14 +105,10 @@
     "rail": "Featured events"
   },
   "calendar": {
-    "title": "Choose dates",
     "start": "First day",
     "end": "Last day",
     "pickStart": "Tap a day. For several days, then tap the last one.",
     "pickEnd": "For several days, tap the last one too.",
-    "clear": "Clear dates",
-    "show": "Show {count, plural, one {# event} other {# events}}",
-    "showAll": "Show events",
-    "none": "No events on these dates"
+    "clear": "Clear dates"
   }
 }

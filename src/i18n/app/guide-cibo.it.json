@@ -62,7 +62,9 @@
       "title": "Santa Lucia, 13 dicembre",
       "soon": "Tra {days, plural, one {# giorno} other {# giorni}} a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce.",
       "today": "Oggi è Santa Lucia: a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce."
-    }
+    },
+    "count": "{count, plural, one {# piatto} other {# piatti}}",
+    "show": "Mostra {count, plural, one {# piatto} other {# piatti}}"
   },
   "dish": {
     "pani-ca-meusa": {

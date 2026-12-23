@@ -4,7 +4,6 @@
     "description": "Fond, comment y aller et où vérifier les horaires. Les distances sont à vol d’oiseau."
   },
   "filters": {
-    "label": "Filtrer les plages",
     "groundTitle": "Fond",
     "transitTitle": "Comment y aller",
     "sabbia": "Sable",
@@ -15,12 +14,14 @@
     "bus": "En bus",
     "carOnly": "En voiture seulement",
     "reserve": "Dans une réserve",
-    "reset": "Réinitialiser les filtres"
+    "reset": "Réinitialiser les filtres",
+    "reserveTitle": "Espace protégé"
   },
   "list": {
     "count": "{count, plural, one {# plage} other {# plages}}",
     "empty": "Aucune plage ne correspond à ces filtres.",
-    "emptyHint": "Essayez d’en retirer un."
+    "emptyHint": "Essayez d’en retirer un.",
+    "show": "Afficher {count, plural, one {# plage} other {# plages}}"
   },
   "card": {
     "roadKm": "{km} km par la route",

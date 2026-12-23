@@ -10,14 +10,16 @@
     },
     "search": {
       "label": "Search a place or a district",
-      "placeholder": "For example “Martorana” or “Kalsa”"
+      "placeholder": "For example “Martorana” or “Kalsa”",
+      "clear": "Clear search"
     },
     "filters": {
       "category": "Category",
       "theme": "Theme",
       "anyTheme": "Any theme",
       "openNow": "Open now",
-      "reset": "Clear filters"
+      "reset": "Clear filters",
+      "opening": "Opening"
     },
     "view": {
       "label": "View",
@@ -103,7 +105,8 @@
       "kids": "With children",
       "evening": "In the evening",
       "morning": "In the morning"
-    }
+    },
+    "show": "Show {count, plural, one {# place} other {# places}}"
   },
   "routes": {
     "title": "Suggested routes",

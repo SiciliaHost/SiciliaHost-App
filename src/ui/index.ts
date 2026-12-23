@@ -16,6 +16,7 @@ export { previewLines, visibleSections, hubColumns, type HubPreview } from './hu
 export { TabBarInsetProvider, useTabBarInset, useInTabs, useKeyboardVisible } from './tabbar/TabBarInset';
 export { PressableScale, type PressableScaleProps } from './PressableScale';
 export { tapHaptic, selectionHaptic } from './haptics';
+export { Chip, type ChipProps } from './Chip';
 export { Sheet, type SheetProps } from './sheet/Sheet';
 export { FiltersButton, type FiltersButtonProps } from './filters/FiltersButton';
 export { ActiveFilters, type ActiveFilter, type ActiveFiltersProps } from './filters/ActiveFilters';

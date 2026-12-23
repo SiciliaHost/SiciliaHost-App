@@ -4,7 +4,6 @@
     "description": "Dno, jak dojechać i gdzie sprawdzić rozkłady. Odległości są w linii prostej."
   },
   "filters": {
-    "label": "Filtruj plaże",
     "groundTitle": "Dno i brzeg",
     "transitTitle": "Jak dojechać",
     "sabbia": "Piasek",
@@ -15,12 +14,14 @@
     "bus": "Autobusem",
     "carOnly": "Tylko samochodem",
     "reserve": "W rezerwacie",
-    "reset": "Wyczyść filtry"
+    "reset": "Wyczyść filtry",
+    "reserveTitle": "Obszar chroniony"
   },
   "list": {
     "count": "{count, plural, one {# plaża} few {# plaże} many {# plaż} other {# plaży}}",
     "empty": "Żadna plaża nie spełnia tych filtrów.",
-    "emptyHint": "Spróbuj jeden zdjąć."
+    "emptyHint": "Spróbuj jeden zdjąć.",
+    "show": "Pokaż {count, plural, one {# plażę} few {# plaże} many {# plaż} other {# plaży}}"
   },
   "card": {
     "roadKm": "{km} km drogą",

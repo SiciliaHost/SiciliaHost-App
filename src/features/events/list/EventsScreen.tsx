@@ -1,28 +1,41 @@
 // La scheda «Eventi»: niente intestazione, il titolo è la prima riga. Un solo caricamento; poi
-// in cima «In primo piano», al centro i filtri (categoria in un foglio, gratis/oggi/domani/weekend,
-// date dal calendario, elenco o mappa) e sotto gli altri eventi a pagine da 10. Tutto sul telefono.
+// in cima «In primo piano», al centro il pulsante dei filtri (tutte le scelte in un foglio:
+// categoria, gratis, oggi/domani/weekend o date dal calendario), elenco o mappa, e sotto gli altri
+// eventi a pagine da 10. Tutto sul telefono.
 import { useRouter } from 'expo-router';
 import { useMemo, useRef, useState } from 'react';
-import { RefreshControl, ScrollView, StyleSheet, View, FlatList } from 'react-native';
+import { RefreshControl, StyleSheet, View, FlatList } from 'react-native';
 
 import { listEvents } from '@/api';
 import { Segmented } from '@/features/explore/components/Controls';
+import { RangeCalendar } from '@/features/explore/components/RangeCalendar';
 import { dateSpan, shortDate } from '@/features/explore/dates';
 import { useLanguage } from '@/i18n';
 import type { PublicEvent } from '@/site/api';
 import { romeCalendarDay } from '@/site/eventDate';
 import type { EventGenre } from '@/site/types';
 import { colors, spacing } from '@/theme';
-import { AppText, Button, EmptyState, ErrorState, LoadingState, MapView, Screen, useTabBarInset } from '@/ui';
+import {
+  ActiveFilters,
+  AppText,
+  Button,
+  EmptyState,
+  ErrorState,
+  FilterGroup,
+  FiltersButton,
+  FiltersSheet,
+  LoadingState,
+  MapView,
+  Screen,
+  useTabBarInset,
+  type ActiveFilter,
+} from '@/ui';
 
 import { Chip } from '../components/Chip';
 import { EventCard } from '../components/EventCard';
 import { FeaturedEventsRail } from '../components/FeaturedEventsRail';
-import { FilterButton } from '../components/FilterButton';
 import { useAsync } from '../useAsync';
 import { useT } from '../useT';
-import { CategorySheet } from './CategorySheet';
-import { DatesSheet } from './DatesSheet';
 import {
   activeFilterCount,
   applyEventsQuery,
@@ -35,7 +48,6 @@ import {
   setQuick,
   setRange,
   withoutFeatured,
-  type DayRange,
   type EventsQuery,
   type QuickWhen,
 } from './eventsModel';
@@ -59,6 +71,7 @@ export function EventsScreen() {
   const t = useT('events');
   const a = useT('app.events.list');
   const f = useT('app.events.featured');
+  const c = useT('app.events.calendar');
   const router = useRouter();
   const { language } = useLanguage();
   const inset = useTabBarInset();
@@ -67,13 +80,15 @@ export function EventsScreen() {
   const [view, setView] = useState<ViewMode>('list');
   const [pageIndex, setPageIndex] = useState(0);
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [sheet, setSheet] = useState<'category' | 'dates' | null>(null);
+  const [sheetOpen, setSheetOpen] = useState(false);
+  const [calendarOpen, setCalendarOpen] = useState(false);
   const list = useRef<FlatList<PublicEvent>>(null);
   const listTop = useRef(0);
 
   const loaded = data.state.status === 'ready' ? data.state.data : null;
   const nowMs = loaded?.loadedAt ?? 0;
-  const filtering = activeFilterCount(query) > 0;
+  const filterCount = activeFilterCount(query);
+  const filtering = filterCount > 0;
 
   const matching = useMemo(() => (loaded ? applyEventsQuery(loaded.events, query, nowMs) : []), [loaded, query, nowMs]);
   const featured = useMemo(() => (loaded ? featuredEvents(loaded.events, nowMs).map((entry) => entry.event) : []), [loaded, nowMs]);
@@ -89,14 +104,16 @@ export function EventsScreen() {
     setSelectedId(null);
   };
   const toggleQuick = (kind: QuickWhen) => change(setQuick(query, query.quick === kind ? null : kind));
-  const applyRange = (range: DayRange | null) => {
-    setSheet(null);
-    change(setRange(query, range));
-  };
   const goToPage = (index: number) => {
     setPageIndex(index);
     list.current?.scrollToOffset({ offset: listTop.current, animated: false });
   };
+
+  const openFilters = () => {
+    setCalendarOpen(query.range !== null);
+    setSheetOpen(true);
+  };
+  const reset = () => change(NO_EVENTS_QUERY);
 
   const titleBlock = (
     <AppText variant="title" accessibilityRole="header">
@@ -120,37 +137,19 @@ export function EventsScreen() {
       : dateSpan(query.range.from, query.range.to, language)
     : null;
 
+  const activeFilters: ActiveFilter[] = [
+    ...(query.genre ? [{ id: 'genre', label: genreLabel(query.genre), onRemove: () => change({ ...query, genre: null }) }] : []),
+    ...(query.free ? [{ id: 'free', label: a('free'), onRemove: () => change({ ...query, free: false }) }] : []),
+    ...(query.quick ? [{ id: 'quick', label: a(query.quick), onRemove: () => change(setQuick(query, null)) }] : []),
+    ...(rangeLabel ? [{ id: 'range', label: rangeLabel, onRemove: () => change(setRange(query, null)) }] : []),
+  ];
+
   const controls = (
     <View style={styles.controls}>
-      <View style={styles.buttons}>
-        <FilterButton
-          testID="category-button"
-          label={a('categoryButton', { value: query.genre ? genreLabel(query.genre) : a('allCategories') })}
-          selected={query.genre !== null}
-          onPress={() => setSheet('category')}
-        />
-        <FilterButton
-          testID="dates-button"
-          drawing="calendar"
-          label={rangeLabel ?? a('dates')}
-          accessibilityLabel={rangeLabel ? a('datesButton', { value: rangeLabel }) : a('dates')}
-          selected={rangeLabel !== null}
-          onPress={() => setSheet('dates')}
-        />
-      </View>
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        accessibilityLabel={a('quickFilters')}
-        style={styles.chipScroll}
-        contentContainerStyle={styles.chips}
-      >
-        <Chip role="checkbox" label={a('free')} selected={query.free} onPress={() => change({ ...query, free: !query.free })} />
-        {QUICK_WHEN.map((kind) => (
-          <Chip key={kind} role="checkbox" label={a(kind)} selected={query.quick === kind} onPress={() => toggleQuick(kind)} />
-        ))}
-      </ScrollView>
-      <View style={styles.viewRow}>
+      <View style={styles.toolbar}>
+        <View>
+          <FiltersButton testID="events-filters" count={filterCount} onPress={openFilters} />
+        </View>
         <Segmented
           accessibilityLabel={t('viewToggle')}
           value={view}
@@ -160,41 +159,80 @@ export function EventsScreen() {
             { key: 'map', label: t('viewMap') },
           ]}
         />
-        {filtering && matching.length > 0 ? <Button variant="link" label={t('resetFilters')} onPress={() => change(NO_EVENTS_QUERY)} /> : null}
       </View>
+      <ActiveFilters items={activeFilters} onReset={reset} testID="events-active-filters" />
     </View>
   );
 
-  const sheets = (
-    <>
-      {sheet === 'category' ? (
-        <CategorySheet
-          genres={genres}
-          value={query.genre}
-          onSelect={(genre) => {
-            setSheet(null);
-            change({ ...query, genre });
-          }}
-          onClose={() => setSheet(null)}
+  const categories = [
+    { genre: null, label: a('allCategories'), count: genres.reduce((sum, entry) => sum + entry.count, 0) },
+    ...genres.map((entry) => ({ genre: entry.genre, label: genreLabel(entry.genre), count: entry.count })),
+  ];
+
+  // Un solo foglio con tutto, calendario compreso: due finestre una sopra l'altra su iOS non reggono.
+  const sheets = sheetOpen ? (
+    <FiltersSheet
+      testID="events-sheet"
+      count={filterCount}
+      resultLabel={a('show', { count: matching.length })}
+      onReset={() => {
+        setCalendarOpen(false);
+        reset();
+      }}
+      onClose={() => setSheetOpen(false)}
+    >
+      <FilterGroup title={a('category')}>
+        {categories.map((entry) => (
+          <Chip
+            key={entry.genre ?? 'all'}
+            label={`${entry.label} (${entry.count})`}
+            selected={query.genre === entry.genre}
+            onPress={() => change({ ...query, genre: entry.genre })}
+          />
+        ))}
+      </FilterGroup>
+      <FilterGroup title={a('price')}>
+        <Chip role="checkbox" label={a('free')} selected={query.free} onPress={() => change({ ...query, free: !query.free })} />
+      </FilterGroup>
+      <FilterGroup title={a('when')}>
+        {QUICK_WHEN.map((kind) => (
+          <Chip
+            key={kind}
+            role="checkbox"
+            label={a(kind)}
+            selected={query.quick === kind}
+            onPress={() => {
+              setCalendarOpen(false);
+              toggleQuick(kind);
+            }}
+          />
+        ))}
+        <Chip
+          label={rangeLabel ? a('datesButton', { value: rangeLabel }) : a('dates')}
+          selected={rangeLabel !== null}
+          expanded={calendarOpen}
+          onPress={() => setCalendarOpen(!calendarOpen)}
         />
-      ) : null}
-      {sheet === 'dates' ? (
-        <DatesSheet
-          value={query.range}
-          today={romeCalendarDay(nowMs)}
-          countFor={(range) => applyEventsQuery(loaded.events, setRange(query, range), nowMs).length}
-          onApply={applyRange}
-          onClose={() => setSheet(null)}
-        />
-      ) : null}
-    </>
-  );
+        {calendarOpen ? (
+          <View style={styles.calendar}>
+            <RangeCalendar
+              today={romeCalendarDay(nowMs)}
+              checkIn={query.range?.from ?? ''}
+              checkOut={query.range && query.range.to !== query.range.from ? query.range.to : ''}
+              onChange={(from, to) => change(setRange(query, from ? { from, to: to || from } : null))}
+              texts={{ start: c('start'), end: c('end'), pickStart: c('pickStart'), pickEnd: c('pickEnd'), clear: c('clear') }}
+            />
+          </View>
+        ) : null}
+      </FilterGroup>
+    </FiltersSheet>
+  ) : null;
 
   const noEvents = loaded.events.length === 0;
   const empty = noEvents ? (
     <EmptyState title={t('noEvents')} actionLabel={t('submitLink')} onAction={() => router.push('/eventi/proponi')} />
   ) : (
-    <EmptyState title={t('noResults')} actionLabel={t('resetFilters')} onAction={() => change(NO_EVENTS_QUERY)} />
+    <EmptyState title={t('noResults')} actionLabel={t('resetFilters')} onAction={reset} />
   );
 
   if (view === 'map') {
@@ -205,6 +243,11 @@ export function EventsScreen() {
         <View style={[styles.mapScreen, { paddingBottom: inset + spacing.md }]}>
           {titleBlock}
           {controls}
+          {filtering && matching.length > 0 ? (
+            <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite">
+              {a('count', { count: matching.length })}
+            </AppText>
+          ) : null}
           {matching.length === 0 ? (
             empty
           ) : pins.length === 0 ? (
@@ -323,11 +366,8 @@ const styles = StyleSheet.create({
   header: { gap: spacing.lg, marginBottom: spacing.lg },
   featured: { gap: spacing.md },
   controls: { gap: spacing.md },
-  buttons: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
-  // Le pillole scorrono fino al bordo dello schermo, non si fermano al margine.
-  chipScroll: { marginHorizontal: -spacing.gutter, flexGrow: 0 },
-  chips: { gap: spacing.sm, paddingHorizontal: spacing.gutter },
-  viewRow: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+  toolbar: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: spacing.sm },
+  calendar: { width: '100%' },
   separator: { height: spacing.lg },
   footer: { gap: spacing.md, marginTop: spacing.xl },
   pager: { flexDirection: 'row', gap: spacing.md },

@@ -5,7 +5,7 @@ import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { colors, radius, spacing } from '@/theme';
-import { AppText, MapView, type MapPin } from '@/ui';
+import { ActiveFilters, AppText, FilterGroup, FiltersButton, FiltersSheet, MapView, type ActiveFilter, type MapPin } from '@/ui';
 
 import { GuideSection, GuideWorld } from '../../components/GuideWorld';
 import { useGuideT } from '../../useT';
@@ -23,9 +23,12 @@ export function CiboScreen({ now: fixedNow }: { now?: Date }) {
   const a = useGuideT('worlds.cibo');
   const now = useNow(60_000, fixedNow);
   const [kind, setKind] = useState<DishKind | 'all'>('all');
+  const [sheetOpen, setSheetOpen] = useState(false);
   const highlight = seasonalHighlight(now);
   const pins: MapPin[] = MARKETS.map((market) => ({ id: market.id, lat: market.coordinates.lat, lng: market.coordinates.lng, label: market.name, accessibilityLabel: market.name }));
   const dishes = filterDishes(kind);
+  const reset = () => setKind('all');
+  const activeFilters: ActiveFilter[] = kind === 'all' ? [] : [{ id: 'kind', label: a(`dishes.filter.${kind}`), onRemove: reset }];
 
   return (
     <GuideWorld world="cibo" testID="route:guida/cibo">
@@ -53,13 +56,11 @@ export function CiboScreen({ now: fixedNow }: { now?: Date }) {
       </GuideSection>
 
       <GuideSection title={a('dishes.title')} description={a('dishes.description')} testID="food-section-dishes">
-        <FilterChips
-          testID="food-filter"
-          accessibilityLabel={a('dishes.filterLabel')}
-          value={kind}
-          onChange={setKind}
-          options={(['all', ...DISH_KINDS] as const).map((id) => ({ id, label: a(`dishes.filter.${id}`) }))}
-        />
+        <FiltersButton testID="food-filters" count={activeFilters.length} onPress={() => setSheetOpen(true)} />
+        <ActiveFilters items={activeFilters} onReset={reset} testID="food-active-filters" />
+        <AppText variant="small" color="ombra70" accessibilityLiveRegion="polite" testID="food-count">
+          {a('dishes.count', { count: dishes.length })}
+        </AppText>
         <AppText variant="small" color="ombra70" testID="food-disclaimer">
           {a('dishes.disclaimer')}
         </AppText>
@@ -67,6 +68,26 @@ export function CiboScreen({ now: fixedNow }: { now?: Date }) {
           <DishCard key={dish.id} dish={dish} />
         ))}
       </GuideSection>
+
+      {sheetOpen ? (
+        <FiltersSheet
+          testID="food-sheet"
+          count={activeFilters.length}
+          resultLabel={a('dishes.show', { count: dishes.length })}
+          onReset={reset}
+          onClose={() => setSheetOpen(false)}
+        >
+          <FilterGroup title={a('dishes.filterLabel')}>
+            <FilterChips
+              testID="food-filter"
+              accessibilityLabel={a('dishes.filterLabel')}
+              value={kind}
+              onChange={setKind}
+              options={(['all', ...DISH_KINDS] as const).map((id) => ({ id, label: a(`dishes.filter.${id}`) }))}
+            />
+          </FilterGroup>
+        </FiltersSheet>
+      ) : null}
     </GuideWorld>
   );
 }
