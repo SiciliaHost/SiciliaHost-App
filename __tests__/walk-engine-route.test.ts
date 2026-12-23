@@ -1,7 +1,8 @@
 // Percorsi sui dati veri: il grafo incluso nell'app e i luoghi del catalogo.
 import { isInWalkArea, planWalk } from '@/features/walk/engine';
 import { decodeBase64 } from '@/features/walk/engine/base64';
-import { metersBetween } from '@/features/walk/engine/projection';
+import { loadGraph, snap } from '@/features/walk/engine/graph';
+import { metersBetween, toX, toY } from '@/features/walk/engine/projection';
 
 import { PLACES, plan, stop } from './walk-engine-helpers';
 
@@ -11,6 +12,33 @@ describe('decodifica base64 senza atob né Buffer', () => {
       const bytes = Uint8Array.from({ length }, (_, i) => (i * 97 + length * 13) % 256);
       expect(decodeBase64(Buffer.from(bytes).toString('base64'))).toEqual(bytes);
     }
+  });
+});
+
+describe('nomi dei marciapiedi', () => {
+  // Punti di due way di OSM: un marciapiede senza nome di via Maqueda e un attraversamento.
+  const SIDEWALK = { lat: 38.116315, lng: 13.36101 };
+  const CROSSING = { lat: 38.118568, lng: 13.357124 };
+  const streetAt = (lat: number, lng: number) => {
+    const graph = loadGraph();
+    const found = snap(graph, toX(lng), toY(lat), 3)!;
+    const name = graph.edgeName[found.edge];
+    return { name: name < 0 ? null : graph.names[name], flags: graph.edgeFlags[found.edge] };
+  };
+
+  it('chi va dal Teatro Massimo ai Quattro Canti sente nominare via Maqueda', () => {
+    const p = plan(stop('teatro-massimo'), [stop('quattro-canti')]);
+    expect(p.steps.map((s) => s.street)).toContain('Via Maqueda');
+  });
+
+  it('un marciapiede di via Maqueda ha il nome della via', () => {
+    expect(streetAt(SIDEWALK.lat, SIDEWALK.lng).name).toBe('Via Maqueda');
+  });
+
+  it('gli attraversamenti restano senza nome', () => {
+    const crossing = streetAt(CROSSING.lat, CROSSING.lng);
+    expect(crossing.flags & 4).toBe(4);
+    expect(crossing.name).toBeNull();
   });
 });
 
@@ -39,7 +67,7 @@ describe('percorsi', () => {
     const p = plan(stop('teatro-massimo'), [stop('quattro-canti'), stop('ballaro')]);
     expect(p.steps.map((s) => [s.maneuver, s.street])).toEqual([
       ['depart', null],
-      ['right', null],
+      ['right', 'Via Maqueda'],
       ['arrive', null],
       ['depart', 'Via Maqueda'],
       ['right', "Via Dell' Università"],

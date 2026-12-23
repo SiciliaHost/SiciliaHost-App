@@ -54,6 +54,19 @@ superstrade, strade in costruzione o in progetto, `foot=no` e gli accessi privat
 pedoni; resta solo la componente connessa più grande. Dopo la rigenerazione:
 `npx jest --ci __tests__/walk-engine` (le indicazioni attese in un test possono cambiare con OSM).
 
+## Nomi dei marciapiedi
+
+In OpenStreetMap i marciapiedi di solito non hanno nome. In generazione (`tools/walk-graph/sidewalks.mjs`)
+i way `highway=footway` + `footway=sidewalk` prendono il nome di `is_sidepath:of:name` o `street:name`
+(oggi assenti nel riquadro) o della strada che affiancano: per almeno il 75% della lunghezza, con un
+campione ogni 4 m, la via con nome più vicina è la stessa, entro 15 m e con direzione entro 25°. Il
+tratto si spezza agli angoli oltre 40°; sotto i 20 m prende il nome solo se tocca la stessa via.
+Restano senza nome attraversamenti, scale, footway generici (vialetti dei giardini) e raccordi.
+Contano anche le strade non percorribili presenti nella risposta di Overpass; autostrade e superstrade
+non sono scaricate, quindi i loro marciapiedi non ne prendono il nome.
+
+`--report <file>` scrive i tratti nominati, per controllarli a campione.
+
 ## Licenza
 
 Il grafo è un database derivato da OpenStreetMap, distribuito con licenza
@@ -66,4 +79,5 @@ licenza. L'attribuzione va mostrata dove si usa il percorso.
 - I dati sono quelli di OSM alla data `osmDate`: chiusure e lavori successivi non si vedono.
 - Il percorso va dal punto di strada più vicino alla partenza a quello più vicino a ogni tappa: il
   pezzo fuori strada (una piazza, un parco) non è disegnato né contato.
-- Molti marciapiedi e passaggi in OSM non hanno nome: lì l'indicazione ha `street: null`.
+- Molti passaggi restano senza nome (piazze, attraversamenti, vialetti): lì l'indicazione ha
+  `street: null`.
