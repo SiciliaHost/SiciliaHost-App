@@ -16,6 +16,7 @@ import { isInAmatArea } from '../transitZone';
 import type { GuideOrigin, GuidePlace } from '../model';
 import { useGuideActions } from '../useGuideActions';
 import { useGuideT } from '../useT';
+import { PlaceLink } from './PlaceLink';
 import { SourceNote } from './SourceNote';
 import { StatusLine } from './StatusLine';
 
@@ -43,9 +44,9 @@ export function PlaceCard({ place, origin = PALERMO_CENTER, now, transit = true,
   return (
     <Card testID={testID} style={styles.card}>
       <View style={styles.heading}>
-        <AppText variant="cardTitle" accessibilityRole="header">
+        <PlaceLink id={place.id} variant="cardTitle" header>
           {place.name}
-        </AppText>
+        </PlaceLink>
         <AppText variant="small" color="ombra70">
           {place.zone}
         </AppText>

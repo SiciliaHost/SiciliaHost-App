@@ -9,9 +9,16 @@ import { SourceNote } from '../../components/SourceNote';
 import { useGuideT } from '../../useT';
 import { Tag } from '../musei/Tag';
 
+import { DishLink } from './DishLink';
 import type { Dish } from './types';
 
-export function DishCard({ dish }: { dish: Dish }) {
+export interface DishCardProps {
+  dish: Dish;
+  /** La descrizione della scheda del piatto, se i dati ne hanno una più ricca. */
+  description?: string;
+}
+
+export function DishCard({ dish, description }: DishCardProps) {
   const a = useGuideT('worlds.cibo');
   const d = useGuideT(`worlds.cibo.dish.${dish.id}`);
   const testID = `dish:${dish.id}`;
@@ -21,14 +28,12 @@ export function DishCard({ dish }: { dish: Dish }) {
   return (
     <Card style={styles.card} testID={testID} accessible={false}>
       <View style={styles.head}>
-        <AppText variant="cardTitle" accessibilityRole="header">
-          {dish.name}
-        </AppText>
+        <DishLink id={dish.id} variant="cardTitle" />
         <AppText variant="small" color="ombra70">
           {d('gloss')}
         </AppText>
       </View>
-      <AppText variant="small">{d('what')}</AppText>
+      <AppText variant="small">{description ?? d('what')}</AppText>
 
       {dish.when.length > 0 ? (
         <View style={styles.tags} testID={`${testID}-when`}>

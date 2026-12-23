@@ -1,12 +1,14 @@
 // «Mezza giornata a piedi»: due giri in ordine di visita, con lo stato di ogni tappa adesso.
-// Ogni tappa è un pulsante: apre il luogo sulla mappa dell'app.
+// Ogni tappa è un pulsante che apre la scheda del luogo; sotto, «Mappa».
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { useLanguage } from '@/i18n';
 import { colors, radius, spacing, touch } from '@/theme';
-import { AppText, Card, Icon, PressableScale } from '@/ui';
+import { AppText, Button, Card, Icon, PressableScale } from '@/ui';
 
+import { placeHref } from '../../catalog/data';
 import { formatDistance } from '../../geo';
 import { useGuideActions } from '../../useGuideActions';
 import { useGuideT } from '../../useT';
@@ -21,6 +23,8 @@ export function ItinerarySection({ now }: { now: Date }) {
   const a = useGuideT('worlds.musei');
   const { language } = useLanguage();
   const { openMap } = useGuideActions();
+  const router = useRouter();
+  const k = useGuideT('catalog');
   const [selected, setSelected] = useState(ITINERARIES[0].id);
   const itinerary = ITINERARIES.find((entry) => entry.id === selected) ?? ITINERARIES[0];
   const plan = planItinerary(itinerary, now);
@@ -56,8 +60,8 @@ export function ItinerarySection({ now }: { now: Date }) {
                 testID={`museums-itinerary-stop:${stop.place.id}`}
                 accessibilityRole="button"
                 accessibilityLabel={`${index + 1}. ${stop.place.name}. ${status.text}`}
-                accessibilityHint={c('map')}
-                onPress={() => openMap({ name: stop.place.name, coordinates: stop.place.coordinates, address: stop.place.address })}
+                accessibilityHint={k('card.hint')}
+                onPress={() => router.push(placeHref(stop.place.id))}
                 style={styles.stop}
               >
                 <View style={styles.number}>
@@ -70,6 +74,15 @@ export function ItinerarySection({ now }: { now: Date }) {
                   <StatusRow text={status.text} tone={status.tone} testID={`museums-itinerary-stop-status:${stop.place.id}`} />
                 </View>
               </PressableScale>
+              <View style={styles.actions}>
+                <Button
+                  variant="link"
+                  label={c('map')}
+                  accessibilityHint={c('mapHint', { name: stop.place.name })}
+                  onPress={() => openMap({ name: stop.place.name, coordinates: stop.place.coordinates, address: stop.place.address })}
+                  testID={`museums-itinerary-map:${stop.place.id}`}
+                />
+              </View>
             </View>
           );
         })}
@@ -87,5 +100,6 @@ const styles = StyleSheet.create({
   grow: { flex: 1 },
   stop: { flexDirection: 'row', gap: spacing.md, alignItems: 'flex-start', minHeight: touch.min, paddingVertical: spacing.xs },
   number: { width: 28, height: 28, borderRadius: radius.pill, backgroundColor: colors.ombra, justifyContent: 'center' },
+  actions: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.lg, paddingLeft: 28 + spacing.md },
   leg: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingVertical: spacing.xs, paddingLeft: spacing.xs },
 });

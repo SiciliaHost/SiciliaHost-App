@@ -2,12 +2,14 @@
 // (ultimo ingresso, stagioni, festivi), mappa, filtri in un foglio (chiese, musei, palazzi,
 // UNESCO, aperti ora),
 // biglietti ufficiali, domeniche gratuite e due giri a piedi. Dati e fonti: `data.ts`.
+import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
 import { spacing } from '@/theme';
 import { ActiveFilters, AppText, Button, FilterGroup, FiltersButton, FiltersSheet, MapView, type ActiveFilter, type MapPin } from '@/ui';
 
+import { placeHref } from '../../catalog/data';
 import { GuideSection, GuideWorld } from '../../components/GuideWorld';
 import { useGuideT } from '../../useT';
 
@@ -27,6 +29,7 @@ export function MuseiScreen({ now: fixedNow }: { now?: Date }) {
   const [openOnly, setOpenOnly] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(false);
 
+  const router = useRouter();
   const visible = sortForNow(filterPlaces(MUSEUM_PLACES, filter, openOnly ? { openNowAt: now } : {}), now);
   const pins: MapPin[] = visible.map((place) => ({ id: place.id, lat: place.coordinates.lat, lng: place.coordinates.lng, label: place.short, accessibilityLabel: place.name }));
   const firstSunday = isFirstSunday(todayInRome(now));
@@ -66,7 +69,7 @@ export function MuseiScreen({ now: fixedNow }: { now?: Date }) {
           {a('list.count', { count: visible.length })}
         </AppText>
 
-        {pins.length > 0 ? <MapView mode="pins" pins={pins} accessibilityLabel={a('list.mapLabel')} /> : null}
+        {pins.length > 0 ? <MapView mode="pins" pins={pins} onPinPress={(id) => router.push(placeHref(id))} accessibilityLabel={a('list.mapLabel')} /> : null}
 
         {visible.length === 0 ? (
           <View style={styles.empty} testID="museums-empty">

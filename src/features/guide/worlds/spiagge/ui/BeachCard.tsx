@@ -26,10 +26,42 @@ export interface BeachCardProps {
 export function BeachCard({ beach, straightKm, fullDay, initiallyOpen = false, now }: BeachCardProps) {
   const t = useGuideT('worlds.spiagge');
   const [open, setOpen] = useState(initiallyOpen);
-  const facts = [beach.ground ? t(`filters.${beach.ground.value}`) : null, beach.roadKm ? t('card.roadKm', { km: beach.roadKm.km }) : null].filter(Boolean).join(' · ');
-
   return (
     <PlaceCard place={beach} now={now} testID={`beach-${beach.id}`}>
+      <BeachFacts beach={beach} fullDay={fullDay} />
+      <AppText variant="body">{t(`places.${beach.id}.summary`)}</AppText>
+
+      <Button
+        variant="secondary"
+        label={t(open ? 'detail.hideHowTo' : 'detail.howToTitle')}
+        accessibilityHint={open ? undefined : t('detail.howToHint')}
+        onPress={() => setOpen((value) => !value)}
+        testID={`beach-${beach.id}-howto`}
+      />
+
+      {open ? (
+        <View style={styles.body}>
+          {beach.id === 'zingaro' ? <ZingaroFacts /> : null}
+          <HowToGet
+            t={t}
+            placeId={beach.id}
+            transit={beach.transit}
+            links={beach.links.filter((link) => link.url !== beach.officialUrl)}
+            fullDayKm={fullDay ? straightKm : undefined}
+            sources={[...beach.sources, beach.coordSource, ...(beach.ground ? [beach.ground.source] : [])]}
+          />
+        </View>
+      ) : null}
+    </PlaceCard>
+  );
+}
+
+/** Fondo, distanza su strada e avvisi: gli stessi nell'elenco e nella scheda del luogo. */
+export function BeachFacts({ beach, fullDay }: { beach: Beach; fullDay: boolean }) {
+  const t = useGuideT('worlds.spiagge');
+  const facts = [beach.ground ? t(`filters.${beach.ground.value}`) : null, beach.roadKm ? t('card.roadKm', { km: beach.roadKm.km }) : null].filter(Boolean).join(' · ');
+  return (
+    <>
       {facts ? (
         <AppText variant="small" color="ombra70">
           {facts}
@@ -51,35 +83,13 @@ export function BeachCard({ beach, straightKm, fullDay, initiallyOpen = false, n
           </AppText>
         </View>
       ) : null}
-      <AppText variant="body">{t(`places.${beach.id}.summary`)}</AppText>
-
-      <Button
-        variant="secondary"
-        label={t(open ? 'detail.hideHowTo' : 'detail.howToTitle')}
-        accessibilityHint={open ? undefined : t('detail.howToHint')}
-        onPress={() => setOpen((value) => !value)}
-        testID={`beach-${beach.id}-howto`}
-      />
-
-      {open ? (
-        <View style={styles.body}>
-          {beach.id === 'zingaro' ? <ZingaroFacts t={t} /> : null}
-          <HowToGet
-            t={t}
-            placeId={beach.id}
-            transit={beach.transit}
-            links={beach.links.filter((link) => link.url !== beach.officialUrl)}
-            fullDayKm={fullDay ? straightKm : undefined}
-            sources={[...beach.sources, beach.coordSource, ...(beach.ground ? [beach.ground.source] : [])]}
-          />
-        </View>
-      ) : null}
-    </PlaceCard>
+    </>
   );
 }
 
 /** Sentieri scritti dalla riserva (riservazingaro.it). Il prezzo non c'è: si rimanda al sito. */
-function ZingaroFacts({ t }: { t: ReturnType<typeof useGuideT> }) {
+export function ZingaroFacts() {
+  const t = useGuideT('worlds.spiagge');
   return (
     <View style={styles.zingaro}>
       <AppText variant="bodyStrong">{t('zingaro.hours')}</AppText>

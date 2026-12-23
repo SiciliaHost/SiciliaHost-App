@@ -23,9 +23,11 @@ export interface PlaceLinkProps {
   children?: ReactNode;
   variant?: TextVariant;
   testID?: string;
+  /** Il nome fa da titolo: quando non è un link resta un'intestazione per i lettori di schermo. */
+  header?: boolean;
 }
 
-export function PlaceLink({ id, children, variant = 'body', testID }: PlaceLinkProps) {
+export function PlaceLink({ id, children, variant = 'body', testID, header }: PlaceLinkProps) {
   const router = useRouter();
   const current = useContext(CurrentPlace);
   const place = catalogPlace(id);
@@ -34,7 +36,7 @@ export function PlaceLink({ id, children, variant = 'body', testID }: PlaceLinkP
 
   if (!place || id === current) {
     return (
-      <AppText variant={variant} testID={testID}>
+      <AppText variant={variant} testID={testID} accessibilityRole={header ? 'header' : undefined}>
         {label}
       </AppText>
     );

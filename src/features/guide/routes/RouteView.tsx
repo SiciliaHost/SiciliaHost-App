@@ -72,7 +72,7 @@ export function RouteView({ plan, now }: { plan: PlannedRoute; now: Date }) {
         </View>
       </View>
 
-      {pins.length > 0 ? <MapView mode="pins" pins={pins} path={path} accessibilityLabel={t('map.label')} style={styles.map} /> : null}
+      {pins.length > 0 ? <MapView mode="pins" pins={pins} path={path} onPinPress={(id) => router.push(placeHref(id))} accessibilityLabel={t('map.label')} style={styles.map} /> : null}
       <AppText variant="caption" color="ombra70">
         {t('map.note')}
       </AppText>

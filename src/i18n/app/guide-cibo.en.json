@@ -116,5 +116,11 @@
       "what": "A spoonable dessert of water, sugar and fruit juice or other flavours (lemon, almond, black mulberry, coffee…), served with the brioche with the «tuppo» (a little knob on top), made with eggs. It is the typical Sicilian breakfast, especially in summer and on the coast.",
       "note": "On the traditional products list (PAT): lemon, almond and black mulberry granita."
     }
+  },
+  "detail": {
+    "notFound": "Dish not found",
+    "notFoundBody": "This dish is not in the guide.",
+    "back": "Back to street food",
+    "whereTitle": "Where you usually find it"
   }
 }

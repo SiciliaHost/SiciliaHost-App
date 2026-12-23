@@ -1,6 +1,6 @@
 // La scheda di un mercato storico. «Aperto ora» solo dove il Comune scrive un orario (Ballarò, da
 // lunedì a sabato); per gli altri si dice «di solito animato…» e che gli orari non sono ufficiali.
-import { StyleSheet } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
 import { spacing } from '@/theme';
 import { AppText } from '@/ui';
@@ -12,6 +12,7 @@ import { useGuideT, type GuideTranslate } from '../../useT';
 import { StatusRow, type StatusTone } from '../musei/status';
 
 import { DISH_BY_ID } from './data';
+import { DishLink } from './DishLink';
 import { marketStatus, type MarketStatus } from './logic';
 import type { Market } from './types';
 
@@ -60,8 +61,18 @@ export function MarketCard({ market, now }: { market: Market; now: Date }) {
           {a('markets.findHere', { dishes })}
         </AppText>
       ) : null}
+      {dishes ? (
+        <View style={styles.links}>
+          {market.dishes.map((id) => (
+            <DishLink key={id} id={id} variant="small" testID={`${testID}-dish:${id}`} />
+          ))}
+        </View>
+      ) : null}
     </PlaceCard>
   );
 }
 
-const styles = StyleSheet.create({ note: { marginTop: -spacing.xs } });
+const styles = StyleSheet.create({
+  note: { marginTop: -spacing.xs },
+  links: { flexDirection: 'row', flexWrap: 'wrap', columnGap: spacing.lg },
+});

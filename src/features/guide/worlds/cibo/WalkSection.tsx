@@ -1,16 +1,19 @@
 // Il percorso a piedi tra i mercati: tappe in ordine, distanza in linea d'aria, piatti da cercare.
-// Ogni tappa è un pulsante che apre il mercato sulla mappa dell'app.
+// Ogni tappa apre la scheda del mercato; sotto, «Mappa» e i piatti da cercare.
+import { useRouter } from 'expo-router';
 import { StyleSheet, View } from 'react-native';
 
 import { useLanguage } from '@/i18n';
 import { colors, radius, spacing, touch } from '@/theme';
-import { AppText, Card, Icon, PressableScale } from '@/ui';
+import { AppText, Button, Card, Icon, PressableScale } from '@/ui';
 
+import { placeHref } from '../../catalog/data';
 import { formatDistance } from '../../geo';
 import { useGuideActions } from '../../useGuideActions';
 import { useGuideT } from '../../useT';
 import { StatusRow } from '../musei/status';
 
+import { DishLink } from './DishLink';
 import { describeMarketStatus } from './MarketCard';
 import { planWalk } from './logic';
 
@@ -19,6 +22,8 @@ export function WalkSection({ now }: { now: Date }) {
   const a = useGuideT('worlds.cibo');
   const { language } = useLanguage();
   const { openMap } = useGuideActions();
+  const router = useRouter();
+  const k = useGuideT('catalog');
   const { legs, totalKm } = planWalk(now);
 
   return (
@@ -45,8 +50,8 @@ export function WalkSection({ now }: { now: Date }) {
                 testID={`food-walk-stop:${leg.market.id}`}
                 accessibilityRole="button"
                 accessibilityLabel={`${index + 1}. ${leg.market.name}. ${status.text}`}
-                accessibilityHint={c('map')}
-                onPress={() => openMap({ name: leg.market.name, coordinates: leg.market.coordinates })}
+                accessibilityHint={k('card.hint')}
+                onPress={() => router.push(placeHref(leg.market.id))}
                 style={styles.stop}
               >
                 <View style={styles.number}>
@@ -62,6 +67,18 @@ export function WalkSection({ now }: { now: Date }) {
                   </AppText>
                 </View>
               </PressableScale>
+              <View style={styles.actions}>
+                <Button
+                  variant="link"
+                  label={c('map')}
+                  accessibilityHint={c('mapHint', { name: leg.market.name })}
+                  onPress={() => openMap({ name: leg.market.name, coordinates: leg.market.coordinates })}
+                  testID={`food-walk-map:${leg.market.id}`}
+                />
+                {leg.dishes.map((dish) => (
+                  <DishLink key={dish.id} id={dish.id} variant="small" testID={`food-walk-dish:${leg.market.id}:${dish.id}`} />
+                ))}
+              </View>
             </View>
           );
         })}
@@ -79,5 +96,6 @@ const styles = StyleSheet.create({
   grow: { flex: 1, gap: spacing.xs },
   stop: { flexDirection: 'row', gap: spacing.md, alignItems: 'flex-start', minHeight: touch.min, paddingVertical: spacing.xs },
   number: { width: 28, height: 28, borderRadius: radius.pill, backgroundColor: colors.ombra, justifyContent: 'center' },
+  actions: { flexDirection: 'row', flexWrap: 'wrap', alignItems: 'center', columnGap: spacing.lg, paddingLeft: 28 + spacing.md },
   leg: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm, paddingVertical: spacing.xs, paddingLeft: spacing.xs },
 });
