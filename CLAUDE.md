@@ -118,6 +118,15 @@ const a = useTranslations('app.explore');      // src/i18n/app/explore.<lingua>.
   Maps (solo il link in fondo a quella schermata, o quando mancano le coordinate). Disegno: solo `<MapView>`. `area` non mostra mai un punto:
   per la scheda casa si usa sempre quella (`publicArea` + `areaRadiusM`), anche se arrivano le
   coordinate esatte. `exact` è per il Guest Hub e il luogo di un evento.
+- **Navigazione a piedi** (`src/features/walk/`, rotta `/cammina`): percorso calcolato sul telefono (`engine/`, grafo
+  OpenStreetMap incluso, si rigenera con `tools/walk-graph/`), guida e background in `runtime/` (leggere i README). La
+  guida continua in background con un servizio in primo piano avviato ad app aperta: **mai** il permesso «Consenti
+  sempre», mai geofencing. La posizione resta in memoria: mai salvata, nei log, nelle rotte o in rete. Si avvia solo
+  con `<StartWalkButton>`. Il Cactus delle notifiche è in `cactus/`; le curiosità in `stories/` (`tools/walk-stories/`).
+- **Luoghi**: ogni luogo della guida ha una scheda (`placeHref(id)`); dove compare il suo nome si usa `<PlaceLink id>`
+  (per i piatti `DishLink`), mai dentro una frase. Foto di Wikimedia sempre con `photoSource(uri)`: senza il nostro
+  User-Agent rispondono 403.
+- **Filtri**: nelle schermate-elenco stanno in un foglio (`FiltersButton` + `FiltersSheet`), non in fila sulla pagina.
 - **Design**: `src/theme` e `AppText`/`Button`/`Card`/`Input`; un solo pulsante corallo per
   schermata; JetBrains Mono (`variant="price"|"date"`) solo per prezzi e date; niente
   recensioni, valutazioni o cuori; niente caratteri al posto delle icone (`Icon`); niente

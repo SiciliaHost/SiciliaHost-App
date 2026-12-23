@@ -49,6 +49,7 @@ mercato di annunci. Si prenota direttamente con l'host, senza intermediari.
   cambia.
 - Testi: i cataloghi del sito più le stringhe solo dell'app; ciò che manca ripiega sull'italiano.
 - Prezzi in EUR, per notte, «a partire da» sulle schede.
+- Notifiche: solo quelle locali della guida a piedi, mentre si cammina.
 - Fuori ambito nella v1: notifiche push, uso offline, preferiti, recensioni, pagamenti in app,
   pannello host, layout ottimizzato per tablet.
 

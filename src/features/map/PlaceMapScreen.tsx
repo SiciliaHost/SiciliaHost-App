@@ -8,6 +8,7 @@ import { useReducedMotion } from 'react-native-reanimated';
 import { useTranslations } from 'use-intl';
 
 import { ALL_PLACES } from '@/features/guide/catalog/data';
+import { PlaceLink } from '@/features/guide/components/PlaceLink';
 import { formatDuration, walkMinutes } from '@/features/guide/catalog/walking';
 import { distanceKm, formatDistance } from '@/features/guide/geo';
 import { openUrl } from '@/features/guide/links';
@@ -53,6 +54,8 @@ function PlaceMap({ place }: { place: MapPlace }) {
   const origin = useOrigin();
   const { state } = origin;
   const me = state.status === 'ready' ? state.origin.point : null;
+  // Se è un luogo della guida, il suo nome porta alla scheda (qui e in /cammina).
+  const id = ALL_PLACES.find((p) => p.coordinates.lat === place.lat && p.coordinates.lng === place.lng)?.id;
 
   const openGoogle = () =>
     void openUrl(googleMapsUrl(place)).then((opened) => {
@@ -70,13 +73,14 @@ function PlaceMap({ place }: { place: MapPlace }) {
       />
       {/* Con i caratteri grandi il pannello scorre e la mappa non scende sotto la metà dello schermo. */}
       <ScrollView style={[styles.panel, { maxHeight: Math.round(height * 0.45) }]} contentContainerStyle={styles.panelContent} testID="place-map-panel">
+        {id ? <PlaceLink id={id} variant="bodyStrong" testID="place-map-link" /> : null}
         {place.address ? (
           <AppText selectable color="ombra70">
             {place.address}
           </AppText>
         ) : null}
         <Position place={place} me={me} origin={origin} />
-        <Walk place={place} />
+        <Walk place={place} id={id} />
         {isInAmatArea(place) ? <TransitButton testID="place-map-transit" destination={{ name: place.name, lat: place.lat, lng: place.lng }} /> : null}
         <Button variant="link" label={t('google')} accessibilityHint={t('googleHint')} onPress={openGoogle} testID="place-map-google" />
       </ScrollView>
@@ -85,7 +89,7 @@ function PlaceMap({ place }: { place: MapPlace }) {
 }
 
 /** «Portami lì»: la guida a piedi, solo dentro la zona coperta. */
-function Walk({ place }: { place: MapPlace }) {
+function Walk({ place, id = 'mappa' }: { place: MapPlace; id?: string }) {
   const w = useWalkT();
   if (!isInWalkArea(place)) {
     return (
@@ -94,8 +98,6 @@ function Walk({ place }: { place: MapPlace }) {
       </AppText>
     );
   }
-  // Se è un luogo della guida, il suo nome in /cammina porta alla scheda.
-  const id = ALL_PLACES.find((p) => p.coordinates.lat === place.lat && p.coordinates.lng === place.lng)?.id ?? 'mappa';
   return <StartWalkButton kind="place" stops={[{ id, name: place.name, lat: place.lat, lng: place.lng }]} label={w('start.place')} testID="place-map-walk" />;
 }
 

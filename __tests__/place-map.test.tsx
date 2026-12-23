@@ -4,6 +4,7 @@ import { act, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen, waitFor } from 'expo-router/testing-library';
 import { AppState, Linking } from 'react-native';
 
+import { CATALOG } from '@/features/guide/catalog/data';
 import { googleMapsUrl, placeMapHref } from '@/features/map';
 import { askPermission, readPermission, readPosition } from '@/features/transit/location';
 
@@ -70,6 +71,17 @@ describe('/mappa', () => {
     expect(await screen.findByText(/only used for this map/)).toBeOnTheScreen();
     expect(ask).not.toHaveBeenCalled();
     expect(position).not.toHaveBeenCalled();
+  });
+
+  it('il nome di un luogo della guida apre la sua scheda; un punto qualsiasi no', async () => {
+    const place = CATALOG[0];
+    await open(`/mappa?name=${encodeURIComponent(place.name)}&lat=${place.coordinates.lat}&lng=${place.coordinates.lng}`);
+    await userEvent.press(await screen.findByTestId('place-map-link'));
+    expect(screen).toHavePathname(`/guida/luogo/${place.id}`);
+    await screen.unmount();
+    await open('/mappa?name=Casa&lat=38.1&lng=13.3');
+    expect(await screen.findByTestId('route:mappa')).toBeOnTheScreen();
+    expect(screen.queryByTestId('place-map-link')).toBeNull();
   });
 
   it('«Mostra dove sono» chiede il permesso e dà distanza e tempo a piedi', async () => {
