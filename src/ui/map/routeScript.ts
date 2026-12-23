@@ -166,6 +166,32 @@ export const STOP_SCRIPT = `
   }
 `;
 
+// La passeggiata guidata: tappe fisse; `window.setWalkPath` ridisegna il percorso (all'avvio e a ogni
+// ricalcolo) e `window.setMe` sposta chi cammina. La mappa segue solo quando il punto esce dal centro,
+// così chi la trascina non se la vede strappare di mano a ogni posizione.
+export const WALK_SCRIPT = `
+  if (CONFIG.mode === 'walk') {
+    CONFIG.stops.forEach(function (s) { mark(s, 'dest', s.name, true); });
+    var line = null;
+    var walker = null;
+    var framed = false;
+    window.setWalkPath = function (path) {
+      if (line) map.removeLayer(line);
+      line = path.length > 1 ? L.polyline(path, { color: CONFIG.colors.cielo, weight: 6, opacity: 0.95, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(map) : null;
+    };
+    window.setMe = function (me) {
+      if (!me) return;
+      map.invalidateSize(false);
+      if (!walker) walker = mark(me, 'origin', me.label, false);
+      else walker.setLatLng([me.lat, me.lng]);
+      walker.setZIndexOffset(1000);
+      if (!framed) { framed = true; map.setView([me.lat, me.lng], 17, { animate: false }); }
+      else if (!map.getBounds().pad(-0.2).contains([me.lat, me.lng])) map.panTo([me.lat, me.lng], { animate: !!me.animate });
+    };
+    setTimeout(function () { map.invalidateSize(false); }, 60);
+  }
+`;
+
 export const PICK_SCRIPT = `
   if (CONFIG.mode === 'pick') {
     var chosen = null;

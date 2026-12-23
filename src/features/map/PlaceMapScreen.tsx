@@ -7,6 +7,7 @@ import { Alert, AppState, ScrollView, StyleSheet, useWindowDimensions, View } fr
 import { useReducedMotion } from 'react-native-reanimated';
 import { useTranslations } from 'use-intl';
 
+import { ALL_PLACES } from '@/features/guide/catalog/data';
 import { formatDuration, walkMinutes } from '@/features/guide/catalog/walking';
 import { distanceKm, formatDistance } from '@/features/guide/geo';
 import { openUrl } from '@/features/guide/links';
@@ -14,6 +15,9 @@ import { isInAmatArea } from '@/features/guide/transitZone';
 import { TransitButton } from '@/features/transit';
 import { parseRouteParams } from '@/features/transit/logic';
 import { useOrigin } from '@/features/transit/useOrigin';
+import { isInWalkArea } from '@/features/walk/engine';
+import { StartWalkButton } from '@/features/walk/screen/StartWalkButton';
+import { useWalkT } from '@/features/walk/screen/useWalkT';
 import { useLanguage } from '@/i18n';
 import { spacing } from '@/theme';
 import { AppText, Button, EmptyState, Header, Icon, MapView, Screen, type LatLng } from '@/ui';
@@ -72,11 +76,27 @@ function PlaceMap({ place }: { place: MapPlace }) {
           </AppText>
         ) : null}
         <Position place={place} me={me} origin={origin} />
+        <Walk place={place} />
         {isInAmatArea(place) ? <TransitButton testID="place-map-transit" destination={{ name: place.name, lat: place.lat, lng: place.lng }} /> : null}
         <Button variant="link" label={t('google')} accessibilityHint={t('googleHint')} onPress={openGoogle} testID="place-map-google" />
       </ScrollView>
     </Screen>
   );
+}
+
+/** «Portami lì»: la guida a piedi, solo dentro la zona coperta. */
+function Walk({ place }: { place: MapPlace }) {
+  const w = useWalkT();
+  if (!isInWalkArea(place)) {
+    return (
+      <AppText variant="small" color="ombra70" testID="place-map-walk-area">
+        {w('start.areaOnly')}
+      </AppText>
+    );
+  }
+  // Se è un luogo della guida, il suo nome in /cammina porta alla scheda.
+  const id = ALL_PLACES.find((p) => p.coordinates.lat === place.lat && p.coordinates.lng === place.lng)?.id ?? 'mappa';
+  return <StartWalkButton kind="place" stops={[{ id, name: place.name, lat: place.lat, lng: place.lng }]} label={w('start.place')} testID="place-map-walk" />;
 }
 
 function Position({ place, me, origin }: { place: LatLng; me: LatLng | null; origin: ReturnType<typeof useOrigin> }) {

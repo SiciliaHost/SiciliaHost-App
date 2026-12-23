@@ -6,6 +6,7 @@
 //   <MapView mode="route" route={route} />                  // percorso coi mezzi (scorre alla fermata)
 //   <MapView mode="stop" stop={stop} />                     // la fermata più vicina e chi guarda
 //   <MapView mode="place" place={place} me={me} />            // un luogo e dove si è (/mappa)
+//   <MapView mode="walk" stops={stops} path={path} me={me} /> // passeggiata guidata (/cammina)
 //   <MapView mode="pick" center={c} onPick={setPoint} />    // un tocco sceglie un punto
 import { useEffect, useMemo, useRef } from 'react';
 import { Linking, StyleSheet, View, type StyleProp, type ViewStyle } from 'react-native';
@@ -21,8 +22,10 @@ export const MAP_BASE_URL = 'https://siciliahost.com/';
 export type MapViewProps = MapContent & {
   activeId?: string | null;
   onPinPress?: (id: string) => void;
-  /** Solo `mode="place"`: dove si è. Arriva o cambia senza ricaricare la mappa. */
+  /** Solo `mode="place"` e `"walk"`: dove si è. Arriva o cambia senza ricaricare la mappa. */
   me?: (LatLng & { label: string; animate: boolean }) | null;
+  /** Solo `mode="walk"`: il percorso [lat, lng]; cambia (ricalcolo) senza ricaricare la mappa. */
+  path?: [number, number][];
   /** Solo `mode="pick"`: il punto toccato sulla mappa. */
   onPick?: (point: LatLng) => void;
   /** Di norma la mappa è 3:2 come sul sito; `style` può cambiare dimensioni. */
@@ -51,6 +54,8 @@ function contentKeyOf(props: MapContent): string {
       return JSON.stringify({ mode: props.mode, route: props.route });
     case 'stop':
       return JSON.stringify({ mode: props.mode, stop: props.stop });
+    case 'walk':
+      return JSON.stringify({ mode: props.mode, stops: props.stops });
     default:
       return JSON.stringify({ mode: props.mode, center: props.center, radiusM: props.mode === 'area' ? props.radiusM : undefined });
   }
@@ -70,7 +75,12 @@ export function MapView(props: MapViewProps) {
     webview.current?.injectJavaScript?.(activeScript);
   }, [activeScript]);
 
-  const meScript = props.mode === 'place' ? `window.setMe && window.setMe(${props.me ? serializeConfig(props.me) : 'null'}); true;` : null;
+  const meScript =
+    props.mode === 'place' || props.mode === 'walk' ? `window.setMe && window.setMe(${props.me ? serializeConfig(props.me) : 'null'}); true;` : null;
+  const pathScript = props.mode === 'walk' ? `window.setWalkPath && window.setWalkPath(${serializeConfig(props.path ?? [])}); true;` : null;
+  useEffect(() => {
+    if (pathScript) webview.current?.injectJavaScript?.(pathScript);
+  }, [pathScript]);
   useEffect(() => {
     if (meScript) webview.current?.injectJavaScript?.(meScript);
   }, [meScript]);
@@ -83,6 +93,7 @@ export function MapView(props: MapViewProps) {
     }
     if (message.type === 'ready') {
       webview.current?.injectJavaScript?.(activeScript);
+      if (pathScript) webview.current?.injectJavaScript?.(pathScript);
       if (meScript) webview.current?.injectJavaScript?.(meScript);
     }
   };

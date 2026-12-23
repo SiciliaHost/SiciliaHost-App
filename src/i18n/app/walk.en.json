@@ -31,7 +31,7 @@
     "place": "Take me there",
     "stop": "Walk me to the stop",
     "tour": "Start the walking tour",
-    "hint": "Guides you on foot using your location, even with the screen off until you press “End”. We don’t store it.",
+    "hint": "Guides you as you walk using your location, even with the screen off until you press “End”. We don’t store it.",
     "areaOnly": "The walking guide covers Palermo, Mondello, Sferracavallo and Monreale: use the map here.",
     "settings": "Open Settings",
     "fail": {
