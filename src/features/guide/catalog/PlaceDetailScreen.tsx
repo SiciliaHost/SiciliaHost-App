@@ -76,7 +76,9 @@ export function PlaceDetailScreen({ id: fixedId, now: fixedNow }: { id?: string;
   const photos = galleryPhotos([place.photo, ...place.gallery]);
   // Un punto scritto a mano non viene dalla fonte indicata: meglio non attribuirglielo.
   const manualPoint = Boolean(beach?.coordManual || trip?.coordManual);
-  const coordinatesFrom = place.coordinatesSource.includes('wikidata.org') ? 'Wikidata' : hostOf(place.coordinatesSource);
+  // Il punto mostrato è quello del mondo, quando c'è: la fonte è la sua.
+  const pointSource = beach?.coordSource.url ?? trip?.coordSource.url ?? place.coordinatesSource;
+  const coordinatesFrom = pointSource.includes('wikidata.org') ? 'Wikidata' : hostOf(pointSource);
   const labels = (
     <View style={styles.tags}>
       <Tag label={t(`cat.${place.category}`)} />
