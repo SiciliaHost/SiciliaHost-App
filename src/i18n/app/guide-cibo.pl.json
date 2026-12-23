@@ -62,7 +62,9 @@
       "title": "Santa Lucia, 13 grudnia",
       "soon": "Za {days, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}} w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko.",
       "today": "Dziś Santa Lucia: w Palermo je się arancine i cuccìa; panelle mają też wersję na słodko."
-    }
+    },
+    "count": "{count, plural, one {# danie} few {# dania} many {# dań} other {# dania}}",
+    "show": "Pokaż {count, plural, one {# danie} few {# dania} many {# dań} other {# dania}}"
   },
   "dish": {
     "pani-ca-meusa": {
@@ -114,5 +116,11 @@
       "what": "Deser na łyżkę z wody, cukru i soku owocowego lub innych smaków (cytryna, migdały, czarne morwy, kawa…), podawany z brioche z «tuppo» (małą kulką na wierzchu), robioną z jajek. To typowe sycylijskie śniadanie, zwłaszcza latem i na wybrzeżu.",
       "note": "Na liście produktów tradycyjnych (PAT): granita cytrynowa, migdałowa i z czarnych morw."
     }
+  },
+  "detail": {
+    "notFound": "Nie znaleziono dania",
+    "notFoundBody": "Tego dania nie ma w przewodniku.",
+    "back": "Wróć do ulicznego jedzenia",
+    "whereTitle": "Gdzie zwykle można je znaleźć"
   }
 }

@@ -37,6 +37,13 @@ Completa «Come si scrive una schermata» di [CLAUDE.md](../CLAUDE.md). Regole v
 | `PressableScale` | superficie toccabile su misura con molla e aptica |
 | `tapHaptic`, `selectionHaptic` | aptica |
 | `Icon` (`ICON_NAMES`), `Logo`, `MapView` | disegni e mappa |
+| `Sheet` | foglio modale di un compito a sé: `title`, `onClose`, `footer` |
+| `FiltersButton` | «Filtri» / «Filtri (n)»: `count`, `onPress` |
+| `ActiveFilters` | pillole dei filtri attivi (`items`: `id`, `label`, `onRemove`) e «Azzera» (`onReset`); nulla se vuote |
+| `FiltersSheet` | foglio dei filtri: `count`, `onReset`, `onClose`, `resultLabel` = etichetta intera («Mostra 12 luoghi») |
+| `FilterGroup` | un gruppo di scelte dentro il foglio dei filtri |
+| `PhotoGallery` | striscia e visore con zoom: `photos` (`source` completo di intestazioni, `fullSource`, `credit`), `name`, `onOpenLink` |
+| `PlaceLink`, `CurrentPlaceProvider` | (da `features/guide/components/PlaceLink`) nome di un luogo → sua scheda; blocco, non dentro una frase |
 
 Icone disponibili: `explore stays experiences events messages profile back close search info wifi
 pin calendar rules key bed users globe shield help logout phone tips clock photos price home bus`.

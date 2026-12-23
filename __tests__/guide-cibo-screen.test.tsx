@@ -8,6 +8,8 @@ import { I18nProvider } from '@/i18n';
 
 jest.mock('expo-font', () => ({ ...jest.requireActual('expo-font'), useFonts: () => [true, null] }));
 jest.setTimeout(30_000);
+// Il foglio (Modal) aspetta le misure native dell'area sicura: nei test si usa quella finta della libreria.
+jest.mock('react-native-safe-area-context', () => jest.requireActual('react-native-safe-area-context/jest/mock').default);
 
 const wrap = (ui: ReactNode, language = 'it') => <I18nProvider deviceTags={[language]}>{ui}</I18nProvider>;
 const TUESDAY = new Date('2026-12-01T12:00:00+01:00');
@@ -75,10 +77,32 @@ describe('schermata Cibo di strada e mercati', () => {
     expect(screen.getByTestId('dish:sfincione-pat')).toHaveTextContent('Prodotto agroalimentare tradizionale (PAT)');
     expect(screen.getByTestId('food-disclaimer')).toHaveTextContent(/chiedi sempre gli ingredienti/);
 
+    await userEvent.press(screen.getByTestId('food-filters'));
     await userEvent.press(screen.getByTestId('food-filter:sweet'));
     for (const dish of DISHES) expect(Boolean(screen.queryByTestId(`dish:${dish.id}`))).toBe(dish.kind === 'sweet');
     expect(screen.getByTestId('dish:granita-pat')).toHaveTextContent(/limone, di mandorla e di gelsi neri/);
     expect(screen.queryByText(/senza glutine|vegano/i)).toBeNull();
+  });
+
+  it('il tipo di piatto si sceglie nel foglio: pillola, conteggio, rimozione e «Azzera»', async () => {
+    await render(wrap(<CiboScreen now={TUESDAY} />));
+    const count = (n: number) => expect(screen.getByTestId('food-count')).toHaveTextContent(`${n} piatti`);
+    const sweets = DISHES.filter((dish) => dish.kind === 'sweet').length;
+    expect(screen.queryByTestId('food-filter')).toBeNull();
+    count(DISHES.length);
+
+    await userEvent.press(screen.getByRole('button', { name: 'Filtri' }));
+    await userEvent.press(screen.getByTestId('food-filter:sweet'));
+    await userEvent.press(within(screen.getByTestId('food-sheet')).getByRole('button', { name: `Mostra ${sweets} piatti` }));
+    expect(screen.queryByTestId('food-sheet')).toBeNull();
+    count(sweets);
+    await userEvent.press(screen.getByRole('button', { name: 'Togli il filtro Dolci' }));
+    count(DISHES.length);
+
+    await userEvent.press(screen.getByTestId('food-filters'));
+    await userEvent.press(screen.getByTestId('food-filter:street'));
+    await userEvent.press(within(screen.getByTestId('food-sheet')).getByRole('button', { name: 'Azzera' }));
+    count(DISHES.length);
   });
 
   it.each([

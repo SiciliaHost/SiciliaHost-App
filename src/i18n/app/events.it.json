@@ -38,8 +38,6 @@
     "refreshFailed": "Non riesco ad aggiornare: stai vedendo l'elenco di prima.",
     "category": "Categoria",
     "allCategories": "Tutte",
-    "categoryButton": "Categoria: {value}",
-    "quickFilters": "Filtri rapidi",
     "free": "Solo gratis",
     "today": "Solo oggi",
     "tomorrow": "Solo domani",
@@ -55,7 +53,10 @@
     "mapEmptyTitle": "Nessuno di questi eventi ha un punto sulla mappa",
     "mapEmptyBody": "Le posizioni arrivano a poco a poco: gli eventi con questi filtri ci sono, ma solo nell’elenco.",
     "mapEmptyAction": "Vedi l’elenco",
-    "mapPickHint": "Tocca un punto per vedere l’evento."
+    "mapPickHint": "Tocca un punto per vedere l’evento.",
+    "show": "Mostra {count, plural, one {# evento} other {# eventi}}",
+    "when": "Quando",
+    "price": "Prezzo"
   },
   "detail": {
     "posterLabel": "Locandina di {title}",
@@ -104,14 +105,10 @@
     "rail": "Eventi in primo piano"
   },
   "calendar": {
-    "title": "Scegli le date",
     "start": "Primo giorno",
     "end": "Ultimo giorno",
     "pickStart": "Tocca un giorno. Per più giorni, tocca poi l’ultimo.",
     "pickEnd": "Per più giorni, tocca anche l’ultimo.",
-    "clear": "Cancella le date",
-    "show": "Mostra {count, plural, one {# evento} other {# eventi}}",
-    "showAll": "Mostra gli eventi",
-    "none": "Nessun evento in queste date"
+    "clear": "Cancella le date"
   }
 }

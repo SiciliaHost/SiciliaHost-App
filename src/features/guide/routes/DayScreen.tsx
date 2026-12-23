@@ -5,6 +5,9 @@ import { useRouter } from 'expo-router';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
+import { isInWalkArea } from '@/features/walk/engine';
+import { StartWalkButton } from '@/features/walk/screen/StartWalkButton';
+import { useWalkT } from '@/features/walk/screen/useWalkT';
 import { colors, spacing } from '@/theme';
 import { AppText, Button, LoadingState } from '@/ui';
 
@@ -29,6 +32,7 @@ export const DEFAULT_ANSWERS = (day: string): WizardAnswers => ({ interests: [],
 
 export function DayScreen({ now: fixedNow }: { now?: Date }) {
   const t = useGuideT('day');
+  const w = useWalkT();
   const router = useRouter();
   const now = useNow(60_000, fixedNow);
   const today = romeInstant(now).date;
@@ -99,12 +103,22 @@ export function DayScreen({ now: fixedNow }: { now?: Date }) {
             {result.warnings.includes('noMatches') ? <AppText color="soleScuro" testID="day-warning-noMatches">{t('warnings.noMatches')}</AppText> : null}
             {result.warnings.includes('fewStops') ? <AppText color="soleScuro" testID="day-warning-fewStops">{t('warnings.fewStops')}</AppText> : null}
             {result.warnings.includes('noLunch') ? <AppText color="soleScuro" testID="day-warning-noLunch">{t('warnings.noLunch')}</AppText> : null}
+            {plan?.stops[0] && isInWalkArea(plan.stops[0].place.coordinates) ? (
+              <StartWalkButton
+                kind="tour"
+                variant="primary"
+                stops={plan.stops.map(({ place }) => ({ id: place.id, name: place.name, ...place.coordinates }))}
+                label={w('start.tour')}
+                offerTransit
+                testID="day-walk"
+              />
+            ) : null}
             {plan ? <RouteView plan={plan} now={now} /> : null}
             <AppText variant="caption" color="ombra70">
               {t('result.hours')}
             </AppText>
           </GuideSection>
-          <Button label={t('result.change')} onPress={restart} testID="day-change" />
+          <Button variant="secondary" label={t('result.change')} onPress={restart} testID="day-change" />
           {saved ? <Button variant="secondary" label={t('result.delete')} accessibilityHint={t('result.deleteHint')} onPress={remove} testID="day-delete" /> : null}
           <Button variant="secondary" label={t('result.routes')} onPress={() => router.push('/guida/percorsi')} />
         </View>

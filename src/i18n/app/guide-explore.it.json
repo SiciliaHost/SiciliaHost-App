@@ -10,14 +10,16 @@
     },
     "search": {
       "label": "Cerca un luogo o un quartiere",
-      "placeholder": "Per esempio «Martorana» o «Kalsa»"
+      "placeholder": "Per esempio «Martorana» o «Kalsa»",
+      "clear": "Cancella la ricerca"
     },
     "filters": {
       "category": "Categoria",
       "theme": "Tema",
       "anyTheme": "Ogni tema",
       "openNow": "Aperti ora",
-      "reset": "Azzera i filtri"
+      "reset": "Azzera i filtri",
+      "opening": "Apertura"
     },
     "view": {
       "label": "Vista",
@@ -103,7 +105,8 @@
       "kids": "Con i bambini",
       "evening": "La sera",
       "morning": "La mattina"
-    }
+    },
+    "show": "Mostra {count, plural, one {# luogo} other {# luoghi}}"
   },
   "routes": {
     "title": "Percorsi suggeriti",
@@ -198,6 +201,59 @@
       "noMatches": "Nessun luogo corrisponde a queste scelte: prova con altri interessi.",
       "fewStops": "Con questi orari e questo ritmo entrano poche tappe: prova una durata più lunga o un altro orario.",
       "noLunch": "Non abbiamo trovato una sosta pranzo adatta all’orario: mangia dove capita lungo il percorso."
+    }
+  },
+  "around": {
+    "title": "Intorno a me",
+    "door": "Luoghi e curiosità a pochi passi da dove sei.",
+    "origin": {
+      "explain": "Per ordinare luoghi e curiosità per distanza serve la tua posizione. Resta sul telefono.",
+      "useMine": "Usa la mia posizione",
+      "center": "Parti dal centro (Quattro Canti)",
+      "locating": "Cerco la tua posizione…",
+      "fromMe": "Distanze dalla tua posizione",
+      "fromCenter": "Distanze dai Quattro Canti, in centro",
+      "refresh": "Aggiorna la posizione",
+      "denied": "Senza il permesso di posizione non sappiamo dove sei. Puoi partire dal centro.",
+      "blocked": "La posizione è disattivata per questa app: si riattiva nelle Impostazioni. Intanto puoi partire dal centro.",
+      "settings": "Apri le Impostazioni",
+      "retry": "Riprova",
+      "failed": {
+        "services-off": "La localizzazione del telefono è spenta.",
+        "timeout": "Nessun segnale: la posizione non arriva. Riprova all’aperto.",
+        "unavailable": "La posizione non è disponibile."
+      }
+    },
+    "distance": "{distance} · circa {minutes} min a piedi",
+    "estimate": "Distanze in linea d’aria; i minuti a piedi sono una stima.",
+    "count": "{places, plural, one {# luogo} other {# luoghi}} · {stories, plural, one {# curiosità} other {# curiosità}} entro {radius}",
+    "kind": {
+      "label": "Cosa mostrare",
+      "all": "Tutto",
+      "places": "Luoghi",
+      "stories": "Curiosità"
+    },
+    "show": "Mostra {count, plural, one {# risultato} other {# risultati}}",
+    "more": "Mostra altri {count}",
+    "wider": "Mostra più lontano (fino a {radius})",
+    "take": "Portami qui",
+    "takeHint": "Apre la mappa per raggiungere {name}",
+    "story": "Curiosità",
+    "storyAbout": "Curiosità su {name}",
+    "placePage": "Scheda: {name}",
+    "empty": "Entro {radius} non c’è nulla.",
+    "emptyFiltered": "Entro {radius} nulla corrisponde ai filtri.",
+    "far": {
+      "title": "Qui intorno la guida non ha nulla",
+      "body": "La cosa più vicina è {name}, a {distance} in linea d’aria. La guida racconta Palermo e le sue gite.",
+      "all": "Vedi tutti i luoghi"
+    },
+    "map": {
+      "label": "Mappa di ciò che hai intorno",
+      "hint": "Tocca una puntina per vedere di cosa si tratta.",
+      "limit": "Sulla mappa ci sono solo le voci più vicine: {count}.",
+      "you": "Tu",
+      "center": "Partenza"
     }
   }
 }

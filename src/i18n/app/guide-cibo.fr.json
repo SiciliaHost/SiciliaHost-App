@@ -62,7 +62,9 @@
       "title": "Sainte-Lucie, 13 décembre",
       "soon": "Dans {days, plural, one {# jour} other {# jours}}, Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée.",
       "today": "Aujourd'hui, c'est la Sainte-Lucie : Palerme mange des arancine et de la cuccìa ; les panelle ont aussi une version sucrée."
-    }
+    },
+    "count": "{count, plural, one {# plat} other {# plats}}",
+    "show": "Afficher {count, plural, one {# plat} other {# plats}}"
   },
   "dish": {
     "pani-ca-meusa": {
@@ -114,5 +116,11 @@
       "what": "Un dessert à la cuillère d'eau, de sucre et de jus de fruit ou autre (citron, amande, mûre noire, café…), servi avec la brioche au «tuppo» (la petite boule du dessus), faite avec des œufs. C'est le petit-déjeuner typique des Siciliens, surtout l'été et sur la côte.",
       "note": "Sur la liste des produits traditionnels (PAT) : granité au citron, à l'amande et à la mûre noire."
     }
+  },
+  "detail": {
+    "notFound": "Plat introuvable",
+    "notFoundBody": "Ce plat n’est pas dans le guide.",
+    "back": "Retour à la street food",
+    "whereTitle": "Où le trouver d’habitude"
   }
 }

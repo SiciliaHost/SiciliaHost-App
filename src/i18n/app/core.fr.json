@@ -2,6 +2,8 @@
   "tabs": { "explore": "Explorer", "guide": "Palerme", "events": "Événements", "stays": "Séjours", "profile": "Profil" },
   "common": { "retry": "Réessayer", "back": "Retour", "close": "Fermer", "loading": "Chargement" },
   "map": { "label": "Carte", "zoomIn": "Zoom avant", "zoomOut": "Zoom arrière" },
+  "filters": { "title": "Filtres", "titleCount": "Filtres ({count})", "reset": "Réinitialiser", "remove": "Retirer le filtre {label}" },
+  "gallery": { "open": "Ouvrir la photo {n}", "count": "Photo {current} sur {total}", "missing": "Photo non disponible : {name}", "by": "Photo : {author}", "licenseHint": "Ouvre le texte de la licence", "source": "Page de la photo", "sourceHint": "Ouvre la page d’origine de la photo" },
   "errorTitle": "Un problème est survenu",
   "placeholder": "Cet écran arrive bientôt.",
   "routes": {

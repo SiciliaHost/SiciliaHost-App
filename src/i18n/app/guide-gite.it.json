@@ -4,7 +4,6 @@
     "description": "Mezza giornata o giornata intera: il tempo è un nostro consiglio, gli orari dei mezzi stanno sui siti ufficiali."
   },
   "filters": {
-    "label": "Filtra le gite",
     "themeTitle": "Che cosa cerchi",
     "commitmentTitle": "Quanto tempo hai",
     "any": "Tutte",
@@ -23,7 +22,8 @@
   "list": {
     "count": "{count, plural, one {# gita} other {# gite}}",
     "empty": "Nessuna gita con questi filtri.",
-    "emptyHint": "Prova a toglierne uno."
+    "emptyHint": "Prova a toglierne uno.",
+    "show": "Mostra {count, plural, one {# gita} other {# gite}}"
   },
   "card": {
     "roadKm": "{km} km su strada",

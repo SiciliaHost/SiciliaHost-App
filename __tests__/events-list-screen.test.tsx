@@ -27,6 +27,15 @@ const evening = (id: string, title: string, day: string, extra = {}) =>
 const wrap = (ui: ReactNode) => <I18nProvider deviceTags={['it']}>{ui}</I18nProvider>;
 const press = (name: string | RegExp) => userEvent.press(screen.getByRole('button', { name }));
 const checkbox = (name: string) => screen.getByRole('checkbox', { name });
+// I filtri stanno in un foglio solo: si apre, si sceglie, si chiude.
+const openFilters = () => press(/^Filtri/);
+const closeFilters = () => press('Chiudi');
+const toggle = async (...names: string[]) => {
+  await openFilters();
+  for (const name of names) await userEvent.press(checkbox(name));
+  await closeFilters();
+};
+const sheet = () => within(screen.getByTestId('events-sheet'));
 
 const list = [
   evening('stasera', 'Concerto di stasera', '2026-12-01', { genres: ['musica'], priceInfo: '15 €' }),
@@ -58,8 +67,12 @@ describe('scheda Eventi', () => {
     expect(screen.getByTestId('featured-events')).toBeOnTheScreen();
     expect(screen.queryByText('Evento passato')).toBeNull();
     expect(screen.queryByLabelText('Cerca eventi')).toBeNull();
-    expect(screen.getByRole('button', { name: 'Categoria: Tutte' })).toBeOnTheScreen();
-    expect(screen.getByRole('button', { name: 'Date' })).toBeOnTheScreen();
+    // Fuori restano pulsante dei filtri e vista; le scelte stanno nel foglio.
+    expect(screen.getByRole('button', { name: 'Filtri' })).toBeOnTheScreen();
+    expect(screen.queryByRole('checkbox')).toBeNull();
+    expect(screen.queryByTestId('events-active-filters')).toBeNull();
+    await openFilters();
+    expect(sheet().getByRole('button', { name: 'Date' })).toBeOnTheScreen();
     for (const name of ['Solo gratis', 'Solo oggi', 'Solo domani', 'Questo weekend']) expect(checkbox(name)).toBeOnTheScreen();
     // Una sola chiamata: i filtri lavorano sul telefono.
     expect(events).toHaveBeenCalledTimes(1);
@@ -73,79 +86,95 @@ describe('scheda Eventi', () => {
     expect(screen.getByRole('button', { name: /^Jazz del lunedì/ })).toBeOnTheScreen();
   });
 
-  it('la categoria si sceglie in un foglio con le sole categorie che hanno eventi', async () => {
+  it('la categoria si sceglie nel foglio con le sole categorie che hanno eventi', async () => {
     await open();
-    await press('Categoria: Tutte');
-    const sheet = screen.getByTestId('category-sheet');
-    expect(within(sheet).getByRole('radio', { name: 'Musica' })).toBeOnTheScreen();
-    expect(within(sheet).getByRole('radio', { name: 'Mercati' })).toBeOnTheScreen();
-    expect(within(sheet).queryByRole('radio', { name: 'Famiglia' })).toBeNull();
-    await userEvent.press(within(sheet).getByRole('radio', { name: 'Mercati' }));
-    expect(screen.queryByTestId('category-sheet')).toBeNull();
-    expect(screen.getByRole('button', { name: 'Categoria: Mercati' })).toBeOnTheScreen();
+    await openFilters();
+    expect(sheet().getByRole('button', { name: 'Musica (2)' })).toBeOnTheScreen();
+    expect(sheet().getByRole('button', { name: 'Mercati (1)' })).toBeOnTheScreen();
+    expect(sheet().queryByRole('button', { name: /^Famiglia/ })).toBeNull();
+    await userEvent.press(sheet().getByRole('button', { name: 'Mercati (1)' }));
+    await userEvent.press(sheet().getByRole('button', { name: 'Mostra 1 evento' }));
+    expect(screen.queryByTestId('events-sheet')).toBeNull();
+    expect(screen.getByRole('button', { name: 'Filtri (1)' })).toBeOnTheScreen();
     // Con un filtro acceso l’elenco dice quanti sono e mostra tutto ciò che corrisponde.
     expect(screen.getByRole('header', { name: '1 evento' })).toBeOnTheScreen();
     expect(screen.getByRole('button', { name: /^Mercatino del sabato/ })).toBeOnTheScreen();
     expect(screen.queryByRole('button', { name: /Jazz del lunedì/ })).toBeNull();
     expect(screen.queryByTestId('featured-events')).toBeOnTheScreen();
+    await press('Togli il filtro Mercati');
+    expect(screen.getByRole('header', { name: 'Altri eventi' })).toBeOnTheScreen();
+    expect(screen.queryByTestId('events-active-filters')).toBeNull();
   });
 
   it('«Solo gratis» si combina con «Solo domani»; oggi, domani e weekend si escludono', async () => {
     await open();
+    await openFilters();
     await userEvent.press(checkbox('Solo gratis'));
     expect(checkbox('Solo gratis')).toBeChecked();
-    expect(screen.getByRole('header', { name: '2 eventi' })).toBeOnTheScreen();
+    expect(sheet().getByRole('button', { name: 'Mostra 2 eventi' })).toBeOnTheScreen();
     await userEvent.press(checkbox('Solo domani'));
-    expect(screen.getByRole('header', { name: '1 evento' })).toBeOnTheScreen();
+    expect(sheet().getByRole('button', { name: 'Mostra 1 evento' })).toBeOnTheScreen();
+    await closeFilters();
     expect(screen.getByRole('button', { name: /^Domani, 20:30|^Teatro di domani/ })).toBeOnTheScreen();
+    await openFilters();
     await userEvent.press(checkbox('Questo weekend'));
     expect(checkbox('Questo weekend')).toBeChecked();
     expect(checkbox('Solo domani')).not.toBeChecked();
     expect(checkbox('Solo gratis')).toBeChecked();
+    await closeFilters();
     expect(screen.getByRole('button', { name: /^Mercatino del sabato/ })).toBeOnTheScreen();
+    expect(screen.getByRole('button', { name: 'Filtri (2)' })).toBeOnTheScreen();
     // Toccare di nuovo lo spegne.
+    await openFilters();
     await userEvent.press(checkbox('Questo weekend'));
     expect(checkbox('Questo weekend')).not.toBeChecked();
   });
 
-  it('il calendario: un giorno scelto, il conteggio nel pulsante, e toglie oggi/domani/weekend', async () => {
+  it('il calendario nel foglio: un giorno scelto vale subito e toglie oggi/domani/weekend', async () => {
     await open();
+    await openFilters();
     await userEvent.press(checkbox('Solo oggi'));
-    await press('Date');
-    const sheet = screen.getByTestId('dates-sheet');
-    expect(within(sheet).getByText('Tocca un giorno. Per più giorni, tocca poi l’ultimo.')).toBeOnTheScreen();
-    await userEvent.press(within(sheet).getByTestId('day-2026-12-05'));
-    expect(within(sheet).getByRole('button', { name: 'Mostra 1 evento' })).toBeOnTheScreen();
-    await userEvent.press(within(sheet).getByRole('button', { name: 'Mostra 1 evento' }));
-    expect(screen.queryByTestId('dates-sheet')).toBeNull();
+    await userEvent.press(sheet().getByRole('button', { name: 'Date' }));
+    expect(sheet().getByText('Tocca un giorno. Per più giorni, tocca poi l’ultimo.')).toBeOnTheScreen();
+    await userEvent.press(sheet().getByTestId('day-2026-12-05'));
     expect(checkbox('Solo oggi')).not.toBeChecked();
-    expect(screen.getByRole('button', { name: /^Date: 5 dic$/ })).toBeOnTheScreen();
+    expect(sheet().getByRole('button', { name: 'Date: 5 dic' })).toBeOnTheScreen();
+    await userEvent.press(sheet().getByRole('button', { name: 'Mostra 1 evento' }));
+    expect(screen.getByRole('button', { name: 'Togli il filtro 5 dic' })).toBeOnTheScreen();
     expect(screen.getByRole('button', { name: /^Mercatino del sabato/ })).toBeOnTheScreen();
     // Scegliere «Solo domani» toglie le date.
-    await userEvent.press(checkbox('Solo domani'));
-    expect(screen.getByRole('button', { name: 'Date' })).toBeOnTheScreen();
+    await toggle('Solo domani');
+    expect(screen.queryByRole('button', { name: 'Togli il filtro 5 dic' })).toBeNull();
   });
 
-  it('il calendario: un intervallo, e senza giorni il pulsante mostra tutto', async () => {
+  it('il calendario: un intervallo; la pillola lo toglie', async () => {
     await open();
-    await press('Date');
-    const sheet = screen.getByTestId('dates-sheet');
-    expect(within(sheet).getByRole('button', { name: 'Mostra gli eventi' })).toBeOnTheScreen();
-    await userEvent.press(within(sheet).getByTestId('day-2026-12-02'));
-    await userEvent.press(within(sheet).getByTestId('day-2026-12-14'));
-    await userEvent.press(within(sheet).getByRole('button', { name: 'Mostra 3 eventi' }));
-    expect(screen.getByRole('button', { name: /^Date: 2 dic – 14 dic$/ })).toBeOnTheScreen();
+    await openFilters();
+    await userEvent.press(sheet().getByRole('button', { name: 'Date' }));
+    await userEvent.press(sheet().getByTestId('day-2026-12-02'));
+    await userEvent.press(sheet().getByTestId('day-2026-12-14'));
+    await userEvent.press(sheet().getByRole('button', { name: 'Mostra 3 eventi' }));
     expect(screen.getByRole('header', { name: '3 eventi' })).toBeOnTheScreen();
+    await press('Togli il filtro 2 dic – 14 dic');
+    expect(screen.getByRole('header', { name: 'Altri eventi' })).toBeOnTheScreen();
   });
 
-  it('«Azzera filtri» li toglie tutti', async () => {
+  it('«Azzera» li toglie tutti, dal foglio, dalle pillole e dall’elenco vuoto', async () => {
     await open();
-    await userEvent.press(checkbox('Solo gratis'));
-    await userEvent.press(checkbox('Solo oggi'));
+    await toggle('Solo gratis', 'Solo oggi');
     expect(screen.getByRole('header', { name: 'Nessun evento con questi filtri.' })).toBeOnTheScreen();
     await press('Azzera filtri');
-    expect(checkbox('Solo gratis')).not.toBeChecked();
     expect(screen.getByRole('header', { name: 'Altri eventi' })).toBeOnTheScreen();
+
+    await toggle('Solo gratis');
+    await userEvent.press(within(screen.getByTestId('events-active-filters')).getByRole('button', { name: 'Azzera' }));
+    expect(screen.queryByTestId('events-active-filters')).toBeNull();
+
+    await openFilters();
+    await userEvent.press(checkbox('Solo gratis'));
+    await userEvent.press(sheet().getByRole('button', { name: 'Azzera' }));
+    expect(checkbox('Solo gratis')).not.toBeChecked();
+    expect(sheet().getByRole('button', { name: 'Azzera' })).toBeDisabled();
   });
 
   it('una scheda porta al dettaglio', async () => {
@@ -206,7 +235,7 @@ describe('pagine da 10', () => {
     await render(wrap(<EventsScreen />));
     await screen.findByText('Evento 01');
     await press('Prossimi 10');
-    await userEvent.press(checkbox('Solo gratis'));
+    await toggle('Solo gratis');
     expect(screen.queryByText('Pagina 2 di 3')).toBeNull();
     expect(screen.getByRole('header', { name: 'Nessun evento con questi filtri.' })).toBeOnTheScreen();
   });
@@ -229,11 +258,12 @@ describe('mappa', () => {
     expect(screen.getByText('3 eventi non hanno una posizione e sono solo nell\'elenco')).toBeOnTheScreen();
     expect(screen.getByText('Tocca un punto per vedere l’evento.')).toBeOnTheScreen();
     // Con «Solo gratis» restano il teatro (senza posizione) e il mercato (con).
-    await userEvent.press(checkbox('Solo gratis'));
+    await toggle('Solo gratis');
     expect(screen.getByText('1 evento non ha una posizione ed è solo nell\'elenco')).toBeOnTheScreen();
+    expect(screen.getByText('2 eventi')).toBeOnTheScreen();
     // Solo oggi: nessun evento filtrato ha una posizione.
-    await userEvent.press(checkbox('Solo gratis'));
-    await userEvent.press(checkbox('Solo oggi'));
+    await press('Togli il filtro Solo gratis');
+    await toggle('Solo oggi');
     expect(screen.queryByLabelText('Mappa degli eventi')).toBeNull();
     expect(screen.getByText('Nessuno di questi eventi ha un punto sulla mappa')).toBeOnTheScreen();
     await press('Vedi l’elenco');

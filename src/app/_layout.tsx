@@ -9,6 +9,9 @@ import { useEffect } from 'react';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 
 import { AuthProvider } from '@/auth';
+// La guida a piedi: il task in background va definito all'avvio, anche senza schermate montate.
+import '@/features/walk/runtime/task';
+import { WalkHost } from '@/features/walk/screen/WalkHost';
 import { I18nProvider } from '@/i18n';
 import { ciWantsFormats } from '@/linking/ciLaunch';
 import { colors } from '@/theme';
@@ -48,6 +51,7 @@ export default function RootLayout() {
           <StatusBar style="dark" />
           <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.calce } }} />
           <CiLaunchRoute />
+          <WalkHost />
         </AuthProvider>
       </I18nProvider>
     </SafeAreaProvider>

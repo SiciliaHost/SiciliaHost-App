@@ -2,6 +2,8 @@
   "tabs": { "explore": "Esplora", "guide": "Palermo", "events": "Eventi", "stays": "Soggiorni", "profile": "Profilo" },
   "common": { "retry": "Riprova", "back": "Indietro", "close": "Chiudi", "loading": "Caricamento in corso" },
   "map": { "label": "Mappa", "zoomIn": "Ingrandisci", "zoomOut": "Riduci" },
+  "filters": { "title": "Filtri", "titleCount": "Filtri ({count})", "reset": "Azzera", "remove": "Togli il filtro {label}" },
+  "gallery": { "open": "Apri la foto {n}", "count": "Foto {current} di {total}", "missing": "Foto non disponibile: {name}", "by": "Foto di {author}", "licenseHint": "Apre il testo della licenza", "source": "Pagina della foto", "sourceHint": "Apre la pagina di origine della foto" },
   "errorTitle": "Qualcosa è andato storto",
   "placeholder": "Questa schermata è in arrivo.",
   "routes": {

@@ -2,9 +2,9 @@
 // navigazione (filetti leggeri); ciò che è scelto è Ombra, non corallo. «Apri in Mappe», «Chiama» e
 // «Sito ufficiale» li dà `PlaceCard` della base: qui c'è solo ciò che è proprio di questi due mondi.
 import { useState } from 'react';
-import { ScrollView, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
-import { colors, radius, spacing, touch } from '@/theme';
+import { colors, spacing, touch } from '@/theme';
 import { AppText, Button, Icon, PressableScale } from '@/ui';
 
 import { useGuideActions } from '../../../useGuideActions';
@@ -14,42 +14,6 @@ import type { OfficialLink, SourceRef, TransitOption } from '../sources';
 import { extraLinks, hostOf, oneSourcePerHost, uniqueSources } from './format';
 
 export type SectionT = GuideTranslate;
-
-// ---------------------------------------------------------------------------------- filtri
-
-export interface ChipOption {
-  key: string;
-  label: string;
-  selected: boolean;
-}
-
-/** Fila di filtri a pillola, scorrevole di lato. Ogni pillola è un pulsante con stato «selezionato». */
-export function ChipRow({ title, options, onToggle }: { title: string; options: ChipOption[]; onToggle: (key: string) => void }) {
-  return (
-    <View style={styles.chipGroup}>
-      <AppText variant="caption" color="ombra70">
-        {title}
-      </AppText>
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRow} accessibilityLabel={title}>
-        {options.map((option) => (
-          <PressableScale
-            key={option.key}
-            accessibilityRole="button"
-            accessibilityLabel={option.label}
-            accessibilityState={{ selected: option.selected }}
-            onPress={() => onToggle(option.key)}
-            scaleTo={0.96}
-            style={[styles.chip, option.selected && styles.chipOn]}
-          >
-            <AppText variant="small" color={option.selected ? 'calce' : 'ombra'} style={styles.chipText}>
-              {option.label}
-            </AppText>
-          </PressableScale>
-        ))}
-      </ScrollView>
-    </View>
-  );
-}
 
 // ------------------------------------------------------------------------------------ link
 
@@ -161,19 +125,6 @@ export function SourcesList({ t, sources }: { t: SectionT; sources: readonly Sou
 }
 
 const styles = StyleSheet.create({
-  chipGroup: { gap: spacing.xs },
-  chipRow: { gap: spacing.sm, paddingRight: spacing.gutter },
-  chip: {
-    minHeight: touch.min,
-    justifyContent: 'center',
-    paddingHorizontal: spacing.lg,
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    borderColor: colors.ombra25,
-    backgroundColor: colors.calcePuro,
-  },
-  chipOn: { backgroundColor: colors.ombra, borderColor: colors.ombra },
-  chipText: { flexShrink: 1 },
   link: { alignSelf: 'flex-start', paddingHorizontal: 0 },
   block: { gap: spacing.lg },
   group: { gap: spacing.sm },

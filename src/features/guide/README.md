@@ -132,7 +132,8 @@ luogo è `/guida/luogo/[id]`, il percorso `/guida/percorsi/[id]`). La home della
 - **Catalogo** (`catalog/`): un modello (`CatalogPlace`) per monumenti, chiese, palazzi, musei, mercati, cibo, quartieri,
   giardini e luoghi notevoli. `catalog.generated.json` si genera, non si scrive a mano.
   `data.ts` lo completa con i dati pratici dei mondi che li hanno già (`ref: 'musei' | 'cibo' | 'spiagge'`): orari,
-  prezzi e coordinate restano nel mondo, la scheda del luogo riusa `MuseumCard`/`MarketCard`. **Orari solo se
+  prezzi e coordinate restano nel mondo, la scheda del luogo riusa `MuseumCard`/`MarketCard` (per spiagge e gite
+  `WorldPlaceCard`; Cefalù e lo Zingaro hanno una scheda sola). **Orari solo se
   verificati**: per gli altri luoghi la scheda dice «Orari non verificati» o rimanda al sito ufficiale.
 - **Come si rigenera** (`tools/guide-catalog/`, serve la rete, si lancia a mano e il risultato si committa):
   1. `seed.mjs` — elenco curato (id, voce di it.wikipedia, categoria, quartiere, etichette, minuti di visita). Per
@@ -144,8 +145,11 @@ luogo è `/guida/luogo/[id]`, il percorso `/guida/percorsi/[id]`). La home della
   3. `texts.mjs` — una frase per luogo in quattro lingue, solo fatti controllabili sulla voce.
   4. `node tools/guide-catalog/build.mjs` — compone il JSON; si ferma se manca coordinata, testo o licenza.
   User-Agent generico (`CityGuideDataBuilder/1.0`): nessun dato del progetto o di persone esce verso Wikimedia.
-- **Foto**: miniature da 500 px nelle liste, 960 px nella scheda, con `cache: 'force-cache'` e un segnaposto; autore,
-  licenza (link) e pagina di Commons stanno **sotto** la foto, mai sopra. Un luogo senza foto usabile mostra il segnaposto.
+- **Foto**: miniature da 500 px nelle liste (con segnaposto se mancano); in cima alla scheda la galleria
+  (`PhotoGallery`, 960 px: copertina più `gallery`, `catalog/gallery.ts`), con autore, licenza e pagina di Commons
+  **sotto** la foto, mai sopra. Una scheda senza foto non ha riquadri vuoti.
+- **Nomi**: il nome di un luogo è un `PlaceLink`, quello di un piatto un `DishLink`; i piatti hanno la scheda
+  `/guida/piatto/[id]` (`worlds/cibo/DishScreen.tsx`; descrizione e foto in `dishMedia.ts`).
 - **Percorsi** (`routes/data.ts`): nove, scritti a mano come id di luoghi del catalogo. Tempi a piedi stimati
   (`catalog/walking.ts`: linea d'aria × 1,3 a 75 m/min, dichiarati «stimati»); oltre 40 minuti la tratta è segnalata e
   offre «Bus e tram». Le note di tappa non portano orari o prezzi.

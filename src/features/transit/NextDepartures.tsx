@@ -250,7 +250,7 @@ function DepartureList({ origin, destination, home, onChangeOrigin }: DepartureL
 
   return (
     <View style={styles.group}>
-      {nearest ? <NearestStopCard nearest={nearest} origin={origin} originLabel={originLabelFor(origin, home, t)} attribution={loaded.attribution} /> : null}
+      {nearest ? <NearestStopCard nearest={nearest} origin={origin} originLabel={originLabelFor(origin, home, t)} attribution={loaded.attribution} destination={destination} /> : null}
       <AppText variant="headline" accessibilityRole="header" style={styles.listTitle}>
         {t('list.title')}
       </AppText>

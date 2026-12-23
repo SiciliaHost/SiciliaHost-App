@@ -4,12 +4,16 @@
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 
+import { isInWalkArea } from '@/features/walk/engine';
+import { StartWalkButton } from '@/features/walk/screen/StartWalkButton';
+import { useWalkT } from '@/features/walk/screen/useWalkT';
+
 import { colors, radius, spacing } from '@/theme';
 import { AppText, Card, MapView } from '@/ui';
 
 import { roundMeters, type NearestStop } from '../logic';
 import { buildStopMap, lineName, walkText } from '../present';
-import type { Origin } from '../types';
+import type { Destination, Origin } from '../types';
 import { useTransitT } from '../useT';
 import { LineBadges, StopSheet } from './MapSheets';
 
@@ -18,10 +22,13 @@ export interface NearestStopCardProps {
   origin: Origin;
   originLabel: string;
   attribution: string;
+  /** La meta del viaggio: si riprende quando la guida a piedi arriva alla fermata. */
+  destination: Destination;
 }
 
-export function NearestStopCard({ nearest, origin, originLabel, attribution }: NearestStopCardProps) {
+export function NearestStopCard({ nearest, origin, originLabel, attribution, destination }: NearestStopCardProps) {
   const t = useTransitT();
+  const w = useWalkT();
   // Si apre la fermata toccata: se intanto le sue corse passano, la mappa aperta non cambia sotto gli occhi.
   const [opened, setOpened] = useState<NearestStop | null>(null);
   const { stop } = nearest.option;
@@ -53,6 +60,15 @@ export function NearestStopCard({ nearest, origin, originLabel, attribution }: N
           <LineBadges lines={nearest.lines} />
         </View>
       </Card>
+      {isInWalkArea(stop) ? (
+        <StartWalkButton
+          kind="transit-stop"
+          stops={[{ id: `fermata:${stop.id}`, name: stop.name, lat: stop.lat, lng: stop.lng }]}
+          destination={{ name: destination.name, lat: destination.lat, lng: destination.lng }}
+          label={w('start.stop')}
+          testID="transit-walk"
+        />
+      ) : null}
       {opened ? <StopSheet nearest={opened} map={buildStopMap(opened, origin, originLabel, true)} attribution={attribution} onClose={() => setOpened(null)} /> : null}
     </View>
   );

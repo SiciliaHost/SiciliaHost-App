@@ -4,7 +4,6 @@
     "description": "Fondo, come arrivare e dove controllare gli orari. Le distanze sono in linea d’aria."
   },
   "filters": {
-    "label": "Filtra le spiagge",
     "groundTitle": "Fondo",
     "transitTitle": "Come arrivi",
     "sabbia": "Sabbia",
@@ -15,12 +14,14 @@
     "bus": "In autobus",
     "carOnly": "Solo in auto",
     "reserve": "In una riserva",
-    "reset": "Azzera i filtri"
+    "reset": "Azzera i filtri",
+    "reserveTitle": "Area protetta"
   },
   "list": {
     "count": "{count, plural, one {# spiaggia} other {# spiagge}}",
     "empty": "Nessuna spiaggia con questi filtri.",
-    "emptyHint": "Prova a toglierne uno."
+    "emptyHint": "Prova a toglierne uno.",
+    "show": "Mostra {count, plural, one {# spiaggia} other {# spiagge}}"
   },
   "card": {
     "roadKm": "{km} km su strada",

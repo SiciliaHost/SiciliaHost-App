@@ -1,1 +1,95 @@
-{}
+{
+  "service": {
+    "title": "Guida a piedi attiva",
+    "body": "La posizione serve solo a guidarti. Tocca per aprire."
+  },
+  "channel": "Guida a piedi",
+  "in": "Fra {meters, plural, one {# metro} other {# metri}} {action}",
+  "turn": {
+    "depart": "{hasStreet, select, yes {vai lungo {street}} other {segui il percorso sulla mappa}}",
+    "straight": "{hasStreet, select, yes {prosegui dritto in {street}} other {prosegui dritto}}",
+    "slight-left": "{hasStreet, select, yes {tieni la sinistra in {street}} other {tieni la sinistra}}",
+    "left": "{hasStreet, select, yes {gira a sinistra in {street}} other {gira a sinistra}}",
+    "sharp-left": "{hasStreet, select, yes {svolta secco a sinistra in {street}} other {svolta secco a sinistra}}",
+    "slight-right": "{hasStreet, select, yes {tieni la destra in {street}} other {tieni la destra}}",
+    "right": "{hasStreet, select, yes {gira a destra in {street}} other {gira a destra}}",
+    "sharp-right": "{hasStreet, select, yes {svolta secco a destra in {street}} other {svolta secco a destra}}",
+    "uturn": "{hasStreet, select, yes {torna indietro in {street}} other {torna indietro}}",
+    "arrive": "arrivi a {name}"
+  },
+  "notify": {
+    "tap": "Tocca per aprire la guida",
+    "arrived": "Sei arrivato: {name}",
+    "departures": "Tocca per vedere le prossime partenze",
+    "bus": "Per arrivare a {name} prendi bus o tram",
+    "done": "La guida è terminata",
+    "next": "Prossima tappa: {name}",
+    "offRoute": "Sei fuori percorso",
+    "rerouted": "Fuori percorso: nuovo tragitto"
+  },
+  "start": {
+    "place": "Portami lì",
+    "stop": "Portami alla fermata",
+    "tour": "Inizia il tour a piedi",
+    "hint": "Ti guida a piedi con la posizione, anche a schermo spento finché non premi «Termina». Non la salviamo.",
+    "areaOnly": "La guida a piedi copre Palermo, Mondello, Sferracavallo e Monreale: qui usa la mappa.",
+    "settings": "Apri le Impostazioni",
+    "fail": {
+      "outside": "La guida a piedi copre Palermo, Mondello, Sferracavallo e Monreale: da qui usa la mappa.",
+      "unreachable": "Non trovo un percorso a piedi fin lì.",
+      "too-far": "È troppo lontano a piedi: meglio bus o tram.",
+      "denied": "Senza la posizione non posso guidarti.",
+      "blocked": "La posizione è bloccata per SiciliaHost: attivala nelle Impostazioni del telefono.",
+      "services-off": "La localizzazione del telefono è spenta: accendila e riprova.",
+      "no-position": "Non riesco a trovarti, forse sei al chiuso. Riprova all’aperto.",
+      "failed": "La guida non è partita. Riprova."
+    }
+  },
+  "screen": {
+    "title": "Guida a piedi",
+    "empty": {
+      "title": "Nessuna passeggiata in corso",
+      "body": "Parti da un luogo, da una fermata o da un percorso a tappe.",
+      "action": "Vai ai percorsi"
+    },
+    "starting": "Preparo il percorso…",
+    "waiting": "Aspetto il segnale GPS…",
+    "weak": "Segnale debole: le indicazioni possono essere in ritardo. Controlla che la posizione precisa sia attiva.",
+    "off": "La posizione del telefono è spenta: accendila per continuare.",
+    "denied": "SiciliaHost non può più leggere la posizione: riattivala nelle Impostazioni.",
+    "offRoute": "Sei fuori percorso",
+    "rerouted": "Percorso ricalcolato",
+    "remaining": "{duration} · {distance} a piedi",
+    "next": "Prossima tappa",
+    "destination": "Destinazione",
+    "notifications": "Le notifiche sono disattivate: la guida funziona qui sullo schermo e a voce.",
+    "voice": "Voce",
+    "stories": "Curiosità",
+    "storyClose": "Chiudi la curiosità",
+    "end": "Termina",
+    "confirm": {
+      "title": "Terminare la guida?",
+      "body": "La posizione smette subito di essere letta.",
+      "no": "Continua"
+    },
+    "map": "Mappa del percorso a piedi",
+    "you": "Tu",
+    "odbl": "Percorso calcolato sul telefono con i dati di OpenStreetMap; il database derivato è disponibile a richiesta con licenza ODbL.",
+    "ended": {
+      "arrived": "Sei arrivato",
+      "stopped": "Guida terminata",
+      "idle": "Guida chiusa: nessuno spostamento da un bel po’",
+      "timeout": "Guida chiusa dopo 4 ore",
+      "replaced": "Guida terminata"
+    },
+    "bus": "Da qui per {name} è troppo lontano a piedi.",
+    "busAhead": "La guida arriva fino a {target}; per {name} serve un mezzo.",
+    "close": "Chiudi",
+    "source": "Fonte",
+    "sourceHint": "Apre la pagina citata"
+  },
+  "pill": {
+    "label": "Torna alla guida",
+    "arrived": "Vedi le partenze"
+  }
+}

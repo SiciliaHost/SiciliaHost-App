@@ -62,7 +62,9 @@
       "title": "Santa Lucia, 13 dicembre",
       "soon": "Tra {days, plural, one {# giorno} other {# giorni}} a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce.",
       "today": "Oggi è Santa Lucia: a Palermo si mangiano arancine e cuccìa; le panelle hanno anche una versione dolce."
-    }
+    },
+    "count": "{count, plural, one {# piatto} other {# piatti}}",
+    "show": "Mostra {count, plural, one {# piatto} other {# piatti}}"
   },
   "dish": {
     "pani-ca-meusa": {
@@ -114,5 +116,11 @@
       "what": "Dolce al cucchiaio di acqua, zucchero e succo di frutta o altro (limone, mandorla, gelsi neri, caffè…), servito con la brioscia col «tuppo», fatta con uova. È la colazione tipica dei siciliani, soprattutto d'estate e sulla costa.",
       "note": "Nell'elenco dei prodotti tradizionali (PAT): granita di limone, di mandorla e di gelsi neri."
     }
+  },
+  "detail": {
+    "notFound": "Piatto non trovato",
+    "notFoundBody": "Questo piatto non c’è nella guida.",
+    "back": "Torna al cibo di strada",
+    "whereTitle": "Dove si trova di solito"
   }
 }

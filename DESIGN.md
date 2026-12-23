@@ -271,8 +271,13 @@ linee; tutta la scheda è un pulsante che apre la stessa mappa a tutto schermo, 
 
 **Schermata `/mappa`**: ogni pulsante «Mappa e come arrivare» apre questa, non un'altra app. La mappa occupa
 tutto lo spazio sopra un pannello che scorre (al più il 45% dello schermo): indirizzo, distanza da chi guarda,
-«Bus e tram» se il luogo è servito, e in fondo il link «Apri in Google Maps» per la navigazione vocale.
+«Portami lì» (guida a piedi) nella zona coperta, «Bus e tram» se il luogo è servito, e in fondo il link «Apri in
+Google Maps». Se è un luogo della guida il nome in cima al pannello apre la sua scheda.
 Nessun corallo. La posizione si chiede al tocco di «Mostra dove sono», con la spiegazione accanto.
+
+**Schermata `/cammina`**: in alto l'indicazione su fondo Ombra (freccia, metri, via), la mappa `walk` col percorso
+cielo e il disco «Tu», in basso quanto manca, la prossima tappa, voce, curiosità e «Termina». Il Cactus sta
+sulla mappa e cambia posa. Fuori da qui, mentre si cammina, una pastiglia Ombra col Cactus riporta alla guida.
 
 ## Navigazione e menù
 
