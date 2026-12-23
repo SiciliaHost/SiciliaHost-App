@@ -126,21 +126,23 @@ describe('catalogo dei luoghi: filtri nel foglio', () => {
 });
 
 describe('scheda del luogo', () => {
-  it('mostra la foto con autore e licenza sotto, e la fonte', async () => {
+  it('mostra la galleria con autore e licenza sotto', async () => {
     const place = catalogPlace('fontana-pretoria')!;
     await render(wrap(<PlaceDetailScreen id="fontana-pretoria" now={TUESDAY} />));
     expect(screen.getByTestId('route:guida/luogo/[id]')).toBeOnTheScreen();
-    expect(screen.getByTestId('place-photo')).toBeOnTheScreen();
-    const credit = within(screen.getByTestId('place-photo-credit'));
-    expect(credit.getByTestId('place-photo-credit-author')).toHaveTextContent(`Foto di ${place.photo!.author}`);
-    expect(credit.getByText(place.photo!.license)).toBeOnTheScreen();
+    const gallery = within(screen.getByTestId('place-gallery'));
+    expect(gallery.getByRole('imagebutton', { name: /Fontana Pretoria, apri la foto 1/i })).toBeOnTheScreen();
+    const credit = within(screen.getByTestId('gallery-credit'));
+    expect(credit.getByText(new RegExp(place.photo!.author.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')))).toBeOnTheScreen();
+    expect(credit.getByText(new RegExp(place.photo!.license))).toBeOnTheScreen();
   });
 
-  it('senza foto mostra un segnaposto e nessun credito', async () => {
-    const without = CATALOG.find((p) => !p.photo)!;
+  it('senza foto non c’è nessun riquadro vuoto né credito', async () => {
+    const without = CATALOG.find((p) => !p.photo && p.gallery.length === 0)!;
     await render(wrap(<PlaceDetailScreen id={without.id} now={TUESDAY} />));
-    expect(screen.getByTestId('place-photo-placeholder')).toBeOnTheScreen();
-    expect(screen.queryByTestId('place-photo-credit')).toBeNull();
+    expect(screen.getByTestId('route:guida/luogo/[id]')).toBeOnTheScreen();
+    expect(screen.queryByTestId('place-gallery')).toBeNull();
+    expect(screen.queryByTestId('gallery-credit')).toBeNull();
   });
 
   it('dove gli orari non sono verificati lo dice, non li inventa', async () => {
