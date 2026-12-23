@@ -10,14 +10,16 @@
     },
     "search": {
       "label": "Cerca un luogo o un quartiere",
-      "placeholder": "Per esempio «Martorana» o «Kalsa»"
+      "placeholder": "Per esempio «Martorana» o «Kalsa»",
+      "clear": "Cancella la ricerca"
     },
     "filters": {
       "category": "Categoria",
       "theme": "Tema",
       "anyTheme": "Ogni tema",
       "openNow": "Aperti ora",
-      "reset": "Azzera i filtri"
+      "reset": "Azzera i filtri",
+      "opening": "Apertura"
     },
     "view": {
       "label": "Vista",
@@ -103,7 +105,8 @@
       "kids": "Con i bambini",
       "evening": "La sera",
       "morning": "La mattina"
-    }
+    },
+    "show": "Mostra {count, plural, one {# luogo} other {# luoghi}}"
   },
   "routes": {
     "title": "Percorsi suggeriti",

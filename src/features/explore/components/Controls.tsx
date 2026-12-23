@@ -8,6 +8,8 @@ import { AppText, selectionHaptic } from '@/ui';
 
 import { Drawing, type DrawingName } from './Drawing';
 
+export { Chip } from '@/ui';
+
 export interface RoundButtonProps {
   drawing: DrawingName;
   label: string;
@@ -32,25 +34,6 @@ export function RoundButton({ drawing, label, onPress, disabled = false, rotate 
       <View style={{ transform: [{ rotate: `${rotate}deg` }] }}>
         <Drawing name={drawing} size={20} color={disabled ? colors.ombra25 : colors.ombra} />
       </View>
-    </Pressable>
-  );
-}
-
-export function Chip({ label, selected, onPress }: { label: string; selected: boolean; onPress: () => void }) {
-  return (
-    <Pressable
-      accessibilityRole="button"
-      accessibilityLabel={label}
-      accessibilityState={{ selected }}
-      onPress={() => {
-        selectionHaptic();
-        onPress();
-      }}
-      style={({ pressed }) => [styles.chip, selected && styles.chipSelected, pressed && !selected && styles.pressed]}
-    >
-      <AppText variant="bodyStrong" color={selected ? 'calce' : 'ombra'}>
-        {label}
-      </AppText>
     </Pressable>
   );
 }
@@ -115,16 +98,6 @@ const styles = StyleSheet.create({
   },
   roundDisabled: { borderColor: colors.ombra12 },
   pressed: { backgroundColor: colors.ombra12 },
-  chip: {
-    minHeight: touch.min,
-    justifyContent: 'center',
-    paddingHorizontal: spacing.lg,
-    paddingVertical: spacing.sm,
-    borderRadius: radius.pill,
-    borderWidth: 1,
-    borderColor: colors.ombra25,
-    backgroundColor: colors.calcePuro,
-  },
   chipSelected: { backgroundColor: colors.ombra, borderColor: colors.ombra },
   segmented: {
     flexDirection: 'row',

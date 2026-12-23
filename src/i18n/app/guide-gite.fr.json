@@ -4,7 +4,6 @@
     "description": "Demi-journée ou journée entière : la durée est notre conseil, les horaires sont sur les sites officiels."
   },
   "filters": {
-    "label": "Filtrer les excursions",
     "themeTitle": "Ce que vous cherchez",
     "commitmentTitle": "Le temps dont vous disposez",
     "any": "Toutes",
@@ -23,7 +22,8 @@
   "list": {
     "count": "{count, plural, one {# excursion} other {# excursions}}",
     "empty": "Aucune excursion ne correspond à ces filtres.",
-    "emptyHint": "Essayez d’en retirer un."
+    "emptyHint": "Essayez d’en retirer un.",
+    "show": "Afficher {count, plural, one {# excursion} other {# excursions}}"
   },
   "card": {
     "roadKm": "{km} km par la route",

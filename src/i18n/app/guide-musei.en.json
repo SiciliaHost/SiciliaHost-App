@@ -7,7 +7,9 @@
     "palace": "Palaces & theatres",
     "site": "Other places",
     "unesco": "UNESCO",
-    "openNow": "Open now"
+    "openNow": "Open now",
+    "typeTitle": "Type of place",
+    "openingTitle": "Opening"
   },
   "list": {
     "title": "Places",
@@ -16,7 +18,8 @@
     "count": "{count, plural, one {# place} other {# places}}",
     "empty": "No places match these filters.",
     "reset": "Clear filters",
-    "unesco": "Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale (UNESCO)"
+    "unesco": "Arab-Norman Palermo and the Cathedral Churches of Cefalù and Monreale (UNESCO)",
+    "show": "Show {count, plural, one {# place} other {# places}}"
   },
   "status": {
     "openUntilLast": "Open until {until} · last entry {last}",

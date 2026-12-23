@@ -12,6 +12,16 @@ jest.mock('expo-router', () => ({ useRouter: () => ({ push: jest.fn() }), useLoc
 
 // Otto schede luogo per volta: sotto carico (tutta la suite in parallelo) 5 s non bastano.
 jest.setTimeout(30000);
+// Il foglio (Modal) aspetta le misure native dell'area sicura: nei test si usa quella finta della libreria.
+jest.mock('react-native-safe-area-context', () => jest.requireActual('react-native-safe-area-context/jest/mock').default);
+
+// I filtri stanno nel foglio: si apre, si tocca, si chiude.
+const choose = async (...names: string[]) => {
+  await userEvent.press(screen.getByRole('button', { name: /^Filtri/ }));
+  for (const name of names) await userEvent.press(screen.getByRole('button', { name }));
+  await userEvent.press(screen.getByRole('button', { name: 'Chiudi' }));
+};
+const resetFromPills = async (testID: string) => userEvent.press(within(screen.getByTestId(testID)).getByRole('button', { name: 'Azzera' }));
 
 const wrap = (ui: ReactNode, tag = 'it') => <I18nProvider deviceTags={[tag]}>{ui}</I18nProvider>;
 // Martedì 1 dicembre 2026, 12:00 a Roma / 03:00.
@@ -60,30 +70,53 @@ describe('BeachesBody', () => {
     expect(card('beach-mondello').getByText(/Fonte: it\.wikipedia\.org · verificato il 1 dicembre 2026/)).toBeOnTheScreen();
   });
 
-  it('il filtro «Ciottoli» lascia solo lo Zingaro, e si azzera', async () => {
+  it('il filtro «Ciottoli» lascia solo lo Zingaro; la pillola si toglie', async () => {
     await render(wrap(<BeachesBody now={NOON} />));
-    await userEvent.press(screen.getByRole('button', { name: 'Ciottoli' }));
+    expect(screen.queryByRole('button', { name: 'Ciottoli' })).toBeNull();
+    await userEvent.press(screen.getByRole('button', { name: 'Filtri' }));
+    const sheet = within(screen.getByTestId('beaches-sheet'));
+    await userEvent.press(sheet.getByRole('button', { name: 'Ciottoli' }));
+    expect(sheet.getByRole('button', { name: 'Ciottoli' }).props.accessibilityState).toMatchObject({ selected: true });
+    await userEvent.press(sheet.getByRole('button', { name: 'Mostra 1 spiaggia' }));
+    expect(screen.queryByTestId('beaches-sheet')).toBeNull();
     expect(screen.getByText('1 spiaggia')).toBeOnTheScreen();
     expect(screen.getByTestId('beach-zingaro')).toBeOnTheScreen();
     expect(screen.queryByTestId('beach-mondello')).toBeNull();
-    expect(screen.getByRole('button', { name: 'Ciottoli' }).props.accessibilityState).toMatchObject({ selected: true });
-    await userEvent.press(screen.getByRole('button', { name: 'Azzera i filtri' }));
+    expect(screen.getByRole('button', { name: 'Filtri (1)' })).toBeOnTheScreen();
+    await userEvent.press(screen.getByRole('button', { name: 'Togli il filtro Ciottoli' }));
     expect(screen.getByText('8 spiagge')).toBeOnTheScreen();
+  });
+
+  it('«Azzera», dal foglio e dalle pillole, toglie tutti i filtri', async () => {
+    await render(wrap(<BeachesBody now={NOON} />));
+    await choose('Sabbia', 'In una riserva');
+    expect(screen.getByRole('button', { name: 'Filtri (2)' })).toBeOnTheScreen();
+    await resetFromPills('beaches-active-filters');
+    expect(screen.getByText('8 spiagge')).toBeOnTheScreen();
+
+    await userEvent.press(screen.getByRole('button', { name: 'Filtri' }));
+    await userEvent.press(screen.getByRole('button', { name: 'Ciottoli' }));
+    await userEvent.press(within(screen.getByTestId('beaches-sheet')).getByRole('button', { name: 'Azzera' }));
+    await userEvent.press(screen.getByRole('button', { name: 'Chiudi' }));
+    expect(screen.getByText('8 spiagge')).toBeOnTheScreen();
+    expect(screen.queryByTestId('beaches-active-filters')).toBeNull();
   });
 
   it('una combinazione senza risultati mostra lo stato vuoto con la via d\'uscita', async () => {
     await render(wrap(<BeachesBody now={NOON} />));
-    await userEvent.press(screen.getByRole('button', { name: 'Ciottoli' }));
-    await userEvent.press(screen.getByRole('button', { name: 'In treno' }));
+    await choose('Ciottoli', 'In treno');
     expect(screen.getByText('Nessuna spiaggia con questi filtri.')).toBeOnTheScreen();
-    expect(screen.getAllByRole('button', { name: 'Azzera i filtri' }).length).toBeGreaterThan(0);
+    await userEvent.press(screen.getByRole('button', { name: 'Azzera i filtri' }));
+    expect(screen.getByText('8 spiagge')).toBeOnTheScreen();
   });
 
   it('i filtri sui mezzi sono esclusivi', async () => {
     await render(wrap(<BeachesBody now={NOON} />));
+    await userEvent.press(screen.getByRole('button', { name: 'Filtri' }));
     await userEvent.press(screen.getByRole('button', { name: 'In treno' }));
     await userEvent.press(screen.getByRole('button', { name: 'Solo in auto' }));
     expect(screen.getByRole('button', { name: 'In treno' }).props.accessibilityState).toMatchObject({ selected: false });
+    await userEvent.press(screen.getByRole('button', { name: 'Chiudi' }));
     expect(screen.getByText('2 spiagge')).toBeOnTheScreen();
   });
 
@@ -144,9 +177,11 @@ describe('TripsBody', () => {
 
   it('«Mezza giornata» tiene Monreale, Bagheria e Segesta', async () => {
     await render(wrap(<TripsBody now={NOON} />));
-    await userEvent.press(screen.getByRole('button', { name: 'Mezza giornata' }));
+    await choose('Mezza giornata');
     expect(screen.getByText('3 gite')).toBeOnTheScreen();
     expect(screen.queryByTestId('trip-cefalu')).toBeNull();
+    await userEvent.press(screen.getByRole('button', { name: 'Togli il filtro Mezza giornata' }));
+    expect(screen.getByText('8 gite')).toBeOnTheScreen();
   });
 
   it('la scheda di Erice dice 10 minuti di funivia e i periodi di chiusura, senza orari', async () => {
@@ -172,11 +207,18 @@ describe('TripsBody', () => {
     expect(onOpenBeach).toHaveBeenCalledWith('cefalu');
   });
 
-  it('filtro per tema «Archeologia» e stato vuoto', async () => {
+  it('filtro per tema «Archeologia», stato vuoto e «Azzera»', async () => {
     await render(wrap(<TripsBody now={NOON} />));
-    await userEvent.press(screen.getByRole('button', { name: 'Archeologia' }));
+    await choose('Archeologia');
     expect(screen.getByText('1 gita')).toBeOnTheScreen();
-    await userEvent.press(screen.getByRole('button', { name: 'Giornata intera' }));
+    await choose('Giornata intera');
     expect(screen.getByText('Nessuna gita con questi filtri.')).toBeOnTheScreen();
+    await userEvent.press(screen.getByRole('button', { name: 'Azzera i filtri' }));
+    expect(screen.getByText('8 gite')).toBeOnTheScreen();
+
+    await choose('Archeologia');
+    await resetFromPills('trips-active-filters');
+    expect(screen.getByText('8 gite')).toBeOnTheScreen();
+    expect(screen.getByRole('button', { name: 'Filtri' })).toBeOnTheScreen();
   });
 });

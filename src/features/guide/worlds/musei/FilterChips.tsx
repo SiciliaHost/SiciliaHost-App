@@ -73,7 +73,8 @@ export function ToggleChip({ label, value, onChange, testID }: { label: string; 
 }
 
 const styles = StyleSheet.create({
-  row: { flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
+  // Larghezza piena: dentro un `FilterGroup` (una riga) le pillole devono comunque andare a capo.
+  row: { width: '100%', flexDirection: 'row', flexWrap: 'wrap', gap: spacing.sm },
   chip: { minHeight: touch.min, borderRadius: radius.pill, paddingHorizontal: spacing.lg, justifyContent: 'center', borderWidth: 1 },
   idle: { backgroundColor: colors.calcePuro, borderColor: colors.ombra25 },
   selected: { backgroundColor: colors.ombra, borderColor: colors.ombra },
