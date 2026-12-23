@@ -11,7 +11,7 @@ import { useGuideT } from '../../useT';
 
 import { isFirstSunday } from './calendar';
 import { MUSEUM_PLACES } from './data';
-import { nextFirstSunday, todayInRome } from './logic';
+import { freeSundayNames, nextFirstSunday, todayInRome } from './logic';
 
 export function FreeSundaySection({ now }: { now: Date }) {
   const a = useGuideT('worlds.musei');
@@ -20,11 +20,7 @@ export function FreeSundaySection({ now }: { now: Date }) {
   const today = isFirstSunday(day);
   const next = nextFirstSunday(day);
   const date = format.dateTime(new Date(`${next}T12:00:00Z`), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Rome' });
-  // Il luogo intero o una sua parte (il chiostro di Monreale): il collegamento va alla scheda del luogo.
-  const names = MUSEUM_PLACES.flatMap((place) => [
-    ...(place.schedule.firstSunday ? [{ id: place.id, name: place.name }] : []),
-    ...(place.areas ?? []).filter((area) => area.schedule.firstSunday).map((area) => ({ id: place.id, name: area.name })),
-  ]);
+  const names = freeSundayNames(MUSEUM_PLACES);
 
   return (
     <View style={styles.wrap} testID="museums-free-sunday">

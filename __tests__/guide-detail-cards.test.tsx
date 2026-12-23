@@ -78,6 +78,9 @@ describe('spiagge e mete delle gite', () => {
     expect(screen.getByText('Cosa vedere')).toBeOnTheScreen();
     expect(screen.getByText('La rocca sopra il paese')).toBeOnTheScreen();
     expect(screen.queryByText('Vedi la spiaggia')).toBeNull();
+    // Niente doppioni: un riassunto solo e i chilometri su strada una volta.
+    expect(screen.queryByText(/^La spiaggia di sabbia del paese, sotto/)).toBeNull();
+    expect(screen.getAllByText(/70 km su strada/)).toHaveLength(1);
     expect(screen.queryByRole('link', { name: 'Cefalù' })).toBeNull();
     expect(screen.queryByTestId('place-gallery')).toBeNull();
     expect(screen.queryByTestId('place-visit')).toBeNull();
@@ -90,6 +93,8 @@ describe('spiagge e mete delle gite', () => {
     expect(screen.getByTestId('place-card-status')).toBeOnTheScreen();
     expect(screen.queryByTestId('place-hours-unknown')).toBeNull();
     expect(screen.getByText(/Sentieri da 7 a 13 km/)).toBeOnTheScreen();
+    expect(screen.queryByText(/^Calette di ciottoli sotto pareti/)).toBeNull();
+    expect(screen.queryByText(/Sentiero costiero: circa/)).toBeNull();
   });
 
   it('una spiaggia della città mostra anche fondale e come arrivare', async () => {
@@ -105,6 +110,12 @@ describe('spiagge e mete delle gite', () => {
     await render(wrap(<TripCard trip={tripById('bagheria')!} initiallyOpen now={NOON} />));
     await fireEvent.press(screen.getByRole('link', { name: 'Vedi la spiaggia' }));
     expect(mockPush).toHaveBeenCalledWith(toPlace('capo-zafferano'));
+  });
+
+  it('Monreale: il Duomo citato tra le cose da vedere ha il suo collegamento', async () => {
+    await render(wrap(<TripCard trip={tripById('monreale')!} initiallyOpen now={NOON} />));
+    await fireEvent.press(screen.getByRole('link', { name: catalogPlace('monreale-duomo')!.name }));
+    expect(mockPush).toHaveBeenCalledWith(toPlace('monreale-duomo'));
   });
 
   it('le tappe delle giornate già pensate portano alle schede', async () => {

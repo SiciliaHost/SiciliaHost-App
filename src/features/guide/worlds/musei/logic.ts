@@ -60,11 +60,11 @@ export function nextFirstSunday(day: string): string {
 /** I luoghi con la domenica gratuita per fonte. */
 export const placesWithFreeFirstSunday = (places: MuseumPlace[]): MuseumPlace[] => places.filter((place) => Boolean(place.schedule.firstSunday));
 
-/** I nomi dei luoghi (e delle parti, come il chiostro di Monreale) con la domenica gratuita per fonte. */
-export function freeSundayNames(places: MuseumPlace[]): string[] {
+/** I luoghi (e le parti, come il chiostro di Monreale) con la domenica gratuita per fonte; `id` è la scheda del luogo. */
+export function freeSundayNames(places: MuseumPlace[]): { id: string; name: string }[] {
   return places.flatMap((place) => [
-    ...(place.schedule.firstSunday ? [place.name] : []),
-    ...(place.areas ?? []).filter((area) => area.schedule.firstSunday).map((area) => area.name),
+    ...(place.schedule.firstSunday ? [{ id: place.id, name: place.name }] : []),
+    ...(place.areas ?? []).filter((area) => area.schedule.firstSunday).map((area) => ({ id: place.id, name: area.name })),
   ]);
 }
 

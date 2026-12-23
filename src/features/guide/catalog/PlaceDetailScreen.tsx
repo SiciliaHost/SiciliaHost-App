@@ -97,83 +97,83 @@ export function PlaceDetailScreen({ id: fixedId, now: fixedNow }: { id?: string;
 
   return (
     <CurrentPlaceProvider id={place.id}>
-    <GuideShell testID="route:guida/luogo/[id]" sourcesNote={false}>
-      {photos.length > 0 ? <PhotoGallery key={place.id} photos={photos} name={place.name} onOpenLink={openLink} testID="place-gallery" /> : null}
+      <GuideShell testID="route:guida/luogo/[id]" sourcesNote={false}>
+        {photos.length > 0 ? <PhotoGallery key={place.id} photos={photos} name={place.name} onOpenLink={openLink} testID="place-gallery" /> : null}
 
-      {museum ? (
-        <MuseumCard place={museum} now={now} />
-      ) : market ? (
-        <MarketCard market={market} now={now} />
-      ) : beach || trip ? (
-        <WorldPlaceCard beach={beach} trip={trip} now={now} described={inCity}>
-          {labels}
-          {inCity ? summary : null}
-          {inCity ? hoursUnknown : null}
-        </WorldPlaceCard>
-      ) : (
-        <PlaceCard place={toGuidePlace(place)} now={now} testID="place-card">
-          {labels}
-          {summary}
-          {hoursUnknown}
-        </PlaceCard>
-      )}
+        {museum ? (
+          <MuseumCard place={museum} now={now} />
+        ) : market ? (
+          <MarketCard market={market} now={now} />
+        ) : beach || trip ? (
+          <WorldPlaceCard beach={beach} trip={trip} now={now} described={inCity}>
+            {labels}
+            {inCity ? summary : null}
+            {inCity ? hoursUnknown : null}
+          </WorldPlaceCard>
+        ) : (
+          <PlaceCard place={toGuidePlace(place)} now={now} testID="place-card">
+            {labels}
+            {summary}
+            {hoursUnknown}
+          </PlaceCard>
+        )}
 
-      {inCity ? (
-        <View style={styles.visitBlock}>
-          <View style={styles.visit} testID="place-visit">
-            <Icon name="clock" size={18} />
-            <AppText variant="small" style={styles.grow}>
-              {t('detail.visit', { duration: formatDuration(place.visitMinutes) })}
-            </AppText>
-          </View>
-          <AppText variant="caption" color="ombra70">
-            {t('detail.visitNote')}
-          </AppText>
-        </View>
-      ) : null}
-
-      {nearby.length > 0 ? (
-        <GuideSection title={t('detail.nearby')} description={t('detail.nearbyNote')} testID="place-nearby">
-          {nearby.map(({ place: other, km }) => (
-            <View key={other.id} style={styles.nearbyItem}>
-              <PlaceRow place={other} now={now} onPress={() => router.push(placeHref(other.id))} testID={`nearby:${other.id}`} />
-              <AppText variant="caption" color="ombra70">
-                {t('detail.away', { distance: distanceLabel(other.coordinates, { kind: 'center', coordinates: place.coordinates }, language), minutes: walkMinutes(place.coordinates, other.coordinates) })}
+        {inCity ? (
+          <View style={styles.visitBlock}>
+            <View style={styles.visit} testID="place-visit">
+              <Icon name="clock" size={18} />
+              <AppText variant="small" style={styles.grow}>
+                {t('detail.visit', { duration: formatDuration(place.visitMinutes) })}
               </AppText>
             </View>
-          ))}
-        </GuideSection>
-      ) : null}
+            <AppText variant="caption" color="ombra70">
+              {t('detail.visitNote')}
+            </AppText>
+          </View>
+        ) : null}
 
-      {routes.length > 0 ? (
-        <GuideSection title={t('detail.inRoutes')} testID="place-routes">
-          {routes.map((route) => (
-            <PressableScale
-              key={route.id}
-              accessibilityRole="button"
-              accessibilityLabel={pickText(route.title, language)}
-              onPress={() => router.push({ pathname: '/guida/percorsi/[id]', params: { id: route.id } })}
-              style={styles.routeLink}
-              testID={`place-route:${route.id}`}
-            >
-              <AppText variant="bodyStrong" style={styles.grow}>
-                {pickText(route.title, language)}
-              </AppText>
-              <Icon name="forward" size={20} />
-            </PressableScale>
-          ))}
-        </GuideSection>
-      ) : null}
+        {nearby.length > 0 ? (
+          <GuideSection title={t('detail.nearby')} description={t('detail.nearbyNote')} testID="place-nearby">
+            {nearby.map(({ place: other, km }) => (
+              <View key={other.id} style={styles.nearbyItem}>
+                <PlaceRow place={other} now={now} onPress={() => router.push(placeHref(other.id))} testID={`nearby:${other.id}`} />
+                <AppText variant="caption" color="ombra70">
+                  {t('detail.away', { distance: distanceLabel(other.coordinates, { kind: 'center', coordinates: place.coordinates }, language), minutes: walkMinutes(place.coordinates, other.coordinates) })}
+                </AppText>
+              </View>
+            ))}
+          </GuideSection>
+        ) : null}
 
-      <View style={styles.sources}>
-        <Button variant="link" label={t('detail.wikipedia')} accessibilityHint={t('detail.wikipediaHint')} onPress={() => openLink(place.wikipedia)} testID="place-wikipedia" />
-        {manualPoint ? null : (
-          <AppText variant="caption" color="ombra45">
-            {t('detail.coordinates', { source: coordinatesFrom })}
-          </AppText>
-        )}
-      </View>
-    </GuideShell>
+        {routes.length > 0 ? (
+          <GuideSection title={t('detail.inRoutes')} testID="place-routes">
+            {routes.map((route) => (
+              <PressableScale
+                key={route.id}
+                accessibilityRole="button"
+                accessibilityLabel={pickText(route.title, language)}
+                onPress={() => router.push({ pathname: '/guida/percorsi/[id]', params: { id: route.id } })}
+                style={styles.routeLink}
+                testID={`place-route:${route.id}`}
+              >
+                <AppText variant="bodyStrong" style={styles.grow}>
+                  {pickText(route.title, language)}
+                </AppText>
+                <Icon name="forward" size={20} />
+              </PressableScale>
+            ))}
+          </GuideSection>
+        ) : null}
+
+        <View style={styles.sources}>
+          <Button variant="link" label={t('detail.wikipedia')} accessibilityHint={t('detail.wikipediaHint')} onPress={() => openLink(place.wikipedia)} testID="place-wikipedia" />
+          {manualPoint ? null : (
+            <AppText variant="caption" color="ombra45">
+              {t('detail.coordinates', { source: coordinatesFrom })}
+            </AppText>
+          )}
+        </View>
+      </GuideShell>
     </CurrentPlaceProvider>
   );
 }

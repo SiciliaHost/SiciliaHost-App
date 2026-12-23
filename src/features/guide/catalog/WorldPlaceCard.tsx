@@ -1,5 +1,6 @@
 // La scheda di una spiaggia o di una meta di gita: gli stessi dati delle carte dei due mondi, tutti
-// aperti. Cefalù e lo Zingaro sono l'una e l'altra: una scheda sola, con un solo «Come arrivare».
+// aperti. Cefalù e lo Zingaro sono l'una e l'altra: una scheda sola, con un solo riassunto (quello della
+// gita, più completo), un solo «Come arrivare» e nessun dato ripetuto.
 import type { ReactNode } from 'react';
 
 import { AppText } from '@/ui';
@@ -39,11 +40,11 @@ export function WorldPlaceCard({ beach, trip, now, children, described }: WorldP
     <PlaceCard place={world} now={now} testID="place-card">
       {children}
       {!described && trip ? <AppText>{g(`places.${trip.id}.summary`)}</AppText> : null}
-      {!described && beach ? <AppText>{b(`places.${beach.id}.summary`)}</AppText> : null}
+      {!described && beach && !trip ? <AppText>{b(`places.${beach.id}.summary`)}</AppText> : null}
       {trip ? <TripFacts trip={trip} /> : null}
-      {beach && view ? <BeachFacts beach={beach} fullDay={view.fullDay} /> : null}
+      {beach && view ? <BeachFacts beach={beach} fullDay={view.fullDay} hideRoad={Boolean(trip?.roadKm)} /> : null}
       {beach?.id === 'zingaro' ? <ZingaroFacts /> : null}
-      {trip ? <TripSee trip={trip} /> : null}
+      {trip ? <TripSee trip={trip} hideTimings={beach?.id === 'zingaro'} /> : null}
       <HowToGet
         t={beach ? b : g}
         placeId={world.id}

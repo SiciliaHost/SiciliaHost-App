@@ -57,9 +57,9 @@ export function BeachCard({ beach, straightKm, fullDay, initiallyOpen = false, n
 }
 
 /** Fondo, distanza su strada e avvisi: gli stessi nell'elenco e nella scheda del luogo. */
-export function BeachFacts({ beach, fullDay }: { beach: Beach; fullDay: boolean }) {
+export function BeachFacts({ beach, fullDay, hideRoad = false }: { beach: Beach; fullDay: boolean; hideRoad?: boolean }) {
   const t = useGuideT('worlds.spiagge');
-  const facts = [beach.ground ? t(`filters.${beach.ground.value}`) : null, beach.roadKm ? t('card.roadKm', { km: beach.roadKm.km }) : null].filter(Boolean).join(' · ');
+  const facts = [beach.ground ? t(`filters.${beach.ground.value}`) : null, beach.roadKm && !hideRoad ? t('card.roadKm', { km: beach.roadKm.km }) : null].filter(Boolean).join(' · ');
   return (
     <>
       {facts ? (

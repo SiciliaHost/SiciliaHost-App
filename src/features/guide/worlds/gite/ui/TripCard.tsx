@@ -70,7 +70,7 @@ export function TripFacts({ trip }: { trip: Trip }) {
 /** Luoghi citati in «Cosa vedere» che hanno una scheda propria. */
 export const TRIP_SEE_PLACES: Partial<Record<TripId, readonly string[]>> = { monreale: ['monreale-duomo'] };
 
-export function TripSee({ trip }: { trip: Trip }) {
+export function TripSee({ trip, hideTimings = false }: { trip: Trip; hideTimings?: boolean }) {
   const t = useGuideT('worlds.gite');
   return (
     <View style={styles.group}>
@@ -85,7 +85,10 @@ export function TripSee({ trip }: { trip: Trip }) {
           </AppText>
         </View>
       ))}
-      {trip.timings.map((timing) => (
+      {(TRIP_SEE_PLACES[trip.id] ?? []).map((id) => (
+        <PlaceLink key={id} id={id} />
+      ))}
+      {(hideTimings ? [] : trip.timings).map((timing) => (
         <View key={timing.key} style={styles.line}>
           <Icon name="clock" size={18} />
           <AppText variant="small" color="ombra70" style={styles.lineText}>
