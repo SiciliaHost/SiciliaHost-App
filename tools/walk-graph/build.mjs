@@ -7,6 +7,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { isSidewalk, nameSidewalks, sidewalkName } from './sidewalks.mjs';
+
 const here = path.dirname(fileURLToPath(import.meta.url));
 const CACHE = path.join(here, '.cache', 'overpass.json');
 const OUT = path.join(here, '..', '..', 'src', 'features', 'walk', 'engine', 'walkGraph.data.json');
@@ -78,7 +80,11 @@ function build(osm) {
       const b = way.nodes[i];
       if (a === b || !coords.has(a) || !coords.has(b)) continue;
       const key = a < b ? `${a}:${b}` : `${b}:${a}`;
-      if (!segments.has(key)) segments.set(key, { a, b, name, flags, used: false });
+      if (segments.has(key)) continue;
+      // Il nome dichiarato nei tag vale più della geometria.
+      const sidewalk = isSidewalk(tags);
+      const declared = sidewalk ? sidewalkName(tags) : '';
+      segments.set(key, { a, b, name: declared || name, flags, sidewalk: sidewalk && !declared, layer: tags.layer ?? '0', given: !!declared, used: false });
     }
   }
 
@@ -89,6 +95,7 @@ function build(osm) {
       incident.get(node).push(segment);
     }
   }
+  const sidewalks = nameSidewalks([...segments.values()], incident, coords, osm.elements.filter((e) => e.type === 'way'));
   const isNode = (id) => {
     const list = incident.get(id);
     return list.length !== 2 || list[0].name !== list[1].name || list[0].flags !== list[1].flags;
@@ -111,7 +118,7 @@ function build(osm) {
         if (!next) break;
         segment = next;
       }
-      edges.push({ from: start, to: node, chain, name: first.name, flags: first.flags });
+      edges.push({ from: start, to: node, chain, name: first.name, flags: first.flags, given: !!first.given });
     }
   }
 
@@ -146,7 +153,16 @@ function build(osm) {
     const [lat, lng] = coords.get(component[0].from);
     console.log(`  scartata: ${component.length} archi presso ${lat / 1e5},${lng / 1e5} ${component.find((e) => e.name)?.name ?? ''}`);
   }
-  return { coords, edges: kept, ways: ways.length };
+  const given = kept.filter((e) => e.given);
+  const meters = (chain) => chain.slice(1).reduce((sum, id, i) => {
+    const a = coords.get(chain[i]);
+    const b = coords.get(id);
+    return sum + Math.hypot((b[1] - a[1]) * 0.877, (b[0] - a[0]) * 1.1099);
+  }, 0);
+  const unnamed = kept.filter((e) => !e.name);
+  const km = (list) => (list.reduce((sum, e) => sum + meters(e.chain), 0) / 1000).toFixed(1);
+  console.log(`marciapiedi con nome: ${given.length} archi, ${km(given)} km; restano senza nome ${unnamed.length} archi, ${km(unnamed)} km`);
+  return { coords, edges: kept, ways: ways.length, sidewalks };
 }
 
 function encode({ coords, edges }) {
@@ -205,6 +221,12 @@ function encode({ coords, edges }) {
 const osm = await download();
 const graph = build(osm);
 const out = encode(graph);
+// `--report <file>`: i tratti di marciapiede nominati, per controllarli a campione.
+const report = process.argv.indexOf('--report');
+if (report > 0) {
+  const at = (id) => graph.coords.get(id).map((v) => v / 1e5);
+  writeFileSync(process.argv[report + 1], JSON.stringify(graph.sidewalks.map((run) => ({ name: run.name, points: run.nodes.map(at) }))));
+}
 const json = JSON.stringify({
   version: 1,
   attribution: '© OpenStreetMap contributors',
