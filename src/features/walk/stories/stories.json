@@ -1,0 +1,1309 @@
+[
+  {
+    "id": "genio-garraffo",
+    "name": "Genio del Garraffo",
+    "lat": 38.11754,
+    "lng": 13.36425,
+    "radiusM": 35,
+    "text": {
+      "it": "Il signore di marmo è il Genio, antico protettore laico di Palermo. Lo chiamano «Palermu lu Grandi», per distinguerlo da quello più piccino di Palazzo Pretorio. Lo scolpì Pietro de Bonitate nel 1483.",
+      "en": "The marble gentleman is the Genius, Palermo's ancient lay protector. People call him “Palermu lu Grandi”, big Palermo, to tell him apart from the little one in the Palazzo Pretorio. Pietro de Bonitate carved him in 1483.",
+      "fr": "Ce monsieur de marbre est le Génie, ancien protecteur laïque de Palerme. On l’appelle « Palermu lu Grandi » pour le distinguer du plus petit, au Palazzo Pretorio. Pietro de Bonitate l’a sculpté en 1483.",
+      "pl": "Marmurowy jegomość to Geniusz, dawny świecki opiekun Palermo. Zwą go „Palermu lu Grandi”, Wielkie Palermo, by odróżnić od mniejszego z Palazzo Pretorio. Wyrzeźbił go Pietro de Bonitate w 1483 roku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Genio_del_Garraffo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "fontana-garraffello",
+    "name": "Fontana del Garraffello",
+    "lat": 38.11795,
+    "lng": 13.36497,
+    "radiusM": 30,
+    "text": {
+      "it": "Per molto tempo si è creduto che l’acqua di questa fontana del 1591 curasse diversi malanni: c’era chi arrivava dagli altri quartieri solo per riempire le brocche.",
+      "en": "For a long time people believed the water of this 1591 fountain could cure all sorts of ailments: some came from other neighbourhoods just to fill their jugs.",
+      "fr": "On a longtemps cru que l’eau de cette fontaine de 1591 soignait bien des maux : certains venaient d’autres quartiers juste pour remplir leurs cruches.",
+      "pl": "Długo wierzono, że woda z tej fontanny z 1591 roku leczy różne dolegliwości: niektórzy przychodzili z innych dzielnic tylko po to, by napełnić dzbany."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_del_Garraffello",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "colonna-immacolata",
+    "name": "Colonna dell’Immacolata",
+    "lat": 38.11872,
+    "lng": 13.3629,
+    "radiusM": 30,
+    "text": {
+      "it": "Alza gli occhi: l’altezza di questa colonna non è casuale. I padri domenicani la vollero così perché la statua della Vergine si vedesse dall’altare maggiore della chiesa di fronte.",
+      "en": "Look up: the height of this column is no accident. The Dominican friars wanted the statue of the Virgin to be visible from the high altar of the church opposite.",
+      "fr": "Lève les yeux : la hauteur de cette colonne ne doit rien au hasard. Les dominicains voulaient que la statue de la Vierge se voie depuis le maître-autel de l’église d’en face.",
+      "pl": "Spójrz w górę: wysokość tej kolumny nie jest przypadkowa. Dominikanie chcieli, by figurę Matki Boskiej było widać od ołtarza głównego kościoła naprzeciwko."
+    },
+    "source": "https://it.wikipedia.org/wiki/Colonna_dell'Immacolata_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "campana-sant-antonio",
+    "name": "Torre di Sant’Antonio Abate",
+    "lat": 38.11711,
+    "lng": 13.36364,
+    "radiusM": 30,
+    "text": {
+      "it": "Nella torre accanto alla chiesa c’è una campana chiamata «Pretoria»: il Senato cittadino la suonava per convocare il popolo. Oggi tace, ma è ancora lassù.",
+      "en": "In the tower beside the church hangs a bell called the “Pretoria”: the city Senate rang it to summon the people. It is silent now, but still up there.",
+      "fr": "Dans la tour près de l’église se trouve une cloche appelée « Pretoria » : le Sénat de la ville la sonnait pour convoquer le peuple. Elle se tait, mais elle est toujours là-haut.",
+      "pl": "W wieży obok kościoła wisi dzwon zwany „Pretoria”: miejski Senat bił w niego, by zwołać lud. Dziś milczy, ale wciąż tam wisi."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Sant'Antonio_Abate_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "santa-maria-la-nova",
+    "name": "Santa Maria la Nova",
+    "lat": 38.11906,
+    "lng": 13.365,
+    "radiusM": 30,
+    "text": {
+      "it": "In questa chiesa dal 1585 una confraternita raccoglieva offerte per riscattare i cristiani presi prigionieri dai Turchi. Li chiamavano «cattivi», dal latino captivi: prigionieri.",
+      "en": "From 1585 a confraternity in this church collected alms to ransom Christians held captive by the Turks. They were called “cattivi”, from the Latin captivi: captives, not villains.",
+      "fr": "Dans cette église, dès 1585, une confrérie collectait des aumônes pour racheter les chrétiens capturés par les Turcs. On les appelait « cattivi », du latin captivi : des captifs.",
+      "pl": "W tym kościele od 1585 roku bractwo zbierało datki na wykup chrześcijan porwanych przez Turków. Nazywano ich „cattivi”, od łacińskiego captivi – jeńcy, a nie źli ludzie."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_la_Nova_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "terra-delle-mosche",
+    "name": "Via Terra delle Mosche",
+    "lat": 38.11768,
+    "lng": 13.36555,
+    "radiusM": 30,
+    "text": {
+      "it": "Nome poco invitante, vero? Si racconta che venga dal viavai di gente tra notai e logge di mercanti, fitto come uno sciame. Altri, meno romantici, dicono che di mosche ce ne fossero davvero tante.",
+      "en": "Not the most inviting name, is it? Some say it comes from the crowds bustling between notaries and merchants’ lodges, thick as a swarm. The less romantic say there really were lots of flies.",
+      "fr": "Pas très engageant, ce nom ! On raconte qu’il vient du va-et-vient entre notaires et loges de marchands, serré comme un essaim. D’autres, moins poètes, disent qu’il y avait vraiment des mouches.",
+      "pl": "Nazwa mało zachęcająca? Podobno wzięła się z tłumu krążącego między notariuszami a lożami kupców, gęstego jak rój. Mniej romantyczni twierdzą, że much naprawdę było tu mnóstwo."
+    },
+    "source": "https://www.balarm.it/news/perche-a-palermo-c-e-via-terra-delle-mosche-dov-e-la-strada-dal-nome-quasi-maledetto-131465",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-chiavettieri",
+    "name": "Via dei Chiavettieri",
+    "lat": 38.118,
+    "lng": 13.36639,
+    "radiusM": 30,
+    "text": {
+      "it": "Qui lavoravano i fabbri che facevano chiavi: da loro il nome della via. Ancora prima si chiamava via de’ Zippunari, perché al posto delle chiavi ci si cucivano giacche e giubbe.",
+      "en": "Locksmiths made keys here, hence the street’s name. Earlier still it was called via de’ Zippunari, because what came out of the workshops then were not keys but jackets and doublets.",
+      "fr": "Ici travaillaient les forgerons qui fabriquaient des clés, d’où le nom de la rue. Plus tôt encore, c’était la via de’ Zippunari : on n’y faisait pas des clés mais des vestes et des pourpoints.",
+      "pl": "Pracowali tu rzemieślnicy wyrabiający klucze – stąd nazwa ulicy. Jeszcze wcześniej zwała się via de’ Zippunari, bo zamiast kluczy szyto tu kurtki i kaftany."
+    },
+    "source": "https://www.balarm.it/news/perche-a-palermo-c-e-via-terra-delle-mosche-dov-e-la-strada-dal-nome-quasi-maledetto-131465",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "catena-porto",
+    "name": "Santa Maria della Catena",
+    "lat": 38.11917,
+    "lng": 13.36944,
+    "radiusM": 35,
+    "placeId": "santa-maria-catena",
+    "text": {
+      "it": "Qui il nome si prende alla lettera: di fronte, l’antico porto si chiudeva con una lunga e massiccia catena. Un capo era fissato accanto alla chiesetta, l’altro dalle parti del Castello a Mare.",
+      "en": "Take the name literally: the old harbour out front was closed off with a long, heavy chain. One end was fastened beside the little church here, the other over by the Castello a Mare.",
+      "fr": "Ici, le nom est à prendre au mot : l’ancien port, juste devant, se fermait avec une longue et lourde chaîne. Un bout était fixé près de la petite église, l’autre du côté du Castello a Mare.",
+      "pl": "Tutaj nazwę trzeba rozumieć dosłownie: dawny port zamykano długim, ciężkim łańcuchem. Jeden koniec mocowano przy tutejszym kościółku, drugi w okolicy zamku Castello a Mare."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_della_Catena_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "fontana-doganella",
+    "name": "Fontana della Doganella",
+    "lat": 38.11853,
+    "lng": 13.36788,
+    "radiusM": 30,
+    "text": {
+      "it": "La fontanella sul fianco della chiesa fu disegnata da Antonello Gagini nel 1526. Il suo nome ricorda una porta della città che non c’è più, abbattuta per allungare il Cassaro fino al mare.",
+      "en": "The little fountain on the side of the church was designed by Antonello Gagini in 1526. Its name remembers a city gate that is gone, pulled down to stretch the Cassaro to the sea.",
+      "fr": "La petite fontaine sur le flanc de l’église a été dessinée par Antonello Gagini en 1526. Son nom rappelle une porte disparue, abattue pour prolonger le Cassaro jusqu’à la mer.",
+      "pl": "Fontannę z boku kościoła zaprojektował Antonello Gagini w 1526 roku. Jej nazwa przypomina o bramie miejskiej, którą zburzono, by przedłużyć ulicę Cassaro aż do morza."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_della_Doganella",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "cavallo-marino",
+    "name": "Fontana del Cavallo marino",
+    "lat": 38.11929,
+    "lng": 13.37078,
+    "radiusM": 30,
+    "text": {
+      "it": "Questo cavallino di mare ha traslocato: stava nel magnifico giardino di Palazzo Ajutamicristo, e nel 1864 il Comune lo portò qui, dove un terremoto aveva lasciato il posto di una chiesa.",
+      "en": "This sea horse has moved house: it used to live in the splendid garden of Palazzo Ajutamicristo. In 1864 the city brought it here, where an earthquake had left an empty spot once held by a church.",
+      "fr": "Ce cheval marin a déménagé : il ornait le magnifique jardin du palais Ajutamicristo. En 1864, la commune l’a installé ici, à la place d’une église détruite par un séisme.",
+      "pl": "Ten morski konik się przeprowadził: stał we wspaniałym ogrodzie pałacu Ajutamicristo, a w 1864 roku miasto ustawiło go tutaj, w miejscu kościoła zniszczonego przez trzęsienie ziemi."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_del_Cavallo_marino",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-felice-nome",
+    "name": "Porta Felice",
+    "lat": 38.11967,
+    "lng": 13.37125,
+    "radiusM": 40,
+    "placeId": "porta-felice",
+    "text": {
+      "it": "«Felice» non è un augurio: è il nome di una signora, Donna Felice Orsini, moglie del viceré Marcantonio Colonna. La porta fu voluta nel 1582, ma per finirla si arrivò al 1637.",
+      "en": "“Felice” is not a good-luck wish: it is a lady’s name, Donna Felice Orsini, wife of the viceroy Marcantonio Colonna. The gate was ordered in 1582 but only finished in 1637.",
+      "fr": "« Felice » n’est pas un vœu de bonheur : c’est le prénom de Donna Felice Orsini, épouse du vice-roi Marcantonio Colonna. La porte, voulue en 1582, ne fut achevée qu’en 1637.",
+      "pl": "„Felice” to nie życzenie szczęścia, lecz imię damy: Donny Felice Orsini, żony wicekróla Marcantonia Colonny. Bramę zamówiono w 1582 roku, a skończono dopiero w 1637."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Felice",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "vucciria-nome",
+    "name": "Vucciria",
+    "lat": 38.1174,
+    "lng": 13.36374,
+    "radiusM": 45,
+    "placeId": "vucciria",
+    "text": {
+      "it": "Il nome viene da «bucceria», parente del francese boucherie: macelleria. All’inizio qui si vendeva soprattutto carne, poi sui banchi sono arrivati pesce, frutta e verdura.",
+      "en": "The name comes from “bucceria”, a cousin of the French boucherie: butcher’s. At first this was mostly a meat market; fish, fruit and vegetables joined the stalls later.",
+      "fr": "Le nom vient de « bucceria », cousin du français boucherie. Au début on y vendait surtout de la viande ; le poisson, les fruits et les légumes sont arrivés ensuite.",
+      "pl": "Nazwa pochodzi od „bucceria”, krewnej francuskiego boucherie – rzeźni. Początkowo handlowano tu głównie mięsem, później na straganach pojawiły się ryby, owoce i warzywa."
+    },
+    "source": "https://it.wikipedia.org/wiki/Vucciria",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "obelisco-xiii-vittime",
+    "name": "Obelisco delle XIII Vittime",
+    "lat": 38.12236,
+    "lng": 13.36465,
+    "radiusM": 35,
+    "text": {
+      "it": "L’obelisco con la stella ricorda tredici patrioti fucilati senza processo il 14 aprile 1860, dopo la rivolta della Gancia. I loro nomi sono incisi sul basamento: vale la pena leggerli.",
+      "en": "The star-topped obelisk remembers thirteen patriots shot without trial on 14 April 1860, after the Gancia uprising. Their names are carved on the base: they are worth a read.",
+      "fr": "L’obélisque à l’étoile rappelle treize patriotes fusillés sans procès le 14 avril 1860, après la révolte de la Gancia. Leurs noms sont gravés sur le socle : prends le temps de les lire.",
+      "pl": "Obelisk z gwiazdą upamiętnia trzynastu patriotów rozstrzelanych bez sądu 14 kwietnia 1860 roku, po powstaniu z klasztoru Gancia. Ich nazwiska wyryto na cokole – warto je przeczytać."
+    },
+    "source": "https://it.wikipedia.org/wiki/Obelisco_delle_XIII_Vittime",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-pappagallo",
+    "name": "Via del Pappagallo",
+    "lat": 38.11643,
+    "lng": 13.36916,
+    "radiusM": 30,
+    "text": {
+      "it": "Si racconta che nel Settecento, da una finestra di Palazzo Rostagni, si affacciasse un pappagallo chiacchierone che tutti conoscevano. Così famoso da rubare il nome alla via, che prima era via Gambacorta.",
+      "en": "The story goes that in the 1700s a chatty parrot used to look out of a window of Palazzo Rostagni, and everybody knew him. He grew so famous he took over the street’s name, once via Gambacorta.",
+      "fr": "On raconte qu’au XVIIIe siècle un perroquet bavard, connu de tous, se montrait à une fenêtre du palais Rostagni. Si célèbre qu’il a volé son nom à la rue, jadis via Gambacorta.",
+      "pl": "Podobno w XVIII wieku z okna pałacu Rostagni wyglądała gadatliwa papuga, którą znali wszyscy. Stała się tak sławna, że odebrała ulicy nazwę – wcześniej była to via Gambacorta."
+    },
+    "source": "https://www.balarm.it/news/coi-nomi-delle-strade-di-palermo-ci-apri-uno-zoo-perche-la-via-pappagallo-si-chiama-cosi-142650",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "gran-guardia",
+    "name": "Palazzo della Gran Guardia",
+    "lat": 38.11821,
+    "lng": 13.36807,
+    "radiusM": 30,
+    "text": {
+      "it": "Oggi è un palazzo come tanti, ma qui c’era il Caffè Oreto, uno dei più popolari della città. Nella primavera del 1900 ci andava anche Oscar Wilde, in visita a Palermo.",
+      "en": "It looks like just another palazzo, but this was home to the Caffè Oreto, one of the city’s favourite cafés. In spring 1900 Oscar Wilde, visiting Palermo, was among its customers.",
+      "fr": "Un palais comme un autre ? Il abritait le Caffè Oreto, l’un des cafés les plus populaires de la ville. Au printemps 1900, Oscar Wilde, de passage à Palerme, y avait ses habitudes.",
+      "pl": "Niby zwykły pałac, a mieściła się tu Caffè Oreto, jedna z najpopularniejszych kawiarni w mieście. Wiosną 1900 roku bywał w niej Oscar Wilde, który zwiedzał Palermo."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_della_Gran_Guardia_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "hotel-de-france",
+    "name": "Hotel de France",
+    "lat": 38.11827,
+    "lng": 13.3699,
+    "radiusM": 25,
+    "text": {
+      "it": "Dietro questa facciata c’era l’albergo più elegante della città: ci dormirono Edmondo De Amicis e perfino Sigmund Freud. Chissà che sogni, affacciati su piazza Marina.",
+      "en": "Behind this façade was the city’s smartest hotel: Edmondo De Amicis slept here, and so did Sigmund Freud. Imagine the dreams he might have had overlooking Piazza Marina.",
+      "fr": "Derrière cette façade se trouvait l’hôtel le plus élégant de la ville : Edmondo De Amicis y a dormi, et même Sigmund Freud. Qui sait quels rêves, face à la place Marina…",
+      "pl": "Za tą fasadą działał najelegantszy hotel w mieście: nocował tu Edmondo De Amicis, a nawet Sigmund Freud. Ciekawe, co mu się śniło z widokiem na Piazza Marina."
+    },
+    "source": "https://it.wikipedia.org/wiki/Hotel_de_France",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "fontana-garraffo",
+    "name": "Fontana del Garraffo",
+    "lat": 38.11796,
+    "lng": 13.36745,
+    "radiusM": 25,
+    "text": {
+      "it": "Cerca i delfini e l’aquila che lotta con un mostro a più teste. La fontana, del 1698, non è nata qui: stava alla Vucciria e nel 1862 ha cambiato casa. Il nome, dall’arabo, vuol dire «ricca d’acqua».",
+      "en": "Look for the dolphins and the eagle fighting a many-headed monster. This 1698 fountain was not born here: it stood in the Vucciria and moved in 1862. Its name comes from the Arabic for “rich in water”.",
+      "fr": "Cherche les dauphins et l’aigle aux prises avec un monstre à plusieurs têtes. Cette fontaine de 1698 se trouvait à la Vucciria et a déménagé en 1862. Son nom, venu de l’arabe, veut dire « riche en eau ».",
+      "pl": "Poszukaj delfinów i orła walczącego z wielogłowym potworem. Fontanna z 1698 roku stała dawniej na Vuccirii i w 1862 się przeprowadziła. Jej arabska z pochodzenia nazwa znaczy „obfitująca w wodę”."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_del_Garraffo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "buca-della-salvezza",
+    "name": "Buca della salvezza",
+    "lat": 38.11644,
+    "lng": 13.37067,
+    "radiusM": 35,
+    "text": {
+      "it": "Sul fianco della Gancia, in via Alloro, cerca un buco nel muro. Nel 1860 due patrioti nascosti nel convento uscirono di lì: alcune donne inscenarono una lite per distrarre i soldati e fuggirono su un carro di paglia.",
+      "en": "On the side of the Gancia, in via Alloro, look for a hole in the wall. In 1860 two patriots hiding in the convent got out through it: local women staged a quarrel to distract the soldiers, and a hay cart did the rest.",
+      "fr": "Sur le flanc de la Gancia, via Alloro, cherche un trou dans le mur. En 1860, deux patriotes cachés au couvent sont sortis par là : des femmes feignirent une dispute pour distraire les soldats, puis une charrette de paille les emporta.",
+      "pl": "Z boku kościoła Gancia, od via Alloro, poszukaj dziury w murze. W 1860 roku uciekło nią dwóch patriotów ukrytych w klasztorze: kobiety udały kłótnię, by odciągnąć żołnierzy, a wóz ze słomą zrobił resztę."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_degli_Angeli_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "santa-maria-miracoli",
+    "name": "Santa Maria dei Miracoli",
+    "lat": 38.11675,
+    "lng": 13.36865,
+    "radiusM": 30,
+    "text": {
+      "it": "Si racconta che nel 1543 un mendicante malato si addormentò qui, sotto un’immagine della Madonna dipinta su un muro, e si svegliò guarito. La notizia fece il giro della città e nacque questa chiesa.",
+      "en": "Tradition says that in 1543 a sick beggar fell asleep here, beneath a picture of the Virgin painted on a wall, and woke up healed. The news raced round the city, and this church was built.",
+      "fr": "On raconte qu’en 1543 un mendiant malade s’endormit ici, sous une image de la Vierge peinte sur un mur, et se réveilla guéri. La nouvelle fit le tour de la ville : ainsi naquit cette église.",
+      "pl": "Podobno w 1543 roku chory żebrak zasnął tu pod namalowanym na murze wizerunkiem Matki Boskiej i obudził się zdrowy. Wieść obiegła miasto i tak powstał ten kościół."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Maria_dei_Miracoli_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "ficus-garibaldi",
+    "name": "Ficus di piazza Marina",
+    "lat": 38.11749,
+    "lng": 13.36975,
+    "radiusM": 40,
+    "placeId": "giardino-garibaldi",
+    "text": {
+      "it": "Il gigante con le radici che scendono dai rami è un ficus piantato nel 1864, quando il giardino era appena nato. Oggi è alto circa 30 metri: prova a trovare dove finisce il tronco.",
+      "en": "The giant with roots dripping from its branches is a fig tree planted in 1864, when the garden was brand new. It is about 30 metres tall now: try to work out where the trunk ends.",
+      "fr": "Le géant dont les racines tombent des branches est un ficus planté en 1864, quand le jardin venait de naître. Il mesure environ 30 mètres : essaie de trouver où finit le tronc.",
+      "pl": "Olbrzym z korzeniami zwisającymi z gałęzi to figowiec posadzony w 1864 roku, gdy ogród dopiero powstał. Dziś ma około 30 metrów: spróbuj odgadnąć, gdzie kończy się pień."
+    },
+    "source": "https://it.wikipedia.org/wiki/Ficus_di_Villa_Garibaldi",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-credenzieri",
+    "name": "Via dei Credenzieri",
+    "lat": 38.1157,
+    "lng": 13.36784,
+    "radiusM": 30,
+    "text": {
+      "it": "Niente mobilieri: qui non si vendevano credenze. Ci abitava chi andava a servizio nei palazzi, maggiordomi e cameriere che godevano della massima «credenza», cioè fiducia, dei loro signori.",
+      "en": "No furniture makers here, despite the “credenza” in the name. This is where servants of the great houses lived, butlers and maids who enjoyed their masters’ full “credenza”, that is, trust.",
+      "fr": "Pas de marchands de buffets, malgré la « credenza » du nom. Ici logeaient les gens de maison des palais, majordomes et femmes de chambre qui avaient toute la « credenza », la confiance, de leurs maîtres.",
+      "pl": "Żadnych stolarzy, choć „credenza” to po włosku kredens. Mieszkała tu służba z pałaców: kamerdynerzy i pokojówki, których panowie darzyli pełną „credenzą”, czyli zaufaniem."
+    },
+    "source": "https://www.balarm.it/news/magazine/via-delle-sedie-volanti-piazza-sette-fate-e-le-altre-i-misteriosi-nomi-delle-vie-di-palermo-20101",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-sambuca",
+    "name": "Palazzo Sambuca",
+    "lat": 38.11603,
+    "lng": 13.3694,
+    "radiusM": 30,
+    "text": {
+      "it": "Dentro questo palazzo settecentesco si nasconde una torre molto più vecchia: la Torre Maniace, costruita nel 1039 da Giorgio Maniace, un comandante bizantino.",
+      "en": "Hidden inside this eighteenth-century palazzo is a much older tower: the Torre Maniace, built in 1039 by George Maniakes, a Byzantine commander.",
+      "fr": "Ce palais du XVIIIe siècle cache une tour bien plus ancienne : la tour Maniace, construite en 1039 par Georges Maniakès, un général byzantin.",
+      "pl": "W tym osiemnastowiecznym pałacu ukrywa się dużo starsza wieża: Torre Maniace, wzniesiona w 1039 roku przez bizantyjskiego wodza Jerzego Maniakesa."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Sambuca",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-lanza-tomasi",
+    "name": "Palazzo Lanza Tomasi",
+    "lat": 38.11792,
+    "lng": 13.37181,
+    "radiusM": 30,
+    "text": {
+      "it": "Qui ha vissuto Giuseppe Tomasi di Lampedusa, l’autore del «Gattopardo». Persa la casa di famiglia sotto le bombe del 1943, comprò questa nel 1948 e ci restò fino alla morte, nel 1957.",
+      "en": "Giuseppe Tomasi di Lampedusa, author of “The Leopard”, lived here. After bombs destroyed the family home in 1943, he bought this place in 1948 and stayed until his death in 1957.",
+      "fr": "Ici a vécu Giuseppe Tomasi di Lampedusa, l’auteur du « Guépard ». Sa maison de famille détruite par les bombes en 1943, il acheta celle-ci en 1948 et y resta jusqu’à sa mort, en 1957.",
+      "pl": "Mieszkał tu Giuseppe Tomasi di Lampedusa, autor „Lamparta”. Gdy bomby w 1943 roku zniszczyły dom rodzinny, w 1948 kupił ten i został w nim aż do śmierci w 1957."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Lanza_Tomasi",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-butera-ospiti",
+    "name": "Palazzo Butera",
+    "lat": 38.11838,
+    "lng": 13.3715,
+    "radiusM": 30,
+    "placeId": "palazzo-butera",
+    "text": {
+      "it": "Da questo portone nel corso dei secoli sono passati ospiti di riguardo: lo scrittore Goethe, per esempio, e il kaiser Guglielmo II. Niente male come libro delle visite, no?",
+      "en": "Over the centuries some distinguished guests walked through this door: the writer Goethe, for one, and Kaiser Wilhelm II. Not a bad guest book, is it?",
+      "fr": "Au fil des siècles, des hôtes de marque ont franchi cette porte : l’écrivain Goethe, par exemple, et le kaiser Guillaume II. Pas mal, comme livre d’or, non ?",
+      "pl": "Przez te drzwi przechodzili w ciągu wieków znakomici goście, choćby pisarz Goethe i cesarz Wilhelm II. Niezła księga gości, prawda?"
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Butera",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "teatro-ditirammu",
+    "name": "Teatro Ditirammu",
+    "lat": 38.11711,
+    "lng": 13.3724,
+    "radiusM": 25,
+    "text": {
+      "it": "Un teatro in formato tascabile: il Ditirammu ha appena 52 posti a sedere. Aperto nel 1995, porta avanti le musiche e le storie popolari di una famiglia palermitana di artisti.",
+      "en": "A pocket-sized theatre: the Ditirammu has just 52 seats. Opened in 1995, it keeps alive the folk songs and stories of a Palermo family of performers.",
+      "fr": "Un théâtre de poche : le Ditirammu n’a que 52 places. Ouvert en 1995, il fait vivre les chants et les histoires populaires d’une famille d’artistes palermitains.",
+      "pl": "Teatr w wersji kieszonkowej: Ditirammu ma zaledwie 52 miejsca. Otwarty w 1995 roku, pielęgnuje ludowe pieśni i opowieści pewnej palermitańskiej rodziny artystów."
+    },
+    "source": "https://it.wikipedia.org/wiki/Teatro_Ditirammu",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-dei-greci",
+    "name": "Porta dei Greci",
+    "lat": 38.11616,
+    "lng": 13.37399,
+    "radiusM": 35,
+    "text": {
+      "it": "Questa porta ha avuto anche un nome esotico: porta d’Africa. Il viceré de Vega la fece rifare a metà Cinquecento per vantare la sua impresa di Mahdia, in Tunisia.",
+      "en": "This gate once had an exotic nickname: the Africa Gate. The viceroy de Vega had it rebuilt in the mid-1500s to show off his victory at Mahdia, in Tunisia.",
+      "fr": "Cette porte a eu un surnom exotique : la porte d’Afrique. Le vice-roi de Vega la fit reconstruire au milieu du XVIe siècle pour célébrer son exploit à Mahdia, en Tunisie.",
+      "pl": "Ta brama miała kiedyś egzotyczny przydomek: Brama Afryki. Wicekról de Vega kazał ją przebudować w połowie XVI wieku, by pochwalić się zdobyciem Mahdii w Tunezji."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_dei_Greci",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "santi-euno-giuliano",
+    "name": "Santi Euno e Giuliano",
+    "lat": 38.11486,
+    "lng": 13.37043,
+    "radiusM": 30,
+    "text": {
+      "it": "Questa chiesetta era dei portantini, quelli che portavano i signori in portantina. Con i trasporti moderni il mestiere sparì, e la chiesa andò in rovina, colpita anche dalle bombe: ha riaperto solo nel 2017.",
+      "en": "This little church belonged to the sedan-chair porters. As transport changed their trade died out, and the church fell into ruin, hit by wartime bombs too: it only reopened in 2017.",
+      "fr": "Cette petite église était celle des porteurs de chaises. Avec les nouveaux transports, le métier a disparu et l’église est tombée en ruine, touchée aussi par les bombes : elle n’a rouvert qu’en 2017.",
+      "pl": "Ten kościółek należał do tragarzy lektyk. Wraz z nowymi środkami transportu ich fach wymarł, a kościół popadł w ruinę, ucierpiał też od bomb: otworzył się ponownie dopiero w 2017 roku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_dei_Santi_Euno_e_Giuliano",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazza-magione",
+    "name": "Piazza Magione",
+    "lat": 38.11442,
+    "lng": 13.36934,
+    "radiusM": 45,
+    "text": {
+      "it": "In questo quartiere è nato e cresciuto il giudice Giovanni Falcone, ucciso dalla mafia nel 1992. Dove abitava la sua famiglia oggi c’è una lapide: se hai un minuto, vai a cercarla.",
+      "en": "Judge Giovanni Falcone, killed by the Mafia in 1992, was born and grew up in this neighbourhood. A plaque now marks where his family lived: if you have a minute, look for it.",
+      "fr": "Le juge Giovanni Falcone, tué par la mafia en 1992, est né et a grandi dans ce quartier. Une plaque marque aujourd’hui le lieu où vivait sa famille : prends un instant pour la chercher.",
+      "pl": "W tej dzielnicy urodził się i dorastał sędzia Giovanni Falcone, zamordowany przez mafię w 1992 roku. Tam, gdzie mieszkała jego rodzina, jest dziś tablica – poszukaj jej."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_Magione",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "croce-dei-vespri",
+    "name": "Piazza Croce dei Vespri",
+    "lat": 38.115,
+    "lng": 13.36583,
+    "radiusM": 30,
+    "text": {
+      "it": "La croce sulla colonna porta con sé una tradizione: qui sarebbero sepolti i soldati francesi caduti nella rivolta dei Vespri, nel 1282. Le prove storiche, però, non ci sono.",
+      "en": "The cross on its column carries a tradition: French soldiers killed in the Vespers uprising of 1282 are said to lie buried here. There is no solid historical proof, though.",
+      "fr": "La croix sur sa colonne porte une tradition : ici reposeraient les soldats français tombés lors des Vêpres siciliennes, en 1282. Aucune preuve historique ne le confirme.",
+      "pl": "Z krzyżem na kolumnie wiąże się tradycja: mają tu spoczywać francuscy żołnierze polegli podczas Nieszporów sycylijskich w 1282 roku. Historycznych dowodów jednak brak."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_Croce_dei_Vespri",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "targa-misure",
+    "name": "Palazzo Scavuzzo",
+    "lat": 38.11402,
+    "lng": 13.36676,
+    "radiusM": 30,
+    "text": {
+      "it": "Cerca la targa sulla facciata: è una di quelle messe in epoca borbonica per tradurre le vecchie misure siciliane nel sistema metrico. Una tabellina di conversione a cielo aperto.",
+      "en": "Look for the plaque on the façade: it is one of those put up in Bourbon times to translate old Sicilian units into the metric system. An open-air conversion table.",
+      "fr": "Cherche la plaque sur la façade : elle date des Bourbons et servait à traduire les anciennes mesures siciliennes dans le système métrique. Un tableau de conversion en plein air.",
+      "pl": "Poszukaj tablicy na fasadzie: to jedna z tych z czasów Burbonów, które przeliczały dawne sycylijskie miary na system metryczny. Ściąga z przelicznikami pod gołym niebem."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Scavuzzo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "genio-rivoluzione",
+    "name": "Genio di piazza Rivoluzione",
+    "lat": 38.11422,
+    "lng": 13.36668,
+    "radiusM": 35,
+    "text": {
+      "it": "Questa statua ha conosciuto l’esilio: nel 1852 il governo borbonico, temendola come simbolo di libertà, la chiuse in un magazzino. Nel 1860, arrivato Garibaldi, il popolo la riportò in piazza.",
+      "en": "This statue has been in exile: in 1852 the Bourbon government, wary of it as a symbol of freedom, locked it away in a storeroom. In 1860, once Garibaldi arrived, the people carried it back.",
+      "fr": "Cette statue a connu l’exil : en 1852, le pouvoir bourbon, qui la craignait comme symbole de liberté, l’enferma dans un entrepôt. En 1860, à l’arrivée de Garibaldi, le peuple la ramena.",
+      "pl": "Ten posąg był na wygnaniu: w 1852 roku władze burbońskie, bojąc się go jako symbolu wolności, zamknęły go w magazynie. W 1860, gdy przybył Garibaldi, lud przyniósł go z powrotem."
+    },
+    "source": "https://it.wikipedia.org/wiki/Genio_di_piazza_Rivoluzione",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "teatro-santa-cecilia",
+    "name": "Teatro Santa Cecilia",
+    "lat": 38.11422,
+    "lng": 13.36563,
+    "radiusM": 30,
+    "text": {
+      "it": "Questo teatro lo vollero i musicisti: nel 1692 la loro corporazione, con l’aiuto di nobili e viceré, mise su un teatro tutto per l’opera, inaugurato l’anno dopo. Il nome è della patrona della musica.",
+      "en": "Musicians built this one: in 1692 their guild, backed by the nobility and the viceroy, set up a theatre for opera, opened the following year. It is named after music’s patron saint.",
+      "fr": "Ce sont les musiciens qui l’ont voulu : en 1692, leur corporation, aidée par la noblesse et le vice-roi, fonda ce théâtre d’opéra, inauguré l’année suivante sous le nom de la patronne de la musique.",
+      "pl": "To dzieło muzyków: w 1692 roku ich cech, wsparty przez szlachtę i wicekróla, założył teatr operowy, otwarty rok później. Nosi imię patronki muzyki."
+    },
+    "source": "https://it.wikipedia.org/wiki/Teatro_Santa_Cecilia",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "san-carlo-divisi",
+    "name": "Via Divisi",
+    "lat": 38.11281,
+    "lng": 13.3644,
+    "radiusM": 35,
+    "text": {
+      "it": "Per tanti palermitani questa è ancora «la via dei biciclettai»: generazioni hanno comprato qui la prima bici. Il nome vero forse viene dall’arabo per chi lavorava il giunco, ma nessuno ci giura.",
+      "en": "Many locals still call this “the bicycle street”: generations bought their first bike here. The official name may come from the Arabic for rush weavers, though no one would swear to it.",
+      "fr": "Pour bien des Palermitains, c’est toujours « la rue des vélos » : des générations y ont acheté leur première bicyclette. Le nom viendrait de l’arabe pour les travailleurs du jonc, sans certitude.",
+      "pl": "Dla wielu mieszkańców to wciąż „ulica rowerowa”: pokolenia kupowały tu pierwszy rower. Oficjalna nazwa być może pochodzi od arabskiego określenia plecionkarzy z sitowia, ale pewności brak."
+    },
+    "source": "https://www.balarm.it/news/a-palermo-c-era-e-c-e-la-via-dei-biciclettai-il-suo-nome-e-un-altro-alzi-la-mano-chi-lo-sa-164718",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "croce-barocca",
+    "name": "Via Maqueda",
+    "lat": 38.11846,
+    "lng": 13.35967,
+    "radiusM": 35,
+    "text": {
+      "it": "Questa è la «Strada Nuova» aperta nel 1600 e intitolata al viceré che la volle, il duca di Maqueda. Incrocia il Cassaro ad angolo retto: vista dall’alto, la città si ritrova segnata da una grande croce.",
+      "en": "This is the “New Street”, opened in 1600 and named after the viceroy who wanted it, the Duke of Maqueda. It meets the Cassaro at right angles: from above, the city wears a great cross.",
+      "fr": "Voici la « rue Neuve », ouverte en 1600 et baptisée du nom du vice-roi qui la voulut, le duc de Maqueda. Elle coupe le Cassaro à angle droit : vue du ciel, la ville porte une grande croix.",
+      "pl": "To „Nowa Ulica”, otwarta w 1600 roku i nazwana od wicekróla, który ją wytyczył, księcia Maquedy. Przecina Cassaro pod kątem prostym: z góry widać, że miasto nosi wielki krzyż."
+    },
+    "source": "https://it.wikipedia.org/wiki/Via_Maqueda",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "cassaro-nome",
+    "name": "Cassaro",
+    "lat": 38.1138,
+    "lng": 13.357,
+    "radiusM": 35,
+    "text": {
+      "it": "Stai camminando sulla via più antica di Palermo, tracciata dai Fenici. Ufficialmente è corso Vittorio Emanuele, ma il nome «Cassaro» viene dall’arabo al-qasr, l’antico quartiere fortificato.",
+      "en": "You are walking on Palermo’s oldest street, laid out by the Phoenicians. Officially it is Corso Vittorio Emanuele, but the name “Cassaro” comes from the Arabic al-qasr, the old fortified quarter.",
+      "fr": "Tu marches sur la plus ancienne rue de Palerme, tracée par les Phéniciens. Officiellement corso Vittorio Emanuele, on la nomme aussi « Cassaro », de l’arabe al-qasr, l’ancien quartier fortifié.",
+      "pl": "Idziesz najstarszą ulicą Palermo, wytyczoną przez Fenicjan. Urzędowo to Corso Vittorio Emanuele, ale nazwa „Cassaro” pochodzi od arabskiego al-qasr – dawnej warownej dzielnicy."
+    },
+    "source": "https://it.wikipedia.org/wiki/Cassaro_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "carlo-v",
+    "name": "Statua di Carlo V",
+    "lat": 38.11497,
+    "lng": 13.36008,
+    "radiusM": 30,
+    "text": {
+      "it": "L’imperatore con la mano tesa sta giurando di rispettare i privilegi della città. I palermitani ci hanno letto altro: «per vivere a Palermo ci vuole un mucchio di soldi alto così».",
+      "en": "The emperor with his outstretched hand is swearing to respect the city’s privileges. Locals read it differently: “to live in Palermo you need a pile of money this high”.",
+      "fr": "L’empereur à la main tendue jure de respecter les privilèges de la ville. Les Palermitains y voient autre chose : « pour vivre à Palerme, il faut un tas d’argent haut comme ça ».",
+      "pl": "Cesarz z wyciągniętą ręką przysięga szanować przywileje miasta. Mieszkańcy widzą to inaczej: „żeby żyć w Palermo, trzeba mieć stos pieniędzy, o, taki wysoki”."
+    },
+    "source": "https://it.wikipedia.org/wiki/Statua_di_Carlo_V",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazza-bellini-mura",
+    "name": "Piazza Bellini",
+    "lat": 38.11502,
+    "lng": 13.36252,
+    "radiusM": 30,
+    "text": {
+      "it": "Tra cupole e teatro c’è un pezzo di città molto più vecchio: nello slargo verso via Maqueda si vedono resti delle mura puniche. Cercali, di solito li guardano in pochi.",
+      "en": "Among the domes and the theatre lies a far older piece of the city: in the little square towards via Maqueda you can see remains of the Punic walls. Few people notice them.",
+      "fr": "Entre les coupoles et le théâtre se cache un morceau de ville bien plus ancien : sur la placette côté via Maqueda, on voit des restes des remparts puniques. Peu de gens les remarquent.",
+      "pl": "Między kopułami a teatrem kryje się dużo starszy kawałek miasta: na placyku od strony via Maqueda widać resztki punickich murów. Mało kto je zauważa."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_Bellini_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "genio-pretorio",
+    "name": "Genio di Palazzo Pretorio",
+    "lat": 38.115,
+    "lng": 13.36222,
+    "radiusM": 30,
+    "placeId": "palazzo-delle-aquile",
+    "text": {
+      "it": "Sullo scalone del municipio c’è «Palermo il piccolo», un Genio dimenticato in cantina e ritrovato nel 1596. Il motto inciso è pungente: Palermo, conca d’oro, divora i suoi e nutre gli stranieri.",
+      "en": "On the town hall staircase is “little Palermo”, a Genius left forgotten in the cellar until 1596. His motto stings: Palermo, the golden shell, devours her own and feeds strangers.",
+      "fr": "Dans l’escalier de l’hôtel de ville se trouve « la petite Palerme », un Génie oublié à la cave et retrouvé en 1596. Sa devise pique : Palerme, conque d’or, dévore les siens et nourrit les étrangers.",
+      "pl": "Na schodach ratusza jest „małe Palermo” – Geniusz zapomniany w piwnicy i odnaleziony w 1596 roku. Jego dewiza kłuje: Palermo, złota muszla, pożera swoich, a karmi obcych."
+    },
+    "source": "https://it.wikipedia.org/wiki/Genio_di_Palazzo_Pretorio",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazza-vergogna",
+    "name": "Fontana Pretoria",
+    "lat": 38.11556,
+    "lng": 13.36194,
+    "radiusM": 35,
+    "placeId": "fontana-pretoria",
+    "text": {
+      "it": "I palermitani chiamarono questa «piazza della vergogna». Colpa delle statue senza vestiti, si dice, ma soprattutto di quanto era costata la fontana: cifre ritenute, appunto, vergognose.",
+      "en": "Locals dubbed this the “Square of Shame”. Blame the naked statues, people say, but above all the price of the fountain: sums considered, quite simply, shameful.",
+      "fr": "Les Palermitains l’ont surnommée « la place de la honte ». À cause des statues dénudées, dit-on, mais surtout du prix de la fontaine : des sommes jugées, justement, honteuses.",
+      "pl": "Mieszkańcy nazwali to miejsce „placem wstydu”. Podobno przez nagie posągi, lecz przede wszystkim przez cenę fontanny: kwoty uznano po prostu za wstydliwe."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_Pretoria",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "teatro-del-sole",
+    "name": "Quattro Canti",
+    "lat": 38.11568,
+    "lng": 13.36149,
+    "radiusM": 30,
+    "placeId": "quattro-canti",
+    "text": {
+      "it": "Gli antichi lo chiamavano anche «Teatro del Sole»: a qualunque ora del giorno, almeno una delle quattro facciate prende luce. Fai un giro su te stesso e scopri a chi tocca adesso.",
+      "en": "People once called it the “Theatre of the Sun”: at any time of day at least one of the four façades is in the light. Turn around and see whose turn it is now.",
+      "fr": "On l’appelait aussi le « Théâtre du Soleil » : à toute heure du jour, au moins une des quatre façades est éclairée. Fais un tour sur toi-même et vois à qui le tour.",
+      "pl": "Dawniej zwano to miejsce „Teatrem Słońca”: o każdej porze dnia przynajmniej jedna z czterech fasad stoi w świetle. Obróć się i sprawdź, czyja teraz kolej."
+    },
+    "source": "https://it.wikipedia.org/wiki/Quattro_Canti_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "oratorio-grazie-sinagoga",
+    "name": "Oratorio del Sabato",
+    "lat": 38.11406,
+    "lng": 13.36289,
+    "radiusM": 30,
+    "text": {
+      "it": "Qui intorno c’era il quartiere ebraico, svuotato dall’espulsione del 1492. Oltre cinque secoli dopo, l’arcivescovo ha affidato questo piccolo oratorio alla comunità ebraica, perché diventi sinagoga.",
+      "en": "This was once the Jewish quarter, emptied by the expulsion of 1492. More than five centuries later, the archbishop entrusted this small oratory to the Jewish community as a synagogue.",
+      "fr": "Ici s’étendait le quartier juif, vidé par l’expulsion de 1492. Plus de cinq siècles après, l’archevêque a confié ce petit oratoire à la communauté juive pour en faire une synagogue.",
+      "pl": "Była tu dzielnica żydowska, opustoszała po wygnaniu w 1492 roku. Ponad pięć wieków później arcybiskup przekazał to małe oratorium społeczności żydowskiej na synagogę."
+    },
+    "source": "https://it.wikipedia.org/wiki/Oratorio_di_Santa_Maria_delle_Grazie_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "oratorio-dame",
+    "name": "Oratorio delle Dame",
+    "lat": 38.11382,
+    "lng": 13.36146,
+    "radiusM": 30,
+    "text": {
+      "it": "Qui le nobildonne di Palermo si riunivano in una congregazione con uno scopo molto concreto: aiutare le partorienti povere dell’Albergheria. L’oratorio nacque tra il 1595 e il 1608.",
+      "en": "Here the noblewomen of Palermo formed a sisterhood with a very practical aim: helping poor women in childbirth in the Albergheria. The oratory was built between 1595 and 1608.",
+      "fr": "Ici, les dames nobles de Palerme formaient une congrégation au but très concret : aider les femmes pauvres de l’Albergheria au moment d’accoucher. L’oratoire date de 1595-1608.",
+      "pl": "Palermitańskie arystokratki utworzyły tu bractwo o bardzo praktycznym celu: pomagać ubogim rodzącym z dzielnicy Albergheria. Oratorium powstało w latach 1595–1608."
+    },
+    "source": "https://it.wikipedia.org/wiki/Oratorio_delle_Dame",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-ponticello",
+    "name": "Via del Ponticello",
+    "lat": 38.11388,
+    "lng": 13.3618,
+    "radiusM": 25,
+    "text": {
+      "it": "Un ponticello, sì, ma l’acqua dov’è? Qui scorreva il fiume Kemonia, e un piccolo ponte di pietra portava da una sponda all’altra. A fine Cinquecento il fiume fu coperto e deviato: è rimasto solo il nome.",
+      "en": "A little bridge, but where is the water? The river Kemonia once ran here, crossed by a small stone bridge. In the late 1500s it was covered and diverted: only the street name stayed.",
+      "fr": "Un petit pont, mais où est donc l’eau ? Ici coulait le Kemonia, qu’un pont de pierre enjambait. À la fin du XVIe siècle, la rivière fut couverte et détournée : seul le nom de la rue est resté.",
+      "pl": "Mostek, a gdzie woda? Płynęła tędy rzeka Kemonia, a przez nią wiódł mały kamienny mostek. Pod koniec XVI wieku rzekę zakryto i skierowano gdzie indziej – została tylko nazwa ulicy."
+    },
+    "source": "https://www.balarm.it/news/e-in-una-via-di-palermo-e-fa-miracoli-storia-di-una-madonna-e-del-ponte-che-non-c-e-148576",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-isnello",
+    "name": "Palazzo Isnello",
+    "lat": 38.11622,
+    "lng": 13.36503,
+    "radiusM": 30,
+    "text": {
+      "it": "Dietro questa facciata sul Cassaro abitò Michele Amari, lo storico che studiò la Sicilia araba. Il palazzo custodisce un gran soffitto dipinto: l’«Apoteosi di Palermo», del 1760.",
+      "en": "Behind this façade on the Cassaro lived Michele Amari, the historian who studied Arab Sicily. The palace holds a grand painted ceiling: the “Apotheosis of Palermo”, from 1760.",
+      "fr": "Derrière cette façade sur le Cassaro vécut Michele Amari, l’historien de la Sicile arabe. Le palais garde un grand plafond peint : l’« Apothéose de Palerme », de 1760.",
+      "pl": "Za tą fasadą przy Cassaro mieszkał Michele Amari, historyk badający arabską Sycylię. Pałac kryje wspaniały malowany sufit: „Apoteozę Palermo” z 1760 roku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Isnello",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "mosaici-villa-bonanno",
+    "name": "Villa Bonanno",
+    "lat": 38.11241,
+    "lng": 13.35524,
+    "radiusM": 45,
+    "placeId": "villa-bonanno",
+    "text": {
+      "it": "Sotto queste palme abitavano dei romani: nella piazza del giardino restano i pavimenti a mosaico delle loro case. Palermo, a volte, va guardata anche verso il basso.",
+      "en": "Romans once lived under these palm trees: the garden square still keeps the mosaic floors of their houses. Sometimes Palermo is worth looking at downwards.",
+      "fr": "Des Romains habitaient sous ces palmiers : la place du jardin conserve les mosaïques des sols de leurs maisons. À Palerme, il faut parfois regarder à ses pieds.",
+      "pl": "Pod tymi palmami mieszkali Rzymianie: na placu z ogrodem zachowały się mozaikowe posadzki ich domów. W Palermo czasem warto patrzeć pod nogi."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_della_Vittoria_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-nuova-fulmine",
+    "name": "Porta Nuova",
+    "lat": 38.11214,
+    "lng": 13.35278,
+    "radiusM": 40,
+    "placeId": "porta-nuova",
+    "text": {
+      "it": "Nel 1667 un fulmine fece saltare i depositi di polvere da sparo e della porta restò poco. Due anni dopo la ricostruirono aggiungendo il cappello a piramide di maioliche colorate con le aquile.",
+      "en": "In 1667 lightning set off the gunpowder stores and little was left of the gate. Two years later it was rebuilt, with the new pyramid “hat” of coloured tiles with eagles.",
+      "fr": "En 1667, la foudre fit exploser les réserves de poudre et il ne resta presque rien de la porte. Deux ans plus tard, on la rebâtit avec son chapeau pyramidal de majoliques à aigles.",
+      "pl": "W 1667 roku piorun wysadził składy prochu i z bramy zostało niewiele. Dwa lata później ją odbudowano, dodając piramidalny „kapelusz” z kolorowych kafli z orłami."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Nuova_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "teatro-marmoreo",
+    "name": "Teatro marmoreo",
+    "lat": 38.11135,
+    "lng": 13.35446,
+    "radiusM": 30,
+    "text": {
+      "it": "Questa piramide di statue del 1662 celebra Filippo IV di Spagna, detto il «Re Pianeta»: intorno a lui figure che rappresentano i suoi domini, dalla Sicilia al Portogallo, fino all’America.",
+      "en": "This 1662 pyramid of statues celebrates Philip IV of Spain, nicknamed the “Planet King”: around him are figures for his lands, from Sicily to Portugal and all the way to America.",
+      "fr": "Cette pyramide de statues de 1662 célèbre Philippe IV d’Espagne, dit le « Roi Planète » : autour de lui, des figures représentent ses terres, de la Sicile au Portugal et jusqu’à l’Amérique.",
+      "pl": "Ta piramida posągów z 1662 roku sławi Filipa IV Hiszpańskiego, zwanego „Królem Planetą”: wokół stoją postacie oznaczające jego ziemie, od Sycylii przez Portugalię po Amerykę."
+    },
+    "source": "https://it.wikipedia.org/wiki/Teatro_marmoreo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "meridiana-cattedrale",
+    "name": "Cattedrale",
+    "lat": 38.11444,
+    "lng": 13.35611,
+    "radiusM": 40,
+    "placeId": "cattedrale",
+    "text": {
+      "it": "Se entri, guarda il pavimento: una striscia d’ottone con i segni zodiacali è la meridiana dell’astronomo Piazzi, del 1801. Nelle belle giornate un raggio di sole, da un foro nella cupola, la raggiunge.",
+      "en": "If you step inside, look at the floor: the brass strip with zodiac signs is a meridian line laid by the astronomer Piazzi in 1801. On clear days a sunbeam from a hole in the dome finds it.",
+      "fr": "Si tu entres, regarde le sol : la bande de laiton et ses signes du zodiaque, c’est la méridienne de l’astronome Piazzi, de 1801. Par beau temps, un rayon venu d’un trou dans la coupole la touche.",
+      "pl": "Jeśli wejdziesz, spójrz na posadzkę: mosiężny pas ze znakami zodiaku to południk astronoma Piazziego z 1801 roku. W pogodne dni trafia w niego promień słońca z otworu w kopule."
+    },
+    "source": "https://it.wikipedia.org/wiki/Cattedrale_di_Palermo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "santa-cristina-vetere",
+    "name": "Santa Cristina la Vetere",
+    "lat": 38.11492,
+    "lng": 13.35529,
+    "radiusM": 25,
+    "text": {
+      "it": "Nascosta in un cortile c’è una chiesetta di tufo a forma di cubo, del 1174 circa. È dedicata a santa Cristina, patrona di Palermo prima che arrivasse Rosalia.",
+      "en": "Tucked away in a courtyard is a little cube-shaped church of tufa, from around 1174. It is dedicated to Saint Christina, Palermo’s patron before Rosalia came along.",
+      "fr": "Cachée dans une cour, une petite église de tuf en forme de cube, vers 1174. Elle est dédiée à sainte Christine, patronne de Palerme avant l’arrivée de Rosalie.",
+      "pl": "Na dziedzińcu chowa się mały kościół z tufu w kształcie sześcianu, z ok. 1174 roku. Poświęcono go świętej Krystynie, patronce Palermo, zanim nastała Rozalia."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_Santa_Cristina_la_Vetere",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "botola-beati-paoli",
+    "name": "San Matteo al Cassaro",
+    "lat": 38.11646,
+    "lng": 13.36257,
+    "radiusM": 30,
+    "placeId": "san-matteo",
+    "text": {
+      "it": "Dentro, nascosta da un inginocchiatoio, c’è una botola. La leggenda dice che porti ai sotterranei dei Beati Paoli, la setta di giustizieri segreti che i romanzi hanno reso famosa.",
+      "en": "Inside, hidden by a kneeler, there is a trapdoor. Legend has it that it leads to the underground haunts of the Beati Paoli, the secret avengers made famous by popular novels.",
+      "fr": "À l’intérieur, cachée par un prie-Dieu, il y a une trappe. La légende dit qu’elle mène aux souterrains des Beati Paoli, ces justiciers secrets rendus célèbres par les romans.",
+      "pl": "W środku, za klęcznikiem, ukryta jest klapa w podłodze. Legenda głosi, że prowadzi do podziemi Beati Paoli – tajnych mścicieli rozsławionych przez powieści."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_San_Matteo_al_Cassaro",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazzetta-sette-fate",
+    "name": "Piazzetta Sette Fate",
+    "lat": 38.1131,
+    "lng": 13.35949,
+    "radiusM": 30,
+    "text": {
+      "it": "Si racconta, e lo raccolse lo studioso Pitrè, che qui apparissero sette donne bellissime e magiche: premiavano o punivano i passanti secondo meriti e peccati. Tu come sei messo?",
+      "en": "The story, collected by the folklorist Pitrè, goes that seven beautiful, magical women used to appear here, rewarding or punishing passers-by according to their deeds. How is your record?",
+      "fr": "On raconte, et le folkloriste Pitrè l’a noté, que sept femmes magiques d’une grande beauté apparaissaient ici pour récompenser ou punir les passants selon leurs actes. Et toi, tu as la conscience tranquille ?",
+      "pl": "Opowiada się – zapisał to badacz folkloru Pitrè – że ukazywało się tu siedem pięknych, czarodziejskich kobiet, które nagradzały lub karały przechodniów wedle uczynków. A jak twoje sumienie?"
+    },
+    "source": "https://www.balarm.it/news/magazine/via-delle-sedie-volanti-piazza-sette-fate-e-le-altre-i-misteriosi-nomi-delle-vie-di-palermo-20101",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "san-francesco-saverio-granchio",
+    "name": "San Francesco Saverio",
+    "lat": 38.10941,
+    "lng": 13.35854,
+    "radiusM": 35,
+    "text": {
+      "it": "Sulla facciata, sotto il busto del santo, cerca un granchio con una croce. Secondo la leggenda Francesco Saverio perse il crocifisso in un fiume, e fu proprio un granchio a riportarglielo.",
+      "en": "On the façade, below the saint’s bust, look for a crab holding a cross. Legend says Francis Xavier lost his crucifix in a river, and it was a crab that brought it back to him.",
+      "fr": "Sur la façade, sous le buste du saint, cherche un crabe tenant une croix. Selon la légende, François Xavier perdit son crucifix dans une rivière, et un crabe le lui rapporta.",
+      "pl": "Na fasadzie, pod popiersiem świętego, poszukaj kraba z krzyżem. Według legendy Franciszek Ksawery zgubił krucyfiks w rzece, a przyniósł mu go z powrotem właśnie krab."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_di_San_Francesco_Saverio_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "torre-san-nicolo",
+    "name": "Torre di San Nicolò",
+    "lat": 38.11171,
+    "lng": 13.3598,
+    "radiusM": 35,
+    "text": {
+      "it": "Alza il naso: la torre nata per difendere le mura divenne un grande orologio pubblico. Verso il 1518 sacrificarono perfino una finestra per montarlo, ed era uno dei tre della città.",
+      "en": "Look up: this tower, built to defend the walls, turned into a public clock. Around 1518 they even gave up one of its windows to fit it, and it was one of only three in town.",
+      "fr": "Lève le nez : cette tour, née pour défendre les murs, est devenue horloge publique. Vers 1518, on sacrifia même une fenêtre pour l’installer : la ville n’en comptait que trois.",
+      "pl": "Zadrzyj głowę: ta wieża miała bronić murów, a została miejskim zegarem. Około 1518 roku poświęcono nawet jedno okno, by go zamontować – w mieście były wtedy tylko trzy."
+    },
+    "source": "https://it.wikipedia.org/wiki/Torre_di_San_Nicol%C3%B2",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-sant-agata",
+    "name": "Porta Sant’Agata",
+    "lat": 38.1095,
+    "lng": 13.3617,
+    "radiusM": 35,
+    "text": {
+      "it": "La tradizione dice che sant’Agata, in partenza per Catania, si fermò qui fuori ad allacciarsi un calzare e lasciò l’impronta del piede su un sasso. Lo ricorda la chiesa vicina, detta appunto «la Pedata».",
+      "en": "Tradition says Saint Agatha, on her way to Catania, stopped just outside to fasten her shoe and left her footprint on a stone. The church next door is nicknamed “la Pedata”, the footprint.",
+      "fr": "La tradition dit que sainte Agathe, partant pour Catane, s’arrêta ici pour rattacher sa chaussure et laissa l’empreinte de son pied sur une pierre. L’église voisine est d’ailleurs surnommée « la Pedata », l’empreinte.",
+      "pl": "Tradycja głosi, że święta Agata, idąc do Katanii, przystanęła tu, by zawiązać sandał, i zostawiła w kamieniu ślad stopy. Pobliski kościół zwie się zresztą „la Pedata”, czyli ślad stopy."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Sant'Agata",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-mazzara",
+    "name": "Porta Mazzara",
+    "lat": 38.10856,
+    "lng": 13.35561,
+    "radiusM": 35,
+    "text": {
+      "it": "Questa porta è stata murata viva per più di due secoli: nel Seicento finì inghiottita da un bastione. Nel 1885 il bastione fu demolito e lei ricomparve, con i suoi tre archi e gli stemmi.",
+      "en": "This gate spent over two centuries walled up: in the 1600s a bastion swallowed it whole. When the bastion was pulled down in 1885, out it came again, with its three arches and coats of arms.",
+      "fr": "Cette porte a passé plus de deux siècles emmurée : au XVIIe siècle, un bastion l’a engloutie. Quand on l’a démoli en 1885, elle est réapparue avec ses trois arches et ses blasons.",
+      "pl": "Ta brama ponad dwa wieki przesiedziała w zamurowaniu: w XVII wieku pochłonął ją bastion. Gdy w 1885 roku go rozebrano, wyłoniła się znowu, z trzema łukami i herbami."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Mazzara",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "ballaro-nome",
+    "name": "Ballarò",
+    "lat": 38.1124,
+    "lng": 13.36008,
+    "radiusM": 45,
+    "placeId": "ballaro",
+    "text": {
+      "it": "Da dove viene «Ballarò»? C’è chi dice da Bahlara, un villaggio presso Monreale da cui scendevano i mercanti arabi, e chi tira in ballo perfino un re indiano. La questione è aperta.",
+      "en": "Where does “Ballarò” come from? Some say Bahlara, a village near Monreale whose Arab traders came down to sell; others bring in an Indian king. The jury is still out.",
+      "fr": "D’où vient « Ballarò » ? Pour certains, de Bahlara, un village près de Monreale d’où venaient les marchands arabes ; d’autres invoquent même un roi indien. Le débat reste ouvert.",
+      "pl": "Skąd nazwa „Ballarò”? Jedni wskazują Bahlarę, wioskę koło Monreale, skąd schodzili arabscy kupcy, inni mieszają w to nawet indyjskiego króla. Sprawa pozostaje otwarta."
+    },
+    "source": "https://it.wikipedia.org/wiki/Ballar%C3%B2_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "sfida-sclafani",
+    "name": "Palazzo Sclafani",
+    "lat": 38.11246,
+    "lng": 13.35678,
+    "radiusM": 35,
+    "placeId": "palazzo-sclafani",
+    "text": {
+      "it": "Si racconta che questo palazzo sia nato per una sfida tra cognati: nel 1330 Matteo Sclafani volle misurarsi con Manfredi Chiaramonte, a colpi di pietre. E chi passa ci guadagna.",
+      "en": "They say this palace was born of a dare between brothers-in-law: in 1330 Matteo Sclafani set out to rival Manfredi Chiaramonte, stone by stone. Passers-by are still the winners.",
+      "fr": "On raconte que ce palais est né d’un défi entre beaux-frères : en 1330, Matteo Sclafani voulut rivaliser avec Manfredi Chiaramonte, pierre contre pierre. Les passants y gagnent.",
+      "pl": "Podobno pałac powstał z zakładu między szwagrami: w 1330 roku Matteo Sclafani postanowił rywalizować z Manfredim Chiaramonte – kto zbuduje piękniej. Zyskali na tym przechodnie."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Sclafani",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "sedie-volanti",
+    "name": "Via delle Sedie Volanti",
+    "lat": 38.11725,
+    "lng": 13.35644,
+    "radiusM": 30,
+    "text": {
+      "it": "Sedie che volano? C’è chi racconta di fantasmi o di una rissa a colpi di seggiole. Più semplice: qui si fabbricavano le portantine, sedie montate su stanghe che i servi portavano in spalla.",
+      "en": "Flying chairs? Some tell of ghosts, or a brawl with chairs hurled about. The truth is simpler: sedan chairs were made here, seats on poles that servants carried on their shoulders.",
+      "fr": "Des chaises volantes ? On parle de fantômes ou d’une bagarre à coups de sièges. C’est plus simple : on fabriquait ici des chaises à porteurs, que les valets soulevaient sur leurs épaules.",
+      "pl": "Latające krzesła? Jedni mówią o duchach, inni o bójce, w której fruwały stołki. Prawda jest prostsza: wyrabiano tu lektyki, które służący nosili na drągach na ramionach."
+    },
+    "source": "https://www.balarm.it/news/magazine/via-delle-sedie-volanti-piazza-sette-fate-e-le-altre-i-misteriosi-nomi-delle-vie-di-palermo-20101",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-candelai",
+    "name": "Via dei Candelai",
+    "lat": 38.1167,
+    "lng": 13.35908,
+    "radiusM": 30,
+    "text": {
+      "it": "Il nome è un’insegna d’altri tempi: in questa strada lavoravano gli artigiani della luce, i candelai. Lo stesso vale per le vie vicine, intitolate ai mestieri di chi vi teneva bottega.",
+      "en": "The name is an old shop sign: the candle makers worked in this street. Several streets nearby are likewise named after the trades that had their workshops there.",
+      "fr": "Ce nom est une enseigne d’autrefois : les fabricants de chandelles travaillaient dans cette rue. Plusieurs rues voisines portent de même le nom des métiers qui s’y exerçaient.",
+      "pl": "Ta nazwa to szyld sprzed wieków: przy tej ulicy pracowali świecarze. Wiele pobliskich uliczek nosi podobnie nazwy rzemiosł, które miały tu warsztaty."
+    },
+    "source": "https://www.balarm.it/news/magazine/via-delle-sedie-volanti-piazza-sette-fate-e-le-altre-i-misteriosi-nomi-delle-vie-di-palermo-20101",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-gioiamia",
+    "name": "Via Gioiamia",
+    "lat": 38.11595,
+    "lng": 13.35482,
+    "radiusM": 30,
+    "text": {
+      "it": "Che strada affettuosa: si racconta che ci passasse spesso una persona, forse una donna, che tutti salutavano con «gioia mia», il vezzeggiativo che i palermitani usano per chi hanno caro.",
+      "en": "What an affectionate street: the story goes that someone, probably a woman, often passed by and everyone greeted her as “gioia mia”, my joy, Palermo’s pet name for dear ones.",
+      "fr": "Quelle rue tendre : on raconte qu’une personne, sans doute une femme, y passait souvent et que tous la saluaient d’un « gioia mia », ma joie, le petit mot doux des Palermitains.",
+      "pl": "Co za czuła ulica: podobno często przechodził tędy ktoś, pewnie kobieta, kogo wszyscy witali słowami „gioia mia” – moja radości, jak w Palermo mówi się do bliskich."
+    },
+    "source": "https://www.balarm.it/news/magazine/via-delle-sedie-volanti-piazza-sette-fate-e-le-altre-i-misteriosi-nomi-delle-vie-di-palermo-20101",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "catacombe-ossuna",
+    "name": "Catacombe di Porta d’Ossuna",
+    "lat": 38.1161,
+    "lng": 13.3509,
+    "radiusM": 35,
+    "text": {
+      "it": "Su corso Alberto Amedeo si apre l’ingresso di un cimitero sotterraneo dei primi cristiani, del IV o V secolo. Durante la seconda guerra mondiale quelle gallerie tornarono utili: la gente vi si riparava dalle bombe.",
+      "en": "On corso Alberto Amedeo is the way into an early Christian underground cemetery from the 4th or 5th century. In the Second World War its galleries came in handy again, as a bomb shelter.",
+      "fr": "Sur le corso Alberto Amedeo s’ouvre l’entrée d’un cimetière souterrain paléochrétien du IVe ou Ve siècle. Pendant la Seconde Guerre mondiale, ses galeries ont repris du service comme abri antiaérien.",
+      "pl": "Przy corso Alberto Amedeo jest wejście na podziemny cmentarz pierwszych chrześcijan z IV–V wieku. Podczas II wojny światowej jego korytarze znów się przydały – jako schron przed bombami."
+    },
+    "source": "https://it.wikipedia.org/wiki/Catacombe_di_Porta_d'Ossuna",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-carini",
+    "name": "Porta Carini",
+    "lat": 38.11923,
+    "lng": 13.35374,
+    "radiusM": 35,
+    "text": {
+      "it": "L’ingresso del Capo ha fatto un passo avanti, letteralmente: nel 1782 la porta, documentata già nel 1310, fu smontata e ricostruita un po’ più a nord, stavolta senza arco.",
+      "en": "The entrance to the Capo market has literally moved: in 1782 the gate, on record since 1310, was taken down and rebuilt a little further north, this time without an arch.",
+      "fr": "L’entrée du Capo a fait un pas en avant, au sens propre : en 1782, la porte, attestée dès 1310, fut démontée et reconstruite un peu plus au nord, cette fois sans arc.",
+      "pl": "Wejście na targ Capo dosłownie zrobiło krok: w 1782 roku bramę, znaną już w 1310, rozebrano i postawiono nieco dalej na północ, tym razem bez łuku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Carini",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "capo-beati-paoli",
+    "name": "Mercato del Capo",
+    "lat": 38.11818,
+    "lng": 13.3545,
+    "radiusM": 40,
+    "placeId": "capo",
+    "text": {
+      "it": "Sotto i banchi del mercato, dice la tradizione, i Beati Paoli tenevano il loro tribunale segreto: misteriosi giustizieri che lo scrittore Luigi Natoli ha reso leggendari.",
+      "en": "Under the market stalls, tradition says, the Beati Paoli held their secret court: mysterious avengers made legendary by the novelist Luigi Natoli.",
+      "fr": "Sous les étals du marché, dit la tradition, les Beati Paoli tenaient leur tribunal secret : de mystérieux justiciers que le romancier Luigi Natoli a rendus légendaires.",
+      "pl": "Pod straganami, jak głosi tradycja, obradował tajny trybunał Beati Paoli – tajemniczych mścicieli, których rozsławił pisarz Luigi Natoli."
+    },
+    "source": "https://it.wikipedia.org/wiki/Il_Capo_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "via-sant-agostino",
+    "name": "Via Sant’Agostino",
+    "lat": 38.11808,
+    "lng": 13.35853,
+    "radiusM": 30,
+    "text": {
+      "it": "Questa era la «Strada Grande del Capo», piena di botteghe allora come oggi. Ogni 22 maggio, per santa Rita, si benedicono le rose: una festa che va avanti dal 1922.",
+      "en": "This used to be the “High Street of the Capo”, as full of shops then as now. Every 22 May, for Saint Rita, roses are blessed here, a custom going since 1922.",
+      "fr": "C’était la « grand-rue du Capo », aussi commerçante qu’aujourd’hui. Chaque 22 mai, pour sainte Rita, on y bénit les roses : une fête qui dure depuis 1922.",
+      "pl": "To dawna „Główna Ulica Capo”, pełna sklepów wtedy i dziś. Co roku 22 maja, w dzień świętej Rity, święci się tu róże – zwyczaj żywy od 1922 roku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Via_Sant'Agostino_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "edicola-santa-rosalia",
+    "name": "Piazza del Monte di Pietà",
+    "lat": 38.11689,
+    "lng": 13.3571,
+    "radiusM": 35,
+    "text": {
+      "it": "Cerca sulla facciata dell’oratorio di Santo Stefano un’edicola con santa Rosalia: è del 1624, l’anno della peste, ed è indicata come la più antica dedicata alla patrona.",
+      "en": "Look on the front of the Santo Stefano oratory for a little shrine to Saint Rosalia: it dates from 1624, the plague year, and is said to be the oldest one to Palermo’s patron.",
+      "fr": "Sur la façade de l’oratoire Santo Stefano, cherche une niche à sainte Rosalie : elle date de 1624, l’année de la peste, et passe pour la plus ancienne dédiée à la patronne.",
+      "pl": "Na fasadzie oratorium Santo Stefano poszukaj kapliczki świętej Rozalii: pochodzi z 1624 roku, roku zarazy, i uchodzi za najstarszą poświęconą patronce miasta."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_del_Monte_di_Piet%C3%A0",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "porta-maqueda",
+    "name": "Porta Maqueda",
+    "lat": 38.11936,
+    "lng": 13.35963,
+    "radiusM": 30,
+    "text": {
+      "it": "Qui c’era una porta che non vedrai più. Nel 1624 vi passarono le reliquie di santa Rosalia appena ritrovate sul Monte Pellegrino; nel 1877 fu abbattuta per far posto al Teatro Massimo.",
+      "en": "There was a gate here that you will not see. In 1624 the newly found relics of Saint Rosalia entered through it; in 1877 it was pulled down to make room for the Teatro Massimo.",
+      "fr": "Ici se dressait une porte disparue. En 1624, les reliques de sainte Rosalie, tout juste retrouvées sur le Monte Pellegrino, y passèrent ; en 1877, on l’abattit pour le Teatro Massimo.",
+      "pl": "Stała tu brama, której już nie zobaczysz. W 1624 roku przeszły przez nią świeżo odnalezione relikwie świętej Rozalii, a w 1877 rozebrano ją, by zrobić miejsce dla Teatro Massimo."
+    },
+    "source": "https://it.wikipedia.org/wiki/Porta_Maqueda",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-pietratagliata",
+    "name": "Palazzo Alliata di Pietratagliata",
+    "lat": 38.11839,
+    "lng": 13.36217,
+    "radiusM": 25,
+    "text": {
+      "it": "In via Bandiera spunta una torre del Quattrocento. Nel Novecento i proprietari tolsero i balconi barocchi per farla tornare medievale: un raro caso di palazzo che ha voluto ringiovanire invecchiando.",
+      "en": "A fifteenth-century tower peeps out in via Bandiera. In the 1900s the owners removed the Baroque balconies to make it medieval again: a palace that got younger by looking older.",
+      "fr": "Via Bandiera, une tour du XVe siècle se dresse. Au XXe siècle, on a ôté les balcons baroques pour lui rendre son air médiéval : un palais qui a rajeuni en se vieillissant.",
+      "pl": "Przy via Bandiera wyrasta wieża z XV wieku. W XX wieku właściciele zdjęli barokowe balkony, by znów wyglądała średniowiecznie – pałac, który odmłodniał, postarzając się."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Alliata_di_Pietratagliata",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazza-olivella",
+    "name": "Piazza Olivella",
+    "lat": 38.12064,
+    "lng": 13.36022,
+    "radiusM": 25,
+    "text": {
+      "it": "Niente ulivi all’origine del nome: si racconta che venga dal latino «olim villa», «un tempo una casa». La casa sarebbe quella della famiglia di santa Rosalia, anche se prove certe non ce ne sono.",
+      "en": "No olive trees behind the name: it is said to come from the Latin “olim villa”, “once a house”. The house would be that of Saint Rosalia’s family, though there is no firm proof.",
+      "fr": "Pas d’oliviers derrière ce nom : il viendrait du latin « olim villa », « jadis une maison ». Celle de la famille de sainte Rosalie, dit-on, sans preuve certaine.",
+      "pl": "Żadnych oliwek: nazwa ma pochodzić od łacińskiego „olim villa”, „niegdyś dom”. Miał to być dom rodziny świętej Rozalii, choć pewnych dowodów brak."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_Olivella",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "pozzo-santuzza",
+    "name": "Oratorio di Santa Caterina",
+    "lat": 38.12026,
+    "lng": 13.36076,
+    "radiusM": 25,
+    "text": {
+      "it": "In via Monteleone, nel cortile di questo oratorio, c’è un pozzo. La tradizione dice che fosse quello di casa di santa Rosalia bambina: per i palermitani, affettuosamente, la «Santuzza».",
+      "en": "In the courtyard of this oratory on via Monteleone there is a well. Tradition says it belonged to the childhood home of Saint Rosalia, whom locals fondly call the “Santuzza”.",
+      "fr": "Dans la cour de cet oratoire, via Monteleone, il y a un puits. La tradition en fait celui de la maison d’enfance de sainte Rosalie, que les Palermitains appellent tendrement la « Santuzza ».",
+      "pl": "Na dziedzińcu tego oratorium przy via Monteleone stoi studnia. Tradycja mówi, że należała do domu, w którym dorastała święta Rozalia, czule zwana „Santuzzą”."
+    },
+    "source": "https://it.wikipedia.org/wiki/Oratorio_di_Santa_Caterina_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palazzo-branciforte",
+    "name": "Palazzo Branciforte",
+    "lat": 38.12118,
+    "lng": 13.3624,
+    "radiusM": 30,
+    "text": {
+      "it": "Questo palazzo di principi ospitò il Monte di Santa Rosalia, un monte dei pegni: qui i palermitani lasciavano le loro cose in cambio di un prestito, su scaffali di legno alti fino al soffitto.",
+      "en": "Before becoming a cultural centre, this princely palace housed the Monte di Santa Rosalia, a pawn bank: locals left their belongings here for a loan, on wooden shelves reaching the ceiling.",
+      "fr": "Avant d’être un lieu culturel, ce palais princier abrita le Mont Sainte-Rosalie, un mont-de-piété : les Palermitains y laissaient leurs biens contre un prêt, sur des étagères de bois jusqu’au plafond.",
+      "pl": "Zanim stał się ośrodkiem kultury, w tym książęcym pałacu działał Monte di Santa Rosalia – lombard, w którym mieszkańcy zostawiali swoje rzeczy pod zastaw, na drewnianych regałach po sam sufit."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_Branciforte",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "poste-colonne",
+    "name": "Palazzo delle Poste",
+    "lat": 38.12026,
+    "lng": 13.36141,
+    "radiusM": 35,
+    "text": {
+      "it": "Conta le colonne: sono dieci, alte 17 metri. Il palazzo è del 1934, e dentro nasconde arredi futuristi disegnati fin nei dettagli, fra i pochi di quell’epoca rimasti integri.",
+      "en": "Count the columns: ten of them, 17 metres high. The building dates from 1934, and inside hides Futurist interiors designed down to the last detail, among the few to survive intact.",
+      "fr": "Compte les colonnes : il y en a dix, hautes de 17 mètres. Le bâtiment de 1934 cache des intérieurs futuristes dessinés jusqu’au moindre détail, parmi les rares restés intacts.",
+      "pl": "Policz kolumny: jest ich dziesięć, po 17 metrów. Gmach z 1934 roku kryje futurystyczne wnętrza zaprojektowane w najdrobniejszych szczegółach – jedne z nielicznych zachowanych."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_delle_Poste_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "teatro-biondo-caffe",
+    "name": "Teatro Biondo",
+    "lat": 38.1175,
+    "lng": 13.3627,
+    "radiusM": 25,
+    "text": {
+      "it": "Per costruire questo teatro c’era una condizione curiosa: nel 1899 il Comune obbligò i fratelli Biondo ad aprire al pianterreno un grandioso caffè, per dare più decoro alle strade sul retro.",
+      "en": "Building this theatre came with an odd condition: in 1899 the city required the Biondo brothers to open a grand café on the ground floor, to smarten up the streets behind it.",
+      "fr": "Pour bâtir ce théâtre, une condition curieuse : en 1899, la commune obligea les frères Biondo à ouvrir un grand café au rez-de-chaussée, pour donner plus d’allure aux rues de derrière.",
+      "pl": "Budowie tego teatru towarzyszył osobliwy warunek: w 1899 roku miasto nakazało braciom Biondo otworzyć na parterze wspaniałą kawiarnię, by dodać szyku ulicom na tyłach."
+    },
+    "source": "https://it.wikipedia.org/wiki/Teatro_Biondo",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "quattro-canti-campagna",
+    "name": "Quattro Canti di Campagna",
+    "lat": 38.12262,
+    "lng": 13.35684,
+    "radiusM": 35,
+    "text": {
+      "it": "Anche questo incrocio ha i suoi Quattro Canti, detti «di campagna» per distinguerli da quelli famosi del centro antico, più maestosi. La strada che li forma, via Mariano Stabile, fu aperta a fine Settecento.",
+      "en": "This crossroads has its own Quattro Canti, called the “country” ones to tell them from the grander, famous ones in the old town. Via Mariano Stabile, which forms them, was opened in the late 1700s.",
+      "fr": "Ce carrefour a lui aussi ses Quattro Canti, dits « de campagne » pour les distinguer de ceux, célèbres et plus majestueux, du vieux centre. La via Mariano Stabile fut percée à la fin du XVIIIe siècle.",
+      "pl": "To skrzyżowanie też ma swoje Quattro Canti, zwane „wiejskimi”, w odróżnieniu od słynnych i okazalszych ze starówki. Via Mariano Stabile, która je tworzy, wytyczono pod koniec XVIII wieku."
+    },
+    "source": "https://it.wikipedia.org/wiki/Via_Mariano_Stabile",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "palchetto-musica",
+    "name": "Palchetto della musica",
+    "lat": 38.12431,
+    "lng": 13.35463,
+    "radiusM": 35,
+    "text": {
+      "it": "Su questo tempietto di marmo suonavano le bande di quartiere, gratis per tutti. E qui una ragazzina di tredici anni cantò per la prima volta in pubblico: era Giuni Russo, a cui oggi è dedicato.",
+      "en": "Neighbourhood bands played free concerts on this little marble temple. It is also where a thirteen-year-old girl first sang in public: Giuni Russo, to whom it is now dedicated.",
+      "fr": "Les fanfares de quartier jouaient gratuitement sur ce petit temple de marbre. C’est aussi là qu’une fillette de treize ans chanta pour la première fois en public : Giuni Russo, qui lui donne son nom.",
+      "pl": "Na tej marmurowej świątyńce grały za darmo dzielnicowe orkiestry. Tu też trzynastoletnia dziewczynka po raz pierwszy zaśpiewała publicznie: Giuni Russo, której dziś jest poświęcona."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palchetto_della_musica_(Piazza_Castelnuovo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "villa-deliella",
+    "name": "Villa Deliella",
+    "lat": 38.13068,
+    "lng": 13.35331,
+    "radiusM": 40,
+    "text": {
+      "it": "Qui c’era una villa liberty di Ernesto Basile. Nel 1959 fu demolita in gran fretta, nel pieno del «sacco di Palermo», quando il cemento prese il posto di tante dimore di via Libertà.",
+      "en": "A Liberty-style villa by Ernesto Basile stood here. In 1959 it was hurriedly demolished during the “sack of Palermo”, when concrete replaced many of the homes along via Libertà.",
+      "fr": "Ici s’élevait une villa Art nouveau d’Ernesto Basile. En 1959, on la démolit à la hâte, en plein « sac de Palerme », quand le béton remplaça tant de demeures de la via Libertà.",
+      "pl": "Stała tu secesyjna willa Ernesta Basilego. W 1959 roku pośpiesznie ją zburzono, w czasie „grabieży Palermo”, gdy beton wypierał wiele rezydencji przy via Libertà."
+    },
+    "source": "https://it.wikipedia.org/wiki/Villa_Deliella",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "fontana-ninfa",
+    "name": "Fontana della Ninfa",
+    "lat": 38.13422,
+    "lng": 13.34998,
+    "radiusM": 30,
+    "text": {
+      "it": "Puttini e sirene reggono tre conche, una sull’altra. La fontana è del 1635 e viene da lontano: stava dalle parti di via Lincoln, e verso il 1875 la trasferirono qui, nella città nuova.",
+      "en": "Cherubs and mermaids hold up three basins, one above the other. The fountain dates from 1635 and used to be near via Lincoln; around 1875 it was moved here, to the new town.",
+      "fr": "Des angelots et des sirènes portent trois vasques superposées. La fontaine, de 1635, se trouvait du côté de la via Lincoln ; vers 1875, on l’a déplacée ici, dans la ville neuve.",
+      "pl": "Putta i syreny dźwigają trzy misy, jedną nad drugą. Fontanna z 1635 roku stała w okolicy via Lincoln, a około 1875 przeniesiono ją tutaj, do nowej części miasta."
+    },
+    "source": "https://it.wikipedia.org/wiki/Fontana_della_Ninfa",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "kanaris",
+    "name": "Kanaris a Scio",
+    "lat": 38.13226,
+    "lng": 13.35208,
+    "radiusM": 35,
+    "text": {
+      "it": "Nel padiglione moresco ci sono due marinai greci su una nave incendiaria, nella guerra d’indipendenza del 1822. Lo scultore palermitano Civiletti vinse con loro una medaglia d’oro a Parigi.",
+      "en": "In the Moorish pavilion are two Greek sailors on a fire ship during the 1822 war of independence. The Palermo sculptor Civiletti won a gold medal in Paris with them.",
+      "fr": "Dans le pavillon mauresque, deux marins grecs sur un brûlot, pendant la guerre d’indépendance de 1822. Avec eux, le sculpteur palermitain Civiletti remporta une médaille d’or à Paris.",
+      "pl": "W mauretańskim pawilonie stoją dwaj greccy marynarze na branderze z czasów wojny o niepodległość 1822 roku. Palermitański rzeźbiarz Civiletti zdobył za nich złoty medal w Paryżu."
+    },
+    "source": "https://it.wikipedia.org/wiki/Kanaris_a_Scio",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "ficus-magnolie",
+    "name": "Ficus di viale delle Magnolie",
+    "lat": 38.14084,
+    "lng": 13.34054,
+    "radiusM": 45,
+    "text": {
+      "it": "La galleria di rami sopra la strada viene da un giardino dei Florio. Negli anni del cemento si salvò grazie a un emendamento in Consiglio comunale, del gruppo guidato da Pio La Torre.",
+      "en": "The tunnel of branches over the street comes from a garden of the Florio family. In the building-boom years it was saved by a council amendment from the group led by Pio La Torre.",
+      "fr": "La voûte de branches au-dessus de la rue vient d’un jardin des Florio. Pendant la fièvre du béton, un amendement du groupe mené par Pio La Torre au conseil municipal la sauva.",
+      "pl": "Tunel z gałęzi nad ulicą pochodzi z ogrodu rodziny Florio. W czasach betonowej gorączki ocaliła go poprawka w radzie miasta zgłoszona przez grupę Pia La Torre."
+    },
+    "source": "https://it.wikipedia.org/wiki/Ficus_di_Viale_delle_Magnolie",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "albero-falcone",
+    "name": "Albero Falcone",
+    "lat": 38.13279,
+    "lng": 13.34571,
+    "radiusM": 35,
+    "text": {
+      "it": "I biglietti e i disegni su questo ficus sono per il giudice Giovanni Falcone, che abitava qui davanti e fu ucciso dalla mafia nel 1992. L’albero è diventato il diario della città.",
+      "en": "The notes and drawings on this fig tree are for Judge Giovanni Falcone, who lived across the way and was killed by the Mafia in 1992. The tree has become the city’s diary.",
+      "fr": "Les mots et les dessins sur ce ficus sont pour le juge Giovanni Falcone, qui habitait en face et fut tué par la mafia en 1992. L’arbre est devenu le carnet de la ville.",
+      "pl": "Kartki i rysunki na tym figowcu są dla sędziego Giovanniego Falcone, który mieszkał naprzeciwko i zginął z rąk mafii w 1992 roku. Drzewo stało się pamiętnikiem miasta."
+    },
+    "source": "https://it.wikipedia.org/wiki/Albero_di_Falcone",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "villino-favaloro",
+    "name": "Villino Favaloro",
+    "lat": 38.1235,
+    "lng": 13.34867,
+    "radiusM": 30,
+    "text": {
+      "it": "Guarda la torretta ottagonale con i mosaici: la aggiunse Ernesto Basile completando l’opera del padre. Questa casa è considerata il primo passo del Liberty a Palermo.",
+      "en": "Look at the octagonal turret with mosaics: Ernesto Basile added it when he finished his father’s work. The house is regarded as Palermo’s first step into Art Nouveau.",
+      "fr": "Regarde la tourelle octogonale à mosaïques : Ernesto Basile l’ajouta en achevant l’œuvre de son père. Cette maison passe pour le premier pas de l’Art nouveau à Palerme.",
+      "pl": "Spójrz na ośmiokątną wieżyczkę z mozaikami: dodał ją Ernesto Basile, kończąc dzieło ojca. Ten dom uchodzi za pierwszy krok secesji w Palermo."
+    },
+    "source": "https://it.wikipedia.org/wiki/Villino_Favaloro",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "piazza-memoria",
+    "name": "Piazza della Memoria",
+    "lat": 38.11803,
+    "lng": 13.35219,
+    "radiusM": 40,
+    "text": {
+      "it": "Le undici colonne dietro il Palazzo di Giustizia sono una per ciascuno dei magistrati uccisi dalla mafia a cui la piazza è dedicata. I loro nomi e le date corrono sui gradini.",
+      "en": "The eleven columns behind the law courts stand for the magistrates killed by the Mafia that this square honours. Their names and dates run along the steps.",
+      "fr": "Les onze colonnes derrière le palais de justice honorent chacune un magistrat tué par la mafia. Leurs noms et les dates courent sur les gradins.",
+      "pl": "Jedenaście kolumn za gmachem sądu upamiętnia sędziów i prokuratorów zabitych przez mafię, którym poświęcono plac. Ich nazwiska i daty biegną wzdłuż stopni."
+    },
+    "source": "https://it.wikipedia.org/wiki/Piazza_della_Memoria",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "chiesa-anglicana",
+    "name": "Chiesa anglicana della Santa Croce",
+    "lat": 38.12372,
+    "lng": 13.35994,
+    "radiusM": 30,
+    "text": {
+      "it": "Un angolo d’Inghilterra in via Roma: la chiesa fu pagata da due imprenditori inglesi trapiantati a Palermo, Whitaker e Ingham, e aperta nel 1875. L’organo arrivò direttamente da Londra.",
+      "en": "A corner of England in via Roma: two English businessmen settled in Palermo, Whitaker and Ingham, were behind this church, opened in 1875. The organ was shipped straight from London.",
+      "fr": "Un coin d’Angleterre via Roma : deux entrepreneurs anglais installés à Palerme, Whitaker et Ingham, sont à l’origine de cette église ouverte en 1875. L’orgue vint tout droit de Londres.",
+      "pl": "Kawałek Anglii przy via Roma: kościół ufundowali dwaj angielscy przedsiębiorcy osiadli w Palermo, Whitaker i Ingham; otwarto go w 1875 roku. Organy przypłynęły prosto z Londynu."
+    },
+    "source": "https://it.wikipedia.org/wiki/Chiesa_anglicana_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "ingresso-via-roma",
+    "name": "Ingresso di via Roma",
+    "lat": 38.11103,
+    "lng": 13.36636,
+    "radiusM": 40,
+    "text": {
+      "it": "Questa è una porta di città, ma moderna: per disegnarla nel 1924 si fece un concorso in tutta Italia. Vinse il palermitano Giuseppe Capitò, e i lavori si chiusero solo nel 1936.",
+      "en": "This is a city gate, but a modern one: a nationwide competition was held in 1924 to design it. Palermo’s own Giuseppe Capitò won, and work was not finished until 1936.",
+      "fr": "C’est une porte de ville, mais moderne : en 1924, un concours national fut lancé pour la dessiner. Le Palermitain Giuseppe Capitò l’emporta, et les travaux ne finirent qu’en 1936.",
+      "pl": "To brama miejska, ale nowoczesna: w 1924 roku ogłoszono na nią ogólnowłoski konkurs. Wygrał palermitańczyk Giuseppe Capitò, a prace skończono dopiero w 1936."
+    },
+    "source": "https://it.wikipedia.org/wiki/Ingresso_monumentale_di_via_Roma",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "fontana-draghi",
+    "name": "Fontana dei due Draghi",
+    "lat": 38.10931,
+    "lng": 13.34605,
+    "radiusM": 35,
+    "text": {
+      "it": "Prova con un amico: mettetevi ai due capi del muro curvo intorno ai draghi e parlate a bassa voce. Vi sentirete benissimo, mentre chi sta nel mezzo non coglie niente.",
+      "en": "Try this with a friend: stand at opposite ends of the curved wall around the dragons and speak softly. You will hear each other perfectly, while whoever stands between catches nothing.",
+      "fr": "Essaie avec un ami : placez-vous aux deux bouts du mur courbe autour des dragons et parlez tout bas. Vous vous entendrez parfaitement, et qui se tient au milieu n’entend rien.",
+      "pl": "Spróbuj z kimś: stańcie na dwóch końcach łukowatego muru wokół smoków i mówcie cicho. Usłyszycie się doskonale, a ktoś pośrodku nic nie wyłapie."
+    },
+    "source": "https://www.balarm.it/news/tra-le-sbarre-e-i-misteri-chi-ricorda-la-fontana-dei-due-dragoni-a-palermo-21234",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "orologi-villa-giulia",
+    "name": "Villa Giulia",
+    "lat": 38.11349,
+    "lng": 13.37561,
+    "radiusM": 45,
+    "placeId": "villa-giulia",
+    "text": {
+      "it": "Al centro della villa c’è un solido di marmo a dodici facce, e ognuna porta una meridiana. Lo progettò il matematico Lorenzo Federici: prova a leggerne uno.",
+      "en": "At the heart of the gardens stands a twelve-faced marble solid with a sundial on each face, designed by the mathematician Lorenzo Federici. Try reading one of them.",
+      "fr": "Au centre du jardin, un solide de marbre à douze faces porte un cadran solaire sur chacune, œuvre du mathématicien Lorenzo Federici. Essaie d’en lire un.",
+      "pl": "Pośrodku ogrodu stoi marmurowa bryła o dwunastu ściankach, a na każdej zegar słoneczny – projekt matematyka Lorenza Federiciego. Spróbuj odczytać któryś z nich."
+    },
+    "source": "https://it.wikipedia.org/wiki/Villa_Giulia_(Palermo)",
+    "verifiedAt": "2026-12-23"
+  },
+  {
+    "id": "cuba-boccaccio",
+    "name": "La Cuba",
+    "lat": 38.10778,
+    "lng": 13.3425,
+    "radiusM": 40,
+    "placeId": "cuba",
+    "text": {
+      "it": "Questo padiglione è finito in un classico: Boccaccio ambientò proprio alla Cuba, fra acque e alberi, una novella d’amore del «Decameron», la sesta della quinta giornata.",
+      "en": "This pavilion made it into a classic: Boccaccio set one of the love stories of the “Decameron”, the sixth of the fifth day, right here at the Cuba, among water and trees.",
+      "fr": "Ce pavillon est entré dans un classique : Boccace a situé à la Cuba, parmi les eaux et les arbres, une nouvelle d’amour du « Décaméron », la sixième de la cinquième journée.",
+      "pl": "Ten pawilon trafił do klasyki: Boccaccio właśnie w Cubie, wśród wody i drzew, umieścił jedną z miłosnych nowel „Dekameronu” – szóstą z piątego dnia."
+    },
+    "source": "https://it.wikipedia.org/wiki/Palazzo_della_Cuba",
+    "verifiedAt": "2026-12-23"
+  }
+]
