@@ -264,7 +264,7 @@
     "lng": 13.37067,
     "radiusM": 35,
     "text": {
-      "it": "Sul fianco della Gancia, in via Alloro, cerca un buco nel muro. Nel 1860 due patrioti nascosti nel convento uscirono di lì: alcune donne inscenarono una lite per distrarre i soldati e fuggirono su un carro di paglia.",
+      "it": "Sul fianco della Gancia, in via Alloro, cerca un buco nel muro. Nel 1860 due patrioti nascosti nel convento uscirono di lì: alcune donne inscenarono una lite per distrarre i soldati e un carro di paglia fece il resto.",
       "en": "On the side of the Gancia, in via Alloro, look for a hole in the wall. In 1860 two patriots hiding in the convent got out through it: local women staged a quarrel to distract the soldiers, and a hay cart did the rest.",
       "fr": "Sur le flanc de la Gancia, via Alloro, cherche un trou dans le mur. En 1860, deux patriotes cachés au couvent sont sortis par là : des femmes feignirent une dispute pour distraire les soldats, puis une charrette de paille les emporta.",
       "pl": "Z boku kościoła Gancia, od via Alloro, poszukaj dziury w murze. W 1860 roku uciekło nią dwóch patriotów ukrytych w klasztorze: kobiety udały kłótnię, by odciągnąć żołnierzy, a wóz ze słomą zrobił resztę."
@@ -1161,10 +1161,10 @@
     "lng": 13.35208,
     "radiusM": 35,
     "text": {
-      "it": "Nel padiglione moresco ci sono due marinai greci su una nave incendiaria, nella guerra d’indipendenza del 1822. Lo scultore palermitano Civiletti vinse con loro una medaglia d’oro a Parigi.",
-      "en": "In the Moorish pavilion are two Greek sailors on a fire ship during the 1822 war of independence. The Palermo sculptor Civiletti won a gold medal in Paris with them.",
-      "fr": "Dans le pavillon mauresque, deux marins grecs sur un brûlot, pendant la guerre d’indépendance de 1822. Avec eux, le sculpteur palermitain Civiletti remporta une médaille d’or à Paris.",
-      "pl": "W mauretańskim pawilonie stoją dwaj greccy marynarze na branderze z czasów wojny o niepodległość 1822 roku. Palermitański rzeźbiarz Civiletti zdobył za nich złoty medal w Paryżu."
+      "it": "Nel padiglione moresco ci sono due marinai greci su una nave incendiaria: è il 1822, in piena guerra d’indipendenza. Lo scultore palermitano Civiletti vinse con loro una medaglia d’oro a Parigi.",
+      "en": "In the Moorish pavilion are two Greek sailors on a fire ship: it is 1822, in the middle of the war of independence. The Palermo sculptor Civiletti won a gold medal in Paris with them.",
+      "fr": "Dans le pavillon mauresque, deux marins grecs sur un brûlot : on est en 1822, en pleine guerre d’indépendance. Avec eux, le sculpteur palermitain Civiletti remporta une médaille d’or à Paris.",
+      "pl": "W mauretańskim pawilonie stoją dwaj greccy marynarze na branderze: jest rok 1822, trwa wojna o niepodległość. Palermitański rzeźbiarz Civiletti zdobył za nich złoty medal w Paryżu."
     },
     "source": "https://it.wikipedia.org/wiki/Kanaris_a_Scio",
     "verifiedAt": "2026-12-23"
