@@ -1,16 +1,24 @@
-// Compone il catalogo: elenco curato (`seed.mjs`) + dati risolti da Wikidata/Commons (`resolved.json`)
-// + testi in quattro lingue (`texts.mjs`) → `src/features/guide/catalog/catalog.generated.json`.
-// Nessuna rete: `node tools/guide-catalog/build.mjs`. Si ferma se manca qualcosa (coordinate, testo, licenza).
+// Compone i tre file generati: elenco curato (`seed.mjs`) + dati risolti da Wikidata/Commons
+// (`resolved.json`) + testi in quattro lingue (`texts.mjs`, `dish-texts.mjs`) + foto scelte (`picks.mjs`,
+// `gallery.json`) → `catalog/catalog.generated.json`, `catalog/outside.generated.json`,
+// `worlds/cibo/dishes.generated.json`. Nessuna rete: `node tools/guide-catalog/build.mjs`.
+// Si ferma se manca qualcosa (coordinate, testo, licenza).
 import { readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { SEED } from './seed.mjs';
+import { DISH_SUMMARIES } from './dish-texts.mjs';
+import { DISH_SOURCES } from './dishes.mjs';
+import { COVERS, DISH_PHOTOS, GALLERY } from './picks.mjs';
+import { OUTSIDE_SEED, SEED } from './seed.mjs';
 import { SUMMARIES } from './texts.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const resolved = JSON.parse(readFileSync(join(HERE, 'resolved.json'), 'utf8'));
-const OUT = join(HERE, '..', '..', 'src', 'features', 'guide', 'catalog', 'catalog.generated.json');
+const gallery = JSON.parse(readFileSync(join(HERE, 'gallery.json'), 'utf8'));
+const GUIDE = join(HERE, '..', '..', 'src', 'features', 'guide');
+/** Giorno in cui sono state lette le voci dei piatti. */
+const DISHES_VERIFIED_AT = '2026-12-23';
 const LANGS = ['it', 'en', 'fr', 'pl'];
 const problems = [];
 
@@ -25,7 +33,30 @@ function thumbs(photo) {
   return { url: size(960), thumbUrl: size(500) };
 }
 
-const places = SEED.map((seed) => {
+function photoRecord(photo) {
+  return {
+    file: photo.file,
+    ...thumbs(photo),
+    width: photo.width,
+    height: photo.height,
+    author: photo.author,
+    license: photo.license,
+    licenseKind: photo.licenseKind,
+    licenseUrl: photo.licenseUrl.replace(/^http:\/\//, 'https://'),
+    sourceUrl: photo.sourceUrl,
+    checkedAt: photo.checkedAt,
+  };
+}
+
+const picked = (id, file) => {
+  if (!gallery[file]) {
+    problems.push(`${id}: «${file}» assente da gallery.json (lanciare gallery.mjs)`);
+    return null;
+  }
+  return photoRecord(gallery[file]);
+};
+
+function compose(seed) {
   const r = resolved[seed.id];
   if (!r || r.error) {
     problems.push(`${seed.id}: non risolto (${r?.error ?? 'assente'})`);
@@ -35,6 +66,10 @@ const places = SEED.map((seed) => {
   if (!summary || LANGS.some((l) => !summary[l]?.trim())) problems.push(`${seed.id}: testo mancante in una lingua`);
   const coordinates = seed.coordinates ?? r.coordinates;
   if (!coordinates) problems.push(`${seed.id}: senza coordinate`);
+  const officialUrl = seed.officialUrl ?? (seed.noOfficialUrl ? null : r.officialUrl);
+  const cover = COVERS[seed.id] ? picked(seed.id, COVERS[seed.id]) : r.photo && !seed.noPhoto ? photoRecord(r.photo) : null;
+  const more = (GALLERY[seed.id] ?? []).filter((f) => f !== cover?.file).map((f) => picked(seed.id, f));
+  if (more.length > 5) problems.push(`${seed.id}: più di 5 foto in galleria`);
   return {
     id: seed.id,
     name: seed.name,
@@ -44,32 +79,37 @@ const places = SEED.map((seed) => {
     visitMinutes: seed.visit,
     ...(seed.ref ? { ref: seed.ref } : {}),
     coordinates,
-    coordinatesSource: r.wikidata,
+    coordinatesSource: seed.coordinatesSource ?? r.wikidata,
     wikipedia: r.wikipedia,
     wikidata: r.wikidata,
-    ...(r.officialUrl && !seed.noOfficialUrl ? { officialUrl: r.officialUrl } : {}),
+    ...(officialUrl ? { officialUrl } : {}),
     summary,
-    photo: r.photo && !seed.noPhoto
-      ? {
-          file: r.photo.file,
-          ...thumbs(r.photo),
-          width: r.photo.width,
-          height: r.photo.height,
-          author: r.photo.author,
-          license: r.photo.license,
-          licenseKind: r.photo.licenseKind,
-          licenseUrl: r.photo.licenseUrl.replace(/^http:\/\//, 'https://'),
-          sourceUrl: r.photo.sourceUrl,
-          checkedAt: r.photo.checkedAt,
-        }
-      : null,
+    photo: cover,
+    ...(more.length ? { gallery: more } : {}),
     checkedAt: r.checkedAt,
   };
-});
+}
+
+const places = SEED.map(compose);
+const outside = OUTSIDE_SEED.map(compose);
+const dishes = Object.fromEntries(
+  DISH_SOURCES.map(({ id, wiki }) => {
+    const summary = DISH_SUMMARIES[id];
+    if (!summary || LANGS.some((l) => !summary[l]?.trim())) problems.push(`${id}: testo mancante in una lingua`);
+    const photos = (DISH_PHOTOS[id] ?? []).map((f) => picked(id, f));
+    if (photos.length > 4) problems.push(`${id}: al massimo 4 foto`);
+    return [id, { summary, photos, source: `https://it.wikipedia.org/wiki/${encodeURIComponent(wiki.replace(/ /g, '_'))}`, verifiedAt: DISHES_VERIFIED_AT }];
+  }),
+);
 
 if (problems.length) {
   console.error(`build: ${problems.length} problemi\n- ${problems.join('\n- ')}`);
   process.exit(1);
 }
-writeFileSync(OUT, JSON.stringify(places, null, 2) + '\n');
-console.log(`build: ${places.length} luoghi, ${places.filter((p) => p.photo).length} con foto → ${OUT}`);
+const write = (path, data) => writeFileSync(join(GUIDE, ...path), JSON.stringify(data, null, 2) + '\n');
+write(['catalog', 'catalog.generated.json'], places);
+write(['catalog', 'outside.generated.json'], outside);
+write(['worlds', 'cibo', 'dishes.generated.json'], dishes);
+for (const [label, list] of [['luoghi', places], ['fuori città', outside]]) {
+  console.log(`build: ${list.length} ${label}, ${list.filter((p) => p.photo).length} con copertina, ${list.filter((p) => p.gallery).length} con galleria`);
+}

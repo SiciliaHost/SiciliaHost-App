@@ -36,7 +36,7 @@ export async function api(params, base = COMMONS_API) {
   for (let attempt = 0; attempt < 6; attempt += 1) {
     const res = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
     if (res.status === 429 || res.status >= 500) {
-      const wait = Math.min(120, Number(res.headers.get('retry-after')) || 5 * (attempt + 1));
+      const wait = Math.min(120, Math.max(Number(res.headers.get('retry-after')) || 0, 10 * (attempt + 1)));
       console.log(`  (limite di richieste: attendo ${wait} s)`);
       await new Promise((r) => setTimeout(r, wait * 1000 + 500));
       continue;

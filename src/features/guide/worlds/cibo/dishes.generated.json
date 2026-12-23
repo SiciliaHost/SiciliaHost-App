@@ -1,0 +1,535 @@
+{
+  "pani-ca-meusa": {
+    "summary": {
+      "it": "Panino morbido con semi di sesamo, farcito di milza e polmone di vitello soffritti nello strutto. Si mangia caldo, semplice (schettu) o con caciocavallo o ricotta (maritatu).",
+      "en": "A soft sesame-seed roll filled with veal spleen and lung fried in lard. Eaten hot, either plain (schettu) or with caciocavallo cheese or ricotta (maritatu).",
+      "fr": "Petit pain moelleux au sésame garni de rate et de poumon de veau revenus au saindoux. Il se mange chaud, nature (schettu) ou avec du caciocavallo ou de la ricotta (maritatu).",
+      "pl": "Miękka bułka z sezamem z cielęcą śledzioną i płucami smażonymi na smalcu. Je się ją na ciepło, samą (schettu) albo z serem caciocavallo lub ricottą (maritatu)."
+    },
+    "photos": [
+      {
+        "file": "Pani ca meusa.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pani_ca_meusa.jpg/960px-Pani_ca_meusa.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Pani_ca_meusa.jpg/500px-Pani_ca_meusa.jpg",
+        "width": 3968,
+        "height": 2240,
+        "author": "Popo le Chien",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pani_ca_meusa.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Pani ca meusa - Antica Focacceria San Francesco.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pani_ca_meusa_-_Antica_Focacceria_San_Francesco.jpg/960px-Pani_ca_meusa_-_Antica_Focacceria_San_Francesco.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Pani_ca_meusa_-_Antica_Focacceria_San_Francesco.jpg/500px-Pani_ca_meusa_-_Antica_Focacceria_San_Francesco.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Ensahequ",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pani_ca_meusa_-_Antica_Focacceria_San_Francesco.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Pani ca meusa 002.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pani_ca_meusa_002.jpg/960px-Pani_ca_meusa_002.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pani_ca_meusa_002.jpg/500px-Pani_ca_meusa_002.jpg",
+        "width": 3024,
+        "height": 4032,
+        "author": "OppidumNissenae",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pani_ca_meusa_002.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Pani_c%C3%A2_m%C3%A8usa",
+    "verifiedAt": "2026-12-23"
+  },
+  "panelle": {
+    "summary": {
+      "it": "Frittelle di farina di ceci, acqua e prezzemolo. Si mangiano da sole con sale, pepe e limone, oppure, più spesso, dentro un panino al sesamo: pane e panelle.",
+      "en": "Fritters made of chickpea flour, water and parsley. Eaten on their own with salt, pepper and lemon or, more often, in a sesame roll: pane e panelle.",
+      "fr": "Beignets de farine de pois chiches, d’eau et de persil. On les mange seuls avec sel, poivre et citron ou, plus souvent, dans un pain au sésame : pane e panelle.",
+      "pl": "Placuszki z mąki z ciecierzycy, wody i pietruszki. Je się je same, z solą, pieprzem i cytryną, albo częściej w bułce z sezamem: pane e panelle."
+    },
+    "photos": [
+      {
+        "file": "Pane e panelle.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pane_e_panelle.jpg/960px-Pane_e_panelle.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Pane_e_panelle.jpg/500px-Pane_e_panelle.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "Dedda71",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pane_e_panelle.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Panelle.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Panelle.jpg/960px-Panelle.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Panelle.jpg/500px-Panelle.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "Dedda71",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panelle.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Panelle in Caltanissetta.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Panelle_in_Caltanissetta.jpg/960px-Panelle_in_Caltanissetta.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Panelle_in_Caltanissetta.jpg/500px-Panelle_in_Caltanissetta.jpg",
+        "width": 3472,
+        "height": 4624,
+        "author": "Auregann",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panelle_in_Caltanissetta.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Panella",
+    "verifiedAt": "2026-12-23"
+  },
+  "crocche": {
+    "summary": {
+      "it": "Cilindri di patate fritti, che a Palermo si chiamano anche cazzilli: nell’impasto solo patate, sale, pepe e menta, senza panatura. Spesso si mangiano con le panelle.",
+      "en": "Fried potato rolls, also called cazzilli in Palermo: just potato, salt, pepper and mint, with no breadcrumb coating. They are often eaten with panelle.",
+      "fr": "Petits rouleaux de pomme de terre frits, appelés aussi cazzilli à Palerme : pomme de terre, sel, poivre et menthe, sans panure. On les mange souvent avec les panelle.",
+      "pl": "Smażone wałeczki z ziemniaków, w Palermo zwane też cazzilli: tylko ziemniaki, sól, pieprz i mięta, bez panierki. Często je się je razem z panelle."
+    },
+    "photos": [
+      {
+        "file": "Crocchè \"panzarotti napoletani\".jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Crocch%C3%A8_%22panzarotti_napoletani%22.jpg/960px-Crocch%C3%A8_%22panzarotti_napoletani%22.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Crocch%C3%A8_%22panzarotti_napoletani%22.jpg/500px-Crocch%C3%A8_%22panzarotti_napoletani%22.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Enzo Rippa",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crocch%C3%A8_%22panzarotti_napoletani%22.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Crocch%C3%A8",
+    "verifiedAt": "2026-12-23"
+  },
+  "arancina": {
+    "summary": {
+      "it": "Palla o cono di riso impanato e fritto, di 8-10 cm, farcito di solito con ragù, piselli e caciocavallo oppure con prosciutto e mozzarella. A Palermo è tradizione mangiarne per Santa Lucia.",
+      "en": "A breaded, fried ball or cone of rice, 8–10 cm across, usually filled with meat sauce, peas and caciocavallo, or with ham and mozzarella. In Palermo it is traditional on St Lucy’s day.",
+      "fr": "Boule ou cône de riz pané et frit, de 8 à 10 cm, garni le plus souvent de ragù, petits pois et caciocavallo, ou de jambon et mozzarella. À Palerme, on en mange pour la Sainte-Lucie.",
+      "pl": "Panierowana, smażona kula lub stożek z ryżu (8–10 cm), zwykle z ragù, groszkiem i caciocavallo albo z szynką i mozzarellą. W Palermo tradycyjnie je się je w dzień św. Łucji."
+    },
+    "photos": [
+      {
+        "file": "Arancino Siciliano .jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Arancino_Siciliano_.jpg/960px-Arancino_Siciliano_.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Arancino_Siciliano_.jpg/500px-Arancino_Siciliano_.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Enzo Rippa",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arancino_Siciliano_.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Arancina Norma Palermo 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Arancina_Norma_Palermo_02.jpg/960px-Arancina_Norma_Palermo_02.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Arancina_Norma_Palermo_02.jpg/500px-Arancina_Norma_Palermo_02.jpg",
+        "width": 3468,
+        "height": 4624,
+        "author": "Mediocrity",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arancina_Norma_Palermo_02.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Arancini from Mike's Deli on Arthur Avenue (Bronx, New York) 001.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Arancini_from_Mike%27s_Deli_on_Arthur_Avenue_%28Bronx%2C_New_York%29_001.jpg/960px-Arancini_from_Mike%27s_Deli_on_Arthur_Avenue_%28Bronx%2C_New_York%29_001.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Arancini_from_Mike%27s_Deli_on_Arthur_Avenue_%28Bronx%2C_New_York%29_001.jpg/500px-Arancini_from_Mike%27s_Deli_on_Arthur_Avenue_%28Bronx%2C_New_York%29_001.jpg",
+        "width": 4000,
+        "height": 3000,
+        "author": "Leonard J. DeFrancisci",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arancini_from_Mike%27s_Deli_on_Arthur_Avenue_(Bronx,_New_York)_001.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Arancini displayed at counter of Monjibello, Brighton 2023-11-20.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Arancini_displayed_at_counter_of_Monjibello%2C_Brighton_2023-11-20.jpg/960px-Arancini_displayed_at_counter_of_Monjibello%2C_Brighton_2023-11-20.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Arancini_displayed_at_counter_of_Monjibello%2C_Brighton_2023-11-20.jpg/500px-Arancini_displayed_at_counter_of_Monjibello%2C_Brighton_2023-11-20.jpg",
+        "width": 4032,
+        "height": 3024,
+        "author": "Andy Li",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arancini_displayed_at_counter_of_Monjibello,_Brighton_2023-11-20.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Arancino",
+    "verifiedAt": "2026-12-23"
+  },
+  "sfincione": {
+    "summary": {
+      "it": "Pane pizza morbido e lievitato, coperto di salsa di pomodoro, cipolla, acciughe, origano e caciocavallo. È uno dei cibi da strada più simbolici di Palermo.",
+      "en": "A soft, spongy pizza-like bread topped with tomato sauce, onion, anchovies, oregano and caciocavallo. It is one of Palermo’s most iconic street foods.",
+      "fr": "Pain-pizza moelleux et levé, couvert de sauce tomate, d’oignon, d’anchois, d’origan et de caciocavallo. C’est l’un des plats de rue les plus emblématiques de Palerme.",
+      "pl": "Miękkie, wyrośnięte ciasto jak na pizzę z sosem pomidorowym, cebulą, anchois, oregano i caciocavallo. To jedno z najbardziej charakterystycznych dań ulicznych Palermo."
+    },
+    "photos": [
+      {
+        "file": "Sfincione palermitano 3.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sfincione_palermitano_3.jpg/960px-Sfincione_palermitano_3.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Sfincione_palermitano_3.jpg/500px-Sfincione_palermitano_3.jpg",
+        "width": 3648,
+        "height": 2736,
+        "author": "Scott Weiner",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano_3.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Sfincione palermitano.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sfincione_palermitano.jpg/960px-Sfincione_palermitano.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sfincione_palermitano.jpg/500px-Sfincione_palermitano.jpg",
+        "width": 2944,
+        "height": 1934,
+        "author": "Rino Porrovecchio",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "U sfincionaro - Palermo.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/U_sfincionaro_-_Palermo.jpg/960px-U_sfincionaro_-_Palermo.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/U_sfincionaro_-_Palermo.jpg/500px-U_sfincionaro_-_Palermo.jpg",
+        "width": 2009,
+        "height": 1362,
+        "author": "Fernando Miccichè - Palermo",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:U_sfincionaro_-_Palermo.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Sfincione palermitano 2.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sfincione_palermitano_2.jpg/960px-Sfincione_palermitano_2.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Sfincione_palermitano_2.jpg/500px-Sfincione_palermitano_2.jpg",
+        "width": 3872,
+        "height": 2592,
+        "author": "Rino Porrovecchio",
+        "license": "CC BY-SA 2.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sfincione_palermitano_2.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Sfincione",
+    "verifiedAt": "2026-12-23"
+  },
+  "stigghiola": {
+    "summary": {
+      "it": "Budella, soprattutto di agnello, lavate, condite con prezzemolo, infilate su uno spiedino o avvolte su un cipollotto e cotte sulla brace. Si mangiano calde, per strada, con sale e limone.",
+      "en": "Intestines, mainly lamb, washed, seasoned with parsley, skewered or wound around a spring onion and grilled over embers. Eaten hot, in the street, with salt and lemon.",
+      "fr": "Boyaux, surtout d’agneau, lavés, assaisonnés de persil, enfilés sur une brochette ou enroulés autour d’un oignon nouveau et grillés à la braise. On les mange chauds, dans la rue, avec sel et citron.",
+      "pl": "Jelita, głównie jagnięce, umyte, przyprawione pietruszką, nadziane na szpadkę lub owinięte wokół dymki i pieczone nad żarem. Je się je na gorąco, na ulicy, z solą i cytryną."
+    },
+    "photos": [
+      {
+        "file": "Stigghiole.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stigghiole.jpg/960px-Stigghiole.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Stigghiole.jpg/500px-Stigghiole.jpg",
+        "width": 2592,
+        "height": 1944,
+        "author": "Dedda 71",
+        "license": "CC BY 3.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stigghiole.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Stigghiole alla Pescheria di Catania.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stigghiole_alla_Pescheria_di_Catania.JPG/960px-Stigghiole_alla_Pescheria_di_Catania.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Stigghiole_alla_Pescheria_di_Catania.JPG/500px-Stigghiole_alla_Pescheria_di_Catania.JPG",
+        "width": 1280,
+        "height": 960,
+        "author": "Pequod76",
+        "license": "Public domain",
+        "licenseKind": "pd",
+        "licenseUrl": "",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stigghiole_alla_Pescheria_di_Catania.JPG",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Stigghiola",
+    "verifiedAt": "2026-12-23"
+  },
+  "frittola": {
+    "summary": {
+      "it": "Frattaglie e scarti di vitello bolliti e poi rosolati, spesso nello strutto, tenuti caldi in una cesta coperta da un panno. Il venditore le prende con la mano e le serve su carta o in un panino.",
+      "en": "Veal offal and trimmings, boiled then browned, often in lard, and kept hot in a cloth-covered basket. The seller scoops them out by hand and serves them on paper or in a roll.",
+      "fr": "Abats et parures de veau bouillis puis rissolés, souvent au saindoux, gardés au chaud dans un panier couvert d’un linge. Le vendeur les sort à la main et les sert sur du papier ou dans un petit pain.",
+      "pl": "Cielęce podroby i okrawki, gotowane, potem podsmażane, często na smalcu, trzymane w cieple w koszu pod ściereczką. Sprzedawca wyjmuje je ręką i podaje na papierze lub w bułce."
+    },
+    "photos": [
+      {
+        "file": "Frittola & Vespa in Ballaro market Palermo.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Frittola_%26_Vespa_in_Ballaro_market_Palermo.jpg/960px-Frittola_%26_Vespa_in_Ballaro_market_Palermo.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Frittola_%26_Vespa_in_Ballaro_market_Palermo.jpg/500px-Frittola_%26_Vespa_in_Ballaro_market_Palermo.jpg",
+        "width": 1280,
+        "height": 975,
+        "author": "Stephen Woolverton",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frittola_%26_Vespa_in_Ballaro_market_Palermo.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Frittola_(gastronomia_palermitana)",
+    "verifiedAt": "2026-12-23"
+  },
+  "quarume": {
+    "summary": {
+      "it": "Diverse parti della trippa di vitello bollite con cipolle, sedano, carote e prezzemolo. Si serve calda, nel brodo di cottura oppure asciutta con sale, pepe e olio.",
+      "en": "Several kinds of veal tripe boiled with onions, celery, carrots and parsley. Served hot, either in its cooking broth or drained, with salt, pepper and oil.",
+      "fr": "Différentes parties des tripes de veau bouillies avec oignons, céleri, carottes et persil. Servie chaude, dans son bouillon ou égouttée avec sel, poivre et huile.",
+      "pl": "Różne części cielęcych flaków gotowane z cebulą, selerem, marchewką i pietruszką. Podawane na gorąco, w wywarze albo odsączone, z solą, pieprzem i oliwą."
+    },
+    "photos": [],
+    "source": "https://it.wikipedia.org/wiki/Caldume",
+    "verifiedAt": "2026-12-23"
+  },
+  "iris": {
+    "summary": {
+      "it": "Dolce di pasta lievitata fritta, di forma tonda, ripieno di crema di ricotta e cioccolato. A Palermo si mangia caldo, a tutte le ore; esiste anche cotto al forno.",
+      "en": "A round sweet of fried leavened dough filled with ricotta cream and chocolate. In Palermo it is eaten warm at any time of day; there is also an oven-baked version.",
+      "fr": "Douceur ronde en pâte levée frite, fourrée de crème de ricotta et de chocolat. À Palerme on la mange chaude à toute heure ; elle existe aussi cuite au four.",
+      "pl": "Okrągły słodki wypiek ze smażonego ciasta drożdżowego z kremem z ricotty i czekoladą. W Palermo je się go na ciepło o każdej porze; jest też wersja pieczona."
+    },
+    "photos": [
+      {
+        "file": "Iris Catanesi.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Iris_Catanesi.jpg/960px-Iris_Catanesi.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Iris_Catanesi.jpg/500px-Iris_Catanesi.jpg",
+        "width": 3024,
+        "height": 3024,
+        "author": "8w9d",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iris_Catanesi.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Iris al cioccolato.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Iris_al_cioccolato.jpg/960px-Iris_al_cioccolato.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Iris_al_cioccolato.jpg/500px-Iris_al_cioccolato.jpg",
+        "width": 3472,
+        "height": 4624,
+        "author": "Auregann",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iris_al_cioccolato.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Iris Catanesi 02.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Iris_Catanesi_02.jpg/960px-Iris_Catanesi_02.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Iris_Catanesi_02.jpg/500px-Iris_Catanesi_02.jpg",
+        "width": 3024,
+        "height": 3024,
+        "author": "8w9d",
+        "license": "CC0",
+        "licenseKind": "cc0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iris_Catanesi_02.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Iris_(gastronomia)",
+    "verifiedAt": "2026-12-23"
+  },
+  "cannolo": {
+    "summary": {
+      "it": "Cialda croccante a tubo ripiena di ricotta, un classico della pasticceria siciliana nato come dolce di carnevale. Va riempito al momento, perché la cialda resti croccante.",
+      "en": "A crisp tube of fried pastry filled with ricotta, a Sicilian classic that began as a Carnival treat. It should be filled just before eating so the shell stays crunchy.",
+      "fr": "Tube de pâte croustillante fourré de ricotta, un classique de la pâtisserie sicilienne né pour le carnaval. On le garnit au dernier moment pour qu’il reste croustillant.",
+      "pl": "Chrupiąca rurka z ciasta nadziewana ricottą, sycylijska klasyka, która zaczęła jako karnawałowy przysmak. Nadziewa się ją tuż przed jedzeniem, by pozostała chrupiąca."
+    },
+    "photos": [
+      {
+        "file": "Cannoli costa-jackson.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Cannoli_costa-jackson.jpg/960px-Cannoli_costa-jackson.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Cannoli_costa-jackson.jpg/500px-Cannoli_costa-jackson.jpg",
+        "width": 6016,
+        "height": 4016,
+        "author": "Walt Jackson",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannoli_costa-jackson.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cannoli siciliani.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cannoli_siciliani.jpg/960px-Cannoli_siciliani.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Cannoli_siciliani.jpg/500px-Cannoli_siciliani.jpg",
+        "width": 1919,
+        "height": 1536,
+        "author": "Stefano Mortellaro from Catania, Italy",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cannoli siciliani al Caffè Impero, ad Alcamo.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg/960px-Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg/500px-Cannoli_siciliani_al_Caff%C3%A8_Impero%2C_ad_Alcamo.jpg",
+        "width": 2675,
+        "height": 3449,
+        "author": "Ensahequ",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Cannolo_siciliano",
+    "verifiedAt": "2026-12-23"
+  },
+  "cassata": {
+    "summary": {
+      "it": "Torta di ricotta zuccherata, gocce di cioccolato, pan di Spagna, pasta reale e frutta candita. Un tempo si preparava per Pasqua; esiste anche in versione piccola, la cassatina.",
+      "en": "A cake of sweetened ricotta, chocolate chips, sponge, marzipan and candied fruit. It was once made for Easter; there is also a single-portion version, the cassatina.",
+      "fr": "Gâteau de ricotta sucrée, pépites de chocolat, génoise, pâte d’amande et fruits confits. Autrefois préparé pour Pâques, il existe aussi en portion individuelle, la cassatina.",
+      "pl": "Tort ze słodzonej ricotty, kawałków czekolady, biszkoptu, marcepanu i kandyzowanych owoców. Dawniej robiono go na Wielkanoc; jest też mała porcja, cassatina."
+    },
+    "photos": [
+      {
+        "file": "Cassata siciliana from above.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cassata_siciliana_from_above.jpg/960px-Cassata_siciliana_from_above.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Cassata_siciliana_from_above.jpg/500px-Cassata_siciliana_from_above.jpg",
+        "width": 1024,
+        "height": 768,
+        "author": "fugzu",
+        "license": "CC BY 2.0",
+        "licenseKind": "by",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassata_siciliana_from_above.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Cassate a Natalizie a Napoli.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cassate_a_Natalizie_a_Napoli.jpg/960px-Cassate_a_Natalizie_a_Napoli.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cassate_a_Natalizie_a_Napoli.jpg/500px-Cassate_a_Natalizie_a_Napoli.jpg",
+        "width": 3008,
+        "height": 2000,
+        "author": "Tremej",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cassate_a_Natalizie_a_Napoli.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "I tesori della pasticceria siciliana -cassatine , cassata al forno detta anche cassata rustica per il suo aspetto rustucco e i biscotti di mandorla e molti altri--- 2014-06-21 00-59.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/I_tesori_della_pasticceria_siciliana_-cassatine_%2C_cassata_al_forno_detta_anche_cassata_rustica_per_il_suo_aspetto_rustucco_e_i_biscotti_di_mandorla_e_molti_altri---_2014-06-21_00-59.jpg/960px-thumbnail.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/I_tesori_della_pasticceria_siciliana_-cassatine_%2C_cassata_al_forno_detta_anche_cassata_rustica_per_il_suo_aspetto_rustucco_e_i_biscotti_di_mandorla_e_molti_altri---_2014-06-21_00-59.jpg/500px-thumbnail.jpg",
+        "width": 4128,
+        "height": 3096,
+        "author": "User:Dolci tentazioni siciliane",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:I_tesori_della_pasticceria_siciliana_-cassatine_,_cassata_al_forno_detta_anche_cassata_rustica_per_il_suo_aspetto_rustucco_e_i_biscotti_di_mandorla_e_molti_altri---_2014-06-21_00-59.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Cassata_siciliana",
+    "verifiedAt": "2026-12-23"
+  },
+  "granita": {
+    "summary": {
+      "it": "Dolce freddo al cucchiaio di acqua, zucchero e frutta o altri gusti, come caffè, mandorla o pistacchio, servito in bicchiere. Con la brioche è la colazione tipica siciliana, soprattutto d’estate.",
+      "en": "A semi-frozen spoon dessert of water, sugar and fruit or flavours such as coffee, almond or pistachio, served in a glass. With a brioche it is a typical Sicilian breakfast, especially in summer.",
+      "fr": "Dessert glacé à la cuillère à base d’eau, de sucre et de fruits ou d’autres parfums (café, amande, pistache), servi en verre. Avec une brioche, c’est le petit-déjeuner sicilien, surtout l’été.",
+      "pl": "Półmrożony deser z wody, cukru i owoców lub innych smaków (kawa, migdał, pistacja), podawany w szklance. Z brioszką to typowe sycylijskie śniadanie, zwłaszcza latem."
+    },
+    "photos": [
+      {
+        "file": "Granita brioche.JPG",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Granita_brioche.JPG/960px-Granita_brioche.JPG",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Granita_brioche.JPG/500px-Granita_brioche.JPG",
+        "width": 2576,
+        "height": 1932,
+        "author": "Sebastian Fischer",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granita_brioche.JPG",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Granite con brioche.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Granite_con_brioche.jpg/960px-Granite_con_brioche.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Granite_con_brioche.jpg/500px-Granite_con_brioche.jpg",
+        "width": 1920,
+        "height": 2560,
+        "author": "Rollopack",
+        "license": "CC BY-SA 3.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granite_con_brioche.jpg",
+        "checkedAt": "2026-12-23"
+      },
+      {
+        "file": "Granita originelle au citron de Sicile.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Granita_originelle_au_citron_de_Sicile.jpg/960px-Granita_originelle_au_citron_de_Sicile.jpg",
+        "thumbUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Granita_originelle_au_citron_de_Sicile.jpg/500px-Granita_originelle_au_citron_de_Sicile.jpg",
+        "width": 3024,
+        "height": 4032,
+        "author": "Angelo57p",
+        "license": "CC BY-SA 4.0",
+        "licenseKind": "by-sa",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Granita_originelle_au_citron_de_Sicile.jpg",
+        "checkedAt": "2026-12-23"
+      }
+    ],
+    "source": "https://it.wikipedia.org/wiki/Granita",
+    "verifiedAt": "2026-12-23"
+  }
+}
