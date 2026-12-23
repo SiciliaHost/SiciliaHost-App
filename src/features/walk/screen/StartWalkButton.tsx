@@ -4,6 +4,7 @@ import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Linking, StyleSheet, View } from 'react-native';
 
+import { TransitButton } from '@/features/transit';
 import { useLanguage } from '@/i18n';
 import { spacing } from '@/theme';
 import { AppText, Button, type ButtonVariant } from '@/ui';
@@ -18,10 +19,12 @@ export interface StartWalkButtonProps {
   destination?: WalkRequest['destination'];
   label: string;
   variant?: ButtonVariant;
+  /** Se è troppo lontano a piedi, offre «Bus e tram» (dove la schermata non ce l'ha già). */
+  offerTransit?: boolean;
   testID?: string;
 }
 
-export function StartWalkButton({ kind, stops, destination, label, variant = 'secondary', testID = 'walk-start' }: StartWalkButtonProps) {
+export function StartWalkButton({ kind, stops, destination, label, variant = 'secondary', offerTransit = false, testID = 'walk-start' }: StartWalkButtonProps) {
   const t = useWalkT();
   const router = useRouter();
   const { language } = useLanguage();
@@ -47,6 +50,9 @@ export function StartWalkButton({ kind, stops, destination, label, variant = 'se
         <AppText variant="small" color="soleScuro" accessibilityLiveRegion="polite" testID={`${testID}-error`}>
           {t(`start.fail.${failure}`)}
         </AppText>
+      ) : null}
+      {failure === 'too-far' && offerTransit && stops[0] ? (
+        <TransitButton destination={{ name: stops[0].name, lat: stops[0].lat, lng: stops[0].lng }} testID={`${testID}-transit`} />
       ) : null}
       {failure === 'blocked' || failure === 'services-off' ? (
         <Button variant="link" label={t('start.settings')} onPress={() => void Linking.openSettings().catch(() => undefined)} testID={`${testID}-settings`} />

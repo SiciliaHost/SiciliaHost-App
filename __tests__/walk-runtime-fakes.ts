@@ -1,7 +1,7 @@
 // Le dipendenze finte del controllore della passeggiata, con un orologio comandato dal test.
 import type { Fix } from '@/features/walk/engine';
 import { createWalkController, type WalkController } from '@/features/walk/runtime/controller';
-import type { PickStory, WalkDeps, WalkRequest } from '@/features/walk/runtime/types';
+import type { PickStory, WalkDeps, WalkPreferences, WalkRequest } from '@/features/walk/runtime/types';
 import type { Story } from '@/features/walk/stories';
 
 import { plan, stop, trace, type Walk } from './walk-engine-helpers';
@@ -29,18 +29,18 @@ export function fakeDeps(overrides: { pickStory?: PickStory } = {}) {
   const shade = new Map<string, { title: string; body: string }>();
   const notifications = {
     shade,
-    prepare: jest.fn(async (_channel: string) => true),
+    prepare: jest.fn(async (_channel: string, _ask: boolean) => true),
     show: jest.fn(async (id: string, title: string, body: string) => {
       shade.set(id, { title, body });
     }),
     dismiss: jest.fn(async (ids: readonly string[]) => ids.forEach((id) => shade.delete(id))),
   };
   const speech = { say: jest.fn(), stop: jest.fn() };
-  const stored: { voice?: boolean; stories?: boolean } = {};
+  const stored: Partial<WalkPreferences> = {};
   const preferences = {
     stored,
     load: jest.fn(async () => ({ ...stored })),
-    save: jest.fn(async (value: { voice: boolean; stories: boolean }) => {
+    save: jest.fn(async (value: WalkPreferences) => {
       Object.assign(stored, value);
     }),
   };

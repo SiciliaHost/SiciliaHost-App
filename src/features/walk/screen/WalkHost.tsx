@@ -66,7 +66,9 @@ export function WalkHost() {
     if (!ready || taps === handledTaps.current) return;
     handledTaps.current = taps;
     // Alla fermata ci pensa l'effetto qui sotto, che apre le partenze.
-    if (!walkController.getSnapshot().departuresFor && pathname !== WALK_PATH) router.push(WALK_PATH);
+    // Vale in tutti e due gli ordini: partenze ancora da aprire, o già aperte.
+    const { departuresFor: waiting, departuresOpened } = walkController.getSnapshot();
+    if (!waiting && !departuresOpened && pathname !== WALK_PATH) router.push(WALK_PATH);
   }, [ready, taps, pathname, router]);
 
   useEffect(() => {

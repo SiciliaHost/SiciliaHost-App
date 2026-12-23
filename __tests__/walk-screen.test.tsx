@@ -5,7 +5,8 @@ import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import * as Notifications from 'expo-notifications';
 import { router } from 'expo-router';
 import { renderRouter, screen, waitFor } from 'expo-router/testing-library';
-import { Alert } from 'react-native';
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { Alert, AppState } from 'react-native';
 
 import { walkController } from '@/features/walk/runtime/instance';
 
@@ -83,7 +84,15 @@ const walk = (untilM?: number) =>
 
 const html = () => screen.getByTestId('webview').props.source.html as string;
 
+/** Chi ascolta il passaggio in primo piano o in background. */
+const appListeners = new Set<(state: string) => void>();
+
 beforeEach(async () => {
+  appListeners.clear();
+  jest.spyOn(AppState, 'addEventListener').mockImplementation((_type, listener) => {
+    appListeners.add(listener as (state: string) => void);
+    return { remove: () => appListeners.delete(listener as (state: string) => void) } as ReturnType<typeof AppState.addEventListener>;
+  });
   await walkController.end();
   jest.clearAllMocks();
   fakes.clock.now = 1_000_000;
@@ -93,6 +102,8 @@ beforeEach(async () => {
   fakes.location.hasPermission.mockResolvedValue(true);
   fakes.location.servicesEnabled.mockResolvedValue(true);
   fakes.notifications.prepare.mockResolvedValue(true);
+  delete fakes.preferences.stored.notificationsTold;
+  fakes.notifications.shade.clear();
 });
 
 // Per primo: finché non si è mai partiti non c'è nessuna passeggiata in memoria.
@@ -265,6 +276,50 @@ describe('da qualunque schermata', () => {
     expect(Notifications.clearLastNotificationResponse).toHaveBeenCalledTimes(1);
     await act(async () => router.back());
     expect(screen).toHavePathname('/esperienze');
+  });
+
+  const tapArrival = () => act(async () => mockTaps.forEach((tap) => tap({ notification: { request: { content: { data: { walk: true } } } } })));
+  const appState = (next: 'active' | 'background') =>
+    act(async () => {
+      fakes.clock.foreground = next === 'active';
+      appListeners.forEach((listener) => listener(next));
+    });
+
+  it.each(['prima il ritorno in primo piano', 'prima il tocco'])('arrivo in background, %s: restano le partenze', async (order) => {
+    await open('/esperienze');
+    await screen.findByTestId('route:esperienze');
+    await start('transit-stop');
+    await appState('background');
+    await walk();
+    expect(screen).toHavePathname('/esperienze');
+    expect(fakes.notifications.shade.has('walk-end')).toBe(true);
+    if (order === 'prima il tocco') {
+      await tapArrival();
+      await appState('active');
+    } else {
+      await appState('active');
+      await tapArrival();
+    }
+    await waitFor(() => expect(screen).toHavePathname('/guida/partenze'));
+    await act(async () => router.back());
+    expect(screen).toHavePathname('/esperienze');
+  });
+
+  it('privacy: la posizione non finisce nei parametri di rotta, sul disco né in rete', async () => {
+    const fetchSpy = jest.spyOn(global, 'fetch').mockImplementation(async () => new Response());
+    await open('/cammina');
+    await start('transit-stop');
+    await walk(200);
+    expect(screen).toHavePathname('/cammina');
+    expect(screen).toHaveSearchParams({});
+    await walk();
+    await waitFor(() => expect(screen).toHavePathname('/guida/partenze'));
+    expect(screen).toHaveSearchParams({ name: 'Mondello', lat: '38.2036', lng: '13.3236' });
+    const disk = JSON.stringify(await AsyncStorage.multiGet(await AsyncStorage.getAllKeys()));
+    expect(JSON.stringify(fakes.preferences.stored)).not.toMatch(/3[78][.,]\d{2,}|13[.,]\d{3,}/);
+    expect(disk).not.toMatch(/3[78][.,]\d{2,}|13[.,]\d{3,}/);
+    expect(fetchSpy).not.toHaveBeenCalled();
+    fetchSpy.mockRestore();
   });
 
   it('arrivati alla fermata si aprono le partenze verso la meta di partenza', async () => {

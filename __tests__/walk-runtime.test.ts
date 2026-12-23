@@ -30,7 +30,7 @@ describe('avvio', () => {
     expect(state.status).toBe('walking');
     expect(state.target?.id).toBe('ballaro');
     expect(state.busStop).toBeNull();
-    expect(all.notifications.prepare).toHaveBeenCalledWith('Guida a piedi');
+    expect(all.notifications.prepare).toHaveBeenCalledWith('Guida a piedi', true);
     expect(all.location.start).toHaveBeenCalledTimes(1);
     expect(all.location.start).toHaveBeenCalledWith({ title: 'Guida a piedi attiva', body: expect.stringContaining('Tocca per aprire') });
   });
@@ -71,6 +71,21 @@ describe('avvio', () => {
     await walkAlong(all.controller, all.clock);
     expect(all.controller.getSnapshot()).toMatchObject({ status: 'ended', endReason: 'arrived', notificationsDenied: true });
     expect(all.notifications.show).not.toHaveBeenCalled();
+  });
+
+  it('notifiche: il permesso si chiede e il rifiuto si dice solo alla prima passeggiata, anche dopo un riavvio', async () => {
+    const all = setup();
+    all.notifications.prepare.mockResolvedValue(false);
+    await all.controller.start(tourRequest());
+    expect(all.controller.getSnapshot()).toMatchObject({ notificationsDenied: true, notificationsNotice: true });
+    await all.controller.start(tourRequest());
+    expect(all.controller.getSnapshot()).toMatchObject({ notificationsDenied: true, notificationsNotice: false });
+    const again = setup();
+    Object.assign(again.preferences.stored, all.preferences.stored);
+    again.notifications.prepare.mockResolvedValue(false);
+    await again.controller.start(tourRequest());
+    expect(again.controller.getSnapshot().notificationsNotice).toBe(false);
+    expect([...all.notifications.prepare.mock.calls, ...again.notifications.prepare.mock.calls].map(([, ask]) => ask)).toEqual([true, false, false]);
   });
 
   it('una nuova passeggiata chiude la precedente: un solo servizio', async () => {

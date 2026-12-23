@@ -41,14 +41,18 @@ export interface WalkSnapshot {
   busStop: WalkStop | null;
   /** L'ultima tappa della parte a piedi. */
   target: WalkStop | null;
-  /** Permesso notifiche negato: si dice una volta. */
+  /** Permesso notifiche negato: non se ne mandano. */
   notificationsDenied: boolean;
+  /** La passeggiata in cui lo si dice (la prima soltanto). */
+  notificationsNotice: boolean;
   voice: boolean;
   stories: boolean;
   story: Story | null;
   endReason: EndReason | null;
   /** Arrivati a una fermata: le partenze da aprire, con la meta di partenza. */
   departuresFor: (LatLng & { name: string }) | null;
+  /** Le partenze di questo arrivo sono già state aperte: la notifica non deve coprirle. */
+  departuresOpened: boolean;
 }
 
 export interface LocationPort {
@@ -65,8 +69,8 @@ export interface LocationPort {
 export type NoticeId = 'walk-turn' | 'walk-stop' | 'walk-route' | 'walk-story' | 'walk-end';
 
 export interface NotificationsPort {
-  /** Canale e permesso; false se le notifiche non si possono mostrare. */
-  prepare(channelName: string): Promise<boolean>;
+  /** Canale e, solo con `ask`, richiesta del permesso; false se le notifiche non si possono mostrare. */
+  prepare(channelName: string, ask: boolean): Promise<boolean>;
   /** Lo stesso identificatore sostituisce la notifica precedente. */
   show(id: NoticeId, title: string, body: string): Promise<void>;
   dismiss(ids: readonly NoticeId[]): Promise<void>;
@@ -78,9 +82,19 @@ export interface SpeechPort {
   stop(): void;
 }
 
+/** Ciò che si ricorda fra una passeggiata e l'altra: solo sì e no. */
+export interface WalkPreferences {
+  voice: boolean;
+  stories: boolean;
+  /** Il permesso delle notifiche è già stato chiesto: non si chiede più. */
+  notificationsAsked: boolean;
+  /** Si è già detto che le notifiche sono negate: non si ripete. */
+  notificationsTold: boolean;
+}
+
 export interface PreferencesPort {
-  load(): Promise<{ voice?: boolean; stories?: boolean }>;
-  save(preferences: { voice: boolean; stories: boolean }): Promise<void>;
+  load(): Promise<Partial<WalkPreferences>>;
+  save(preferences: WalkPreferences): Promise<void>;
 }
 
 export interface WalkDeps {

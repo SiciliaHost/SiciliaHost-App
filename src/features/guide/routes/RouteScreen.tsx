@@ -47,6 +47,7 @@ export function RouteScreen({ id: fixedId, now: fixedNow }: { id?: string; now?:
           variant="primary"
           stops={plan.stops.map(({ place }) => ({ id: place.id, name: place.name, ...place.coordinates }))}
           label={w('start.tour')}
+          offerTransit
           testID="route-walk"
         />
       ) : null}

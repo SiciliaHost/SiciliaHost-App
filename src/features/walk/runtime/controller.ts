@@ -30,6 +30,8 @@ const BLANK: Omit<WalkSnapshot, 'voice' | 'stories' | 'status'> = {
   busStop: null,
   target: null,
   notificationsDenied: false,
+  notificationsNotice: false,
+  departuresOpened: false,
   story: null,
   endReason: null,
   departuresFor: null,
@@ -63,13 +65,21 @@ export function createWalkController(deps: WalkDeps) {
   const language = (): AppLanguage => request?.language ?? 'it';
   const service = () => ({ title: walkT(language())('service.title'), body: walkT(language())('service.body') });
 
-  // Le preferenze (due interruttori, nessun dato di posizione) si leggono una volta.
+  // Le preferenze (quattro sì e no, nessun dato di posizione) si leggono una volta.
+  let asked = false;
+  let told = false;
+  const save = () =>
+    void deps.preferences
+      .save({ voice: snapshot.voice, stories: snapshot.stories, notificationsAsked: asked, notificationsTold: told })
+      .catch(() => undefined);
   let preferencesRead: Promise<void> | null = null;
   const touched = new Set<'voice' | 'stories'>();
   function loadPreferences(): Promise<void> {
     preferencesRead ??= deps.preferences
       .load()
-      .then(({ voice, stories }) => {
+      .then(({ voice, stories, notificationsAsked, notificationsTold }) => {
+        asked = asked || !!notificationsAsked;
+        told = told || !!notificationsTold;
         set({
           voice: touched.has('voice') ? snapshot.voice : (voice ?? false),
           stories: touched.has('stories') ? snapshot.stories : (stories ?? true),
@@ -253,7 +263,12 @@ export function createWalkController(deps: WalkDeps) {
         if (!planned.ok) return fail(planned.reason);
 
         const t = walkT(next.language);
-        const allowed = await deps.notifications.prepare(t('channel')).catch(() => false);
+        // Il permesso si chiede solo alla prima passeggiata; poi si legge e basta.
+        const allowed = await deps.notifications.prepare(t('channel'), !asked).catch(() => false);
+        const notice = !allowed && !told;
+        asked = true;
+        told = told || notice;
+        save();
         await deps.whenForeground();
         if (stale()) return fail('cancelled');
         await inOrder(() => deps.location.start(service()));
@@ -273,6 +288,7 @@ export function createWalkController(deps: WalkDeps) {
           busStop,
           target: stops[stops.length - 1] as WalkStop,
           notificationsDenied: !allowed,
+          notificationsNotice: notice,
         });
         const first = currentInstruction(walk);
         if (first) say(sentence(t, first));
@@ -332,7 +348,7 @@ export function createWalkController(deps: WalkDeps) {
     setVoice(voice: boolean) {
       touched.add('voice');
       set({ voice });
-      void deps.preferences.save({ voice, stories: snapshot.stories }).catch(() => undefined);
+      save();
       if (!voice) deps.speech.stop();
       else if (snapshot.walk) {
         const now = currentInstruction(snapshot.walk);
@@ -343,7 +359,7 @@ export function createWalkController(deps: WalkDeps) {
     setStories(stories: boolean) {
       touched.add('stories');
       set({ stories, ...(stories ? {} : { story: null }) });
-      void deps.preferences.save({ voice: snapshot.voice, stories }).catch(() => undefined);
+      save();
     },
 
     dismissStory: () => set({ story: null }),
@@ -356,7 +372,7 @@ export function createWalkController(deps: WalkDeps) {
     },
 
     /** Le partenze sono state aperte: non si riaprono. */
-    consumeDepartures: () => set({ departuresFor: null }),
+    consumeDepartures: () => set({ departuresFor: null, departuresOpened: true }),
   };
 }
 

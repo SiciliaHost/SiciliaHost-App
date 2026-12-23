@@ -167,14 +167,19 @@ export const STOP_SCRIPT = `
 `;
 
 // La passeggiata guidata: tappe fisse; `window.setWalkPath` ridisegna il percorso (all'avvio e a ogni
-// ricalcolo) e `window.setMe` sposta chi cammina. La mappa segue solo quando il punto esce dal centro,
-// così chi la trascina non se la vede strappare di mano a ogni posizione.
+// ricalcolo) e `window.setMe` sposta chi cammina. La mappa segue quando il punto esce dal centro; chi
+// la trascina per guardare avanti non se la vede strappare di mano: si torna a seguire quando il punto
+// rientra al centro, o dopo 20 secondi senza toccarla.
 export const WALK_SCRIPT = `
   if (CONFIG.mode === 'walk') {
     CONFIG.stops.forEach(function (s) { mark(s, 'dest', s.name, true); });
     var line = null;
     var walker = null;
     var framed = false;
+    var following = true;
+    var draggedAt = 0;
+    map.on('dragstart', function () { following = false; draggedAt = Date.now(); });
+    map.on('dragend', function () { draggedAt = Date.now(); });
     window.setWalkPath = function (path) {
       if (line) map.removeLayer(line);
       line = path.length > 1 ? L.polyline(path, { color: CONFIG.colors.cielo, weight: 6, opacity: 0.95, lineCap: 'round', lineJoin: 'round', interactive: false }).addTo(map) : null;
@@ -186,7 +191,11 @@ export const WALK_SCRIPT = `
       else walker.setLatLng([me.lat, me.lng]);
       walker.setZIndexOffset(1000);
       if (!framed) { framed = true; map.setView([me.lat, me.lng], 17, { animate: false }); }
-      else if (!map.getBounds().pad(-0.2).contains([me.lat, me.lng])) map.panTo([me.lat, me.lng], { animate: !!me.animate });
+      else {
+        var central = map.getBounds().pad(-0.2).contains([me.lat, me.lng]);
+        if (central || Date.now() - draggedAt > 20000) following = true;
+        if (following && !central) map.panTo([me.lat, me.lng], { animate: !!me.animate });
+      }
     };
     setTimeout(function () { map.invalidateSize(false); }, 60);
   }

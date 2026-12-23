@@ -217,7 +217,7 @@ function Walking({ walk }: { walk: WalkSnapshot }) {
             {t('screen.busAhead', { target: walk.target.name, name: walk.busStop.name })}
           </AppText>
         ) : null}
-        {walk.notificationsDenied ? (
+        {walk.notificationsNotice ? (
           <AppText variant="small" color="ombra70" testID="walk-no-notifications">
             {t('screen.notifications')}
           </AppText>

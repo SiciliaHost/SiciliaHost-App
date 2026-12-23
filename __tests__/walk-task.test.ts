@@ -91,14 +91,18 @@ it('parte col servizio in primo piano, solo col permesso «mentre usi l’app»,
 });
 
 it('sul disco restano solo i due interruttori', async () => {
-  await preferences.save({ voice: true, stories: false });
-  await expect(preferences.load()).resolves.toEqual({ voice: true, stories: false });
+  const value = { voice: true, stories: false, notificationsAsked: true, notificationsTold: false };
+  await preferences.save(value);
+  await expect(preferences.load()).resolves.toEqual(value);
   expect(await AsyncStorage.getAllKeys()).toEqual(['walk.preferences']);
 });
 
 it('le notifiche chiedono il permesso, hanno un canale e l’identificatore che sostituisce', async () => {
   const Notifications = jest.requireMock('expo-notifications');
-  await expect(notifications.prepare('Guida a piedi')).resolves.toBe(true);
+  jest.mocked(Notifications.requestPermissionsAsync).mockClear();
+  await expect(notifications.prepare('Guida a piedi', false)).resolves.toBe(false);
+  expect(Notifications.requestPermissionsAsync).not.toHaveBeenCalled();
+  await expect(notifications.prepare('Guida a piedi', true)).resolves.toBe(true);
   await notifications.show('walk-turn', 'titolo', 'testo');
   expect(Notifications.scheduleNotificationAsync).toHaveBeenCalledWith(expect.objectContaining({ identifier: 'walk-turn' }));
 });

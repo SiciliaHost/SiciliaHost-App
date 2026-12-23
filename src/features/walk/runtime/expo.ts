@@ -74,13 +74,13 @@ export const location: LocationPort = {
 };
 
 export const notifications: NotificationsPort = {
-  async prepare(channelName) {
+  async prepare(channelName, ask) {
     if (Platform.OS === 'android') {
       await Notifications.setNotificationChannelAsync(WALK_CHANNEL, { name: channelName, importance: AndroidImportance.HIGH });
     }
     const current = await Notifications.getPermissionsAsync();
     if (current.granted) return true;
-    if (!current.canAskAgain) return false;
+    if (!ask || !current.canAskAgain) return false;
     return (await Notifications.requestPermissionsAsync({ ios: { allowAlert: true, allowSound: true } })).granted;
   },
   async show(id, title, body) {
@@ -109,13 +109,16 @@ export const speech: SpeechPort = {
   },
 };
 
-/** Solo i due interruttori: nessun dato di posizione tocca il disco. */
+/** Solo sì e no (interruttori e permesso notifiche): nessun dato di posizione tocca il disco. */
 export const preferences: PreferencesPort = {
   async load() {
     const data = JSON.parse((await AsyncStorage.getItem(PREFERENCES_KEY)) ?? '{}') as Record<string, unknown>;
+    const flag = (value: unknown) => (typeof value === 'boolean' ? value : undefined);
     return {
-      voice: typeof data.voice === 'boolean' ? data.voice : undefined,
-      stories: typeof data.stories === 'boolean' ? data.stories : undefined,
+      voice: flag(data.voice),
+      stories: flag(data.stories),
+      notificationsAsked: flag(data.notificationsAsked),
+      notificationsTold: flag(data.notificationsTold),
     };
   },
   save: (value) => AsyncStorage.setItem(PREFERENCES_KEY, JSON.stringify(value)),
