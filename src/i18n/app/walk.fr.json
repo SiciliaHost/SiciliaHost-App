@@ -1,1 +1,93 @@
-{}
+{
+  "service": {
+    "title": "Guidage à pied actif",
+    "body": "Votre position sert seulement à vous guider. Touchez pour ouvrir."
+  },
+  "channel": "Guidage à pied",
+  "in": "Dans {meters, plural, one {# mètre} other {# mètres}}, {action}",
+  "turn": {
+    "depart": "{hasStreet, select, yes {suivez {street}} other {suivez le parcours sur la carte}}",
+    "straight": "{hasStreet, select, yes {continuez tout droit sur {street}} other {continuez tout droit}}",
+    "slight-left": "{hasStreet, select, yes {tournez légèrement à gauche sur {street}} other {tournez légèrement à gauche}}",
+    "left": "{hasStreet, select, yes {tournez à gauche sur {street}} other {tournez à gauche}}",
+    "sharp-left": "{hasStreet, select, yes {tournez franchement à gauche sur {street}} other {tournez franchement à gauche}}",
+    "slight-right": "{hasStreet, select, yes {tournez légèrement à droite sur {street}} other {tournez légèrement à droite}}",
+    "right": "{hasStreet, select, yes {tournez à droite sur {street}} other {tournez à droite}}",
+    "sharp-right": "{hasStreet, select, yes {tournez franchement à droite sur {street}} other {tournez franchement à droite}}",
+    "uturn": "{hasStreet, select, yes {faites demi-tour sur {street}} other {faites demi-tour}}",
+    "arrive": "vous arrivez à {name}"
+  },
+  "notify": {
+    "tap": "Touchez pour ouvrir le guidage",
+    "arrived": "Vous êtes arrivé : {name}",
+    "departures": "Touchez pour voir les prochains départs",
+    "bus": "Pour aller à {name}, prenez le bus ou le tram",
+    "done": "Le guidage est terminé",
+    "next": "Prochaine étape : {name}",
+    "offRoute": "Vous avez quitté le parcours",
+    "rerouted": "Hors parcours : nouvel itinéraire"
+  },
+  "start": {
+    "place": "Emmenez-moi",
+    "stop": "Guidez-moi jusqu’à l’arrêt",
+    "tour": "Commencer la visite à pied",
+    "hint": "Vous guide à pied avec votre position, même écran éteint jusqu’à « Terminer ». Nous ne la conservons pas.",
+    "areaOnly": "Le guidage à pied couvre Palerme, Mondello, Sferracavallo et Monreale : ici, utilisez la carte.",
+    "settings": "Ouvrir les réglages",
+    "fail": {
+      "outside": "Le guidage à pied couvre Palerme, Mondello, Sferracavallo et Monreale : d’ici, utilisez la carte.",
+      "unreachable": "Je ne trouve pas d’itinéraire à pied jusque-là.",
+      "too-far": "C’est trop loin à pied : prenez le bus ou le tram.",
+      "denied": "Sans votre position, je ne peux pas vous guider.",
+      "blocked": "La position est bloquée pour SiciliaHost : activez-la dans les réglages du téléphone.",
+      "services-off": "La localisation du téléphone est désactivée : activez-la puis réessayez.",
+      "no-position": "Impossible de vous localiser, vous êtes peut-être à l’intérieur. Réessayez dehors.",
+      "failed": "Le guidage n’a pas démarré. Réessayez."
+    }
+  },
+  "screen": {
+    "title": "Guidage à pied",
+    "empty": {
+      "title": "Aucune promenade en cours",
+      "body": "Partez d’un lieu, d’un arrêt ou d’un parcours à étapes.",
+      "action": "Voir les parcours"
+    },
+    "starting": "Préparation du parcours…",
+    "waiting": "En attente du signal GPS…",
+    "weak": "Signal faible : les indications peuvent tarder. Vérifiez que la position précise est activée.",
+    "off": "La localisation est désactivée : activez-la pour continuer.",
+    "denied": "SiciliaHost ne peut plus lire votre position : réactivez-la dans les réglages.",
+    "offRoute": "Vous avez quitté le parcours",
+    "rerouted": "Itinéraire recalculé",
+    "remaining": "{duration} · {distance} à pied",
+    "next": "Prochaine étape",
+    "destination": "Destination",
+    "notifications": "Les notifications sont désactivées : le guidage fonctionne à l’écran et à la voix.",
+    "voice": "Voix",
+    "stories": "Anecdotes",
+    "storyClose": "Fermer l’anecdote",
+    "end": "Terminer",
+    "confirm": {
+      "title": "Terminer le guidage ?",
+      "body": "La lecture de votre position s’arrête aussitôt.",
+      "no": "Continuer"
+    },
+    "map": "Carte du parcours à pied",
+    "you": "Vous",
+    "odbl": "Itinéraire calculé sur le téléphone à partir des données OpenStreetMap ; la base dérivée est disponible sur demande sous licence ODbL.",
+    "ended": {
+      "arrived": "Vous êtes arrivé",
+      "stopped": "Guidage terminé",
+      "idle": "Guidage arrêté après 30 minutes sans déplacement",
+      "timeout": "Guidage arrêté après 4 heures",
+      "replaced": "Guidage terminé"
+    },
+    "bus": "D’ici, {name} est trop loin à pied.",
+    "busAhead": "Le guidage va jusqu’à {target} ; pour {name}, il faut un transport.",
+    "close": "Fermer"
+  },
+  "pill": {
+    "label": "Revenir au guidage",
+    "arrived": "Voir les départs"
+  }
+}

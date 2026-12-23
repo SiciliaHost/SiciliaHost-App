@@ -1,1 +1,93 @@
-{}
+{
+  "service": {
+    "title": "Walking guide on",
+    "body": "Your location is only used to guide you. Tap to open."
+  },
+  "channel": "Walking guide",
+  "in": "In {meters, plural, one {# metre} other {# metres}} {action}",
+  "turn": {
+    "depart": "{hasStreet, select, yes {head along {street}} other {follow the route on the map}}",
+    "straight": "{hasStreet, select, yes {carry straight on along {street}} other {carry straight on}}",
+    "slight-left": "{hasStreet, select, yes {bear left onto {street}} other {bear left}}",
+    "left": "{hasStreet, select, yes {turn left onto {street}} other {turn left}}",
+    "sharp-left": "{hasStreet, select, yes {turn sharp left onto {street}} other {turn sharp left}}",
+    "slight-right": "{hasStreet, select, yes {bear right onto {street}} other {bear right}}",
+    "right": "{hasStreet, select, yes {turn right onto {street}} other {turn right}}",
+    "sharp-right": "{hasStreet, select, yes {turn sharp right onto {street}} other {turn sharp right}}",
+    "uturn": "{hasStreet, select, yes {turn back onto {street}} other {turn back}}",
+    "arrive": "you reach {name}"
+  },
+  "notify": {
+    "tap": "Tap to open the guide",
+    "arrived": "You’ve arrived: {name}",
+    "departures": "Tap to see the next departures",
+    "bus": "Take a bus or tram to get to {name}",
+    "done": "The guide has ended",
+    "next": "Next stop: {name}",
+    "offRoute": "You’re off the route",
+    "rerouted": "Off route: new way found"
+  },
+  "start": {
+    "place": "Take me there",
+    "stop": "Walk me to the stop",
+    "tour": "Start the walking tour",
+    "hint": "Guides you on foot using your location, even with the screen off until you press “End”. We don’t store it.",
+    "areaOnly": "The walking guide covers Palermo, Mondello, Sferracavallo and Monreale: use the map here.",
+    "settings": "Open Settings",
+    "fail": {
+      "outside": "The walking guide covers Palermo, Mondello, Sferracavallo and Monreale: from here use the map.",
+      "unreachable": "I can’t find a walking route there.",
+      "too-far": "It’s too far to walk: take a bus or tram.",
+      "denied": "I can’t guide you without your location.",
+      "blocked": "Location is blocked for SiciliaHost: turn it on in your phone’s Settings.",
+      "services-off": "Location services are off: turn them on and try again.",
+      "no-position": "We can’t find you, maybe you’re indoors. Try again outside.",
+      "failed": "The guide didn’t start. Try again."
+    }
+  },
+  "screen": {
+    "title": "Walking guide",
+    "empty": {
+      "title": "No walk in progress",
+      "body": "Start from a place, a stop or a walking route.",
+      "action": "See the routes"
+    },
+    "starting": "Preparing your route…",
+    "waiting": "Waiting for the GPS signal…",
+    "weak": "Weak signal: directions may lag. Check that precise location is on.",
+    "off": "Location services are off: turn them on to carry on.",
+    "denied": "SiciliaHost can no longer read your location: turn it back on in Settings.",
+    "offRoute": "You’re off the route",
+    "rerouted": "Route recalculated",
+    "remaining": "{duration} · {distance} on foot",
+    "next": "Next stop",
+    "destination": "Destination",
+    "notifications": "Notifications are off: the guide still works on screen and by voice.",
+    "voice": "Voice",
+    "stories": "Stories",
+    "storyClose": "Close the story",
+    "end": "End",
+    "confirm": {
+      "title": "End the guide?",
+      "body": "Your location stops being read right away.",
+      "no": "Keep going"
+    },
+    "map": "Map of the walking route",
+    "you": "You",
+    "odbl": "Route computed on your phone from OpenStreetMap data; the derived database is available on request under the ODbL.",
+    "ended": {
+      "arrived": "You’ve arrived",
+      "stopped": "Guide ended",
+      "idle": "Guide closed after 30 minutes without moving",
+      "timeout": "Guide closed after 4 hours",
+      "replaced": "Guide ended"
+    },
+    "bus": "From here {name} is too far to walk.",
+    "busAhead": "The guide takes you to {target}; you need transport for {name}.",
+    "close": "Close"
+  },
+  "pill": {
+    "label": "Back to the guide",
+    "arrived": "See departures"
+  }
+}
