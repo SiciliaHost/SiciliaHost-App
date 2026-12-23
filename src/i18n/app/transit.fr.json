@@ -13,7 +13,7 @@
   },
   "permission": {
     "title": "Les arrêts près de vous",
-    "body": "Pour trouver les arrêts AMAT les plus proches, nous devons savoir où vous êtes. Nous utilisons la position uniquement lorsque l’application est ouverte : nous ne l’enregistrons pas et elle arrive sur nos serveurs arrondie à une dizaine de mètres.",
+    "body": "Pour trouver les arrêts AMAT les plus proches, nous devons savoir où vous êtes. Pour les départs, nous lisons votre position à l’ouverture de cet écran : nous ne l’enregistrons pas et elle arrive sur nos serveurs arrondie à une dizaine de mètres.",
     "allow": "Utiliser ma position",
     "locating": "Recherche de votre position…",
     "deniedTitle": "Sans la position",

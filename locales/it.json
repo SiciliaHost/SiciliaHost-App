@@ -1,5 +1,5 @@
 {
   "ios": {
-    "NSLocationWhenInUseUsageDescription": "SiciliaHost usa la tua posizione per mostrarti dove sei, le fermate vicine e le prossime partenze e, quando avvii una passeggiata guidata, per accompagnarti anche a schermo spento finché non la fermi. La posizione non viene salvata."
+    "NSLocationWhenInUseUsageDescription": "SiciliaHost usa la tua posizione per mostrarti dove sei, per cercare le partenze vicine (la invia arrotondata al nostro server) e per guidarti a piedi, anche a schermo spento, finché non fermi la guida."
   }
 }

@@ -13,7 +13,7 @@
   },
   "permission": {
     "title": "Przystanki w pobliżu",
-    "body": "Aby znaleźć najbliższe przystanki AMAT, musimy wiedzieć, gdzie jesteś. Używamy lokalizacji tylko wtedy, gdy aplikacja jest otwarta: nie zapisujemy jej, a na nasze serwery trafia zaokrąglona do ok. dziesięciu metrów.",
+    "body": "Aby znaleźć najbliższe przystanki AMAT, musimy wiedzieć, gdzie jesteś. Na potrzeby odjazdów odczytujemy lokalizację po otwarciu tego ekranu: nie zapisujemy jej, a na nasze serwery trafia zaokrąglona do ok. dziesięciu metrów.",
     "allow": "Użyj mojej lokalizacji",
     "locating": "Szukam, gdzie jesteś…",
     "deniedTitle": "Bez lokalizacji",

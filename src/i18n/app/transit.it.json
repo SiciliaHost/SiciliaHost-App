@@ -13,7 +13,7 @@
   },
   "permission": {
     "title": "Le fermate vicino a te",
-    "body": "Per trovare le fermate AMAT più vicine ci serve sapere dove sei. Usiamo la posizione solo mentre l'app è aperta: non la salviamo e ai nostri server arriva arrotondata a circa dieci metri.",
+    "body": "Per trovare le fermate AMAT più vicine ci serve sapere dove sei. Per le partenze la leggiamo quando si apre questa schermata: non la salviamo e ai nostri server arriva arrotondata a circa dieci metri.",
     "allow": "Usa la mia posizione",
     "locating": "Cerco dove sei…",
     "deniedTitle": "Senza la posizione",
