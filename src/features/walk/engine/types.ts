@@ -73,6 +73,11 @@ export interface GuideMemory {
   offLat: number;
   offLng: number;
   lastRerouteAt: number | null;
+  /**
+   * Quanto il posto dove comincia la tratta sta fuori dalla strada (una piazza, un parco): finché si
+   * resta lì non si è fuori percorso. null prima del primo fix.
+   */
+  slackM: number | null;
   /** Fix scartati come salti impossibili: se continuano coerenti fra loro, è lo stato a essere sbagliato. */
   jumps: Fix[];
 }

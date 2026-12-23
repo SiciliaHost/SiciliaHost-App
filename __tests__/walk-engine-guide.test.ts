@@ -105,6 +105,52 @@ describe('segnale cattivo', () => {
   });
 });
 
+describe('posti lontani dalla strada', () => {
+  const still = (at: { lat: number; lng: number }, from: number, seconds: number): Fix[] =>
+    Array.from({ length: seconds }, (_, i) => ({ lat: at.lat, lng: at.lng, accuracyM: 5, at: from + 1000 * i }));
+  /** A piedi in linea retta fra due punti, un fix al secondo. */
+  const across = (a: { lat: number; lng: number }, b: { lat: number; lng: number }, from: number) => {
+    const line: [number, number][] = [[a.lat, a.lng], [b.lat, b.lng]];
+    return trace(line, metersBetween(a, b), { accuracyM: 3 }, from).slice(0, -30);
+  };
+  const point = ([lat, lng]: [number, number]) => ({ lat, lng });
+
+  // Teatro Massimo sta a 45 m dalla strada, La Cala a 82, la chiesa di Santo Spirito a 150.
+  it.each(['teatro-massimo', 'la-cala', 'santo-spirito'])('fermi a %s prima di partire: nessun fuori percorso', (id) => {
+    const home = stop(id);
+    const p = plan(home, [stop('cattedrale')]);
+    const wait = still(home, 0, 90);
+    const out = across(home, point(p.path[0]), wait[wait.length - 1].at + 1000);
+    const walk = trace(p.path, p.meters, { accuracyM: 5 }, (out[out.length - 1] ?? wait[wait.length - 1]).at + 1000);
+    const run = follow(p, [...wait, ...out, ...walk]);
+    expect(count(run, 'off-route')).toBe(0);
+    expect(reached(run)).toEqual([0]);
+  });
+
+  it.each(['teatro-massimo', 'la-cala', 'villa-malfitano'])('cinque minuti di visita a %s, tappa intermedia: nessun fuori percorso', (id) => {
+    const visit = stop(id);
+    const p = plan(stop('quattro-canti'), [visit, stop('cattedrale')]);
+    const arrival = p.steps.find((s) => s.maneuver === 'arrive' && s.stopIndex === 0)!;
+    const first = trace(p.path, p.stopAtM[0], { accuracyM: 5 }).filter((f) => f.at <= 1_000_000 + (p.stopAtM[0] / 1.25) * 1000);
+    const inside = across(arrival, visit, first[first.length - 1].at + 1000);
+    const stay = still(visit, inside[inside.length - 1].at + 1000, 300);
+    const back = across(visit, arrival, stay[stay.length - 1].at + 1000);
+    const rest = trace(p.path, p.meters, { accuracyM: 5 }, 0)
+      .filter((f) => (f.at / 1000) * 1.25 > p.stopAtM[0])
+      .map((f) => ({ ...f, at: f.at + back[back.length - 1].at }));
+    const run = follow(p, [...first, ...inside, ...stay, ...back, ...rest]);
+    expect(count(run, 'off-route')).toBe(0);
+    expect(reached(run)).toEqual([0, 1]);
+  });
+
+  it('chi se ne va davvero dalla parte sbagliata viene avvisato comunque', () => {
+    const home = stop('teatro-massimo');
+    const p = plan(home, [stop('cattedrale')]);
+    const gone = across(home, { lat: home.lat + 0.003, lng: home.lng - 0.002 }, 0);
+    expect(count(follow(p, gone), 'off-route')).toBeGreaterThan(0);
+  });
+});
+
 describe('percorso che ripassa sulla stessa strada', () => {
   it('andata e ritorno: non salta al ritorno prima di aver toccato la tappa', () => {
     const home = stop('teatro-massimo');

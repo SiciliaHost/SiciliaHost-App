@@ -16,8 +16,10 @@ const OFF_AFTER_MS = 12_000;
 const OFF_AFTER_WEAK_MS = 15_000;
 const OFF_MIN_FIXES = 3;
 const REROUTE_EVERY_MS = 20_000;
+/** Entro questi metri dall'inizio della tratta vale il margine del posto da cui si parte. */
+const LEG_START_M = 40;
 
-const freshMemory = (lastRerouteAt: number | null): GuideMemory => ({
+const freshMemory = (lastRerouteAt: number | null, slackM: number | null = null): GuideMemory => ({
   soon: [],
   now: [],
   offSince: null,
@@ -25,6 +27,7 @@ const freshMemory = (lastRerouteAt: number | null): GuideMemory => ({
   offLat: 0,
   offLng: 0,
   lastRerouteAt,
+  slackM,
   jumps: [],
 });
 
@@ -106,6 +109,19 @@ function match(plan: WalkPlan, fix: Fix, lo: number, hi: number, expected: numbe
   return best;
 }
 
+function clearOff(memory: GuideMemory): void {
+  memory.offSince = null;
+  memory.offCount = 0;
+  memory.offLat = 0;
+  memory.offLng = 0;
+}
+
+/** Il punto di strada dove comincia la tratta verso la tappa `stopIndex`. */
+function legBeginning(plan: WalkPlan, stopIndex: number): { lat: number; lng: number } {
+  const previous = plan.steps.find((s) => s.maneuver === 'arrive' && s.stopIndex === stopIndex - 1);
+  return previous ?? { lat: plan.path[0][0], lng: plan.path[0][1] };
+}
+
 export function advance(state: WalkState, fix: Fix): { state: WalkState; events: GuideEvent[] } {
   const events: GuideEvent[] = [];
   const unchanged = { state, events };
@@ -160,15 +176,19 @@ export function advance(state: WalkState, fix: Fix): { state: WalkState; events:
   }
 
   const onRoute = found !== null && found.d <= tolerance;
+  // Ancora nel posto da cui parte la tratta, lontano dalla strada: né sul percorso né fuori.
+  const begin = legBeginning(plan, next.stopIndex);
+  memory.slackM ??= metersBetween(fix, begin);
+  const idle = !onRoute && state.progressM - legStart(next.stopIndex) <= LEG_START_M && metersBetween(fix, begin) <= memory.slackM + tolerance;
   if (found && onRoute) {
     // Con fix imprecisi il progresso si sposta solo in parte verso la misura: meno sbalzi.
     const gain = relocated || !previous ? 1 : Math.min(1, Math.max(0.3, 12 / fix.accuracyM));
     next.progressM = relocated ? found.s : state.progressM + gain * (found.s - state.progressM);
     next.offRoute = false;
-    memory.offSince = null;
-    memory.offCount = 0;
-    memory.offLat = 0;
-    memory.offLng = 0;
+    clearOff(memory);
+  } else if (idle) {
+    next.offRoute = false;
+    clearOff(memory);
   } else {
     memory.offSince ??= fix.at;
     memory.offCount++;
@@ -191,10 +211,9 @@ export function advance(state: WalkState, fix: Fix): { state: WalkState; events:
     next.stopIndex++;
     next.progressM = stopAt;
     next.offRoute = false;
-    memory.offSince = null;
-    memory.offCount = 0;
-    memory.offLat = 0;
-    memory.offLng = 0;
+    clearOff(memory);
+    // La tratta seguente comincia dove si trova la tappa, che può stare dentro un parco o un cortile.
+    memory.slackM = arrival ? metersBetween(plan.stops[i], arrival) : 0;
     if (last) {
       next.finished = true;
       return { state: describe(next), events };
@@ -216,7 +235,8 @@ export function advance(state: WalkState, fix: Fix): { state: WalkState; events:
       memory.lastRerouteAt = fix.at;
       const rerouted = reroute(plan, next.stopIndex, fix);
       if (rerouted) {
-        next = { ...next, plan: rerouted, progressM: 0, offRoute: false, internal: freshMemory(fix.at) };
+        const [lat, lng] = rerouted.path[0];
+        next = { ...next, plan: rerouted, progressM: 0, offRoute: false, internal: freshMemory(fix.at, metersBetween(fix, { lat, lng })) };
         events.push({ type: 'rerouted' });
         return { state: describe(next), events };
       }

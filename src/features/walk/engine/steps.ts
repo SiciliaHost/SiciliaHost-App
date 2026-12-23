@@ -12,6 +12,8 @@ const MIN_TURN = 32;
 const SAME_STREET_TURN = 50;
 /** Una piega a ridosso della partenza o della tappa non è un'indicazione: lì si è già fermi. */
 const EDGE = 15;
+/** Metri su cui si sceglie la strada di partenza. */
+const DEPART_M = 60;
 
 export function cumulative(points: readonly { x: number; y: number }[]): number[] {
   const at = [0];
@@ -64,6 +66,20 @@ function streetAround(points: RoutePoint[], at: number[], i: number, reach: numb
   return null;
 }
 
+/** La strada che copre più metri nel primo tratto: il primo pezzetto è spesso l'angolo di un'altra. */
+function departStreet(points: RoutePoint[], at: number[]): string | null {
+  const metres = new Map<string, number>();
+  let best: string | null = null;
+  for (let i = 0; i < points.length - 1 && at[i] < DEPART_M; i++) {
+    const name = points[i].name;
+    if (!name) continue;
+    const sum = (metres.get(name) ?? 0) + Math.min(at[i + 1], DEPART_M) - at[i];
+    metres.set(name, sum);
+    if (!best || sum > (metres.get(best) as number)) best = name;
+  }
+  return best;
+}
+
 /**
  * Le indicazioni di una tratta: una 'depart' e le svolte. `offset` sono i metri del percorso che
  * precedono la tratta. Senza un incrocio non c'è alternativa, quindi non c'è indicazione.
@@ -72,10 +88,7 @@ export function legSteps(points: RoutePoint[], offset: number): Step[] {
   if (points.length < 2) return [];
   const at = cumulative(points);
   const total = at[at.length - 1];
-  // La strada di partenza si legge oltre il primo pezzetto, che spesso è l'angolo di un'altra.
-  let start = 0;
-  while (total > 2 * EDGE && start < points.length - 2 && at[start + 1] <= EDGE) start++;
-  const steps: Step[] = [{ maneuver: 'depart', street: streetAround(points, at, start, 40, 1), lat: points[0].lat, lng: points[0].lng, atM: offset }];
+  const steps: Step[] = [{ maneuver: 'depart', street: departStreet(points, at), lat: points[0].lat, lng: points[0].lng, atM: offset }];
 
   // Candidati: incroci, e vertici dove la strada piega.
   const candidates: number[] = [];

@@ -41,7 +41,7 @@ describe('percorsi', () => {
       ['depart', null],
       ['right', null],
       ['arrive', null],
-      ['depart', 'Quattro Canti'],
+      ['depart', 'Via Maqueda'],
       ['right', "Via Dell' Università"],
       ['arrive', null],
     ]);

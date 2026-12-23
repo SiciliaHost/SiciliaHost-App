@@ -18,7 +18,13 @@ La posizione non esce dal telefono. Da importare da `@/features/walk/engine`:
 - Dopo un ricalcolo (`rerouted`) va riletto `state.plan`: `path`, `steps`, `meters`, `minutes` e
   `progressM` ripartono dal punto attuale. `stops` e `stopIndex` **non** si rinumerano; in `stopAtM` le
   tappe già raggiunte valgono 0.
-- C'è una `depart` all'inizio di ogni tratta (non produce eventi); non compare in `nextStep`.
+- C'è una `depart` all'inizio di ogni tratta (non produce eventi e non compare in `nextStep`): la
+  schermata deve mostrarne la strada alla partenza e dopo ogni tappa. Le pieghe entro 15 m da partenza
+  e tappe non diventano svolte, quindi quella `street` è l'unica indicazione per imboccare la via.
+- Finché si resta nel posto da cui parte la tratta, anche lontano dalla strada (un parco, un cortile),
+  non si è fuori percorso.
+- La tolleranza del fuori percorso è `max(30 m, 1,8 × accuracyM)`, per 12 s (15 s se `accuracyM` supera
+  20). Camminare all'indietro lungo il percorso non genera avvisi.
 - Con `accuracyM` oltre 60 il fix è ignorato: la schermata può dirlo leggendo il fix.
 - Raggiunta l'ultima tappa, `finished` è vero e `advance` non fa più nulla.
 
