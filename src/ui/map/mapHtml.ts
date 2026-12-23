@@ -5,7 +5,7 @@ import { PIN_BOX } from '@/site/mapPins';
 import { colors } from '@/theme';
 
 import { LEAFLET_CSS, LEAFLET_JS } from './leafletAssets';
-import { MARKER_SCRIPT, PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE, STOP_SCRIPT } from './routeScript';
+import { MARKER_SCRIPT, PICK_SCRIPT, PLACE_SCRIPT, ROUTE_SCRIPT, ROUTE_STYLE, STOP_SCRIPT, WALK_SCRIPT } from './routeScript';
 
 export interface LatLng {
   lat: number;
@@ -71,6 +71,9 @@ export type MapContent =
   | { mode: 'route'; route: RouteMapData }
   // La fermata più vicina, grande, con la camminata per arrivarci.
   | { mode: 'stop'; stop: StopMapData }
+  // La passeggiata guidata: le tappe nella pagina; il percorso (`path`) e la posizione (`me`) di MapView
+  // arrivano e cambiano senza ricaricarla.
+  | { mode: 'walk'; stops: RoutePlace[] }
   // Scelta di un punto: un tocco sulla mappa lo segna e lo comunica (`onPick` di MapView).
   | { mode: 'pick'; center: LatLng };
 
@@ -92,13 +95,14 @@ function toConfig(content: MapContent, labels: MapLabels) {
   const radiusM = content.mode === 'area' && Number.isFinite(content.radiusM) && content.radiusM > 0 ? content.radiusM : 0;
   return {
     mode: content.mode,
-    center: content.mode === 'pins' ? null : content.mode === 'route' ? content.route.stop : content.mode === 'stop' ? content.stop.stop : content.mode === 'place' ? content.place : content.center,
+    center: content.mode === 'pins' ? null : content.mode === 'walk' ? content.stops[0] : content.mode === 'route' ? content.route.stop : content.mode === 'stop' ? content.stop.stop : content.mode === 'place' ? content.place : content.center,
     radiusM,
     pins: content.mode === 'pins' ? content.pins : [],
     path: content.mode === 'pins' ? content.path ?? [] : [],
     route: content.mode === 'route' ? content.route : null,
     stop: content.mode === 'stop' ? content.stop : null,
-    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'place' || content.mode === 'stop' ? PLACE_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
+    stops: content.mode === 'walk' ? content.stops : [],
+    zoom: content.mode === 'area' ? AREA_ZOOM : content.mode === 'exact' ? EXACT_ZOOM : content.mode === 'place' || content.mode === 'stop' || content.mode === 'walk' ? PLACE_ZOOM : content.mode === 'pick' ? PICK_ZOOM : PIN_ZOOM,
     // Come sul sito: la mappa dell'area è decorativa e un dito non deve restarci intrappolato.
     dragging: content.mode !== 'area' && !(content.mode === 'stop' && !content.stop.interactive),
     controls: content.mode !== 'stop' || content.stop.interactive,
@@ -171,7 +175,7 @@ const SCRIPT = `
     if (CONFIG.pins.length > 1) map.fitBounds(CONFIG.pins.map(function (p) { return [p.lat, p.lng]; }), { padding: [48, 40] });
     stack();
   }
-${MARKER_SCRIPT}${ROUTE_SCRIPT}${STOP_SCRIPT}${PLACE_SCRIPT}${PICK_SCRIPT}
+${MARKER_SCRIPT}${ROUTE_SCRIPT}${STOP_SCRIPT}${PLACE_SCRIPT}${WALK_SCRIPT}${PICK_SCRIPT}
   send({ type: 'ready' });
 })();
 `;

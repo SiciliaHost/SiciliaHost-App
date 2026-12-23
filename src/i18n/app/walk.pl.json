@@ -1,1 +1,95 @@
-{}
+{
+  "service": {
+    "title": "Nawigacja piesza włączona",
+    "body": "Lokalizacja służy tylko do prowadzenia. Dotknij, aby otworzyć."
+  },
+  "channel": "Nawigacja piesza",
+  "in": "Za {meters, plural, one {# metr} few {# metry} many {# metrów} other {# metra}} {action}",
+  "turn": {
+    "depart": "{hasStreet, select, yes {idź ulicą {street}} other {idź trasą na mapie}}",
+    "straight": "{hasStreet, select, yes {idź prosto ulicą {street}} other {idź prosto}}",
+    "slight-left": "{hasStreet, select, yes {odbij w lewo w {street}} other {odbij w lewo}}",
+    "left": "{hasStreet, select, yes {skręć w lewo w {street}} other {skręć w lewo}}",
+    "sharp-left": "{hasStreet, select, yes {skręć ostro w lewo w {street}} other {skręć ostro w lewo}}",
+    "slight-right": "{hasStreet, select, yes {odbij w prawo w {street}} other {odbij w prawo}}",
+    "right": "{hasStreet, select, yes {skręć w prawo w {street}} other {skręć w prawo}}",
+    "sharp-right": "{hasStreet, select, yes {skręć ostro w prawo w {street}} other {skręć ostro w prawo}}",
+    "uturn": "{hasStreet, select, yes {zawróć w {street}} other {zawróć}}",
+    "arrive": "dotrzesz do celu: {name}"
+  },
+  "notify": {
+    "tap": "Dotknij, aby otworzyć nawigację",
+    "arrived": "Jesteś na miejscu: {name}",
+    "departures": "Dotknij, aby zobaczyć najbliższe odjazdy",
+    "bus": "Do celu {name} dojedziesz autobusem lub tramwajem",
+    "done": "Nawigacja zakończona",
+    "next": "Następny przystanek trasy: {name}",
+    "offRoute": "Jesteś poza trasą",
+    "rerouted": "Poza trasą: nowa droga"
+  },
+  "start": {
+    "place": "Zaprowadź mnie",
+    "stop": "Zaprowadź na przystanek",
+    "tour": "Rozpocznij spacer",
+    "hint": "Prowadzi pieszo na podstawie lokalizacji, także przy wyłączonym ekranie, aż naciśniesz „Zakończ”. Nie zapisujemy jej.",
+    "areaOnly": "Nawigacja piesza obejmuje Palermo, Mondello, Sferracavallo i Monreale: tutaj skorzystaj z mapy.",
+    "settings": "Otwórz Ustawienia",
+    "fail": {
+      "outside": "Nawigacja piesza obejmuje Palermo, Mondello, Sferracavallo i Monreale: stąd skorzystaj z mapy.",
+      "unreachable": "Nie znajduję pieszej trasy do tego miejsca.",
+      "too-far": "To za daleko na piechotę: lepiej autobusem lub tramwajem.",
+      "denied": "Bez lokalizacji nie mogę cię prowadzić.",
+      "blocked": "Lokalizacja jest zablokowana dla SiciliaHost: włącz ją w ustawieniach telefonu.",
+      "services-off": "Lokalizacja w telefonie jest wyłączona: włącz ją i spróbuj ponownie.",
+      "no-position": "Nie możemy cię zlokalizować, może jesteś w budynku. Spróbuj na zewnątrz.",
+      "failed": "Nawigacja się nie uruchomiła. Spróbuj ponownie."
+    }
+  },
+  "screen": {
+    "title": "Nawigacja piesza",
+    "empty": {
+      "title": "Brak trwającego spaceru",
+      "body": "Zacznij od miejsca, przystanku lub trasy z przystankami.",
+      "action": "Zobacz trasy"
+    },
+    "starting": "Przygotowuję trasę…",
+    "waiting": "Czekam na sygnał GPS…",
+    "weak": "Słaby sygnał: wskazówki mogą się spóźniać. Sprawdź, czy włączona jest dokładna lokalizacja.",
+    "off": "Lokalizacja jest wyłączona: włącz ją, aby iść dalej.",
+    "denied": "SiciliaHost nie może już odczytać lokalizacji: włącz ją w Ustawieniach.",
+    "offRoute": "Jesteś poza trasą",
+    "rerouted": "Trasa przeliczona",
+    "remaining": "{duration} · {distance} pieszo",
+    "next": "Następny punkt",
+    "destination": "Cel",
+    "notifications": "Powiadomienia są wyłączone: nawigacja działa na ekranie i głosowo.",
+    "voice": "Głos",
+    "stories": "Ciekawostki",
+    "storyClose": "Zamknij ciekawostkę",
+    "end": "Zakończ",
+    "confirm": {
+      "title": "Zakończyć nawigację?",
+      "body": "Odczyt lokalizacji zostanie od razu wyłączony.",
+      "no": "Idź dalej"
+    },
+    "map": "Mapa trasy pieszej",
+    "you": "Ty",
+    "odbl": "Trasa obliczana w telefonie na danych OpenStreetMap; baza pochodna jest dostępna na życzenie na licencji ODbL.",
+    "ended": {
+      "arrived": "Jesteś na miejscu",
+      "stopped": "Nawigacja zakończona",
+      "idle": "Nawigacja wyłączona po 30 minutach bez ruchu",
+      "timeout": "Nawigacja wyłączona po 4 godzinach",
+      "replaced": "Nawigacja zakończona"
+    },
+    "bus": "Stąd do celu {name} jest za daleko na piechotę.",
+    "busAhead": "Nawigacja prowadzi do: {target}; dalej ({name}) potrzebny jest transport.",
+    "close": "Zamknij",
+    "source": "Źródło",
+    "sourceHint": "Otwiera cytowaną stronę"
+  },
+  "pill": {
+    "label": "Wróć do nawigacji",
+    "arrived": "Zobacz odjazdy"
+  }
+}
