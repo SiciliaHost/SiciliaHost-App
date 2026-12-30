@@ -18,7 +18,7 @@ const fix = (latitude: number, longitude: number) => ({ coords: { latitude, long
 it('chiede la precisione alta (GPS compreso) e arrotonda a circa dieci metri', async () => {
   current.mockResolvedValue(fix(38.115812, 13.361467));
   await expect(readPosition()).resolves.toEqual({ lat: 38.1158, lng: 13.3615 });
-  expect(current).toHaveBeenCalledWith({ accuracy: Location.Accuracy.High });
+  expect(current).toHaveBeenCalledWith({ accuracy: Location.Accuracy.High, mayShowUserSettingsDialog: false });
 });
 
 it('se il GPS tarda usa l’ultima posizione recente, altrimenti lo dice', async () => {

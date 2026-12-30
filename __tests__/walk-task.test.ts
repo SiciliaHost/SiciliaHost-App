@@ -68,6 +68,8 @@ it('senza passeggiata il task ferma gli aggiornamenti rimasti e basta', async ()
 
 it('parte col servizio in primo piano, solo col permesso «mentre usi l’app», e il task alimenta la stessa istanza', async () => {
   await expect(walkController.start({ kind: 'place', language: 'en', stops: [stop('quattro-canti')] }, { noticeAccepted: true })).resolves.toEqual({ ok: true });
+  // Senza la finestra di Google sulla precisione: chi la rifiutava non poteva più usare la guida.
+  expect(Location.getCurrentPositionAsync).toHaveBeenCalledWith({ accuracy: Location.Accuracy.High, mayShowUserSettingsDialog: false });
   expect(Location.startLocationUpdatesAsync).toHaveBeenCalledWith(
     WALK_TASK,
     expect.objectContaining({

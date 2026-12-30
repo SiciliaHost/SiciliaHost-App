@@ -47,7 +47,8 @@ export const location: LocationPort = {
       timer = setTimeout(() => reject(new Error('timeout')), FIX_TIMEOUT_MS);
     });
     try {
-      return toFix(await Promise.race([Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High }), timeout]));
+      // Niente finestra di Google sulla «precisione della posizione»: a chi la rifiuta expo-location nega anche il GPS.
+      return toFix(await Promise.race([Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High, mayShowUserSettingsDialog: false }), timeout]));
     } catch (error) {
       const last = await Location.getLastKnownPositionAsync({ maxAge: LAST_KNOWN_MAX_AGE_MS });
       if (last) return toFix(last);
