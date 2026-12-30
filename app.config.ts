@@ -107,10 +107,14 @@ const config: ExpoConfig = {
   android: {
     package: 'com.siciliahost.app',
     // Da alzare a ogni caricamento su Play Console (un numero già usato viene rifiutato).
-    versionCode: 2,
+    versionCode: 3,
     // Dal modello di Expo: serve solo agli strumenti di sviluppo (la variante debug lo dichiara da sé).
     blockedPermissions: ['android.permission.SYSTEM_ALERT_WINDOW'],
-    adaptiveIcon: { backgroundColor: CALCE, foregroundImage: './assets/images/adaptive-foreground.png' },
+    adaptiveIcon: {
+      backgroundColor: '#1C63C4',
+      backgroundImage: './assets/images/adaptive-background.png',
+      foregroundImage: './assets/images/adaptive-foreground.png',
+    },
     predictiveBackGestureEnabled: false,
     intentFilters: [
       {
