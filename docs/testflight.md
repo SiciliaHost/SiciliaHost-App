@@ -49,6 +49,10 @@ gh workflow run ios.yml -R SiciliaHost/SiciliaHost-App --ref <ramo> -f modo=test
   `-f runner=macos-26-intel` (più lento).
 - **ITMS-90683 per email**: Apple ha trovato nel codice un'API sensibile senza testo del permesso. Il passo
   «Archivio per iPhone e controlli» elenca quelle citate.
+  Al 31/12/2026 sono: `CMMotionActivityManager` (solo dentro un messaggio d'errore di expo-location: il codice è
+  escluso dalla compilazione), `PHAsset` e `PHPhotoLibrary` (expo-file-system, che arriva con Expo e l'app non usa
+  direttamente), `LAContext` (origine non trovata nei sorgenti: forse una libreria nativa). Se Apple ne contesta
+  una, si aggiunge il testo in `locales/` e in `app.config.ts`.
 
 ## Da provare solo su un telefono vero
 
