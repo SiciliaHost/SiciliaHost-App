@@ -124,6 +124,21 @@ open_link guida/giornata 24d-guida-giornata 6
 open_link "mappa?name=Teatro%20Massimo&lat=38.1203&lng=13.3573&address=Piazza%20Verdi" 24e-mappa-luogo 10
 open_link "guida/partenze?name=Mondello&lat=38.2006&lng=13.3221" 25-partenze-amat 10
 
+# Schede di dettaglio: un luogo con la galleria e un percorso a tappe.
+open_link guida/luogo/gesu-casa-professa 26-luogo 10
+open_link guida/percorsi/barocco 27-percorso 10
+
+# Con il permesso e una posizione simulata ai Quattro Canti: «Intorno a me», la mappa e le partenze.
+# Il permesso si dà ad app chiusa: cambiarlo mentre gira la fa terminare dal sistema.
+xcrun simctl terminate "$UDID" "$BUNDLE"
+xcrun simctl privacy "$UDID" grant location "$BUNDLE"
+xcrun simctl location "$UDID" set 38.1157,13.3613
+xcrun simctl launch "$UDID" "$BUNDLE"
+sleep 15
+open_link guida/intorno 28-intorno 15
+open_link "mappa?name=Teatro%20Massimo&lat=38.1203&lng=13.3573&address=Piazza%20Verdi" 29-mappa-posizione 12
+open_link "guida/partenze?name=Mondello&lat=38.2006&lng=13.3221" 30-partenze-posizione 15
+
 # Seconda via per dev/formati, senza deep link: riavvio con l'argomento di lancio. Prova anche
 # che Auth riparte da una sessione già inizializzata.
 xcrun simctl terminate "$UDID" "$BUNDLE"
