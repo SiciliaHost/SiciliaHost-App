@@ -33,7 +33,9 @@ APK: `android/app/build/outputs/apk/debug/app-debug.apk`. Contiene il bundle Jav
 richiesta esplicita del titolare.
 
 **iOS**: solo in CI (`.github/workflows/ios.yml`, a mano o push su `main`; `[skip ios]` nel
-messaggio dell'ultimo commit lo salta; i minuti macOS costano 10×). Gli screenshot sono
+messaggio dell'ultimo commit lo salta; il repo è pubblico, quindi i minuti macOS sono gratuiti).
+Tre modi (`-f modo=…`): `simulatore` (predefinito, schermate), `telefono` (archivio per iPhone vero, senza
+chiavi né invii), `testflight` (firma e carica: solo se il titolare lo chiede, vedi `docs/testflight.md`). Gli screenshot sono
 nell'artefatto `ios-schermate` (`gh run download <id>`): **guardarli**, un giro verde non basta.
 Se il job resta in coda e viene annullato dopo 15 minuti («not acquired by Runner», poca capacità
 sui runner arm64), non è il codice: `gh workflow run ios.yml -f runner=macos-26-intel` (circa 55

@@ -35,6 +35,8 @@ const SITE_PATH_PREFIXES = [
 const CALCE = '#FBF5E9';
 
 const plugins: NonNullable<ExpoConfig['plugins']> = [
+  // Per primo: agisce dopo tutti gli altri.
+  ['./plugins/withIosDeclarations', { appleSignIn }],
   'expo-router',
   'expo-font',
   'expo-status-bar',
@@ -99,6 +101,8 @@ const config: ExpoConfig = {
   ios: {
     bundleIdentifier: 'com.siciliahost.app',
     appleTeamId: '4D6QBBJVG5',
+    // Lo dà la CI (ios.yml, modo testflight): App Store Connect rifiuta un numero già usato.
+    buildNumber: process.env.IOS_BUILD_NUMBER ?? '1',
     supportsTablet: false,
     usesAppleSignIn: appleSignIn,
     associatedDomains: SITE_HOSTS.map((host) => `applinks:${host}`),

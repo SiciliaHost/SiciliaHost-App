@@ -1,10 +1,18 @@
 name: ios
 
-# I minuti macOS costano 10×: solo a mano o su main, mai per modifiche ai soli documenti, e un giro
+# Con il repo pubblico i minuti macOS sono gratuiti; se tornasse privato costano circa 10 volte quelli
+# Linux. Quindi: solo a mano o su main, mai per modifiche ai soli documenti, e un giro
 # superato viene annullato. Per saltarlo in un push: «[skip ios]» nel messaggio dell'ultimo commit.
 on:
   workflow_dispatch:
     inputs:
+      modo:
+        # simulatore: compila e fotografa. telefono: compila per iPhone vero e controlla il pacchetto, senza
+        # chiavi e senza inviare nulla. testflight: come telefono, poi firma e carica su App Store Connect.
+        description: Che cosa fare
+        type: choice
+        options: [simulatore, telefono, testflight]
+        default: simulatore
       runner:
         # Se i runner arm64 non prendono il job (poca capacità su GitHub), c'è quello Intel.
         description: Runner macOS 26
@@ -19,7 +27,7 @@ on:
       - '__tests__/**'
 
 concurrency:
-  group: ios-${{ github.ref }}
+  group: ios-${{ github.ref }}-${{ inputs.modo || 'simulatore' }}
   cancel-in-progress: true
 
 permissions:
@@ -27,7 +35,7 @@ permissions:
 
 jobs:
   ios:
-    if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ios]')
+    if: (github.event_name == 'workflow_dispatch' && inputs.modo == 'simulatore') || (github.event_name == 'push' && !contains(github.event.head_commit.message, '[skip ios]'))
     runs-on: ${{ inputs.runner || 'macos-26' }}
     # Sul runner Intel un giro completo dura circa 55 minuti.
     timeout-minutes: 90
@@ -39,7 +47,7 @@ jobs:
           cache: npm
       - name: Xcode 26 più recente
         run: |
-          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)"
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | grep -vi beta | sort -V | tail -1)"
           xcodebuild -version
       - run: npm ci
       - name: Prebuild iOS
@@ -70,3 +78,46 @@ jobs:
           path: ci-artifacts/
           retention-days: 14
           if-no-files-found: warn
+
+  telefono:
+    if: github.event_name == 'workflow_dispatch' && inputs.modo != 'simulatore'
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 90
+    env:
+      # Cresce a ogni giro, e anche ripetendo lo stesso: App Store Connect rifiuta un numero già usato.
+      IOS_BUILD_NUMBER: ${{ github.run_number }}.${{ github.run_attempt }}
+    steps:
+      # Subito, non dopo venti minuti di compilazione. Qui si legge solo se i segreti ci sono.
+      - name: Chiavi di App Store Connect presenti
+        if: inputs.modo == 'testflight'
+        env:
+          PRESENTI: ${{ secrets.APP_STORE_CONNECT_KEY_ID != '' && secrets.APP_STORE_CONNECT_ISSUER_ID != '' && secrets.APP_STORE_CONNECT_PRIVATE_KEY != '' }}
+        run: |
+          [ "$PRESENTI" = true ] || { echo "::error::Mancano i segreti APP_STORE_CONNECT_*: vedi docs/testflight.md"; exit 1; }
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Xcode 26 più recente
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_26*.app | grep -vi beta | sort -V | tail -1)"
+          xcodebuild -version
+      - run: npm ci
+      - name: Prebuild iOS
+        run: npx expo prebuild --platform ios --no-install
+      - name: CocoaPods
+        working-directory: ios
+        run: pod install
+      - name: Archivio per iPhone e controlli
+        run: bash tools/ci/ios-archive.sh "$RUNNER_TEMP/SiciliaHost.xcarchive"
+      # I segreti esistono solo in questo passo: npm e CocoaPods non li vedono mai.
+      - name: Firma e invio a TestFlight
+        if: inputs.modo == 'testflight'
+        env:
+          ASC_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.APP_STORE_CONNECT_PRIVATE_KEY }}
+        run: bash tools/ci/ios-testflight.sh "$RUNNER_TEMP/SiciliaHost.xcarchive"
